@@ -1,19 +1,20 @@
 //Maya ASCII 2026 scene
 //Name: BunkerSceneRenderCheck.ma
-//Last modified: Tue, Dec 01, 2026 04:37:39 PM
+//Last modified: Thu, Dec 03, 2026 02:24:21 PM
 //Codeset: 1252
 requires maya "2026";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiSkyDomeLight"
 		 -nodeType "aiStandardSurface" -nodeType "aiMultiply" -nodeType "aiNormalMap" -nodeType "aiImagerDenoiserOidn"
 		 "mtoa" "5.5.3";
+requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "CA6ACA35-4155-27A9-4500-2DBCEC3EA9EE";
+fileInfo "UUID" "28754EBF-4145-291C-7A5D-A2B3BA56BA91";
 createNode transform -s -n "persp";
 	rename -uid "10B7C1AE-419A-23D9-D264-FC84C994799B";
 	setAttr ".v" no;
@@ -36722,7 +36723,7 @@ createNode mesh -n "sixFootMan_mesh:SixFootMan_MeshShape" -p "sixFootMan_mesh:Si
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "pasted__pasted__SceneView" -p "pasted__group";
 	rename -uid "FCEE86C6-4CD8-72A2-F331-46A0CD44140B";
-	setAttr ".t" -type "double3" 8.4145441404354404 7.1668726781311154 21.379332873484 ;
+	setAttr ".t" -type "double3" 8.4145441404353267 7.1668726781310683 21.379332873483605 ;
 	setAttr ".r" -type "double3" -6.5999999999999588 16.000000000000103 2.0679557755334219e-16 ;
 createNode camera -n "pasted__pasted__SceneViewShape" -p "pasted__pasted__SceneView";
 	rename -uid "90EB71FE-45B5-C358-5850-4FA0DC5A4240";
@@ -36731,7 +36732,7 @@ createNode camera -n "pasted__pasted__SceneViewShape" -p "pasted__pasted__SceneV
 	setAttr ".cap" -type "double2" 1.41732 0.94488 ;
 	setAttr ".ff" 0;
 	setAttr ".ovr" 1.3;
-	setAttr ".coi" 30.47630163782684;
+	setAttr ".coi" 30.476301637826428;
 	setAttr ".ow" 30;
 	setAttr ".imn" -type "string" "camera1";
 	setAttr ".den" -type "string" "camera1_depth";
@@ -485001,20 +485002,20 @@ createNode aiSkyDomeLight -n "aiSkyDomeLightShape1" -p "aiSkyDomeLight1";
 	rename -uid "1E7D129F-4671-8AD2-8B01-A4B84AEE71FC";
 	setAttr -k off ".v";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "C69F36B4-4095-DCF1-4A6B-6BAEC7ECBD30";
+	rename -uid "80464F38-4F60-E373-7D5A-7CB0F16708D7";
 	setAttr -s 20 ".lnk";
 	setAttr -s 20 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "45F9F8BE-4115-68C7-8A22-90AC67992E63";
+	rename -uid "4663563E-4F52-B5CE-4B95-A497D73906EF";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "FE95BA28-4394-45CF-CF82-E4A1D2504DCC";
+	rename -uid "71C30A61-424C-38BF-7AC9-5C8ADED95E28";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "94E0458A-4947-F62E-C524-0F979A9EC456";
+	rename -uid "D608A74B-4AA7-978C-0196-E893580A571C";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "C19121DB-40FC-6D6C-53DD-D2872C68ED67";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "5F518C7B-48B0-4B85-E22E-F693D93B860B";
+	rename -uid "8BF0316B-4DA6-29D9-868B-988FB9F70CC1";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "0013A41A-4298-9ECE-ACFF-F6938E032948";
 	setAttr ".g" yes;
