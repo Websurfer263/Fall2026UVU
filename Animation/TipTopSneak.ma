@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: TipTopSneak.ma
-//Last modified: Wed, Dec 09, 2026 01:35:48 PM
+//Last modified: Wed, Dec 09, 2026 01:48:22 PM
 //Codeset: 1252
 file -rdi 1 -ns "Ultimate_Walker_v1_0_1" -rfn "Ultimate_Walker_v1_0_1RN" -op
 		 "VERS|2011|UVER|undef|MADE|undef|CHNG|Tue, Feb 28, 2012 01:19:53 PM|ICON|undef|INFO|undef|OBJN|495|INCL|undef(|LUNI|cm|TUNI|film|AUNI|deg|TDUR|141120000|"
@@ -16,19 +16,19 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "242C52E1-48C8-0DB7-A7EE-57BF2B73FB85";
+fileInfo "UUID" "E0191C10-4ED6-BFE2-6F22-B3835BA1B750";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "FF2208AF-4ACF-BE0C-DDBC-0ABDA654B966";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 13.801871388336959 2.0574501151648197 0.99065977261162785 ;
-	setAttr ".r" -type "double3" 1.1999999999997726 89.599999999963941 1.4237018753733849e-14 ;
+	setAttr ".t" -type "double3" 13.140322346044607 2.9755550346972477 0.79696482181751249 ;
+	setAttr ".r" -type "double3" -2.3999999999995714 89.199999999955594 1.4237365708786227e-14 ;
 	setAttr ".rpt" -type "double3" -9.2595670929963426e-16 -8.3413922768312984e-16 1.2772012683437603e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "16F6518E-4D0F-B32E-FABF-2FBABCF116A3";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 13.600957923663785;
+	setAttr ".coi" 13.60095792366389;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -601,7 +601,7 @@ createNode animCurveTL -n "walker_rt_heel_ik_ctrl_translateX";
 	setAttr ".wgt" no;
 	setAttr -s 13 ".ktv[0:12]"  0 0.17449516528505105 5 0.17449516528505105
 		 10 0.17449516528505105 15 0.17449516528505105 20 0.17449516528505105 27 0.17449516528505105
-		 30 0.17449516528505105 32 0.28524749863909732 37 0.20056573980815584 46 0.22477935164158003
+		 30 0.17449516528505105 35 0.28524749863909732 39 0.20056573980815584 46 0.22477935164158003
 		 62 0.17449516528505066 74 0.17449516528505066 80 0.17449516528505066;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -616,19 +616,19 @@ createNode animCurveTL -n "walker_rt_heel_ik_ctrl_translateY";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
 	setAttr -s 15 ".ktv[0:14]"  0 1.0514156116689899 5 0 10 0 15 0 20 0
-		 27 0 30 0 32 1.4494883582382674 37 1.5657611185215197 46 1.262484905466932 58 0.41576283302923089
+		 27 0 30 0 35 1.2462999078829704 39 1.5657611185215197 46 1.262484905466932 58 0.41576283302923089
 		 60 0.29582354389095111 62 0.10024271966913867 74 0.10024271966913867 80 0.10024271966913867;
 	setAttr -s 15 ".kit[0:14]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 18 1 1;
 	setAttr -s 15 ".kot[0:14]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 18 1 1;
-	setAttr -s 15 ".kix[2:14]"  1 1 1 1 1 1 1 0.60552240423946924 0.51666704645340378 
+	setAttr -s 15 ".kix[2:14]"  1 1 1 1 1 1 1 0.56703592434270578 0.51666704645340378 
 		0.4670701928627789 1 1 1;
-	setAttr -s 15 ".kiy[2:14]"  0 0 0 0 0 0 0 -0.7958282590886383 -0.85618640675329361 
+	setAttr -s 15 ".kiy[2:14]"  0 0 0 0 0 0 0 -0.82369306207155413 -0.85618640675329361 
 		-0.88422024119510323 0 0 0;
-	setAttr -s 15 ".kox[2:14]"  1 1 1 1 1 1 1 0.60552240423946924 0.51666704645340378 
+	setAttr -s 15 ".kox[2:14]"  1 1 1 1 1 1 1 0.56703592434270589 0.51666704645340378 
 		0.4670701928627789 1 1 1;
-	setAttr -s 15 ".koy[2:14]"  0 0 0 0 0 0 0 -0.79582825908863819 -0.85618640675329361 
+	setAttr -s 15 ".koy[2:14]"  0 0 0 0 0 0 0 -0.82369306207155413 -0.85618640675329361 
 		-0.88422024119510323 0 0 0;
 createNode animCurveTL -n "walker_rt_heel_ik_ctrl_translateZ";
 	rename -uid "3F409CC9-46CD-AC57-D030-ECBACA4DFAD6";
@@ -636,19 +636,19 @@ createNode animCurveTL -n "walker_rt_heel_ik_ctrl_translateZ";
 	setAttr ".wgt" no;
 	setAttr -s 13 ".ktv[0:12]"  0 0.54906234431774514 5 0.81034647052432174
 		 10 0.81034647052432174 15 0.81034647052432174 20 0.81034647052432174 27 0.81034647052432174
-		 30 0.81034647052432174 32 1.3610152145866516 37 3.0783928618899337 46 3.8345535642117987
+		 30 0.81034647052432174 35 1.3610152145866516 39 3.0783928618899337 46 3.8345535642117987
 		 62 4.661703013598129 74 4.661703013598129 80 4.661703013598129;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
 	setAttr -s 13 ".kot[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
-	setAttr -s 13 ".kix[2:12]"  1 1 1 1 1 1 0.22953306446816793 0.54962211766207625 
+	setAttr -s 13 ".kix[2:12]"  1 1 1 1 1 1 0.1821932887460119 0.51780822795861492 
 		1 1 1;
-	setAttr -s 13 ".kiy[2:12]"  0 0 0 0 0 0 0.97330086423256201 0.83541338735781268 
+	setAttr -s 13 ".kiy[2:12]"  0 0 0 0 0 0 0.98326273474382841 0.85549672065903259 
 		0 0 0;
-	setAttr -s 13 ".kox[2:12]"  1 1 1 1 1 1 0.2295330644681679 0.54962211766207636 
+	setAttr -s 13 ".kox[2:12]"  1 1 1 1 1 1 0.1821932887460119 0.51780822795861492 
 		1 1 1;
-	setAttr -s 13 ".koy[2:12]"  0 0 0 0 0 0 0.9733008642325619 0.83541338735781268 
+	setAttr -s 13 ".koy[2:12]"  0 0 0 0 0 0 0.98326273474382853 0.85549672065903271 
 		0 0 0;
 createNode animCurveTL -n "walker_rt_knee_pv_ctrl_translateX";
 	rename -uid "E617EF41-4545-F67C-9230-7783E28EB3AD";
@@ -725,25 +725,25 @@ createNode animCurveTA -n "walker_rt_heel_ik_ctrl_rotateX";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
 	setAttr -s 14 ".ktv[0:13]"  0 32.065295579672856 5 0 10 0 15 0 20 0
-		 27 0 30 0 32 79.819925586608008 37 63.593511098765795 46 24.656445850210385 54 19.502147343680814
+		 27 0 30 0 35 79.819925586608008 39 63.593511098765795 46 24.656445850210385 54 19.502147343680814
 		 62 7.482107374218689 74 7.482107374218689 80 7.482107374218689;
 	setAttr -s 14 ".kit[0:13]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 1 1;
 	setAttr -s 14 ".kot[0:13]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 1 1;
-	setAttr -s 14 ".kix[2:13]"  1 1 1 1 1 1 0.51818974934609141 0.77720248707371631 
+	setAttr -s 14 ".kix[2:13]"  1 1 1 1 1 1 0.42983006622270797 0.77720248707371642 
 		0.91205008905776597 1 1 1;
-	setAttr -s 14 ".kiy[2:13]"  0 0 0 0 0 0 -0.85526568016765114 -0.62925058131592515 
+	setAttr -s 14 ".kiy[2:13]"  0 0 0 0 0 0 -0.90290980400645904 -0.62925058131592526 
 		-0.41007881565587007 0 0 0;
-	setAttr -s 14 ".kox[2:13]"  1 1 1 1 1 1 0.51818974934609152 0.77720248707371631 
+	setAttr -s 14 ".kox[2:13]"  1 1 1 1 1 1 0.42983006622270797 0.77720248707371631 
 		0.91205008905776597 1 1 1;
-	setAttr -s 14 ".koy[2:13]"  0 0 0 0 0 0 -0.85526568016765114 -0.62925058131592515 
+	setAttr -s 14 ".koy[2:13]"  0 0 0 0 0 0 -0.90290980400645904 -0.62925058131592515 
 		-0.41007881565587007 0 0 0;
 createNode animCurveTA -n "walker_rt_heel_ik_ctrl_rotateY";
 	rename -uid "E85C1455-408D-D15A-103D-AC9EB668015A";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 32 0 37 3.0333628972073083
+	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 35 0 39 3.0333628972073083
 		 46 0 62 0 74 0 80 0;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -757,7 +757,7 @@ createNode animCurveTA -n "walker_rt_heel_ik_ctrl_rotateZ";
 	rename -uid "2758B0EA-41C7-E8CE-812F-D086EE26FFC3";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 32 0 37 7.5128137204457905
+	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 35 0 39 7.5128137204457905
 		 46 0 62 0 74 0 80 0;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -771,7 +771,7 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_pvControl";
 	rename -uid "D96DC525-4751-74CC-A3CC-D4BD25DCF4DC";
 	setAttr ".tan" 5;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 1 5 1 10 1 15 1 20 1 27 1 30 1 32 1 37 1
+	setAttr -s 13 ".ktv[0:12]"  0 1 5 1 10 1 15 1 20 1 27 1 30 1 35 1 39 1
 		 46 1 62 1 74 1 80 1;
 	setAttr -s 13 ".kit[0:12]"  9 9 1 1 1 1 1 1 
 		9 9 9 1 1;
@@ -782,7 +782,7 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_footRoll";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
 	setAttr -s 14 ".ktv[0:13]"  0 0 5 42.5 10 32.097014925373138 15 49.552238805970141
-		 20 49.552238805970141 27 42.5 30 63 32 0 37 0 46 0 54 0 62 44 74 44 80 44;
+		 20 49.552238805970141 27 42.5 30 63 35 0 39 0 46 0 54 0 62 44 74 44 80 44;
 	setAttr -s 14 ".kit[0:13]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 1 1;
 	setAttr -s 14 ".kot[0:13]"  18 18 1 1 1 1 1 1 
@@ -796,7 +796,7 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_footBreak";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
 	setAttr -s 13 ".ktv[0:12]"  0 90 5 90 10 90 15 90 20 90 27 90 30 90
-		 32 90 37 90 46 90 62 90 74 90 80 90;
+		 35 90 39 90 46 90 62 90 74 90 80 90;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
 	setAttr -s 13 ".kot[0:12]"  18 18 1 1 1 1 1 1 
@@ -809,25 +809,25 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_toeRoll";
 	rename -uid "A0A8EAEC-4D32-7594-515E-28B41773AB40";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 15 ".ktv[0:14]"  0 21.8 5 0 10 0 15 0 20 0 27 0 30 0 32 0
-		 37 19 46 15 54 5 60 19 62 0 74 0 80 0;
+	setAttr -s 15 ".ktv[0:14]"  0 21.8 5 0 10 0 15 0 20 0 27 0 30 0 35 0
+		 39 19 46 15 54 5 60 19 62 0 74 0 80 0;
 	setAttr -s 15 ".kit[0:14]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 18 1 1;
 	setAttr -s 15 ".kot[0:14]"  18 18 1 1 1 1 1 1 
 		18 18 18 18 18 1 1;
-	setAttr -s 15 ".kix[2:14]"  1 1 1 1 1 1 1 0.05053060334018606 1 1 1 
-		1 1;
-	setAttr -s 15 ".kiy[2:14]"  0 0 0 0 0 0 0 -0.99872251307661863 0 0 
+	setAttr -s 15 ".kix[2:14]"  1 1 1 1 1 1 1 0.044598437262458886 1 1 
+		1 1 1;
+	setAttr -s 15 ".kiy[2:14]"  0 0 0 0 0 0 0 -0.99900499467907899 0 0 
 		0 0 0;
-	setAttr -s 15 ".kox[2:14]"  1 1 1 1 1 1 1 0.05053060334018606 1 1 1 
-		1 1;
-	setAttr -s 15 ".koy[2:14]"  0 0 0 0 0 0 0 -0.99872251307661863 0 0 
+	setAttr -s 15 ".kox[2:14]"  1 1 1 1 1 1 1 0.044598437262458886 1 1 
+		1 1 1;
+	setAttr -s 15 ".koy[2:14]"  0 0 0 0 0 0 0 -0.99900499467907888 0 0 
 		0 0 0;
 createNode animCurveTU -n "walker_rt_heel_ik_ctrl_legTwist";
 	rename -uid "4C8FC8A0-4E59-A83F-9960-6AB0EB7C98FF";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 32 0 37 0
+	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 35 0 39 0
 		 46 0 62 0 74 0 80 0;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -841,7 +841,7 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_heelTwist";
 	rename -uid "57AABB89-4911-07F5-6AB7-9CBC6C671EB5";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 32 0 37 0
+	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 35 0 39 0
 		 46 0 62 0 74 0 80 0;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -855,7 +855,7 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_ballTwist";
 	rename -uid "C8501821-48C6-E9A2-C87B-FE94573E4C7B";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 32 0 37 0
+	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 35 0 39 0
 		 46 0 62 0 74 0 80 0;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -869,7 +869,7 @@ createNode animCurveTU -n "walker_rt_heel_ik_ctrl_toeTwist";
 	rename -uid "F612B6C4-4645-C69F-4459-30869855A3A9";
 	setAttr ".tan" 1;
 	setAttr ".wgt" no;
-	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 32 0 37 0
+	setAttr -s 13 ".ktv[0:12]"  0 0 5 0 10 0 15 0 20 0 27 0 30 0 35 0 39 0
 		 46 0 62 0 74 0 80 0;
 	setAttr -s 13 ".kit[0:12]"  18 18 1 1 1 1 1 1 
 		18 18 18 1 1;
@@ -1151,8 +1151,8 @@ createNode displayLayer -n "Controllers";
 createNode trackInfoManager -n "trackInfoManager1";
 	rename -uid "790E934C-4AE7-6374-9AE8-22BDB3CD87F5";
 select -ne :time1;
-	setAttr ".o" 26;
-	setAttr ".unw" 26;
+	setAttr ".o" 90;
+	setAttr ".unw" 90;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".otfna" -type "stringArray" 22 "NURBS Curves" "NURBS Surfaces" "Polygons" "Subdiv Surface" "Particles" "Particle Instance" "Fluids" "Strokes" "Image Planes" "UI" "Lights" "Cameras" "Locators" "Joints" "IK Handles" "Deformers" "Motion Trails" "Components" "Hair Systems" "Follicles" "Misc. UI" "Ornaments"  ;
 	setAttr ".otfva" -type "Int32Array" 22 0 1 1 1 1 1
