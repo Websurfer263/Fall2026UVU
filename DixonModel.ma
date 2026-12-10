@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: DixonModel.ma
-//Last modified: Sat, Dec 05, 2026 12:17:33 AM
+//Last modified: Thu, Dec 10, 2026 03:29:23 PM
 //Codeset: 1252
 requires maya "2026";
 requires "stereoCamera" "10.0";
@@ -13,17 +13,17 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "2D578519-4B7F-90FE-E114-A985F461B973";
+fileInfo "UUID" "D48B91EF-428F-9848-07B5-09B43CC31C84";
 createNode transform -s -n "persp";
 	rename -uid "77E35D5C-4479-26F7-B8D3-38883876118B";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -0.43832654183698727 8.9501140616331867 35.507430964203664 ;
-	setAttr ".r" -type "double3" -2.7383527367876863 1436.9999999997895 -2.4882183616815669e-17 ;
+	setAttr ".t" -type "double3" 2.0946551752275933 9.0034839386163856 20.456893324144204 ;
+	setAttr ".r" -type "double3" -6.3383527436134832 2536.1999999967693 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "AF1D6066-46C5-2DD0-80AF-2EBC3305AFA4";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 36.272358260384102;
+	setAttr ".coi" 22.268534271818456;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -82,391 +82,6 @@ createNode transform -n "group";
 	rename -uid "A63BE566-4128-D7D3-57A8-F78DEEC1B886";
 	setAttr ".rp" -type "double3" 2.3768474287294747 5.3955723852257451 0.82008042688564853 ;
 	setAttr ".sp" -type "double3" 2.3768474287294747 5.3955723852257451 0.82008042688564853 ;
-createNode transform -n "pasted__pSphere1" -p "group";
-	rename -uid "238E0CBF-4F17-99F8-7352-2EA9BE9CFA6C";
-	setAttr ".t" -type "double3" 12.344580802586712 11.548023442011498 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.90906696257931408 0.90906696257931408 0.90906696257931408 ;
-createNode mesh -n "pasted__pSphereShape1" -p "pasted__pSphere1";
-	rename -uid "C1AE4582-4115-6E74-017B-42A542D00188";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube1" -p "group";
-	rename -uid "8BEBE06E-4066-C2C5-2BB2-D9B7EAE60BAB";
-	setAttr ".t" -type "double3" 12.334011271350558 10.351692305231769 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.60498472178243468 0.52028061616617161 0.70306574890931772 ;
-createNode mesh -n "pasted__pCubeShape1" -p "pasted__pCube1";
-	rename -uid "A0BA2E23-4787-0E44-9B40-AF9BB5A82FD6";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube2" -p "group";
-	rename -uid "8BCA9DFC-427D-6627-9461-0F89196D0D76";
-	setAttr ".t" -type "double3" 12.34054355484243 9.3425639842211652 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 1.7809743108436056 1.3356656240752922 1.6616995270063342 ;
-createNode mesh -n "pasted__pCubeShape2" -p "pasted__pCube2";
-	rename -uid "E1D89BCD-4FEC-E2E6-65F5-0993E0C8188E";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube3" -p "group";
-	rename -uid "8598F331-47EB-6AC0-88E6-F5A6BB9FE9E0";
-	setAttr ".t" -type "double3" 12.300281162130592 8.1236026824366583 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 1.3878240545246192 1.3663113421977007 1.1435452275628801 ;
-createNode mesh -n "pasted__pCubeShape3" -p "pasted__pCube3";
-	rename -uid "96B07EA2-4C83-15C5-7832-91A9DFD7C63F";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube4" -p "group";
-	rename -uid "65F2369C-49F4-FA77-6141-4FAB9CACC8F9";
-	setAttr ".t" -type "double3" 10.975423926874534 9.8108826764936978 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.8262019459761375 0.8262019459761375 0.8262019459761375 ;
-createNode mesh -n "pasted__pCubeShape4" -p "pasted__pCube4";
-	rename -uid "85D26513-4017-B2EA-94D1-CA9675285DDF";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube5" -p "group";
-	rename -uid "A48F626D-4B4C-512A-7198-939D3DB8390C";
-	setAttr ".t" -type "double3" 13.697924131063401 9.8108826764936978 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.8262019459761375 0.8262019459761375 0.8262019459761375 ;
-createNode mesh -n "pasted__pCubeShape5" -p "pasted__pCube5";
-	rename -uid "F7BA9387-4CA9-13F6-328B-7D9856871815";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pasted__pCube6" -p "group";
-	rename -uid "A980ACE4-450A-D84E-F61A-88A713AE5938";
-	setAttr ".t" -type "double3" 11.762566352886051 6.2019791898944003 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.83284641896361145 2.5236869151392352 1 ;
-createNode mesh -n "pasted__pCubeShape6" -p "pasted__pCube6";
-	rename -uid "C54E1DE9-4EB8-B922-F4CF-32AB00AA2633";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube7" -p "group";
-	rename -uid "9FE6DCE6-4CDD-394B-0737-45BE8E10A3E3";
-	setAttr ".t" -type "double3" 12.809176123909806 6.2019791898944003 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.82170051789384868 2.5236869151392352 1 ;
-createNode mesh -n "pasted__pCubeShape7" -p "pasted__pCube7";
-	rename -uid "1D9E7CC0-4F9A-81F4-43FA-C8A6482779F9";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pasted__pCube8" -p "group";
-	rename -uid "FBEA7783-45D2-396E-8E22-E58AC4BF8EA8";
-	setAttr ".t" -type "double3" 11.582559988862972 4.3391922919977262 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 2.139219956273879 3.4238750794730222 2.2980092277948336 ;
-createNode mesh -n "pasted__pCubeShape8" -p "pasted__pCube8";
-	rename -uid "F8E2359D-45B6-A695-7B4F-A8943933FE30";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube9" -p "group";
-	rename -uid "B230EA37-4B1C-133E-352B-5C9246D46AE3";
-	setAttr ".t" -type "double3" 12.975687526939694 4.3391922919977262 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 2.139219956273879 3.4238750794730222 2.2980092277948336 ;
-createNode mesh -n "pasted__pCubeShape9" -p "pasted__pCube9";
-	rename -uid "5BB6ACB8-4009-F3A8-C833-01A60D4E2624";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pasted__pCube12" -p "group";
-	rename -uid "FFCA791D-4C0A-DED0-DDCC-B9B51B0A4BFF";
-	setAttr ".t" -type "double3" 9.7228734982439846 8.5273117909650136 1.9131193195883505 ;
-	setAttr ".r" -type "double3" -0.49497275847094913 0.60499643350310128 -52.442387079494431 ;
-	setAttr ".s" -type "double3" 1 2.8949193151374728 1 ;
-createNode mesh -n "pasted__pCubeShape12" -p "pasted__pCube12";
-	rename -uid "369073D7-42BE-B7A9-FDBA-C0B675D30B86";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube13" -p "group";
-	rename -uid "35D7FB7C-4A83-0871-D372-FB8E7DDDE18C";
-	setAttr ".t" -type "double3" 15.052717313177842 8.5273117909650136 1.9131193195883505 ;
-	setAttr ".r" -type "double3" 0.7190130695303224 0.30665086457915391 53.750350104912748 ;
-	setAttr ".s" -type "double3" 1 2.8949193151374728 1 ;
-createNode mesh -n "pasted__pCubeShape13" -p "pasted__pCube13";
-	rename -uid "4AF41054-48CC-8F0A-8508-D5ABD4209549";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pasted__pCube14" -p "group";
-	rename -uid "07D712C7-49BB-429B-301C-0BB4FA015BEF";
-	setAttr ".t" -type "double3" 7.4784112963627845 7.0425910293883422 1.9131193195883505 ;
-	setAttr ".r" -type "double3" -120.31866998943919 71.287397462416109 -86.082335795305667 ;
-	setAttr ".s" -type "double3" 1 1 0.35212064060075104 ;
-createNode mesh -n "pasted__pCubeShape14" -p "pasted__pCube14";
-	rename -uid "8CA9E429-4D19-D741-FD76-39B2AAAD2F59";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__pCube15" -p "group";
-	rename -uid "00561395-4379-1E7B-E10C-23A112834FF6";
-	setAttr ".t" -type "double3" 16.933910794780036 7.2112944909575294 1.8853908606464991 ;
-	setAttr ".r" -type "double3" 12.078516992696775 81.12133435375857 -31.545818560522619 ;
-	setAttr ".s" -type "double3" 1 1 0.35212064060075104 ;
-createNode mesh -n "pasted__pCubeShape15" -p "pasted__pCube15";
-	rename -uid "D855ECBA-42CB-CD8D-66F2-C2AB4C21F311";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "pasted__ChestPiece" -p "group";
 	rename -uid "80202BEF-4881-3EE5-BBEF-1DAF14BBA44D";
 	setAttr ".t" -type "double3" -4.2059367799109797 9.1995017015978391 -0.56190210208560654 ;
@@ -477,86 +92,65 @@ createNode mesh -n "pasted__ChestPieceShape" -p "pasted__ChestPiece";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.49998167157173157 0.38246553204953671 ;
+	setAttr ".pv" -type "double2" 0.58728042244911194 0.15391463041305542 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 226 ".pt";
-	setAttr ".pt[0:165]" -type "float3"  0 -0.050867036 0 -0.03986039 -0.047073372 
-		0.071048334 -0.00021724496 -0.047139652 0.039756708 0.0060171261 -0.047053821 0.040906411 
-		0.0437342 -0.046854205 0.072473891 0 -0.050821006 0 0 0.0026909821 0 0 0.0053022131 
-		0 0 0.00039846823 0 0 0.00040223077 0 0 0.0053022131 0 0 0.0026935861 0 0 0.0001644711 
-		0 0 0.032737233 -0.098716751 0 0.029107293 -0.098716751 0 0.029107293 -0.098716751 
-		0 0.032737233 -0.098716751 0 0.00016502617 0 -0.052812457 -0.047137626 -0.073974177 
-		0 -0.050860561 0 -0.082356922 -0.046987891 -0.055062555 0.082356937 -0.046938069 
-		-0.054896191 0 -0.050850727 0 0.057728179 -0.047127083 -0.073941588 0 -0.031907335 
-		0 0.056500457 -0.031845912 0 0.056500457 -0.042584099 0 0 -0.042597078 0 0 -0.042567499 
-		0 -0.05545865 -0.04261414 0 -0.05545865 -0.031828463 0 0 -0.031904116 0 0 0.014118665 
-		-0.098716751 0 -0.013350388 0 0 -0.0025750049 0 0 0.024808045 -0.098716751 0 -0.013362041 
-		0 0 0.014110819 -0.098716751 0 0.024806764 -0.098716751 0 -0.0025736303 0 0 -0.014119862 
-		0 0 -0.0037147985 0 0 -0.0026808851 0 0.056500457 -0.013441568 0 0 -0.042400889 0 
-		0 -0.042554669 0 0 -0.031798013 0 0 -0.031744286 0 0 -0.042553425 0 0 -0.042422958 
-		0 0 -0.031750694 0 0 -0.031803086 0 -0.05545865 -0.013435258 0 0 -0.0026585856 0 
-		0 -0.0036991597 0 0 -0.014116509 0 0 -0.042475395 0 -0.027445797 -0.045115627 -0.038609929 
-		-0.049817614 -0.049327411 -0.06059619 0.0029192232 -0.047219507 -0.074239589 0.051180311 
-		-0.049316131 -0.060424045 0 -0.05141075 -1.4901161e-08 0.080268934 -0.046854444 -0.073105164 
-		0.028625542 -0.045122378 -0.038598526 0 -0.04248631 0 0.04282707 -0.045084193 -0.02837396 
-		0 -0.038312554 0 0 -0.042578772 0 0 -0.038314544 0 0 -0.031916671 0 0.056500457 -0.031879149 
-		0 0 -0.022958418 0 0.056500457 -0.013782231 0 0.056500457 -0.022669716 0 0.056500457 
-		-0.038306288 0 0 -0.031821407 0 0 -0.038282402 0 0 -0.042580925 0 -0.05545865 -0.038322009 
-		0 0 -0.042598739 0 0 -0.038288265 0 0 -0.031813748 0 -0.055458635 -0.031866647 -7.4505806e-09 
-		-0.05545865 -0.022653563 0 -0.055458635 -0.013775347 -7.4505806e-09 0 -0.022955438 
-		0 0 0.020563308 -0.098716751 0 0.024756651 -0.098716766 0 0.020558197 -0.098716751 
-		0 0.014077933 -0.098716766 0 0.014231452 -0.098716751 0 -0.022667563 0 0 -0.031768113 
-		0 0 -0.022603033 0 0 -0.0066930079 0 0 -0.01332104 0 0 -0.0068253339 0 0 -0.0025159516 
-		0 0 -0.0066986927 0 0 -0.0025037103 0 0 -0.0068114572 0 0 -0.013323648 0 0 0.01421889 
-		-0.098716751 0 -0.022612257 0 0 -0.031777039 0 0 -0.022673396 0 0 -0.0080457199 0 
-		0 -0.014231315 0 0 -0.0080352891 0 0 -0.0038806149 0 0 -0.038132921 0 0 -0.031739131 
-		-1.4901161e-08 0 -0.038149811 0 0 -0.042388953 -1.4901161e-08 0.010171978 -0.049313158 
-		0.037216071 -0.078032464 -0.047105975 -0.0086019943 -0.071909852 -0.04920809 -0.045520246 
-		0 -0.051386185 0 -0.036624752 -0.049265869 0.059506133 0 -0.051366277 -1.4901161e-08 
-		0.040586624 -0.049109824 0.060772467 0.0018046468 -0.046989739 0.074239545 0.0085236328 
-		-0.046986945 0.063508965 -0.021039313 -0.04518389 0.037201539 0.056500457 -0.042594172 
-		0 0.025819272 -0.045212604 0.020400353 -0.0055727176 -0.049241312 0.03841136 0 -0.051376812 
-		0 0.07024578 -0.04917255 -0.045159698 0.07991305 -0.047054708 -0.0079994155 -0.0025809712 
-		-0.04678487 0.06514249 -0.022589089 -0.045184754 0.020838477 -0.055458635 -0.042591505 
-		-7.4505806e-09 0.021337176 -0.045043737 0.037787702 0 0.0013932586 0 0 -0.00086809555 
-		0 0 -0.0031976947 0 0 -0.00010589557 0 0 0.0045858175 0 0 0.0031246506 0 0 0.0045858175 
-		0 0 0.00610153 -1.4901161e-08 0 0.0029042438 0 0 0.033228137 -0.098716751 0 0.030384755 
-		-0.098716751 0 4.3864828e-05 0 3.7252903e-09 0.0013971329 -7.4505806e-09 0 -9.5464755e-05 
-		0 3.7252903e-09 -0.0031744414 -7.4505806e-09 0 -0.0008530342 0 0 0.0029042438 0 0 
-		4.6100002e-05 0 0 0.030384755 -0.098716751 0 0.033228137 -0.098716751 0 0.028286142 
-		-0.098716751 0 0.027303731 -0.098716751 0 0.024960659 -0.098716751 0 -0.00094051147 
-		0 0 0.031275664 -0.098716751 0 0.033521395 -0.098716766 0 0.031275664 -0.098716751 
-		0 0.029381016 -0.098716766 0 0.028286142 -0.098716751 0 -0.00093827257 0 0 0.024958681 
-		-0.098716751 0 0.027303731 -0.098716751;
-	setAttr ".pt[166:225]" -0.078121424 -0.04688739 -0.073120371 -0.04282707 -0.045113288 
-		-0.028399326 -0.066010304 -0.049463071 -0.0044892021 0.0019635386 -0.049383439 0.060783777 
-		0.03087195 -0.045221128 0.032658096 0.066429645 -0.049425617 -0.0037433067 -0.028304758 
-		-0.045112088 0.033307225 0 -0.00048447074 0 0 0.0050725937 0 0 0.03050649 -0.098716751 
-		3.7252903e-09 -0.00046896981 -7.4505806e-09 0 0.03050649 -0.098716751 0 0.027023684 
-		-0.098716751 0 0.031679533 -0.098716766 0 0.027023684 -0.098716751 -0.040127628 -0.045104481 
-		-0.037416477 0.00089896319 -0.049561329 -0.059475753 0.040490668 -0.045092545 -0.037425678 
-		0 -0.038313307 0 0.056500457 -0.022816641 0 0 -0.038306549 0 0 -0.038317032 0 -0.055458635 
-		-0.022804623 -7.4505806e-09 0 0.020488638 -0.098716766 0 -0.022632329 0 0 -0.0066211917 
-		0 0 -0.0066169971 0 0 -0.022643102 0 0 -0.0082444493 0 0 -0.038117513 -1.4901161e-08 
-		-3.7177171e-05 -0.045096219 0.038998596 0 0.034135345 -0.098716766 0.00072599063 
-		-0.045125835 -0.038998626 0 -0.052027225 -1.4901161e-08 0.042140443 -0.045145191 
-		-0.0043372447 -0.041051682 -0.045162998 -0.0045395847 0 -0.0010137991 0 0 0.027397079 
-		-0.098716766 0 -0.0010048472 0 0 2.4664681e-05 0 0 -0.022607004 0 0 -0.022681398 
-		-1.4901161e-08 0 -0.022602594 0 0 -0.023005692 0 0.014023623 -0.048688471 0.057413176 
-		-0.0086820722 -0.048513658 0.05899841 0 0.0031255074 0 3.7252903e-09 0.0031255037 
-		-7.4505806e-09 0 0.030064059 -0.098716751 0 0.030064059 -0.098716751 -0.07240925 
-		-0.048618071 -0.063694701 0.072466239 -0.048588112 -0.063531905 0.056500457 -0.038309261 
-		0 -0.055458635 -0.038319312 -7.4505806e-09 0 0.020781046 -0.098716751 0 0.020773148 
-		-0.098716751 0 -0.0074364296 0 0 -0.038206205 0 0 -0.038219623 0 3.7252903e-09 -0.007420925 
-		-7.4505806e-09;
+	setAttr -s 48 ".pt";
+	setAttr ".pt[11]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[28]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[31]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[54]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[55]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[68]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[85]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[108]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[140]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[147]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[226]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[227]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[228]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[229]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[230]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[231]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[232]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[233]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[234]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[235]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[236]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[237]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[238]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[239]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[240]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[241]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[242]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[243]" -type "float3" 0 0 1.6391277e-07 ;
+	setAttr ".pt[244]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[245]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[246]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[247]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[248]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[249]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[250]" -type "float3" 0 0 6.7055225e-08 ;
+	setAttr ".pt[251]" -type "float3" 0 0 -0.015944619 ;
+	setAttr ".pt[254]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[255]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[256]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[257]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[258]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[259]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[260]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[261]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[262]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[263]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[264]" -type "float3" 0 0 -0.015944686 ;
+	setAttr ".pt[265]" -type "float3" 0 0 -0.015944686 ;
 createNode transform -n "pasted__ShoulderPiece1" -p "group";
 	rename -uid "47374AEE-4C33-03B6-C189-F9A0CC347323";
-	setAttr ".t" -type "double3" -5.8405791570196461 9.9338674349209626 -0.88507776240486757 ;
-	setAttr ".r" -type "double3" 95.917327473084924 -85.83055698854875 -4.0747645560439594 ;
+	setAttr ".t" -type "double3" -5.8405791570196461 9.8688974812709613 -0.88507776240486757 ;
+	setAttr ".r" -type "double3" 5.3850195990934697 -40.331851084584471 85.570508349222322 ;
 	setAttr ".s" -type "double3" 0.79694630694471424 0.9178559286252479 0.74469951086738062 ;
 createNode mesh -n "pasted__ShoulderPiece1Shape" -p "pasted__ShoulderPiece1";
 	rename -uid "314906D3-486C-0DB1-7D4A-0883A28623E2";
@@ -584,7 +178,7 @@ createNode mesh -n "pasted__ShoulderPiece1Shape" -p "pasted__ShoulderPiece1";
 	setAttr ".gtag[8].gtagcmp" -type "componentList" 1 "f[80:119]";
 	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
 	setAttr ".gtag[9].gtagcmp" -type "componentList" 0;
-	setAttr ".pv" -type "double2" 0.49999995529651642 0.83512669801712036 ;
+	setAttr ".pv" -type "double2" 0.48890326917171478 0.57359579205513 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 166 ".uvst[0].uvsp[0:165]" -type "float2" 0.60402668 0.12244962
 		 0.58849043 0.091958046 0.56429201 0.067759521 0.53380024 0.052223381 0.5 0.046869762
@@ -648,20 +242,20 @@ createNode mesh -n "pasted__ShoulderPiece1Shape" -p "pasted__ShoulderPiece1";
 		0.0063484833 0.081825785 0.27057865 0.0063484833 0.061521851 0.26385951 0.0063484833 
 		0.059059612 0.24550229 0.0063484833 0.052335814 0.22042559 0.0063484833 0.043149911 
 		0.27918294 0.0063484833 0.00027781999 0.27211782 0.0063484833 0.00027744306 0.2528159 
-		0.0063484833 0.00027725508 0.22644886 0.0063484833 0.00027744306 0.27057865 0.0063484833 
-		-0.060966272 0.26385951 0.0063484833 -0.058504958 0.24550229 0.0063484833 -0.051780753 
-		0.22042559 0.0063484833 -0.042595126 0.24560823 0.0063484833 -0.11621512 0.23989236 
+		0.0063484833 0.00027725508 0.22644886 0.0063484833 0.00027744306 0.2706193 0.0065690232 
+		0.057828438 0.26385951 0.0063484833 -0.058504958 0.24550229 0.0063484833 -0.051780753 
+		0.22042559 0.0063484833 -0.042595126 0.24564877 0.0065690232 -0.098679632 0.23989236 
 		0.0063484833 -0.1115336 0.22427689 0.0063484833 -0.098743446 0.2029452 0.0063484833 
-		-0.081271626 0.20671572 0.0063484833 -0.16006082 0.20256312 0.0063484833 -0.153616 
-		0.19121766 0.0063484833 -0.13601302 0.17571926 0.0063484833 -0.11196539 0.1577085 
-		0.0063484833 -0.18821089 0.15552518 0.0063484833 -0.18063641 0.14956054 0.0063484833 
-		-0.15994114 0.1414126 0.0063484833 -0.13167109 0.10338337 0.0063484833 -0.19791143 
-		0.10338337 0.0063484833 -0.18994699 0.10338337 0.0063484833 -0.16818768 0.10338337 
-		0.0063484833 -0.1384605 0.049058173 0.0063484833 -0.18821089 0.051241495 0.0063484833 
-		-0.18063641 0.057206176 0.0063484833 -0.15994114 0.065354012 0.0063484833 -0.13167109 
-		5.0840201e-05 0.0063484833 -0.1600613 0.0042035468 0.0063484833 -0.153616 0.015549027 
-		0.0063484833 -0.13601281 0.031047257 0.0063484833 -0.11196437 -0.038841628 0.0063484833 
-		-0.11621512 -0.03312587 0.0063484833 -0.1115336 -0.017510178 0.0063484833 -0.098743446 
+		-0.081271626 0.20675626 0.0065690232 -0.22288536 0.20256312 0.0063484833 -0.153616 
+		0.19121766 0.0063484833 -0.13601302 0.17571926 0.0063484833 -0.11196539 0.15774904 
+		0.0065690232 -0.30262929 0.15552518 0.0063484833 -0.18063641 0.14956054 0.0063484833 
+		-0.15994114 0.1414126 0.0063484833 -0.13167109 0.10342395 0.0065690232 -0.33010873 
+		0.10342395 0.0065690232 -0.30754635 0.10338337 0.0063484833 -0.16818768 0.10338337 
+		0.0063484833 -0.1384605 0.049098741 0.0065690232 -0.30262929 0.051282063 0.0065690232 
+		-0.28117168 0.057206176 0.0063484833 -0.15994114 0.065354012 0.0063484833 -0.13167109 
+		9.1416849e-05 0.0065690232 -0.22288565 0.0042441236 0.0065690232 -0.20463072 0.015549027 
+		0.0063484833 -0.13601281 0.031047257 0.0063484833 -0.11196437 -0.038801059 0.0065690232 
+		-0.098679632 -0.033085302 0.0065690232 -0.085418552 -0.017510178 0.0063484833 -0.098743446 
 		0.0038212969 0.0063484833 -0.081271626 -0.063812137 0.0063484833 -0.060966272 -0.057092853 
 		0.0063484833 -0.058504958 -0.038735498 0.0063484833 -0.051780753 -0.013658851 0.0063484833 
 		-0.042595126 -0.07241638 0.0063484833 0.00027781999 -0.065351307 0.0063484833 0.00027744306 
@@ -672,13 +266,15 @@ createNode mesh -n "pasted__ShoulderPiece1Shape" -p "pasted__ShoulderPiece1";
 		0.034923792 0 0.10904671 0.039565105 0 0.12333113 0.066969603 0 0.092718653 0.075797945 
 		0 0.10486984 0.092401266 0 0.067286983 0.10455243 0 0.076115333 0.10872941 0 0.035241071 
 		0.12301401 0 0.039882638 0.11435573 0 -0.00028200125 0.12937541 0 -0.00028184141 
-		0.10872941 0 -0.035805061 0.12301401 0 -0.040446468 0.092401251 0 -0.067850843 0.10455243 
-		0 -0.076678991 0.066969544 0 -0.093282521 0.075797915 0 -0.10543372 0.034923784 0 
-		-0.10961089 0.039565094 0 -0.12389526 -0.00059928314 0 -0.11523686 -0.00059928314 
-		0 -0.13025646 -0.036122344 0 -0.10961089 -0.04076365 0 -0.12389526 -0.068168104 0 
-		-0.093282521 -0.076996475 0 -0.10543372 -0.093599856 0 -0.067850843 -0.10575104 0 
-		-0.076678991 -0.10992798 0 -0.035805061 -0.1242125 0 -0.040446468 -0.11555423 0 -0.00028200125 
-		-0.13057393 0 -0.00028184141;
+		0.10876999 0.00022054013 0.11557885 0.12305459 0.00022054013 0.10049629 0.092441835 
+		0.00022054013 0.011444588 0.10459302 0.00022054013 -0.017242955 0.067010127 0.00022054013 
+		-0.071196899 0.075838499 0.00022054013 -0.11068267 0.034964353 0.00022054013 -0.12425647 
+		0.039605662 0.00022054013 -0.17067447 -0.00055870658 0.00022054013 -0.1425385 -0.00055870658 
+		0.00022054013 -0.19134511 -0.036081776 0.00022054013 -0.12425647 -0.040723082 0.00022054013 
+		-0.17067447 -0.06812752 0.00022054013 -0.071196899 -0.076955892 0.00022054013 -0.11068267 
+		-0.093559273 0.00022054013 0.011444588 -0.10571045 0.00022054013 -0.017242955 -0.10992798 
+		0 -0.035805061 -0.1242125 0 -0.040446468 -0.11555423 0 -0.00028200125 -0.13057393 
+		0 -0.00028184141;
 	setAttr -s 122 ".vt[0:121]"  0 -1 0 0 1 0 0.95105714 -0.63212633 -0.30901814
 		 0.91283602 -0.81606388 -0.29659748 0.80841392 -0.95071459 -0.26266956 0.66577053 -1 -0.21632195
 		 0.8090176 -0.63212824 -0.58778572 0.7765047 -0.81606436 -0.56416416 0.68767804 -0.95071459 -0.49962616
@@ -1034,7 +630,7 @@ createNode mesh -n "pasted__ShoulderPiece1Shape" -p "pasted__ShoulderPiece1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "pasted__Forearm" -p "group";
 	rename -uid "C982DCDA-4A35-BEFE-DBE9-AAB75686BAA4";
-	setAttr ".t" -type "double3" -0.969717884571629 9.8921916320571874 -0.72980430147888065 ;
+	setAttr ".t" -type "double3" -1.2348247264500889 9.9636003885539566 -0.72980430147888065 ;
 	setAttr ".r" -type "double3" 0 0 90 ;
 	setAttr ".s" -type "double3" 0.37132563061611351 1.3025008959860152 0.33465644289028457 ;
 createNode mesh -n "pasted__ForearmShape" -p "pasted__Forearm";
@@ -1042,216 +638,36 @@ createNode mesh -n "pasted__ForearmShape" -p "pasted__Forearm";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.49999988079071045 0.42683252692222595 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pasted__Forearm1" -p "group";
-	rename -uid "7511BBF3-4B1E-F704-8D62-0FB01553D649";
-	setAttr ".t" -type "double3" -7.3503482693341118 9.8921916320571874 -0.79966085682962107 ;
-	setAttr ".r" -type "double3" 0 0 90 ;
-	setAttr ".s" -type "double3" 0.37132563061611351 1.3025008959860152 0.33465644289028457 ;
-createNode mesh -n "pasted__Forearm1Shape" -p "pasted__Forearm1";
-	rename -uid "4D7F92E9-4B25-1A1E-836F-6FB661CC8DA8";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 10 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[20:39]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottomRing";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "e[0:19]";
-	setAttr ".gtag[2].gtagnm" -type "string" "cylBottomCap";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 2 "vtx[0:19]" "vtx[40]";
-	setAttr ".gtag[3].gtagnm" -type "string" "cylBottomRing";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "vtx[0:19]";
-	setAttr ".gtag[4].gtagnm" -type "string" "cylSides";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "vtx[0:39]";
-	setAttr ".gtag[5].gtagnm" -type "string" "cylTopCap";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 2 "vtx[20:39]" "vtx[41]";
-	setAttr ".gtag[6].gtagnm" -type "string" "cylTopRing";
-	setAttr ".gtag[6].gtagcmp" -type "componentList" 1 "vtx[20:39]";
-	setAttr ".gtag[7].gtagnm" -type "string" "sides";
-	setAttr ".gtag[7].gtagcmp" -type "componentList" 1 "f[0:19]";
-	setAttr ".gtag[8].gtagnm" -type "string" "top";
-	setAttr ".gtag[8].gtagcmp" -type "componentList" 1 "f[40:59]";
-	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
-	setAttr ".gtag[9].gtagcmp" -type "componentList" 1 "e[20:39]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 84 ".uvst[0].uvsp[0:83]" -type "float2" 0.64860266 0.10796607
-		 0.62640899 0.064408496 0.59184152 0.029841021 0.54828393 0.0076473355 0.5 -7.4505806e-08
-		 0.45171607 0.0076473504 0.40815851 0.029841051 0.37359107 0.064408526 0.3513974 0.1079661
-		 0.34374997 0.15625 0.3513974 0.2045339 0.37359107 0.24809146 0.40815854 0.28265893
-		 0.4517161 0.3048526 0.5 0.3125 0.54828387 0.3048526 0.59184146 0.28265893 0.62640893
-		 0.24809146 0.6486026 0.2045339 0.65625 0.15625 0.375 0.3125 0.38749999 0.3125 0.39999998
-		 0.3125 0.41249996 0.3125 0.42499995 0.3125 0.43749994 0.3125 0.44999993 0.3125 0.46249992
-		 0.3125 0.4749999 0.3125 0.48749989 0.3125 0.49999988 0.3125 0.51249987 0.3125 0.52499986
-		 0.3125 0.53749985 0.3125 0.54999983 0.3125 0.56249982 0.3125 0.57499981 0.3125 0.5874998
-		 0.3125 0.59999979 0.3125 0.61249977 0.3125 0.62499976 0.3125 0.375 0.6875 0.38749999
-		 0.6875 0.39999998 0.6875 0.41249996 0.6875 0.42499995 0.6875 0.43749994 0.6875 0.44999993
-		 0.6875 0.46249992 0.6875 0.4749999 0.6875 0.48749989 0.6875 0.49999988 0.6875 0.51249987
-		 0.6875 0.52499986 0.6875 0.53749985 0.6875 0.54999983 0.6875 0.56249982 0.6875 0.57499981
-		 0.6875 0.5874998 0.6875 0.59999979 0.6875 0.61249977 0.6875 0.62499976 0.6875 0.64860266
-		 0.79546607 0.62640899 0.75190848 0.59184152 0.71734101 0.54828393 0.69514734 0.5
-		 0.68749994 0.45171607 0.69514734 0.40815851 0.71734107 0.37359107 0.75190854 0.3513974
-		 0.79546607 0.34374997 0.84375 0.3513974 0.89203393 0.37359107 0.93559146 0.40815854
-		 0.97015893 0.4517161 0.9923526 0.5 1 0.54828387 0.9923526 0.59184146 0.97015893 0.62640893
-		 0.93559146 0.6486026 0.89203393 0.65625 0.84375 0.5 0.15625 0.5 0.84375;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 42 ".vt[0:41]"  0.95105714 -1 -0.30901718 0.80901754 -1 -0.5877856
-		 0.5877856 -1 -0.80901748 0.30901715 -1 -0.95105702 0 -1 -1.000000476837 -0.30901715 -1 -0.95105696
-		 -0.58778548 -1 -0.8090173 -0.80901724 -1 -0.58778542 -0.95105678 -1 -0.30901706 -1.000000238419 -1 0
-		 -0.95105678 -1 0.30901706 -0.80901718 -1 0.58778536 -0.58778536 -1 0.80901712 -0.30901706 -1 0.95105666
-		 -2.9802322e-08 -1 1.000000119209 0.30901697 -1 0.9510566 0.58778524 -1 0.80901706
-		 0.809017 -1 0.5877853 0.95105654 -1 0.309017 1 -1 0 0.95105714 1 -0.30901718 0.80901754 1 -0.5877856
-		 0.5877856 1 -0.80901748 0.30901715 1 -0.95105702 0 1 -1.000000476837 -0.30901715 1 -0.95105696
-		 -0.58778548 1 -0.8090173 -0.80901724 1 -0.58778542 -0.95105678 1 -0.30901706 -1.000000238419 1 0
-		 -0.95105678 1 0.30901706 -0.80901718 1 0.58778536 -0.58778536 1 0.80901712 -0.30901706 1 0.95105666
-		 -2.9802322e-08 1 1.000000119209 0.30901697 1 0.9510566 0.58778524 1 0.80901706 0.809017 1 0.5877853
-		 0.95105654 1 0.309017 1 1 0 0 -1 0 0 1 0;
-	setAttr -s 100 ".ed[0:99]"  0 1 0 1 2 0 2 3 0 3 4 0 4 5 0 5 6 0 6 7 0
-		 7 8 0 8 9 0 9 10 0 10 11 0 11 12 0 12 13 0 13 14 0 14 15 0 15 16 0 16 17 0 17 18 0
-		 18 19 0 19 0 0 20 21 0 21 22 0 22 23 0 23 24 0 24 25 0 25 26 0 26 27 0 27 28 0 28 29 0
-		 29 30 0 30 31 0 31 32 0 32 33 0 33 34 0 34 35 0 35 36 0 36 37 0 37 38 0 38 39 0 39 20 0
-		 0 20 1 1 21 1 2 22 1 3 23 1 4 24 1 5 25 1 6 26 1 7 27 1 8 28 1 9 29 1 10 30 1 11 31 1
-		 12 32 1 13 33 1 14 34 1 15 35 1 16 36 1 17 37 1 18 38 1 19 39 1 40 0 1 40 1 1 40 2 1
-		 40 3 1 40 4 1 40 5 1 40 6 1 40 7 1 40 8 1 40 9 1 40 10 1 40 11 1 40 12 1 40 13 1
-		 40 14 1 40 15 1 40 16 1 40 17 1 40 18 1 40 19 1 20 41 1 21 41 1 22 41 1 23 41 1 24 41 1
-		 25 41 1 26 41 1 27 41 1 28 41 1 29 41 1 30 41 1 31 41 1 32 41 1 33 41 1 34 41 1 35 41 1
-		 36 41 1 37 41 1 38 41 1 39 41 1;
-	setAttr -s 60 -ch 200 ".fc[0:59]" -type "polyFaces" 
-		f 4 0 41 -21 -41
-		mu 0 4 20 21 42 41
-		f 4 1 42 -22 -42
-		mu 0 4 21 22 43 42
-		f 4 2 43 -23 -43
-		mu 0 4 22 23 44 43
-		f 4 3 44 -24 -44
-		mu 0 4 23 24 45 44
-		f 4 4 45 -25 -45
-		mu 0 4 24 25 46 45
-		f 4 5 46 -26 -46
-		mu 0 4 25 26 47 46
-		f 4 6 47 -27 -47
-		mu 0 4 26 27 48 47
-		f 4 7 48 -28 -48
-		mu 0 4 27 28 49 48
-		f 4 8 49 -29 -49
-		mu 0 4 28 29 50 49
-		f 4 9 50 -30 -50
-		mu 0 4 29 30 51 50
-		f 4 10 51 -31 -51
-		mu 0 4 30 31 52 51
-		f 4 11 52 -32 -52
-		mu 0 4 31 32 53 52
-		f 4 12 53 -33 -53
-		mu 0 4 32 33 54 53
-		f 4 13 54 -34 -54
-		mu 0 4 33 34 55 54
-		f 4 14 55 -35 -55
-		mu 0 4 34 35 56 55
-		f 4 15 56 -36 -56
-		mu 0 4 35 36 57 56
-		f 4 16 57 -37 -57
-		mu 0 4 36 37 58 57
-		f 4 17 58 -38 -58
-		mu 0 4 37 38 59 58
-		f 4 18 59 -39 -59
-		mu 0 4 38 39 60 59
-		f 4 19 40 -40 -60
-		mu 0 4 39 40 61 60
-		f 3 -1 -61 61
-		mu 0 3 1 0 82
-		f 3 -2 -62 62
-		mu 0 3 2 1 82
-		f 3 -3 -63 63
-		mu 0 3 3 2 82
-		f 3 -4 -64 64
-		mu 0 3 4 3 82
-		f 3 -5 -65 65
-		mu 0 3 5 4 82
-		f 3 -6 -66 66
-		mu 0 3 6 5 82
-		f 3 -7 -67 67
-		mu 0 3 7 6 82
-		f 3 -8 -68 68
-		mu 0 3 8 7 82
-		f 3 -9 -69 69
-		mu 0 3 9 8 82
-		f 3 -10 -70 70
-		mu 0 3 10 9 82
-		f 3 -11 -71 71
-		mu 0 3 11 10 82
-		f 3 -12 -72 72
-		mu 0 3 12 11 82
-		f 3 -13 -73 73
-		mu 0 3 13 12 82
-		f 3 -14 -74 74
-		mu 0 3 14 13 82
-		f 3 -15 -75 75
-		mu 0 3 15 14 82
-		f 3 -16 -76 76
-		mu 0 3 16 15 82
-		f 3 -17 -77 77
-		mu 0 3 17 16 82
-		f 3 -18 -78 78
-		mu 0 3 18 17 82
-		f 3 -19 -79 79
-		mu 0 3 19 18 82
-		f 3 -20 -80 60
-		mu 0 3 0 19 82
-		f 3 20 81 -81
-		mu 0 3 80 79 83
-		f 3 21 82 -82
-		mu 0 3 79 78 83
-		f 3 22 83 -83
-		mu 0 3 78 77 83
-		f 3 23 84 -84
-		mu 0 3 77 76 83
-		f 3 24 85 -85
-		mu 0 3 76 75 83
-		f 3 25 86 -86
-		mu 0 3 75 74 83
-		f 3 26 87 -87
-		mu 0 3 74 73 83
-		f 3 27 88 -88
-		mu 0 3 73 72 83
-		f 3 28 89 -89
-		mu 0 3 72 71 83
-		f 3 29 90 -90
-		mu 0 3 71 70 83
-		f 3 30 91 -91
-		mu 0 3 70 69 83
-		f 3 31 92 -92
-		mu 0 3 69 68 83
-		f 3 32 93 -93
-		mu 0 3 68 67 83
-		f 3 33 94 -94
-		mu 0 3 67 66 83
-		f 3 34 95 -95
-		mu 0 3 66 65 83
-		f 3 35 96 -96
-		mu 0 3 65 64 83
-		f 3 36 97 -97
-		mu 0 3 64 63 83
-		f 3 37 98 -98
-		mu 0 3 63 62 83
-		f 3 38 99 -99
-		mu 0 3 62 81 83
-		f 3 39 80 -100
-		mu 0 3 81 80 83;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+	setAttr -s 60 ".pt[42:101]" -type "float3"  -0.14594355 0 0.047419887 
+		-0.15345399 0 -2.7439706e-08 -0.14594343 0 -0.047419921 -0.12414691 0 -0.090198025 
+		-0.09019801 0 -0.12414691 -0.047419902 0 -0.14594345 -1.3719855e-08 0 -0.15345402 
+		0.047419883 0 -0.14594346 0.09019798 0 -0.12414692 0.12414691 0 -0.090198047 0.14594343 
+		0 -0.047419932 0.15345399 0 -2.7439706e-08 0.14594343 0 0.04741988 0.12414691 0 0.09019798 
+		0.09019801 0 0.1241469 0.047419887 0 0.14594345 -1.8293139e-08 0 0.15345402 -0.047419935 
+		0 0.14594345 -0.090198055 0 0.12414692 -0.12414701 0 0.090198025 -0.041534636 0 0.013495413 
+		-0.04367207 0 -7.8091738e-09 -0.041534621 0 -0.013495418 -0.03533145 0 -0.025669808 
+		-0.025669806 0 -0.035331458 -0.013495415 0 -0.041534621 -3.9045869e-09 0 -0.043672085 
+		0.013495408 0 -0.041534621 0.025669798 0 -0.035331458 0.035331458 0 -0.025669813 
+		0.04153461 0 -0.013495419 0.04367207 0 -7.8091738e-09 0.04153461 0 0.013495408 0.03533145 
+		0 0.025669798 0.025669806 0 0.03533145 0.013495416 0 0.041534621 -5.2061155e-09 0 
+		0.043672085 -0.013495423 0 0.041534621 -0.025669819 0 0.035331458 -0.035331473 0 
+		0.0256698 -0.10498554 0 0.03411185 -0.11038826 0 -1.9738955e-08 -0.10498548 0 -0.034111869 
+		-0.089305989 0 -0.06488461 -0.064884603 0 -0.089306004 -0.034111854 0 -0.10498548 
+		-9.8694777e-09 0 -0.11038826 0.034111839 0 -0.10498548 0.064884581 0 -0.089306012 
+		0.089305982 0 -0.064884618 0.10498547 0 -0.034111869 0.11038826 0 -1.9738955e-08 
+		0.10498547 0 0.034111835 0.089305989 0 0.064884581 0.064884603 0 0.089305989 0.03411185 
+		0 0.10498548 -1.3159305e-08 0 0.11038826 -0.034111872 0 0.10498548 -0.06488464 0 
+		0.089306012 -0.089306034 0 0.064884603;
 createNode transform -n "pasted__Waist" -p "group";
 	rename -uid "BF71FDAE-41D3-2199-5607-FCBC42F6DD1A";
 	setAttr ".t" -type "double3" -4.2023742462964613 8.3043933941672776 -0.40788112910216601 ;
-	setAttr ".s" -type "double3" 0.84517787353800289 0.2716171145031217 0.76353868028084582 ;
+	setAttr ".s" -type "double3" 0.79268329809577942 0.2716171145031217 0.71611477093585474 ;
 createNode mesh -n "pasted__WaistShape" -p "pasted__Waist";
 	rename -uid "93A4928B-411E-D773-8AE7-799B4D359937";
 	setAttr -k off ".v";
@@ -1282,12 +698,60 @@ createNode mesh -n "pasted__Leg1Shape" -p "pasted__Leg1";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.5 0.49999996274709702 ;
+	setAttr ".pv" -type "double2" 0.51693500578403473 0.83971494436264038 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 48 ".pt";
+	setAttr ".pt[815]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[816]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[818]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[819]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[820]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[821]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[826]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[827]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[828]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[829]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[830]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[831]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[832]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[833]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[834]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[835]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[836]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[837]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[838]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[839]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[840]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[841]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[842]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[843]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1656]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1657]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1658]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1659]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1660]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1661]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1668]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1669]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1670]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1671]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1673]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1674]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1675]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1676]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1677]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1678]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1679]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1680]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1681]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1682]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1683]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1684]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
+	setAttr ".pt[1685]" -type "float3" -0.0030978029 -0.088281184 -0.0094059482 ;
 createNode mesh -n "polySurfaceShape1" -p "pasted__Leg1";
 	rename -uid "B84DC1A6-467C-E335-7232-8FAB5CE32ED2";
 	setAttr -k off ".v";
@@ -1659,7 +1123,7 @@ createNode mesh -n "pasted__BeltShape" -p "pasted__Belt";
 	setAttr ".cdvm[0]"  0 1 1;
 createNode transform -n "pasted__ShoulderPiece2" -p "group";
 	rename -uid "99D9A353-4678-0C91-6480-8FBAF6E608C0";
-	setAttr ".t" -type "double3" 0.5344623009042031 9.9127257133222013 -0.73155295767301753 ;
+	setAttr ".t" -type "double3" 0.26993940237013647 9.951280673456889 -0.73155295767301753 ;
 	setAttr ".r" -type "double3" 90.66459388624385 90 0 ;
 	setAttr ".s" -type "double3" 0.49695886679715917 0.37399937830812563 0.46437886944211121 ;
 createNode mesh -n "pasted__ShoulderPiece2Shape" -p "pasted__ShoulderPiece2";
@@ -2090,7 +1554,7 @@ createNode mesh -n "pasted__ShoulderPiece2Shape" -p "pasted__ShoulderPiece2";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "pasted__ShoulderPiece3" -p "group";
 	rename -uid "E27EEB98-4E58-1433-C6FF-91A3C6990D2C";
-	setAttr ".t" -type "double3" -8.8377184003508127 9.9034187838785019 -0.78060862468931225 ;
+	setAttr ".t" -type "double3" -8.7496612195341399 9.9034187838785019 -0.83082311588990265 ;
 	setAttr ".r" -type "double3" 87.392116347712914 270 0 ;
 	setAttr ".s" -type "double3" 0.49695886679715917 0.37399937830812563 0.46437886944211121 ;
 createNode mesh -n "pasted__ShoulderPiece3Shape" -p "pasted__ShoulderPiece3";
@@ -3965,416 +3429,417 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	addAttr -ci true -sn "mdo" -ln "miMaxDisplaceOverride" -min 0 -max 1 -at "bool";
 	addAttr -ci true -sn "mmd" -ln "miMaxDisplace" -min 0 -smx 1 -at "float";
 	setAttr -k off ".v";
+	setAttr -s 4 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.069351941347122192 0.77711546421051025 ;
+	setAttr ".pv" -type "double2" 0.9306480884552002 0.77711546421051025 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
 	setAttr ".ugsdt" no;
-	setAttr -s 1092 ".pt";
-	setAttr ".pt[0]" -type "float3" -0.36694524 0.51799285 0.27630207 ;
-	setAttr ".pt[1]" -type "float3" -0.36694524 0.51574117 0.33502394 ;
-	setAttr ".pt[2]" -type "float3" -0.3669453 0.61155659 0.28215152 ;
-	setAttr ".pt[3]" -type "float3" -0.36694527 0.6267069 0.25664327 ;
-	setAttr ".pt[4]" -type "float3" -0.36694521 0.71001875 0.16292651 ;
-	setAttr ".pt[5]" -type "float3" -0.36694527 0.68778479 0.17947923 ;
-	setAttr ".pt[6]" -type "float3" -0.36694527 0.49446985 0.39069051 ;
-	setAttr ".pt[7]" -type "float3" -0.3669453 0.60572159 0.32602876 ;
-	setAttr ".pt[8]" -type "float3" -0.36694539 0.21830785 0.7290687 ;
-	setAttr ".pt[9]" -type "float3" -0.36694503 0.35205165 0.52940029 ;
-	setAttr ".pt[10]" -type "float3" -0.36694539 0.33242774 0.49556434 ;
-	setAttr ".pt[11]" -type "float3" -0.3669453 0.24742949 0.61312312 ;
-	setAttr ".pt[12]" -type "float3" -0.36694539 0.6072529 0.43448853 ;
-	setAttr ".pt[13]" -type "float3" -0.36694527 0.41274539 0.44947129 ;
-	setAttr ".pt[14]" -type "float3" -0.36694509 0.50148708 0.53601432 ;
-	setAttr ".pt[15]" -type "float3" -0.36694521 0.41138175 0.35873932 ;
-	setAttr ".pt[16]" -type "float3" -0.36694521 0.41463837 0.40644586 ;
-	setAttr ".pt[17]" -type "float3" -0.36694524 0.20335473 0.54174614 ;
-	setAttr ".pt[18]" -type "float3" -0.36694527 0.22698173 0.55711323 ;
-	setAttr ".pt[19]" -type "float3" -0.36694527 0.31696019 0.46213877 ;
-	setAttr ".pt[20]" -type "float3" -0.3669453 0.30215138 0.41690052 ;
-	setAttr ".pt[21]" -type "float3" -0.36694521 0.023793744 0.72700417 ;
-	setAttr ".pt[22]" -type "float3" -0.3669453 0.049899422 0.72636813 ;
-	setAttr ".pt[23]" -type "float3" -0.3669453 0.13369338 0.63272649 ;
-	setAttr ".pt[24]" -type "float3" -0.36694527 0.1045627 0.62221509 ;
-	setAttr ".pt[25]" -type "float3" -0.36694515 0.11899242 0.73523825 ;
-	setAttr ".pt[26]" -type "float3" -0.36694536 0.17704493 0.66646028 ;
-	setAttr ".pt[27]" -type "float3" -0.36694527 0.70859331 0.31960735 ;
-	setAttr ".pt[28]" -type "float3" -0.3669453 0.76975286 0.28460398 ;
-	setAttr ".pt[29]" -type "float3" -0.36694539 0.60496205 0.27111828 ;
-	setAttr ".pt[30]" -type "float3" -0.36694509 0.63793564 0.075670384 ;
-	setAttr ".pt[31]" -type "float3" -0.36694509 0.7994228 0.16395856 ;
-	setAttr ".pt[32]" -type "float3" -0.36694527 0.75360918 0.18991861 ;
-	setAttr ".pt[33]" -type "float3" -0.36694527 0.80751979 0.23670635 ;
-	setAttr ".pt[34]" -type "float3" -0.36694542 0.85110641 0.23134652 ;
-	setAttr ".pt[35]" -type "float3" -0.36694521 0.88126129 0.12358043 ;
-	setAttr ".pt[36]" -type "float3" -0.36694524 -0.032220159 0.71907246 ;
-	setAttr ".pt[37]" -type "float3" -0.36694515 -0.0050755329 0.68392479 ;
-	setAttr ".pt[38]" -type "float3" -0.36694527 -0.028247777 0.72780174 ;
-	setAttr ".pt[39]" -type "float3" -0.36694515 0.93387651 0.16827033 ;
-	setAttr ".pt[40]" -type "float3" -0.36694521 0.88381886 0.19979733 ;
-	setAttr ".pt[41]" -type "float3" -0.36694518 0.98078942 0.035230286 ;
-	setAttr ".pt[42]" -type "float3" -0.36694524 0.85325676 0.15413524 ;
-	setAttr ".pt[43]" -type "float3" -0.36694521 0.73094958 0.03854806 ;
-	setAttr ".pt[44]" -type "float3" -0.36694527 0.70644236 0.058089156 ;
-	setAttr ".pt[45]" -type "float3" -0.36694527 0.75745845 0.051714111 ;
-	setAttr ".pt[46]" -type "float3" -0.36694536 0.844396 0.010159723 ;
-	setAttr ".pt[47]" -type "float3" -0.36694533 0.59928238 -0.046279822 ;
-	setAttr ".pt[48]" -type "float3" -0.36694524 0.59323251 -0.076666005 ;
-	setAttr ".pt[49]" -type "float3" -0.36694527 0.49302283 -0.0097267665 ;
-	setAttr ".pt[50]" -type "float3" -0.36694527 0.49767736 0.03534805 ;
-	setAttr ".pt[51]" -type "float3" -0.36694524 0.69080102 -0.053019885 ;
-	setAttr ".pt[52]" -type "float3" -0.36694524 0.67113018 -0.040241126 ;
-	setAttr ".pt[53]" -type "float3" -0.36694524 0.5934608 -0.069025852 ;
-	setAttr ".pt[54]" -type "float3" -0.3669453 0.487735 -0.052102569 ;
-	setAttr ".pt[55]" -type "float3" -0.36694515 0.71544528 -0.046065394 ;
-	setAttr ".pt[56]" -type "float3" -0.36694518 0.40468779 -0.0088469572 ;
-	setAttr ".pt[57]" -type "float3" -0.36694527 0.53655362 -0.042671178 ;
-	setAttr ".pt[58]" -type "float3" -0.36694533 0.52421409 -0.14854997 ;
-	setAttr ".pt[59]" -type "float3" -0.36694512 0.18777843 0.14491722 ;
-	setAttr ".pt[60]" -type "float3" -0.36694539 0.29579917 0.046545539 ;
-	setAttr ".pt[61]" -type "float3" -0.36694527 0.38136896 0.012875088 ;
-	setAttr ".pt[62]" -type "float3" -0.36694524 0.38312122 0.037093602 ;
-	setAttr ".pt[63]" -type "float3" -0.3669453 0.38909158 -0.016914271 ;
-	setAttr ".pt[64]" -type "float3" -0.3669453 0.28111926 0.17807165 ;
-	setAttr ".pt[65]" -type "float3" -0.36694536 0.28672269 0.13461983 ;
-	setAttr ".pt[66]" -type "float3" -0.36694527 0.18839823 0.15922192 ;
-	setAttr ".pt[67]" -type "float3" -0.36694527 0.17602892 0.23015659 ;
-	setAttr ".pt[68]" -type "float3" -0.36694545 0.2981084 0.050386433 ;
-	setAttr ".pt[69]" -type "float3" -0.36694521 0.20237805 0.12405252 ;
-	setAttr ".pt[70]" -type "float3" -0.36694527 0.0016234107 0.46945614 ;
-	setAttr ".pt[71]" -type "float3" -0.36694521 0.031467639 0.3696478 ;
-	setAttr ".pt[72]" -type "float3" -0.36694533 -0.024527047 0.46893513 ;
-	setAttr ".pt[73]" -type "float3" -0.3669453 -0.045607571 0.5453189 ;
-	setAttr ".pt[74]" -type "float3" -0.36694527 -0.056744669 0.66024399 ;
-	setAttr ".pt[75]" -type "float3" -0.3669453 -0.067973226 0.62072855 ;
-	setAttr ".pt[76]" -type "float3" -0.36694536 -0.050835673 0.57595015 ;
-	setAttr ".pt[77]" -type "float3" -0.36694518 0.026664006 0.30639991 ;
-	setAttr ".pt[78]" -type "float3" -0.36694527 0.089586556 0.25547677 ;
-	setAttr ".pt[79]" -type "float3" -0.36694548 0.76625532 0.0023993817 ;
-	setAttr ".pt[80]" -type "float3" -0.36694512 0.68298978 -0.078940786 ;
-	setAttr ".pt[81]" -type "float3" -0.36694545 0.85605997 -0.019329123 ;
-	setAttr ".pt[82]" -type "float3" -0.36694527 0.81221318 -0.10444716 ;
-	setAttr ".pt[83]" -type "float3" -0.3669453 0.10265225 0.31107548 ;
-	setAttr ".pt[84]" -type "float3" -0.36694524 0.13198642 0.21028838 ;
-	setAttr ".pt[85]" -type "float3" -0.36694533 0.08514376 0.40302789 ;
-	setAttr ".pt[86]" -type "float3" -0.36694533 0.9466089 -0.054199133 ;
-	setAttr ".pt[87]" -type "float3" -0.36694524 0.92312735 -0.12610102 ;
-	setAttr ".pt[88]" -type "float3" -0.36694536 0.86233813 -0.069679864 ;
-	setAttr ".pt[89]" -type "float3" -0.36694521 1.038573 0.090089761 ;
-	setAttr ".pt[90]" -type "float3" -0.36694545 1.0069302 0.14454731 ;
-	setAttr ".pt[91]" -type "float3" -0.3669453 1.1110933 0.04367828 ;
-	setAttr ".pt[92]" -type "float3" -0.36694539 1.0776783 0.087636568 ;
-	setAttr ".pt[93]" -type "float3" -0.36694527 1.1882504 -0.0020091268 ;
-	setAttr ".pt[94]" -type "float3" -0.36694521 1.1445099 0.059364315 ;
-	setAttr ".pt[95]" -type "float3" -0.36694527 1.2554672 -0.066320516 ;
-	setAttr ".pt[96]" -type "float3" -0.36694518 1.2091755 -0.0010666135 ;
-	setAttr ".pt[97]" -type "float3" -0.36694521 0.93661493 0.0085761473 ;
-	setAttr ".pt[98]" -type "float3" -0.36694521 0.94200522 -0.08160574 ;
-	setAttr ".pt[99]" -type "float3" -0.36694521 1.0138968 -0.030412173 ;
-	setAttr ".pt[100]" -type "float3" -0.36694527 1.0214508 -0.1244717 ;
-	setAttr ".pt[101]" -type "float3" -0.36694524 1.0812732 -0.047341112 ;
-	setAttr ".pt[102]" -type "float3" -0.36694524 1.0986987 -0.15334624 ;
-	setAttr ".pt[103]" -type "float3" -0.3669453 1.1605892 -0.083064444 ;
-	setAttr ".pt[104]" -type "float3" -0.36694524 1.1946181 -0.16962597 ;
-	setAttr ".pt[105]" -type "float3" -0.36694521 0.96572471 0.11152009 ;
-	setAttr ".pt[106]" -type "float3" -0.36694536 1.0389057 0.054564584 ;
-	setAttr ".pt[107]" -type "float3" -0.36694512 1.1047082 0.032184966 ;
-	setAttr ".pt[108]" -type "float3" -0.3669453 1.1921707 -0.033674095 ;
-	setAttr ".pt[109]" -type "float3" -0.36694527 1.043646 0.0057706204 ;
-	setAttr ".pt[110]" -type "float3" -0.36694548 1.1180445 -0.037842307 ;
-	setAttr ".pt[111]" -type "float3" -0.36694521 1.2020824 -0.09404818 ;
-	setAttr ".pt[112]" -type "float3" -0.36694527 1.2563874 -0.12763989 ;
-	setAttr ".pt[113]" -type "float3" -0.36694524 1.0174373 -0.07642252 ;
-	setAttr ".pt[114]" -type "float3" -0.36694524 1.0922881 -0.12042705 ;
-	setAttr ".pt[115]" -type "float3" -0.36694545 1.1771697 -0.17546979 ;
-	setAttr ".pt[116]" -type "float3" -0.36694539 1.2478206 -0.19043393 ;
-	setAttr ".pt[117]" -type "float3" -0.36694515 0.97639674 -0.13054052 ;
-	setAttr ".pt[118]" -type "float3" -0.3669453 1.0531787 -0.16625056 ;
-	setAttr ".pt[119]" -type "float3" -0.36694533 1.134277 -0.20895803 ;
-	setAttr ".pt[120]" -type "float3" -0.36694518 1.2048846 -0.21501726 ;
-	setAttr ".pt[121]" -type "float3" -0.36694521 1.2481 -0.12933543 ;
-	setAttr ".pt[122]" -type "float3" -0.36694533 0.48549148 0.15876748 ;
-	setAttr ".pt[123]" -type "float3" -0.36694524 0.47659495 0.27410209 ;
-	setAttr ".pt[124]" -type "float3" -0.3669453 0.46092257 0.273258 ;
-	setAttr ".pt[125]" -type "float3" -0.36694512 0.47657326 0.15372983 ;
-	setAttr ".pt[126]" -type "float3" -0.3669453 0.47943565 0.15901378 ;
-	setAttr ".pt[127]" -type "float3" -0.36694536 0.46376786 0.28206179 ;
-	setAttr ".pt[128]" -type "float3" -0.36694518 0.47601232 0.16328609 ;
-	setAttr ".pt[129]" -type "float3" -0.36694533 0.46047673 0.27505016 ;
-	setAttr ".pt[130]" -type "float3" -0.36694548 0.46584865 0.17398131 ;
-	setAttr ".pt[131]" -type "float3" -0.36694539 0.45308444 0.27856186 ;
-	setAttr ".pt[132]" -type "float3" -0.36694515 0.46939287 0.1730472 ;
-	setAttr ".pt[133]" -type "float3" -0.3669453 0.45489833 0.26978725 ;
-	setAttr ".pt[134]" -type "float3" -0.36694527 0.46537599 0.17646497 ;
-	setAttr ".pt[135]" -type "float3" -0.36694524 0.4526805 0.27000865 ;
-	setAttr ".pt[136]" -type "float3" -0.36694518 0.4468281 0.1863416 ;
-	setAttr ".pt[137]" -type "float3" -0.3669453 0.44177809 0.25632238 ;
-	setAttr ".pt[138]" -type "float3" -0.3669453 0.46024618 0.050215352 ;
-	setAttr ".pt[139]" -type "float3" -0.36694527 0.44607684 0.055842977 ;
-	setAttr ".pt[140]" -type "float3" -0.36694524 0.44870797 0.061923269 ;
-	setAttr ".pt[141]" -type "float3" -0.36694533 0.447023 0.075475074 ;
-	setAttr ".pt[142]" -type "float3" -0.36694545 0.44050089 0.094722949 ;
-	setAttr ".pt[143]" -type "float3" -0.366945 0.44404271 0.10286122 ;
-	setAttr ".pt[144]" -type "float3" -0.36694553 0.44228938 0.1116072 ;
-	setAttr ".pt[145]" -type "float3" -0.36694488 0.43325993 0.13357662 ;
-	setAttr ".pt[146]" -type "float3" -0.3669453 0.38339111 0.04790638 ;
-	setAttr ".pt[147]" -type "float3" -0.36694515 0.38349327 0.051993322 ;
-	setAttr ".pt[148]" -type "float3" -0.36694524 0.38389102 0.059459876 ;
-	setAttr ".pt[149]" -type "float3" -0.36694539 0.38518867 0.074911043 ;
-	setAttr ".pt[150]" -type "float3" -0.36694524 0.3867276 0.093375467 ;
-	setAttr ".pt[151]" -type "float3" -0.36694553 0.38776019 0.10588437 ;
-	setAttr ".pt[152]" -type "float3" -0.36694515 0.38866737 0.11734118 ;
-	setAttr ".pt[153]" -type "float3" -0.36694527 0.39109436 0.14536254 ;
-	setAttr ".pt[154]" -type "float3" -0.36694527 0.31484476 0.13916555 ;
-	setAttr ".pt[155]" -type "float3" -0.3669453 0.32761183 0.12443451 ;
-	setAttr ".pt[156]" -type "float3" -0.36694539 0.32558656 0.13182583 ;
-	setAttr ".pt[157]" -type "float3" -0.3669453 0.32941538 0.14249592 ;
-	setAttr ".pt[158]" -type "float3" -0.36694527 0.33846241 0.15301037 ;
-	setAttr ".pt[159]" -type "float3" -0.36694527 0.33644962 0.16426575 ;
-	setAttr ".pt[160]" -type "float3" -0.36694524 0.33929604 0.17038357 ;
-	setAttr ".pt[161]" -type "float3" -0.3669453 0.35108471 0.18047361 ;
-	setAttr ".pt[162]" -type "float3" -0.3669453 0.31000811 0.26482785 ;
-	setAttr ".pt[163]" -type "float3" -0.36694527 0.31684881 0.24756044 ;
-	setAttr ".pt[164]" -type "float3" -0.3669453 0.31472224 0.25316522 ;
-	setAttr ".pt[165]" -type "float3" -0.3669453 0.31835836 0.25325686 ;
-	setAttr ".pt[166]" -type "float3" -0.36694512 0.32915646 0.25199825 ;
-	setAttr ".pt[167]" -type "float3" -0.36694545 0.32559744 0.25511059 ;
-	setAttr ".pt[168]" -type "float3" -0.36694527 0.32957557 0.25397444 ;
-	setAttr ".pt[169]" -type "float3" -0.36694533 0.34783003 0.24284525 ;
-	setAttr ".pt[170]" -type "float3" -0.36694524 0.33772641 0.35879672 ;
-	setAttr ".pt[171]" -type "float3" -0.36694539 0.35119349 0.33680201 ;
-	setAttr ".pt[172]" -type "float3" -0.36694521 0.34991348 0.34712338 ;
-	setAttr ".pt[173]" -type "float3" -0.36694521 0.35147622 0.33726513 ;
-	setAttr ".pt[174]" -type "float3" -0.36694521 0.35851589 0.33251703 ;
-	setAttr ".pt[175]" -type "float3" -0.36694521 0.35518226 0.32670224 ;
-	setAttr ".pt[176]" -type "float3" -0.36694527 0.35704842 0.32459724 ;
-	setAttr ".pt[177]" -type "float3" -0.36694506 0.36437467 0.30050644 ;
-	setAttr ".pt[178]" -type "float3" -0.36694527 0.40983334 0.34540516 ;
-	setAttr ".pt[179]" -type "float3" -0.36694521 0.40924677 0.34036046 ;
-	setAttr ".pt[180]" -type "float3" -0.36694515 0.41009071 0.35111499 ;
-	setAttr ".pt[181]" -type "float3" -0.36694533 0.40893289 0.33923298 ;
-	setAttr ".pt[182]" -type "float3" -0.36694527 0.40859619 0.33716685 ;
-	setAttr ".pt[183]" -type "float3" -0.36694527 0.40766725 0.32748294 ;
-	setAttr ".pt[184]" -type "float3" -0.36694512 0.40725192 0.32354242 ;
-	setAttr ".pt[185]" -type "float3" -0.366945 0.40419891 0.29124257 ;
-	setAttr ".pt[186]" -type "float3" -0.36694527 0.39725539 0.21427326 ;
-	setAttr ".pt[187]" -type "float3" -0.36694527 0.061428424 0.57295668 ;
-	setAttr ".pt[188]" -type "float3" -0.36694533 0.053664401 0.66235328 ;
-	setAttr ".pt[189]" -type "float3" -0.3669453 0.02529596 0.68182498 ;
-	setAttr ".pt[190]" -type "float3" -0.3669453 0.03812968 0.58814758 ;
-	setAttr ".pt[191]" -type "float3" -0.3669453 0.018781619 0.60729116 ;
-	setAttr ".pt[192]" -type "float3" -0.36694527 0.0079443939 0.69998085 ;
-	setAttr ".pt[193]" -type "float3" -0.36694524 -0.001182247 0.61992037 ;
-	setAttr ".pt[194]" -type "float3" -0.36694533 -0.010544319 0.70346564 ;
-	setAttr ".pt[195]" -type "float3" -0.3669453 -0.026551161 0.63765079 ;
-	setAttr ".pt[196]" -type "float3" -0.3669453 -0.035814706 0.71691567 ;
-	setAttr ".pt[197]" -type "float3" -0.36694524 -0.038884316 0.6450516 ;
-	setAttr ".pt[198]" -type "float3" -0.36694533 -0.048817281 0.71819508 ;
-	setAttr ".pt[199]" -type "float3" -0.36694539 -0.056137923 0.65521342 ;
-	setAttr ".pt[200]" -type "float3" -0.3669453 -0.063228726 0.72534549 ;
-	setAttr ".pt[201]" -type "float3" -0.36694539 -0.083738849 0.66998672 ;
-	setAttr ".pt[202]" -type "float3" -0.36694542 -0.082982063 0.72113544 ;
-	setAttr ".pt[203]" -type "float3" -0.36694524 0.042861991 0.48405123 ;
-	setAttr ".pt[204]" -type "float3" -0.3669453 0.017047601 0.51564819 ;
-	setAttr ".pt[205]" -type "float3" -0.3669453 -0.0040849335 0.53343159 ;
-	setAttr ".pt[206]" -type "float3" -0.36694545 -0.024144713 0.55375171 ;
-	setAttr ".pt[207]" -type "float3" -0.3669453 -0.044984166 0.57683069 ;
-	setAttr ".pt[208]" -type "float3" -0.36694518 -0.057978336 0.59131736 ;
-	setAttr ".pt[209]" -type "float3" -0.36694521 -0.074583203 0.60600227 ;
-	setAttr ".pt[210]" -type "float3" -0.36694545 -0.092402607 0.62871897 ;
-	setAttr ".pt[211]" -type "float3" -0.36694524 -0.011086214 0.49561608 ;
-	setAttr ".pt[212]" -type "float3" -0.36694524 -0.028138552 0.51095128 ;
-	setAttr ".pt[213]" -type "float3" -0.36694524 -0.051337961 0.53063864 ;
-	setAttr ".pt[214]" -type "float3" -0.36694527 -0.06965825 0.55248743 ;
-	setAttr ".pt[215]" -type "float3" -0.36694524 -0.084192142 0.57476175 ;
-	setAttr ".pt[216]" -type "float3" -0.36694548 -0.099321961 0.59273368 ;
-	setAttr ".pt[217]" -type "float3" -0.36694527 -0.1145428 0.60972244 ;
-	setAttr ".pt[218]" -type "float3" -0.36694556 -0.12583418 0.63814539 ;
-	setAttr ".pt[219]" -type "float3" -0.3669453 -0.053119633 0.55510151 ;
-	setAttr ".pt[220]" -type "float3" -0.36694527 -0.068633735 0.5655728 ;
-	setAttr ".pt[221]" -type "float3" -0.36694533 -0.093417108 0.58410221 ;
-	setAttr ".pt[222]" -type "float3" -0.3669453 -0.10966875 0.60240233 ;
-	setAttr ".pt[223]" -type "float3" -0.3669453 -0.11933769 0.61927605 ;
-	setAttr ".pt[224]" -type "float3" -0.36694518 -0.13659336 0.63613838 ;
-	setAttr ".pt[225]" -type "float3" -0.36694518 -0.14994752 0.64900911 ;
-	setAttr ".pt[226]" -type "float3" -0.36694527 -0.15270865 0.66301906 ;
-	setAttr ".pt[227]" -type "float3" -0.36694524 -0.062422607 0.65254414 ;
-	setAttr ".pt[228]" -type "float3" -0.36694518 -0.077392578 0.65785241 ;
-	setAttr ".pt[229]" -type "float3" -0.36694521 -0.10069105 0.67542082 ;
-	setAttr ".pt[230]" -type "float3" -0.36694518 -0.11582656 0.68493778 ;
-	setAttr ".pt[231]" -type "float3" -0.36694527 -0.12634791 0.69265419 ;
-	setAttr ".pt[232]" -type "float3" -0.36694536 -0.14399131 0.70452905 ;
-	setAttr ".pt[233]" -type "float3" -0.3669453 -0.15557593 0.71185607 ;
-	setAttr ".pt[234]" -type "float3" -0.36694536 -0.1563499 0.71131861 ;
-	setAttr ".pt[235]" -type "float3" -0.36694521 -0.03794891 0.72204119 ;
-	setAttr ".pt[236]" -type "float3" -0.36694524 -0.054111127 0.72791809 ;
-	setAttr ".pt[237]" -type "float3" -0.3669453 -0.074627101 0.7468521 ;
-	setAttr ".pt[238]" -type "float3" -0.3669453 -0.089928657 0.74676567 ;
-	setAttr ".pt[239]" -type "float3" -0.36694524 -0.10571302 0.74601477 ;
-	setAttr ".pt[240]" -type "float3" -0.36694524 -0.12182023 0.75784087 ;
-	setAttr ".pt[241]" -type "float3" -0.36694527 -0.13323028 0.76508141 ;
-	setAttr ".pt[242]" -type "float3" -0.36694533 -0.13978718 0.75334907 ;
-	setAttr ".pt[243]" -type "float3" -0.36694521 0.0061427541 0.72517109 ;
-	setAttr ".pt[244]" -type "float3" -0.3669453 -0.012374628 0.73220795 ;
-	setAttr ".pt[245]" -type "float3" -0.36694533 -0.030852083 0.75096518 ;
-	setAttr ".pt[246]" -type "float3" -0.36694524 -0.047484014 0.75054622 ;
-	setAttr ".pt[247]" -type "float3" -0.36694533 -0.068259358 0.75884116 ;
-	setAttr ".pt[248]" -type "float3" -0.36694542 -0.083170503 0.76075006 ;
-	setAttr ".pt[249]" -type "float3" -0.36694539 -0.096028119 0.76499897 ;
-	setAttr ".pt[250]" -type "float3" -0.36694536 -0.11236642 0.74801767 ;
-	setAttr ".pt[251]" -type "float3" -0.36694515 -0.12398092 0.69242585 ;
-	setAttr ".pt[252]" -type "float3" -0.36694524 0.26337004 0.33729833 ;
-	setAttr ".pt[253]" -type "float3" -0.36694527 0.25411987 0.45287317 ;
-	setAttr ".pt[254]" -type "float3" -0.36694527 0.22971821 0.46947265 ;
-	setAttr ".pt[255]" -type "float3" -0.36694527 0.24507666 0.35105556 ;
-	setAttr ".pt[256]" -type "float3" -0.36694542 0.23570299 0.36784768 ;
-	setAttr ".pt[257]" -type "float3" -0.36694524 0.22108573 0.48508024 ;
-	setAttr ".pt[258]" -type "float3" -0.36694527 0.22229192 0.37736058 ;
-	setAttr ".pt[259]" -type "float3" -0.36694539 0.20867157 0.4835006 ;
-	setAttr ".pt[260]" -type "float3" -0.36694533 0.20238993 0.39305061 ;
-	setAttr ".pt[261]" -type "float3" -0.36694533 0.1902393 0.49298722 ;
-	setAttr ".pt[262]" -type "float3" -0.36694527 0.19715659 0.396703 ;
-	setAttr ".pt[263]" -type "float3" -0.36694515 0.18372615 0.4891209 ;
-	setAttr ".pt[264]" -type "float3" -0.36694524 0.18517554 0.40431565 ;
-	setAttr ".pt[265]" -type "float3" -0.36694527 0.17427108 0.49323243 ;
-	setAttr ".pt[266]" -type "float3" -0.36694539 0.15955897 0.41795373 ;
-	setAttr ".pt[267]" -type "float3" -0.36694539 0.15721975 0.48377585 ;
-	setAttr ".pt[268]" -type "float3" -0.36694524 0.23970306 0.23746437 ;
-	setAttr ".pt[269]" -type "float3" -0.36694524 0.21737638 0.26140878 ;
-	setAttr ".pt[270]" -type "float3" -0.36694527 0.20649523 0.27520481 ;
-	setAttr ".pt[271]" -type "float3" -0.36694527 0.1939348 0.29388329 ;
-	setAttr ".pt[272]" -type "float3" -0.36694539 0.17849748 0.31719694 ;
-	setAttr ".pt[273]" -type "float3" -0.36694527 0.17284048 0.32959664 ;
-	setAttr ".pt[274]" -type "float3" -0.36694521 0.16245231 0.34248954 ;
-	setAttr ".pt[275]" -type "float3" -0.36694518 0.1474461 0.36689919 ;
-	setAttr ".pt[276]" -type "float3" -0.36694524 0.17016073 0.25101551 ;
-	setAttr ".pt[277]" -type "float3" -0.36694527 0.1589895 0.26289153 ;
-	setAttr ".pt[278]" -type "float3" -0.3669453 0.14515218 0.27272236 ;
-	setAttr ".pt[279]" -type "float3" -0.36694533 0.13517724 0.29326186 ;
-	setAttr ".pt[280]" -type "float3" -0.3669453 0.12760344 0.31560391 ;
-	setAttr ".pt[281]" -type "float3" -0.36694539 0.1194101 0.33240175 ;
-	setAttr ".pt[282]" -type "float3" -0.36694536 0.11115791 0.34788495 ;
-	setAttr ".pt[283]" -type "float3" -0.36694506 0.1059804 0.37874818 ;
-	setAttr ".pt[284]" -type "float3" -0.3669453 0.1089419 0.35214579 ;
-	setAttr ".pt[285]" -type "float3" -0.36694515 0.10707808 0.34151042 ;
-	setAttr ".pt[286]" -type "float3" -0.36694506 0.090227485 0.34136236 ;
-	setAttr ".pt[287]" -type "float3" -0.3669453 0.082780167 0.35737336 ;
-	setAttr ".pt[288]" -type "float3" -0.36694503 0.081921309 0.37236416 ;
-	setAttr ".pt[289]" -type "float3" -0.36694521 0.070916981 0.38781989 ;
-	setAttr ".pt[290]" -type "float3" -0.36694518 0.064726204 0.39831597 ;
-	setAttr ".pt[291]" -type "float3" -0.3669453 0.069386005 0.41149038 ;
-	setAttr ".pt[292]" -type "float3" -0.36694524 0.10307358 0.47736424 ;
-	setAttr ".pt[293]" -type "float3" -0.36694533 0.096209019 0.46075511 ;
-	setAttr ".pt[294]" -type "float3" -0.36694524 0.080219954 0.45673442 ;
-	setAttr ".pt[295]" -type "float3" -0.36694536 0.073379397 0.46234423 ;
-	setAttr ".pt[296]" -type "float3" -0.36694527 0.072972864 0.46691269 ;
-	setAttr ".pt[297]" -type "float3" -0.36694533 0.060866352 0.47448623 ;
-	setAttr ".pt[298]" -type "float3" -0.36694515 0.056303665 0.47787088 ;
-	setAttr ".pt[299]" -type "float3" -0.36694527 0.06556505 0.47159719 ;
-	setAttr ".pt[300]" -type "float3" -0.36694527 0.12917235 0.55912679 ;
-	setAttr ".pt[301]" -type "float3" -0.36694527 0.1275644 0.54465711 ;
-	setAttr ".pt[302]" -type "float3" -0.36694533 0.11362757 0.54630178 ;
-	setAttr ".pt[303]" -type "float3" -0.36694515 0.10566451 0.54212874 ;
-	setAttr ".pt[304]" -type "float3" -0.3669453 0.10072167 0.54397136 ;
-	setAttr ".pt[305]" -type "float3" -0.36694539 0.089234084 0.54294688 ;
-	setAttr ".pt[306]" -type "float3" -0.36694542 0.083608672 0.54492754 ;
-	setAttr ".pt[307]" -type "float3" -0.36694539 0.083721802 0.52566469 ;
-	setAttr ".pt[308]" -type "float3" -0.36694524 0.19369663 0.5360437 ;
-	setAttr ".pt[309]" -type "float3" -0.36694527 0.18133715 0.53958982 ;
-	setAttr ".pt[310]" -type "float3" -0.36694527 0.17052528 0.55045325 ;
-	setAttr ".pt[311]" -type "float3" -0.36694533 0.16025819 0.54419243 ;
-	setAttr ".pt[312]" -type "float3" -0.36694533 0.14815071 0.54871875 ;
-	setAttr ".pt[313]" -type "float3" -0.36694539 0.13902122 0.54398721 ;
-	setAttr ".pt[314]" -type "float3" -0.36694527 0.13138957 0.54416203 ;
-	setAttr ".pt[315]" -type "float3" -0.36694527 0.12050661 0.51756978 ;
-	setAttr ".pt[316]" -type "float3" -0.36694539 0.1102456 0.44573557 ;
-	setAttr ".pt[317]" -type "float3" -0.36694524 0.70144075 0.057548303 ;
-	setAttr ".pt[318]" -type "float3" -0.36694524 0.68679023 0.17444052 ;
-	setAttr ".pt[319]" -type "float3" -0.36694545 0.69298005 0.16867316 ;
-	setAttr ".pt[320]" -type "float3" -0.36694539 0.70603698 0.053571451 ;
-	setAttr ".pt[321]" -type "float3" -0.3669453 0.72174615 0.054154549 ;
-	setAttr ".pt[322]" -type "float3" -0.36694527 0.70691931 0.17140807 ;
-	setAttr ".pt[323]" -type "float3" -0.36694527 0.72876167 0.052160215 ;
-	setAttr ".pt[324]" -type "float3" -0.36694539 0.7132566 0.15917698 ;
-	setAttr ".pt[325]" -type "float3" -0.36694539 0.72968692 0.056064565 ;
-	setAttr ".pt[326]" -type "float3" -0.36694524 0.7178424 0.15572482 ;
-	setAttr ".pt[327]" -type "float3" -0.36694521 0.74175137 0.050058749 ;
-	setAttr ".pt[328]" -type "float3" -0.36694524 0.72787249 0.14252645 ;
-	setAttr ".pt[329]" -type "float3" -0.36694539 0.74628323 0.048347499 ;
-	setAttr ".pt[330]" -type "float3" -0.36694527 0.73318601 0.1384142 ;
-	setAttr ".pt[331]" -type "float3" -0.36694503 0.73672503 0.052981805 ;
-	setAttr ".pt[332]" -type "float3" -0.36694536 0.72962713 0.12135308 ;
-	setAttr ".pt[333]" -type "float3" -0.3669453 0.56430781 0.24501362 ;
-	setAttr ".pt[334]" -type "float3" -0.3669453 0.53756934 0.1525552 ;
-	setAttr ".pt[335]" -type "float3" -0.36694524 0.55550343 0.14103268 ;
-	setAttr ".pt[336]" -type "float3" -0.36694533 0.58932322 0.22880492 ;
-	setAttr ".pt[337]" -type "float3" -0.36694518 0.5995068 0.23280951 ;
-	setAttr ".pt[338]" -type "float3" -0.36694524 0.56628758 0.14296988 ;
-	setAttr ".pt[339]" -type "float3" -0.36694524 0.61029637 0.21797872 ;
-	setAttr ".pt[340]" -type "float3" -0.36694524 0.57981735 0.13711189 ;
-	setAttr ".pt[341]" -type "float3" -0.36694527 0.62840241 0.20687096 ;
-	setAttr ".pt[342]" -type "float3" -0.36694515 0.60035592 0.12987009 ;
-	setAttr ".pt[343]" -type "float3" -0.36694524 0.63345146 0.19645758 ;
-	setAttr ".pt[344]" -type "float3" -0.36694542 0.60557353 0.12772481 ;
-	setAttr ".pt[345]" -type "float3" -0.36694536 0.64253044 0.19019058 ;
-	setAttr ".pt[346]" -type "float3" -0.36694542 0.61749876 0.12184424 ;
-	setAttr ".pt[347]" -type "float3" -0.36694503 0.65619195 0.16326216 ;
-	setAttr ".pt[348]" -type "float3" -0.36694524 0.64278966 0.10659031 ;
-	setAttr ".pt[349]" -type "float3" -0.36694533 0.63470209 0.24240556 ;
-	setAttr ".pt[350]" -type "float3" -0.36694527 0.64446986 0.23298803 ;
-	setAttr ".pt[351]" -type "float3" -0.36694524 0.65633458 0.23684776 ;
-	setAttr ".pt[352]" -type "float3" -0.36694527 0.66436934 0.22029552 ;
-	setAttr ".pt[353]" -type "float3" -0.36694553 0.67584759 0.21146758 ;
-	setAttr ".pt[354]" -type "float3" -0.366945 0.68311417 0.19746152 ;
-	setAttr ".pt[355]" -type "float3" -0.366945 0.68990207 0.18957362 ;
-	setAttr ".pt[356]" -type "float3" -0.36694518 0.69505131 0.15403783 ;
-	setAttr ".pt[357]" -type "float3" -0.36694521 0.67040461 -0.03506178 ;
-	setAttr ".pt[358]" -type "float3" -0.3669453 0.67670274 -0.036769185 ;
-	setAttr ".pt[359]" -type "float3" -0.36694542 0.69277781 -0.038513128 ;
-	setAttr ".pt[360]" -type "float3" -0.36694542 0.70225954 -0.032217938 ;
-	setAttr ".pt[361]" -type "float3" -0.36694521 0.70551115 -0.019587807 ;
-	setAttr ".pt[362]" -type "float3" -0.36694527 0.7178477 -0.017184488 ;
-	setAttr ".pt[363]" -type "float3" -0.36694518 0.72506928 -0.014179338 ;
-	setAttr ".pt[364]" -type "float3" -0.36694524 0.72302902 0.0028115478 ;
-	setAttr ".pt[365]" -type "float3" -0.36694521 0.60765213 -0.039251391 ;
-	setAttr ".pt[366]" -type "float3" -0.36694527 0.61756951 -0.040216569 ;
-	setAttr ".pt[367]" -type "float3" -0.36694527 0.63165015 -0.041287545 ;
-	setAttr ".pt[368]" -type "float3" -0.36694542 0.64406562 -0.033312861 ;
-	setAttr ".pt[369]" -type "float3" -0.36694539 0.65458268 -0.021212615 ;
-	setAttr ".pt[370]" -type "float3" -0.36694527 0.66466063 -0.014681686 ;
-	setAttr ".pt[371]" -type "float3" -0.36694542 0.674546 -0.0092798509 ;
-	setAttr ".pt[372]" -type "float3" -0.36694533 0.68438226 0.013057731 ;
-	setAttr ".pt[373]" -type "float3" -0.36694524 0.54116291 0.032511897 ;
-	setAttr ".pt[374]" -type "float3" -0.3669453 0.56505215 0.027612172 ;
-	setAttr ".pt[375]" -type "float3" -0.36694533 0.57653701 0.027245902 ;
-	setAttr ".pt[376]" -type "float3" -0.36694527 0.59113592 0.030937498 ;
-	setAttr ".pt[377]" -type "float3" -0.36694524 0.60894984 0.035428084 ;
-	setAttr ".pt[378]" -type "float3" -0.36694524 0.61596203 0.040815338 ;
-	setAttr ".pt[379]" -type "float3" -0.36694542 0.62741095 0.041391943 ;
-	setAttr ".pt[380]" -type "float3" -0.36694536 0.64498848 0.04730181 ;
-	setAttr ".pt[381]" -type "float3" -0.3669453 0.69192153 0.078138582 ;
-	setAttr ".pt[382]" -type "float3" -0.36694527 0.50905174 0.17207073 ;
-	setAttr ".pt[383]" -type "float3" -0.36694533 0.29193562 0.31042853 ;
-	setAttr ".pt[384]" -type "float3" -0.36694536 0.095214993 0.54726732 ;
-	setAttr ".pt[385]" -type "float3" -0.36694506 0.30623204 0.5036025 ;
-	setAttr ".pt[386]" -type "float3" -0.36694551 0.15768513 0.56198084 ;
-	setAttr ".pt[387]" -type "float3" -0.36694524 0.5043416 0.35647511 ;
-	setAttr ".pt[388]" -type "float3" -0.36694542 0.14703403 0.12103529 ;
-	setAttr ".pt[389]" -type "float3" -0.36694539 0.24431708 -0.024380602 ;
-	setAttr ".pt[390]" -type "float3" -0.36694527 0.41125807 -0.15942511 ;
-	setAttr ".pt[391]" -type "float3" -0.36694542 0.085782275 0.42686546 ;
-	setAttr ".pt[431]" -type "float3" 0 -1.3038516e-08 0 ;
+	setAttr -s 1103 ".pt";
+	setAttr ".pt[0]" -type "float3" -0.546525 0.51799285 0.27630207 ;
+	setAttr ".pt[1]" -type "float3" -0.546525 0.51574117 0.33502394 ;
+	setAttr ".pt[2]" -type "float3" -0.54652512 0.61155659 0.28215152 ;
+	setAttr ".pt[3]" -type "float3" -0.54652512 0.6267069 0.25664327 ;
+	setAttr ".pt[4]" -type "float3" -0.546525 0.71001875 0.16292651 ;
+	setAttr ".pt[5]" -type "float3" -0.54652512 0.68778479 0.17947923 ;
+	setAttr ".pt[6]" -type "float3" -0.54652512 0.49446985 0.39069051 ;
+	setAttr ".pt[7]" -type "float3" -0.54652512 0.60572159 0.32602876 ;
+	setAttr ".pt[8]" -type "float3" -0.54652524 0.21830785 0.7290687 ;
+	setAttr ".pt[9]" -type "float3" -0.54652488 0.35205165 0.52940029 ;
+	setAttr ".pt[10]" -type "float3" -0.54652524 0.33242774 0.49556434 ;
+	setAttr ".pt[11]" -type "float3" -0.54652512 0.24742949 0.61312312 ;
+	setAttr ".pt[12]" -type "float3" -0.54652524 0.6072529 0.43448853 ;
+	setAttr ".pt[13]" -type "float3" -0.54652512 0.41274539 0.44947129 ;
+	setAttr ".pt[14]" -type "float3" -0.54652488 0.50148708 0.53601432 ;
+	setAttr ".pt[15]" -type "float3" -0.546525 0.41138175 0.35873932 ;
+	setAttr ".pt[16]" -type "float3" -0.546525 0.41463837 0.40644586 ;
+	setAttr ".pt[17]" -type "float3" -0.546525 0.20335473 0.54174614 ;
+	setAttr ".pt[18]" -type "float3" -0.54652512 0.22698173 0.55711323 ;
+	setAttr ".pt[19]" -type "float3" -0.54652512 0.31696019 0.46213877 ;
+	setAttr ".pt[20]" -type "float3" -0.54652512 0.30215138 0.41690052 ;
+	setAttr ".pt[21]" -type "float3" -0.546525 0.023793744 0.72700417 ;
+	setAttr ".pt[22]" -type "float3" -0.54652512 0.049899422 0.72636813 ;
+	setAttr ".pt[23]" -type "float3" -0.54652512 0.13369338 0.63272649 ;
+	setAttr ".pt[24]" -type "float3" -0.54652512 0.1045627 0.62221509 ;
+	setAttr ".pt[25]" -type "float3" -0.546525 0.11899242 0.73523825 ;
+	setAttr ".pt[26]" -type "float3" -0.54652512 0.17704493 0.66646028 ;
+	setAttr ".pt[27]" -type "float3" -0.54652512 0.70859331 0.31960735 ;
+	setAttr ".pt[28]" -type "float3" -0.54652512 0.76975286 0.28460398 ;
+	setAttr ".pt[29]" -type "float3" -0.54652524 0.60496205 0.27111828 ;
+	setAttr ".pt[30]" -type "float3" -0.54652488 0.63793564 0.075670384 ;
+	setAttr ".pt[31]" -type "float3" -0.54652488 0.7994228 0.16395856 ;
+	setAttr ".pt[32]" -type "float3" -0.54652512 0.75360918 0.18991861 ;
+	setAttr ".pt[33]" -type "float3" -0.54652512 0.80751979 0.23670635 ;
+	setAttr ".pt[34]" -type "float3" -0.54652524 0.85110641 0.23134652 ;
+	setAttr ".pt[35]" -type "float3" -0.546525 0.88126129 0.12358043 ;
+	setAttr ".pt[36]" -type "float3" -0.546525 -0.032220159 0.71907246 ;
+	setAttr ".pt[37]" -type "float3" -0.546525 -0.0050755329 0.68392479 ;
+	setAttr ".pt[38]" -type "float3" -0.54652512 -0.028247777 0.72780174 ;
+	setAttr ".pt[39]" -type "float3" -0.546525 0.93387651 0.16827033 ;
+	setAttr ".pt[40]" -type "float3" -0.546525 0.88381886 0.19979733 ;
+	setAttr ".pt[41]" -type "float3" -0.546525 0.98078942 0.035230286 ;
+	setAttr ".pt[42]" -type "float3" -0.546525 0.85325676 0.15413524 ;
+	setAttr ".pt[43]" -type "float3" -0.546525 0.73094958 0.03854806 ;
+	setAttr ".pt[44]" -type "float3" -0.54652512 0.70644236 0.058089156 ;
+	setAttr ".pt[45]" -type "float3" -0.54652512 0.75745845 0.051714111 ;
+	setAttr ".pt[46]" -type "float3" -0.54652512 0.844396 0.010159723 ;
+	setAttr ".pt[47]" -type "float3" -0.54652512 0.59928238 -0.046279822 ;
+	setAttr ".pt[48]" -type "float3" -0.546525 0.59323251 -0.076666005 ;
+	setAttr ".pt[49]" -type "float3" -0.54652512 0.49302283 -0.0097267665 ;
+	setAttr ".pt[50]" -type "float3" -0.54652512 0.49767736 0.03534805 ;
+	setAttr ".pt[51]" -type "float3" -0.546525 0.69080102 -0.053019885 ;
+	setAttr ".pt[52]" -type "float3" -0.546525 0.67113018 -0.040241126 ;
+	setAttr ".pt[53]" -type "float3" -0.546525 0.5934608 -0.069025852 ;
+	setAttr ".pt[54]" -type "float3" -0.54652512 0.487735 -0.052102569 ;
+	setAttr ".pt[55]" -type "float3" -0.546525 0.71544528 -0.046065394 ;
+	setAttr ".pt[56]" -type "float3" -0.546525 0.40468779 -0.0088469572 ;
+	setAttr ".pt[57]" -type "float3" -0.54652512 0.53655362 -0.042671178 ;
+	setAttr ".pt[58]" -type "float3" -0.54652512 0.52421409 -0.14854997 ;
+	setAttr ".pt[59]" -type "float3" -0.54652488 0.18777843 0.14491722 ;
+	setAttr ".pt[60]" -type "float3" -0.54652524 0.29579917 0.046545539 ;
+	setAttr ".pt[61]" -type "float3" -0.54652512 0.38136896 0.012875088 ;
+	setAttr ".pt[62]" -type "float3" -0.546525 0.38312122 0.037093602 ;
+	setAttr ".pt[63]" -type "float3" -0.54652512 0.38909158 -0.016914271 ;
+	setAttr ".pt[64]" -type "float3" -0.54652512 0.28111926 0.17807165 ;
+	setAttr ".pt[65]" -type "float3" -0.54652512 0.28672269 0.13461983 ;
+	setAttr ".pt[66]" -type "float3" -0.54652512 0.18839823 0.15922192 ;
+	setAttr ".pt[67]" -type "float3" -0.54652512 0.17602892 0.23015659 ;
+	setAttr ".pt[68]" -type "float3" -0.54652524 0.2981084 0.050386433 ;
+	setAttr ".pt[69]" -type "float3" -0.546525 0.20237805 0.12405252 ;
+	setAttr ".pt[70]" -type "float3" -0.54652512 0.0016234107 0.46945614 ;
+	setAttr ".pt[71]" -type "float3" -0.546525 0.031467639 0.3696478 ;
+	setAttr ".pt[72]" -type "float3" -0.54652512 -0.024527047 0.46893513 ;
+	setAttr ".pt[73]" -type "float3" -0.54652512 -0.045607571 0.5453189 ;
+	setAttr ".pt[74]" -type "float3" -0.54652512 -0.056744669 0.66024399 ;
+	setAttr ".pt[75]" -type "float3" -0.54652512 -0.067973226 0.62072855 ;
+	setAttr ".pt[76]" -type "float3" -0.54652512 -0.050835673 0.57595015 ;
+	setAttr ".pt[77]" -type "float3" -0.546525 0.026664006 0.30639991 ;
+	setAttr ".pt[78]" -type "float3" -0.54652512 0.089586556 0.25547677 ;
+	setAttr ".pt[79]" -type "float3" -0.54652524 0.76625532 0.0023993817 ;
+	setAttr ".pt[80]" -type "float3" -0.54652488 0.68298978 -0.078940786 ;
+	setAttr ".pt[81]" -type "float3" -0.54652524 0.85605997 -0.019329123 ;
+	setAttr ".pt[82]" -type "float3" -0.54652512 0.81221318 -0.10444716 ;
+	setAttr ".pt[83]" -type "float3" -0.54652512 0.10265225 0.31107548 ;
+	setAttr ".pt[84]" -type "float3" -0.546525 0.13198642 0.21028838 ;
+	setAttr ".pt[85]" -type "float3" -0.54652512 0.08514376 0.40302789 ;
+	setAttr ".pt[86]" -type "float3" -0.54652512 0.9466089 -0.054199133 ;
+	setAttr ".pt[87]" -type "float3" -0.546525 0.92312735 -0.12610102 ;
+	setAttr ".pt[88]" -type "float3" -0.54652512 0.86233813 -0.069679864 ;
+	setAttr ".pt[89]" -type "float3" -0.546525 1.038573 0.090089761 ;
+	setAttr ".pt[90]" -type "float3" -0.54652524 1.0069302 0.14454731 ;
+	setAttr ".pt[91]" -type "float3" -0.54652512 1.1110933 0.04367828 ;
+	setAttr ".pt[92]" -type "float3" -0.54652524 1.0776783 0.087636568 ;
+	setAttr ".pt[93]" -type "float3" -0.54652512 1.1882504 -0.0020091268 ;
+	setAttr ".pt[94]" -type "float3" -0.546525 1.1445099 0.059364315 ;
+	setAttr ".pt[95]" -type "float3" -0.54652512 1.2554672 -0.066320516 ;
+	setAttr ".pt[96]" -type "float3" -0.546525 1.2091755 -0.0010666135 ;
+	setAttr ".pt[97]" -type "float3" -0.546525 0.93661493 0.0085761473 ;
+	setAttr ".pt[98]" -type "float3" -0.546525 0.94200522 -0.08160574 ;
+	setAttr ".pt[99]" -type "float3" -0.546525 1.0138968 -0.030412173 ;
+	setAttr ".pt[100]" -type "float3" -0.54652512 1.0214508 -0.1244717 ;
+	setAttr ".pt[101]" -type "float3" -0.546525 1.0812732 -0.047341112 ;
+	setAttr ".pt[102]" -type "float3" -0.546525 1.0986987 -0.15334624 ;
+	setAttr ".pt[103]" -type "float3" -0.54652512 1.1605892 -0.083064444 ;
+	setAttr ".pt[104]" -type "float3" -0.546525 1.1946181 -0.16962597 ;
+	setAttr ".pt[105]" -type "float3" -0.546525 0.96572471 0.11152009 ;
+	setAttr ".pt[106]" -type "float3" -0.54652512 1.0389057 0.054564584 ;
+	setAttr ".pt[107]" -type "float3" -0.54652488 1.1047082 0.032184966 ;
+	setAttr ".pt[108]" -type "float3" -0.54652512 1.1921707 -0.033674095 ;
+	setAttr ".pt[109]" -type "float3" -0.54652512 1.043646 0.0057706204 ;
+	setAttr ".pt[110]" -type "float3" -0.54652524 1.1180445 -0.037842307 ;
+	setAttr ".pt[111]" -type "float3" -0.546525 1.2020824 -0.09404818 ;
+	setAttr ".pt[112]" -type "float3" -0.54652512 1.2563874 -0.12763989 ;
+	setAttr ".pt[113]" -type "float3" -0.546525 1.0174373 -0.07642252 ;
+	setAttr ".pt[114]" -type "float3" -0.546525 1.0922881 -0.12042705 ;
+	setAttr ".pt[115]" -type "float3" -0.54652524 1.1771697 -0.17546979 ;
+	setAttr ".pt[116]" -type "float3" -0.54652524 1.2478206 -0.19043393 ;
+	setAttr ".pt[117]" -type "float3" -0.546525 0.97639674 -0.13054052 ;
+	setAttr ".pt[118]" -type "float3" -0.54652512 1.0531787 -0.16625056 ;
+	setAttr ".pt[119]" -type "float3" -0.54652512 1.134277 -0.20895803 ;
+	setAttr ".pt[120]" -type "float3" -0.546525 1.2048846 -0.21501726 ;
+	setAttr ".pt[121]" -type "float3" -0.546525 1.2481 -0.12933543 ;
+	setAttr ".pt[122]" -type "float3" -0.54652512 0.48549148 0.15876748 ;
+	setAttr ".pt[123]" -type "float3" -0.546525 0.47659495 0.27410209 ;
+	setAttr ".pt[124]" -type "float3" -0.54652512 0.46092257 0.273258 ;
+	setAttr ".pt[125]" -type "float3" -0.54652488 0.47657326 0.15372983 ;
+	setAttr ".pt[126]" -type "float3" -0.54652512 0.47943565 0.15901378 ;
+	setAttr ".pt[127]" -type "float3" -0.54652512 0.46376786 0.28206179 ;
+	setAttr ".pt[128]" -type "float3" -0.546525 0.47601232 0.16328609 ;
+	setAttr ".pt[129]" -type "float3" -0.54652512 0.46047673 0.27505016 ;
+	setAttr ".pt[130]" -type "float3" -0.54652524 0.46584865 0.17398131 ;
+	setAttr ".pt[131]" -type "float3" -0.54652524 0.45308444 0.27856186 ;
+	setAttr ".pt[132]" -type "float3" -0.546525 0.46939287 0.1730472 ;
+	setAttr ".pt[133]" -type "float3" -0.54652512 0.45489833 0.26978725 ;
+	setAttr ".pt[134]" -type "float3" -0.54652512 0.46537599 0.17646497 ;
+	setAttr ".pt[135]" -type "float3" -0.546525 0.4526805 0.27000865 ;
+	setAttr ".pt[136]" -type "float3" -0.546525 0.4468281 0.1863416 ;
+	setAttr ".pt[137]" -type "float3" -0.54652512 0.44177809 0.25632238 ;
+	setAttr ".pt[138]" -type "float3" -0.54652512 0.46024618 0.050215352 ;
+	setAttr ".pt[139]" -type "float3" -0.54652512 0.44607684 0.055842977 ;
+	setAttr ".pt[140]" -type "float3" -0.546525 0.44870797 0.061923269 ;
+	setAttr ".pt[141]" -type "float3" -0.54652512 0.447023 0.075475074 ;
+	setAttr ".pt[142]" -type "float3" -0.54652524 0.44050089 0.094722949 ;
+	setAttr ".pt[143]" -type "float3" -0.54652476 0.44404271 0.10286122 ;
+	setAttr ".pt[144]" -type "float3" -0.54652536 0.44228938 0.1116072 ;
+	setAttr ".pt[145]" -type "float3" -0.54652464 0.43325993 0.13357662 ;
+	setAttr ".pt[146]" -type "float3" -0.54652512 0.38339111 0.04790638 ;
+	setAttr ".pt[147]" -type "float3" -0.546525 0.38349327 0.051993322 ;
+	setAttr ".pt[148]" -type "float3" -0.546525 0.38389102 0.059459876 ;
+	setAttr ".pt[149]" -type "float3" -0.54652524 0.38518867 0.074911043 ;
+	setAttr ".pt[150]" -type "float3" -0.546525 0.3867276 0.093375467 ;
+	setAttr ".pt[151]" -type "float3" -0.54652536 0.38776019 0.10588437 ;
+	setAttr ".pt[152]" -type "float3" -0.546525 0.38866737 0.11734118 ;
+	setAttr ".pt[153]" -type "float3" -0.54652512 0.39109436 0.14536254 ;
+	setAttr ".pt[154]" -type "float3" -0.54652512 0.31484476 0.13916555 ;
+	setAttr ".pt[155]" -type "float3" -0.54652512 0.32761183 0.12443451 ;
+	setAttr ".pt[156]" -type "float3" -0.54652524 0.32558656 0.13182583 ;
+	setAttr ".pt[157]" -type "float3" -0.54652512 0.32941538 0.14249592 ;
+	setAttr ".pt[158]" -type "float3" -0.54652512 0.33846241 0.15301037 ;
+	setAttr ".pt[159]" -type "float3" -0.54652512 0.33644962 0.16426575 ;
+	setAttr ".pt[160]" -type "float3" -0.546525 0.33929604 0.17038357 ;
+	setAttr ".pt[161]" -type "float3" -0.54652512 0.35108471 0.18047361 ;
+	setAttr ".pt[162]" -type "float3" -0.54652512 0.31000811 0.26482785 ;
+	setAttr ".pt[163]" -type "float3" -0.54652512 0.31684881 0.24756044 ;
+	setAttr ".pt[164]" -type "float3" -0.54652512 0.31472224 0.25316522 ;
+	setAttr ".pt[165]" -type "float3" -0.54652512 0.31835836 0.25325686 ;
+	setAttr ".pt[166]" -type "float3" -0.54652488 0.32915646 0.25199825 ;
+	setAttr ".pt[167]" -type "float3" -0.54652524 0.32559744 0.25511059 ;
+	setAttr ".pt[168]" -type "float3" -0.54652512 0.32957557 0.25397444 ;
+	setAttr ".pt[169]" -type "float3" -0.54652512 0.34783003 0.24284525 ;
+	setAttr ".pt[170]" -type "float3" -0.546525 0.33772641 0.35879672 ;
+	setAttr ".pt[171]" -type "float3" -0.54652524 0.35119349 0.33680201 ;
+	setAttr ".pt[172]" -type "float3" -0.546525 0.34991348 0.34712338 ;
+	setAttr ".pt[173]" -type "float3" -0.546525 0.35147622 0.33726513 ;
+	setAttr ".pt[174]" -type "float3" -0.546525 0.35851589 0.33251703 ;
+	setAttr ".pt[175]" -type "float3" -0.546525 0.35518226 0.32670224 ;
+	setAttr ".pt[176]" -type "float3" -0.54652512 0.35704842 0.32459724 ;
+	setAttr ".pt[177]" -type "float3" -0.54652488 0.36437467 0.30050644 ;
+	setAttr ".pt[178]" -type "float3" -0.54652512 0.40983334 0.34540516 ;
+	setAttr ".pt[179]" -type "float3" -0.546525 0.40924677 0.34036046 ;
+	setAttr ".pt[180]" -type "float3" -0.546525 0.41009071 0.35111499 ;
+	setAttr ".pt[181]" -type "float3" -0.54652512 0.40893289 0.33923298 ;
+	setAttr ".pt[182]" -type "float3" -0.54652512 0.40859619 0.33716685 ;
+	setAttr ".pt[183]" -type "float3" -0.54652512 0.40766725 0.32748294 ;
+	setAttr ".pt[184]" -type "float3" -0.54652488 0.40725192 0.32354242 ;
+	setAttr ".pt[185]" -type "float3" -0.54652476 0.40419891 0.29124257 ;
+	setAttr ".pt[186]" -type "float3" -0.54652512 0.39725539 0.21427326 ;
+	setAttr ".pt[187]" -type "float3" -0.54652512 0.061428424 0.57295668 ;
+	setAttr ".pt[188]" -type "float3" -0.54652512 0.053664401 0.66235328 ;
+	setAttr ".pt[189]" -type "float3" -0.54652512 0.02529596 0.68182498 ;
+	setAttr ".pt[190]" -type "float3" -0.54652512 0.03812968 0.58814758 ;
+	setAttr ".pt[191]" -type "float3" -0.54652512 0.018781619 0.60729116 ;
+	setAttr ".pt[192]" -type "float3" -0.54652512 0.0079443939 0.69998085 ;
+	setAttr ".pt[193]" -type "float3" -0.546525 -0.001182247 0.61992037 ;
+	setAttr ".pt[194]" -type "float3" -0.54652512 -0.010544319 0.70346564 ;
+	setAttr ".pt[195]" -type "float3" -0.54652512 -0.026551161 0.63765079 ;
+	setAttr ".pt[196]" -type "float3" -0.54652512 -0.035814706 0.71691567 ;
+	setAttr ".pt[197]" -type "float3" -0.546525 -0.038884316 0.6450516 ;
+	setAttr ".pt[198]" -type "float3" -0.54652512 -0.048817281 0.71819508 ;
+	setAttr ".pt[199]" -type "float3" -0.54652524 -0.056137923 0.65521342 ;
+	setAttr ".pt[200]" -type "float3" -0.54652512 -0.063228726 0.72534549 ;
+	setAttr ".pt[201]" -type "float3" -0.54652524 -0.083738849 0.66998672 ;
+	setAttr ".pt[202]" -type "float3" -0.54652524 -0.082982063 0.72113544 ;
+	setAttr ".pt[203]" -type "float3" -0.546525 0.042861991 0.48405123 ;
+	setAttr ".pt[204]" -type "float3" -0.54652512 0.017047601 0.51564819 ;
+	setAttr ".pt[205]" -type "float3" -0.54652512 -0.0040849335 0.53343159 ;
+	setAttr ".pt[206]" -type "float3" -0.54652524 -0.024144713 0.55375171 ;
+	setAttr ".pt[207]" -type "float3" -0.54652512 -0.044984166 0.57683069 ;
+	setAttr ".pt[208]" -type "float3" -0.546525 -0.057978336 0.59131736 ;
+	setAttr ".pt[209]" -type "float3" -0.546525 -0.074583203 0.60600227 ;
+	setAttr ".pt[210]" -type "float3" -0.54652524 -0.092402607 0.62871897 ;
+	setAttr ".pt[211]" -type "float3" -0.546525 -0.011086214 0.49561608 ;
+	setAttr ".pt[212]" -type "float3" -0.546525 -0.028138552 0.51095128 ;
+	setAttr ".pt[213]" -type "float3" -0.546525 -0.051337961 0.53063864 ;
+	setAttr ".pt[214]" -type "float3" -0.54652512 -0.06965825 0.55248743 ;
+	setAttr ".pt[215]" -type "float3" -0.546525 -0.084192142 0.57476175 ;
+	setAttr ".pt[216]" -type "float3" -0.54652524 -0.099321961 0.59273368 ;
+	setAttr ".pt[217]" -type "float3" -0.54652512 -0.1145428 0.60972244 ;
+	setAttr ".pt[218]" -type "float3" -0.54652536 -0.12583418 0.63814539 ;
+	setAttr ".pt[219]" -type "float3" -0.54652512 -0.053119633 0.55510151 ;
+	setAttr ".pt[220]" -type "float3" -0.54652512 -0.068633735 0.5655728 ;
+	setAttr ".pt[221]" -type "float3" -0.54652512 -0.093417108 0.58410221 ;
+	setAttr ".pt[222]" -type "float3" -0.54652512 -0.10966875 0.60240233 ;
+	setAttr ".pt[223]" -type "float3" -0.54652512 -0.11933769 0.61927605 ;
+	setAttr ".pt[224]" -type "float3" -0.546525 -0.13659336 0.63613838 ;
+	setAttr ".pt[225]" -type "float3" -0.546525 -0.14994752 0.64900911 ;
+	setAttr ".pt[226]" -type "float3" -0.54652512 -0.15270865 0.66301906 ;
+	setAttr ".pt[227]" -type "float3" -0.546525 -0.062422607 0.65254414 ;
+	setAttr ".pt[228]" -type "float3" -0.546525 -0.077392578 0.65785241 ;
+	setAttr ".pt[229]" -type "float3" -0.546525 -0.10069105 0.67542082 ;
+	setAttr ".pt[230]" -type "float3" -0.546525 -0.11582656 0.68493778 ;
+	setAttr ".pt[231]" -type "float3" -0.54652512 -0.12634791 0.69265419 ;
+	setAttr ".pt[232]" -type "float3" -0.54652512 -0.14399131 0.70452905 ;
+	setAttr ".pt[233]" -type "float3" -0.54652512 -0.15557593 0.71185607 ;
+	setAttr ".pt[234]" -type "float3" -0.54652512 -0.1563499 0.71131861 ;
+	setAttr ".pt[235]" -type "float3" -0.546525 -0.03794891 0.72204119 ;
+	setAttr ".pt[236]" -type "float3" -0.546525 -0.054111127 0.72791809 ;
+	setAttr ".pt[237]" -type "float3" -0.54652512 -0.074627101 0.7468521 ;
+	setAttr ".pt[238]" -type "float3" -0.54652512 -0.089928657 0.74676567 ;
+	setAttr ".pt[239]" -type "float3" -0.546525 -0.10571302 0.74601477 ;
+	setAttr ".pt[240]" -type "float3" -0.546525 -0.12182023 0.75784087 ;
+	setAttr ".pt[241]" -type "float3" -0.54652512 -0.13323028 0.76508141 ;
+	setAttr ".pt[242]" -type "float3" -0.54652512 -0.13978718 0.75334907 ;
+	setAttr ".pt[243]" -type "float3" -0.546525 0.0061427541 0.72517109 ;
+	setAttr ".pt[244]" -type "float3" -0.54652512 -0.012374628 0.73220795 ;
+	setAttr ".pt[245]" -type "float3" -0.54652512 -0.030852083 0.75096518 ;
+	setAttr ".pt[246]" -type "float3" -0.546525 -0.047484014 0.75054622 ;
+	setAttr ".pt[247]" -type "float3" -0.54652512 -0.068259358 0.75884116 ;
+	setAttr ".pt[248]" -type "float3" -0.54652524 -0.083170503 0.76075006 ;
+	setAttr ".pt[249]" -type "float3" -0.54652524 -0.096028119 0.76499897 ;
+	setAttr ".pt[250]" -type "float3" -0.54652512 -0.11236642 0.74801767 ;
+	setAttr ".pt[251]" -type "float3" -0.546525 -0.12398092 0.69242585 ;
+	setAttr ".pt[252]" -type "float3" -0.546525 0.26337004 0.33729833 ;
+	setAttr ".pt[253]" -type "float3" -0.54652512 0.25411987 0.45287317 ;
+	setAttr ".pt[254]" -type "float3" -0.54652512 0.22971821 0.46947265 ;
+	setAttr ".pt[255]" -type "float3" -0.54652512 0.24507666 0.35105556 ;
+	setAttr ".pt[256]" -type "float3" -0.54652524 0.23570299 0.36784768 ;
+	setAttr ".pt[257]" -type "float3" -0.546525 0.22108573 0.48508024 ;
+	setAttr ".pt[258]" -type "float3" -0.54652512 0.22229192 0.37736058 ;
+	setAttr ".pt[259]" -type "float3" -0.54652524 0.20867157 0.4835006 ;
+	setAttr ".pt[260]" -type "float3" -0.54652512 0.20238993 0.39305061 ;
+	setAttr ".pt[261]" -type "float3" -0.54652512 0.1902393 0.49298722 ;
+	setAttr ".pt[262]" -type "float3" -0.54652512 0.19715659 0.396703 ;
+	setAttr ".pt[263]" -type "float3" -0.546525 0.18372615 0.4891209 ;
+	setAttr ".pt[264]" -type "float3" -0.546525 0.18517554 0.40431565 ;
+	setAttr ".pt[265]" -type "float3" -0.54652512 0.17427108 0.49323243 ;
+	setAttr ".pt[266]" -type "float3" -0.54652524 0.15955897 0.41795373 ;
+	setAttr ".pt[267]" -type "float3" -0.54652524 0.15721975 0.48377585 ;
+	setAttr ".pt[268]" -type "float3" -0.546525 0.23970306 0.23746437 ;
+	setAttr ".pt[269]" -type "float3" -0.546525 0.21737638 0.26140878 ;
+	setAttr ".pt[270]" -type "float3" -0.54652512 0.20649523 0.27520481 ;
+	setAttr ".pt[271]" -type "float3" -0.54652512 0.1939348 0.29388329 ;
+	setAttr ".pt[272]" -type "float3" -0.54652524 0.17849748 0.31719694 ;
+	setAttr ".pt[273]" -type "float3" -0.54652512 0.17284048 0.32959664 ;
+	setAttr ".pt[274]" -type "float3" -0.546525 0.16245231 0.34248954 ;
+	setAttr ".pt[275]" -type "float3" -0.546525 0.1474461 0.36689919 ;
+	setAttr ".pt[276]" -type "float3" -0.546525 0.17016073 0.25101551 ;
+	setAttr ".pt[277]" -type "float3" -0.54652512 0.1589895 0.26289153 ;
+	setAttr ".pt[278]" -type "float3" -0.54652512 0.14515218 0.27272236 ;
+	setAttr ".pt[279]" -type "float3" -0.54652512 0.13517724 0.29326186 ;
+	setAttr ".pt[280]" -type "float3" -0.54652512 0.12760344 0.31560391 ;
+	setAttr ".pt[281]" -type "float3" -0.54652524 0.1194101 0.33240175 ;
+	setAttr ".pt[282]" -type "float3" -0.54652512 0.11115791 0.34788495 ;
+	setAttr ".pt[283]" -type "float3" -0.54652488 0.1059804 0.37874818 ;
+	setAttr ".pt[284]" -type "float3" -0.54652512 0.1089419 0.35214579 ;
+	setAttr ".pt[285]" -type "float3" -0.546525 0.10707808 0.34151042 ;
+	setAttr ".pt[286]" -type "float3" -0.54652488 0.090227485 0.34136236 ;
+	setAttr ".pt[287]" -type "float3" -0.54652512 0.082780167 0.35737336 ;
+	setAttr ".pt[288]" -type "float3" -0.54652488 0.081921309 0.37236416 ;
+	setAttr ".pt[289]" -type "float3" -0.546525 0.070916981 0.38781989 ;
+	setAttr ".pt[290]" -type "float3" -0.546525 0.064726204 0.39831597 ;
+	setAttr ".pt[291]" -type "float3" -0.54652512 0.069386005 0.41149038 ;
+	setAttr ".pt[292]" -type "float3" -0.546525 0.10307358 0.47736424 ;
+	setAttr ".pt[293]" -type "float3" -0.54652512 0.096209019 0.46075511 ;
+	setAttr ".pt[294]" -type "float3" -0.546525 0.080219954 0.45673442 ;
+	setAttr ".pt[295]" -type "float3" -0.54652512 0.073379397 0.46234423 ;
+	setAttr ".pt[296]" -type "float3" -0.54652512 0.072972864 0.46691269 ;
+	setAttr ".pt[297]" -type "float3" -0.54652512 0.060866352 0.47448623 ;
+	setAttr ".pt[298]" -type "float3" -0.546525 0.056303665 0.47787088 ;
+	setAttr ".pt[299]" -type "float3" -0.54652512 0.06556505 0.47159719 ;
+	setAttr ".pt[300]" -type "float3" -0.54652512 0.12917235 0.55912679 ;
+	setAttr ".pt[301]" -type "float3" -0.54652512 0.1275644 0.54465711 ;
+	setAttr ".pt[302]" -type "float3" -0.54652512 0.11362757 0.54630178 ;
+	setAttr ".pt[303]" -type "float3" -0.546525 0.10566451 0.54212874 ;
+	setAttr ".pt[304]" -type "float3" -0.54652512 0.10072167 0.54397136 ;
+	setAttr ".pt[305]" -type "float3" -0.54652524 0.089234084 0.54294688 ;
+	setAttr ".pt[306]" -type "float3" -0.54652524 0.083608672 0.54492754 ;
+	setAttr ".pt[307]" -type "float3" -0.54652524 0.083721802 0.52566469 ;
+	setAttr ".pt[308]" -type "float3" -0.546525 0.19369663 0.5360437 ;
+	setAttr ".pt[309]" -type "float3" -0.54652512 0.18133715 0.53958982 ;
+	setAttr ".pt[310]" -type "float3" -0.54652512 0.17052528 0.55045325 ;
+	setAttr ".pt[311]" -type "float3" -0.54652512 0.16025819 0.54419243 ;
+	setAttr ".pt[312]" -type "float3" -0.54652512 0.14815071 0.54871875 ;
+	setAttr ".pt[313]" -type "float3" -0.54652524 0.13902122 0.54398721 ;
+	setAttr ".pt[314]" -type "float3" -0.54652512 0.13138957 0.54416203 ;
+	setAttr ".pt[315]" -type "float3" -0.54652512 0.12050661 0.51756978 ;
+	setAttr ".pt[316]" -type "float3" -0.54652524 0.1102456 0.44573557 ;
+	setAttr ".pt[317]" -type "float3" -0.546525 0.70144075 0.057548303 ;
+	setAttr ".pt[318]" -type "float3" -0.546525 0.68679023 0.17444052 ;
+	setAttr ".pt[319]" -type "float3" -0.54652524 0.69298005 0.16867316 ;
+	setAttr ".pt[320]" -type "float3" -0.54652524 0.70603698 0.053571451 ;
+	setAttr ".pt[321]" -type "float3" -0.54652512 0.72174615 0.054154549 ;
+	setAttr ".pt[322]" -type "float3" -0.54652512 0.70691931 0.17140807 ;
+	setAttr ".pt[323]" -type "float3" -0.54652512 0.72876167 0.052160215 ;
+	setAttr ".pt[324]" -type "float3" -0.54652524 0.7132566 0.15917698 ;
+	setAttr ".pt[325]" -type "float3" -0.54652524 0.72968692 0.056064565 ;
+	setAttr ".pt[326]" -type "float3" -0.546525 0.7178424 0.15572482 ;
+	setAttr ".pt[327]" -type "float3" -0.546525 0.74175137 0.050058749 ;
+	setAttr ".pt[328]" -type "float3" -0.546525 0.72787249 0.14252645 ;
+	setAttr ".pt[329]" -type "float3" -0.54652524 0.74628323 0.048347499 ;
+	setAttr ".pt[330]" -type "float3" -0.54652512 0.73318601 0.1384142 ;
+	setAttr ".pt[331]" -type "float3" -0.54652488 0.73672503 0.052981805 ;
+	setAttr ".pt[332]" -type "float3" -0.54652512 0.72962713 0.12135308 ;
+	setAttr ".pt[333]" -type "float3" -0.54652512 0.56430781 0.24501362 ;
+	setAttr ".pt[334]" -type "float3" -0.54652512 0.53756934 0.1525552 ;
+	setAttr ".pt[335]" -type "float3" -0.546525 0.55550343 0.14103268 ;
+	setAttr ".pt[336]" -type "float3" -0.54652512 0.58932322 0.22880492 ;
+	setAttr ".pt[337]" -type "float3" -0.546525 0.5995068 0.23280951 ;
+	setAttr ".pt[338]" -type "float3" -0.546525 0.56628758 0.14296988 ;
+	setAttr ".pt[339]" -type "float3" -0.546525 0.61029637 0.21797872 ;
+	setAttr ".pt[340]" -type "float3" -0.546525 0.57981735 0.13711189 ;
+	setAttr ".pt[341]" -type "float3" -0.54652512 0.62840241 0.20687096 ;
+	setAttr ".pt[342]" -type "float3" -0.546525 0.60035592 0.12987009 ;
+	setAttr ".pt[343]" -type "float3" -0.546525 0.63345146 0.19645758 ;
+	setAttr ".pt[344]" -type "float3" -0.54652524 0.60557353 0.12772481 ;
+	setAttr ".pt[345]" -type "float3" -0.54652512 0.64253044 0.19019058 ;
+	setAttr ".pt[346]" -type "float3" -0.54652524 0.61749876 0.12184424 ;
+	setAttr ".pt[347]" -type "float3" -0.54652488 0.65619195 0.16326216 ;
+	setAttr ".pt[348]" -type "float3" -0.546525 0.64278966 0.10659031 ;
+	setAttr ".pt[349]" -type "float3" -0.54652512 0.63470209 0.24240556 ;
+	setAttr ".pt[350]" -type "float3" -0.54652512 0.64446986 0.23298803 ;
+	setAttr ".pt[351]" -type "float3" -0.546525 0.65633458 0.23684776 ;
+	setAttr ".pt[352]" -type "float3" -0.54652512 0.66436934 0.22029552 ;
+	setAttr ".pt[353]" -type "float3" -0.54652536 0.67584759 0.21146758 ;
+	setAttr ".pt[354]" -type "float3" -0.54652476 0.68311417 0.19746152 ;
+	setAttr ".pt[355]" -type "float3" -0.54652476 0.68990207 0.18957362 ;
+	setAttr ".pt[356]" -type "float3" -0.546525 0.69505131 0.15403783 ;
+	setAttr ".pt[357]" -type "float3" -0.546525 0.67040461 -0.03506178 ;
+	setAttr ".pt[358]" -type "float3" -0.54652512 0.67670274 -0.036769185 ;
+	setAttr ".pt[359]" -type "float3" -0.54652524 0.69277781 -0.038513128 ;
+	setAttr ".pt[360]" -type "float3" -0.54652524 0.70225954 -0.032217938 ;
+	setAttr ".pt[361]" -type "float3" -0.546525 0.70551115 -0.019587807 ;
+	setAttr ".pt[362]" -type "float3" -0.54652512 0.7178477 -0.017184488 ;
+	setAttr ".pt[363]" -type "float3" -0.546525 0.72506928 -0.014179338 ;
+	setAttr ".pt[364]" -type "float3" -0.546525 0.72302902 0.0028115478 ;
+	setAttr ".pt[365]" -type "float3" -0.546525 0.60765213 -0.039251391 ;
+	setAttr ".pt[366]" -type "float3" -0.54652512 0.61756951 -0.040216569 ;
+	setAttr ".pt[367]" -type "float3" -0.54652512 0.63165015 -0.041287545 ;
+	setAttr ".pt[368]" -type "float3" -0.54652524 0.64406562 -0.033312861 ;
+	setAttr ".pt[369]" -type "float3" -0.54652524 0.65458268 -0.021212615 ;
+	setAttr ".pt[370]" -type "float3" -0.54652512 0.66466063 -0.014681686 ;
+	setAttr ".pt[371]" -type "float3" -0.54652524 0.674546 -0.0092798509 ;
+	setAttr ".pt[372]" -type "float3" -0.54652512 0.68438226 0.013057731 ;
+	setAttr ".pt[373]" -type "float3" -0.546525 0.54116291 0.032511897 ;
+	setAttr ".pt[374]" -type "float3" -0.54652512 0.56505215 0.027612172 ;
+	setAttr ".pt[375]" -type "float3" -0.54652512 0.57653701 0.027245902 ;
+	setAttr ".pt[376]" -type "float3" -0.54652512 0.59113592 0.030937498 ;
+	setAttr ".pt[377]" -type "float3" -0.546525 0.60894984 0.035428084 ;
+	setAttr ".pt[378]" -type "float3" -0.546525 0.61596203 0.040815338 ;
+	setAttr ".pt[379]" -type "float3" -0.54652524 0.62741095 0.041391943 ;
+	setAttr ".pt[380]" -type "float3" -0.54652512 0.64498848 0.04730181 ;
+	setAttr ".pt[381]" -type "float3" -0.54652512 0.69192153 0.078138582 ;
+	setAttr ".pt[382]" -type "float3" -0.54652512 0.50905174 0.17207073 ;
+	setAttr ".pt[383]" -type "float3" -0.54652512 0.29193562 0.31042853 ;
+	setAttr ".pt[384]" -type "float3" -0.54652512 0.095214993 0.54726732 ;
+	setAttr ".pt[385]" -type "float3" -0.54652488 0.30623204 0.5036025 ;
+	setAttr ".pt[386]" -type "float3" -0.54652536 0.15768513 0.56198084 ;
+	setAttr ".pt[387]" -type "float3" -0.546525 0.5043416 0.35647511 ;
+	setAttr ".pt[388]" -type "float3" -0.54652524 0.14703403 0.12103529 ;
+	setAttr ".pt[389]" -type "float3" -0.54652524 0.24431708 -0.024380602 ;
+	setAttr ".pt[390]" -type "float3" -0.54652512 0.41125807 -0.15942511 ;
+	setAttr ".pt[391]" -type "float3" -0.54652524 0.085782275 0.42686546 ;
+	setAttr ".pt[431]" -type "float3" 0 0.035377093 0 ;
 	setAttr ".pt[435]" -type "float3" 0 -6.519258e-09 -0.01622862 ;
 	setAttr ".pt[436]" -type "float3" 0 -0.0074671963 0.013896285 ;
-	setAttr ".pt[440]" -type "float3" 0 0.042987477 0 ;
+	setAttr ".pt[440]" -type "float3" 0 0.078364581 0 ;
 	setAttr ".pt[450]" -type "float3" 0.006850868 0.049285363 -0.023185156 ;
 	setAttr ".pt[452]" -type "float3" 0.006850868 0.02226877 0 ;
-	setAttr ".pt[453]" -type "float3" 0 0.047545344 0.013226201 ;
-	setAttr ".pt[454]" -type "float3" 0 0.020463862 0.013226201 ;
+	setAttr ".pt[453]" -type "float3" 0 0.061508011 0.021070849 ;
+	setAttr ".pt[454]" -type "float3" 0 0.034426529 0.021070849 ;
 	setAttr ".pt[458]" -type "float3" 0 -0.034308281 0.013896285 ;
 	setAttr ".pt[461]" -type "float3" 0 0.047545351 0.013226201 ;
 	setAttr ".pt[462]" -type "float3" 0 0.070004068 -0.023185167 ;
@@ -4384,10 +3849,14 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[483]" -type "float3" 0 -0.0080114221 0 ;
 	setAttr ".pt[484]" -type "float3" 0 -0.015236226 0 ;
 	setAttr ".pt[485]" -type "float3" 0 -0.00017891766 0 ;
-	setAttr ".pt[496]" -type "float3" 0 0.027081488 0 ;
+	setAttr ".pt[495]" -type "float3" -0.0091244932 0 0 ;
+	setAttr ".pt[496]" -type "float3" -0.0091244932 0.027081488 0 ;
 	setAttr ".pt[497]" -type "float3" 0 0.027081488 0 ;
-	setAttr ".pt[502]" -type "float3" 0 0.027081488 0 ;
+	setAttr ".pt[499]" -type "float3" -0.0091244932 0 0 ;
+	setAttr ".pt[501]" -type "float3" -0.0091244932 0 0 ;
+	setAttr ".pt[502]" -type "float3" -0.0091244932 0.062458597 0 ;
 	setAttr ".pt[503]" -type "float3" 0 0.027081488 0 ;
+	setAttr ".pt[504]" -type "float3" 0 0.035377104 0 ;
 	setAttr ".pt[517]" -type "float3" 0 -1.8626451e-09 0 ;
 	setAttr ".pt[520]" -type "float3" 0 0.0016998627 0 ;
 	setAttr ".pt[521]" -type "float3" 0 0.001617685 0 ;
@@ -4406,10 +3875,11 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[537]" -type "float3" 0 0.033236228 0 ;
 	setAttr ".pt[538]" -type "float3" 0.012675075 0.037322931 0 ;
 	setAttr ".pt[539]" -type "float3" 0.012675075 0.0095214825 0 ;
-	setAttr ".pt[552]" -type "float3" 0 0.042987488 0 ;
-	setAttr ".pt[553]" -type "float3" 0 0.042987488 0 ;
-	setAttr ".pt[554]" -type "float3" 0 0.042987488 0 ;
+	setAttr ".pt[552]" -type "float3" 0 0.078364588 0 ;
+	setAttr ".pt[553]" -type "float3" 0 0.078364588 0 ;
+	setAttr ".pt[554]" -type "float3" -0.0091244932 0.042987488 0 ;
 	setAttr ".pt[555]" -type "float3" 0 0.042987488 0 ;
+	setAttr ".pt[556]" -type "float3" -0.021702463 0 0 ;
 	setAttr ".pt[559]" -type "float3" 0 4.6566129e-10 0 ;
 	setAttr ".pt[560]" -type "float3" 0 -1.1641532e-10 0 ;
 	setAttr ".pt[565]" -type "float3" 0.006850868 0.049285363 -0.023185156 ;
@@ -4421,10 +3891,10 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[571]" -type "float3" 0 -6.519258e-09 0 ;
 	setAttr ".pt[572]" -type "float3" 0 -6.519258e-09 -0.01622862 ;
 	setAttr ".pt[573]" -type "float3" 0 -6.519258e-09 0 ;
-	setAttr ".pt[574]" -type "float3" 0 0.020463862 0.013226201 ;
-	setAttr ".pt[575]" -type "float3" 0 0.047545344 0.013226201 ;
-	setAttr ".pt[576]" -type "float3" 0 0.020463862 0.013226201 ;
-	setAttr ".pt[577]" -type "float3" 0 0.047545344 0.013226201 ;
+	setAttr ".pt[574]" -type "float3" 0 0.034426529 0.021070849 ;
+	setAttr ".pt[575]" -type "float3" 0 0.061508011 0.021070849 ;
+	setAttr ".pt[576]" -type "float3" 0 0.034426529 0.021070849 ;
+	setAttr ".pt[577]" -type "float3" 0 0.061508011 0.021070849 ;
 	setAttr ".pt[578]" -type "float3" 0 -0.0072267959 0.013896285 ;
 	setAttr ".pt[579]" -type "float3" 0 -0.0075715268 0.013896285 ;
 	setAttr ".pt[580]" -type "float3" 0 -0.034308285 0.013896285 ;
@@ -4465,10 +3935,10 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[690]" -type "float3" 0.006850868 0.02226877 0 ;
 	setAttr ".pt[691]" -type "float3" 0.006850868 0.049285363 -0.023185156 ;
 	setAttr ".pt[692]" -type "float3" 0 0.070004068 -0.023185167 ;
-	setAttr ".pt[693]" -type "float3" 0 0.042987477 0 ;
-	setAttr ".pt[694]" -type "float3" 0 -1.3038516e-08 0 ;
-	setAttr ".pt[697]" -type "float3" 0 0.020463862 0.013226201 ;
-	setAttr ".pt[698]" -type "float3" 0 0.047545344 0.013226201 ;
+	setAttr ".pt[693]" -type "float3" 0 0.078364581 0 ;
+	setAttr ".pt[694]" -type "float3" 0 0.035377093 0 ;
+	setAttr ".pt[697]" -type "float3" 0 0.034426529 0.021070849 ;
+	setAttr ".pt[698]" -type "float3" 0 0.061508011 0.021070849 ;
 	setAttr ".pt[699]" -type "float3" 0 0.047545351 0.013226201 ;
 	setAttr ".pt[703]" -type "float3" 0 0.027016588 -0.023185167 ;
 	setAttr ".pt[706]" -type "float3" 0 -0.1898282 0 ;
@@ -4478,6 +3948,7 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[713]" -type "float3" 0 -0.034308281 0.013896285 ;
 	setAttr ".pt[714]" -type "float3" 0 -0.034308285 0.013896285 ;
 	setAttr ".pt[715]" -type "float3" 0 -6.519258e-09 0 ;
+	setAttr ".pt[722]" -type "float3" -0.0091244932 0 0 ;
 	setAttr ".pt[725]" -type "float3" 0.006850868 0.069749229 -0.0099589555 ;
 	setAttr ".pt[726]" -type "float3" 0 0.020463869 0.013226201 ;
 	setAttr ".pt[732]" -type "float3" 0 2.3283064e-10 0 ;
@@ -4498,16 +3969,16 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[787]" -type "float3" 0 -0.17123099 0 ;
 	setAttr ".pt[797]" -type "float3" 0 2.3283064e-10 0 ;
 	setAttr ".pt[799]" -type "float3" 0 9.3132257e-10 0 ;
-	setAttr ".pt[809]" -type "float3" -0.36694527 0.1909811 0.47989863 ;
-	setAttr ".pt[810]" -type "float3" -0.36694527 0.30891573 0.43719375 ;
-	setAttr ".pt[811]" -type "float3" -0.36694524 0.58645952 0.21331936 ;
-	setAttr ".pt[812]" -type "float3" -0.3669453 0.60926265 0.01692488 ;
-	setAttr ".pt[813]" -type "float3" -0.36694512 0.118054 0.33977479 ;
-	setAttr ".pt[814]" -type "float3" -0.36694515 0.39011994 -0.14752874 ;
-	setAttr ".pt[815]" -type "float3" -0.36694506 0.1599723 0.14278556 ;
-	setAttr ".pt[816]" -type "float3" -0.3669453 0.5324403 -0.13871723 ;
-	setAttr ".pt[817]" -type "float3" -0.36694551 0.49201223 0.29534638 ;
-	setAttr ".pt[818]" -type "float3" -0.36694545 0.24197787 -0.0070441547 ;
+	setAttr ".pt[809]" -type "float3" -0.54652512 0.1909811 0.47989863 ;
+	setAttr ".pt[810]" -type "float3" -0.54652512 0.30891573 0.43719375 ;
+	setAttr ".pt[811]" -type "float3" -0.546525 0.58645952 0.21331936 ;
+	setAttr ".pt[812]" -type "float3" -0.54652512 0.60926265 0.01692488 ;
+	setAttr ".pt[813]" -type "float3" -0.54652488 0.118054 0.33977479 ;
+	setAttr ".pt[814]" -type "float3" -0.546525 0.39011994 -0.14752874 ;
+	setAttr ".pt[815]" -type "float3" -0.54652488 0.1599723 0.14278556 ;
+	setAttr ".pt[816]" -type "float3" -0.54652512 0.5324403 -0.13871723 ;
+	setAttr ".pt[817]" -type "float3" -0.54652536 0.49201223 0.29534638 ;
+	setAttr ".pt[818]" -type "float3" -0.54652524 0.24197787 -0.0070441547 ;
 	setAttr ".pt[824]" -type "float3" 0.20815195 0.42744678 0.15240511 ;
 	setAttr ".pt[825]" -type "float3" 0.20815195 0.52392411 0.14156157 ;
 	setAttr ".pt[826]" -type "float3" 0.20815195 0.50815606 0.16404879 ;
@@ -4906,6 +4377,12 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[1260]" -type "float3" 0 0.027016588 -0.023185167 ;
 	setAttr ".pt[1261]" -type "float3" 0 -0.0099744471 0 ;
 	setAttr ".pt[1264]" -type "float3" 0 -0.0080219647 0 ;
+	setAttr ".pt[1271]" -type "float3" 0.015399683 0 0 ;
+	setAttr ".pt[1272]" -type "float3" 0.015399683 0 0 ;
+	setAttr ".pt[1273]" -type "float3" 0.015399683 0 0 ;
+	setAttr ".pt[1282]" -type "float3" 0.015399683 0.035377104 0 ;
+	setAttr ".pt[1284]" -type "float3" 0 0.035377104 0 ;
+	setAttr ".pt[1286]" -type "float3" 0 0.035377104 0 ;
 	setAttr ".pt[1297]" -type "float3" 0 -0.001536651 0 ;
 	setAttr ".pt[1302]" -type "float3" 0 0.0043652435 0 ;
 	setAttr ".pt[1303]" -type "float3" 0 0.0045827241 0 ;
@@ -4924,11 +4401,12 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[1319]" -type "float3" -0.020582831 0.044626478 0 ;
 	setAttr ".pt[1320]" -type "float3" 0 0.027583247 0 ;
 	setAttr ".pt[1321]" -type "float3" -0.020582831 0.028945908 0 ;
-	setAttr ".pt[1338]" -type "float3" 0 0.042987488 0 ;
-	setAttr ".pt[1339]" -type "float3" 0 0.042987488 0 ;
-	setAttr ".pt[1340]" -type "float3" 0 0.042987488 0 ;
+	setAttr ".pt[1338]" -type "float3" 0 0.078364588 0 ;
+	setAttr ".pt[1339]" -type "float3" 0 0.078364588 0 ;
+	setAttr ".pt[1340]" -type "float3" 0 0.078364588 0 ;
 	setAttr ".pt[1341]" -type "float3" 0 0.042987488 0 ;
 	setAttr ".pt[1342]" -type "float3" 0 0.042987488 0 ;
+	setAttr ".pt[1343]" -type "float3" 0.029200733 0 0 ;
 	setAttr ".pt[1352]" -type "float3" 0 0.070004068 -0.023185167 ;
 	setAttr ".pt[1353]" -type "float3" 0.006850868 0.049285363 -0.023185156 ;
 	setAttr ".pt[1354]" -type "float3" 0 0.070004068 -0.023185167 ;
@@ -4938,10 +4416,10 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[1358]" -type "float3" 0 0.070004068 -0.023185167 ;
 	setAttr ".pt[1359]" -type "float3" 0.006850868 0.049285363 -0.023185156 ;
 	setAttr ".pt[1363]" -type "float3" 0.006850868 0.02226877 0 ;
-	setAttr ".pt[1370]" -type "float3" 0 0.047545344 0.013226201 ;
-	setAttr ".pt[1371]" -type "float3" 0 0.047545344 0.013226201 ;
-	setAttr ".pt[1372]" -type "float3" 0 0.020463862 0.013226201 ;
-	setAttr ".pt[1373]" -type "float3" 0 0.020463862 0.013226201 ;
+	setAttr ".pt[1370]" -type "float3" 0 0.061508011 0.021070849 ;
+	setAttr ".pt[1371]" -type "float3" 0 0.061508011 0.021070849 ;
+	setAttr ".pt[1372]" -type "float3" 0 0.034426529 0.021070849 ;
+	setAttr ".pt[1373]" -type "float3" 0 0.034426529 0.021070849 ;
 	setAttr ".pt[1374]" -type "float3" 0 -0.0072267959 0.013896285 ;
 	setAttr ".pt[1375]" -type "float3" 0 -6.519258e-09 0 ;
 	setAttr ".pt[1376]" -type "float3" 0 -0.0074671963 0.013896285 ;
@@ -4954,8 +4432,8 @@ createNode mesh -n "GenericMeshMain:HumanMeshShape" -p "GenericMeshMain:HumanMes
 	setAttr ".pt[1383]" -type "float3" 0 -0.0074671963 0.013896285 ;
 	setAttr ".pt[1384]" -type "float3" 0 -0.0074671963 0.013896285 ;
 	setAttr ".pt[1385]" -type "float3" 0 -6.519258e-09 -0.01622862 ;
-	setAttr ".pt[1386]" -type "float3" 0 0.020463862 0.013226201 ;
-	setAttr ".pt[1387]" -type "float3" 0 0.047545344 0.013226201 ;
+	setAttr ".pt[1386]" -type "float3" 0 0.034426529 0.021070849 ;
+	setAttr ".pt[1387]" -type "float3" 0 0.061508011 0.021070849 ;
 	setAttr ".pt[1391]" -type "float3" 0 0.047545351 0.013226201 ;
 	setAttr ".pt[1392]" -type "float3" 0 -0.0072267945 0.013896285 ;
 	setAttr ".pt[1395]" -type "float3" 0 -0.034308281 0.013896285 ;
@@ -14976,6 +14454,501 @@ createNode mesh -n "pasted__Leg2Shape" -p "pasted__Leg2";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.36083880066871643 0.77959883213043213 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 181 ".pt";
+	setAttr ".pt[3]" -type "float3" 9.3132257e-10 0 0 ;
+	setAttr ".pt[12]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[13]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[14]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[15]" -type "float3" 1.3969839e-09 0 0 ;
+	setAttr ".pt[16]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[21]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[23]" -type "float3" 4.6566129e-10 0 0 ;
+	setAttr ".pt[24]" -type "float3" 5.5879354e-09 0 0 ;
+	setAttr ".pt[33]" -type "float3" -0.022327406 -0.0069733937 0.10113741 ;
+	setAttr ".pt[34]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[37]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[122]" -type "float3" 9.3132257e-10 0 0 ;
+	setAttr ".pt[123]" -type "float3" -0.009325427 -0.0029125581 0.042241801 ;
+	setAttr ".pt[126]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[134]" -type "float3" -7.4505806e-09 0 0 ;
+	setAttr ".pt[135]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[137]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[139]" -type "float3" -9.3132257e-10 0 0 ;
+	setAttr ".pt[140]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[141]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[163]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[164]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[165]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[166]" -type "float3" -1.1175871e-08 0 0 ;
+	setAttr ".pt[167]" -type "float3" -7.4505806e-09 0 0 ;
+	setAttr ".pt[168]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[169]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[170]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[171]" -type "float3" -2.3283064e-10 0 0 ;
+	setAttr ".pt[173]" -type "float3" -4.6566129e-10 0 0 ;
+	setAttr ".pt[174]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[175]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[198]" -type "float3" -7.4505806e-09 0 0 ;
+	setAttr ".pt[199]" -type "float3" -7.4505806e-09 0 0 ;
+	setAttr ".pt[201]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[203]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[204]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[205]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[206]" -type "float3" -4.6566129e-10 0 0 ;
+	setAttr ".pt[207]" -type "float3" -2.3283064e-10 0 0 ;
+	setAttr ".pt[208]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[210]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[211]" -type "float3" 2.3283064e-10 0 0 ;
+	setAttr ".pt[213]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[214]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[215]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[220]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[221]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[236]" -type "float3" 9.3132257e-10 0 0 ;
+	setAttr ".pt[245]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[246]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[247]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[249]" -type "float3" 9.3132257e-10 0 0 ;
+	setAttr ".pt[252]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[253]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[297]" -type "float3" 5.5879354e-09 0 0 ;
+	setAttr ".pt[305]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[306]" -type "float3" -7.4505806e-09 0 0 ;
+	setAttr ".pt[307]" -type "float3" 3.7252903e-09 0 0 ;
+	setAttr ".pt[308]" -type "float3" -3.7252903e-09 0 0 ;
+	setAttr ".pt[309]" -type "float3" -9.3132257e-10 0 0 ;
+	setAttr ".pt[324]" -type "float3" 9.3132257e-10 0 0 ;
+	setAttr ".pt[327]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[328]" -type "float3" 9.3132257e-10 0 0 ;
+	setAttr ".pt[329]" -type "float3" -9.3132257e-10 0 0 ;
+	setAttr ".pt[330]" -type "float3" 4.6566129e-10 0 0 ;
+	setAttr ".pt[331]" -type "float3" 5.8207661e-11 0 0 ;
+	setAttr ".pt[332]" -type "float3" -9.3132257e-10 0 0 ;
+	setAttr ".pt[334]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[335]" -type "float3" -1.8626451e-09 0 0 ;
+	setAttr ".pt[337]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[339]" -type "float3" 7.4505806e-09 0 0 ;
+	setAttr ".pt[357]" -type "float3" 1.8626451e-09 0 0 ;
+	setAttr ".pt[359]" -type "float3" 2.7939677e-09 0 0 ;
+	setAttr ".pt[360]" -type "float3" -4.6566129e-10 0 0 ;
+	setAttr ".pt[363]" -type "float3" -9.3132257e-10 0 0 ;
+	setAttr ".pt[673]" -type "float3" -0.02154717 -0.0067297053 0.097603142 ;
+	setAttr ".pt[830]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[832]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[833]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[834]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[835]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[836]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[838]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[839]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[841]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[842]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[843]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[844]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[845]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[846]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[847]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[848]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[850]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[851]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[852]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[853]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[854]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[855]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[856]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[857]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1230]" -type "float3" -0.010105669 -0.0031562457 0.04577608 ;
+	setAttr ".pt[1703]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1704]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1705]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1706]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1707]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1708]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1711]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1712]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1714]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1716]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1717]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1718]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1719]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1720]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1721]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1722]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1724]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1725]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1726]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1727]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1728]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1729]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1730]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+	setAttr ".pt[1731]" -type "float3" -0.0062747002 -0.079371996 -0.0061819972 ;
+createNode mesh -n "polySurfaceShape1" -p "pasted__Leg2";
+	rename -uid "F7201076-4386-E60E-57EE-EBBFB0E8BE2C";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 10 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[20:39]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottomRing";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "e[0:19]";
+	setAttr ".gtag[2].gtagnm" -type "string" "cylBottomCap";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 2 "vtx[0:19]" "vtx[40]";
+	setAttr ".gtag[3].gtagnm" -type "string" "cylBottomRing";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "vtx[0:19]";
+	setAttr ".gtag[4].gtagnm" -type "string" "cylSides";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "vtx[0:39]";
+	setAttr ".gtag[5].gtagnm" -type "string" "cylTopCap";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "vtx[20:39]";
+	setAttr ".gtag[6].gtagnm" -type "string" "cylTopRing";
+	setAttr ".gtag[6].gtagcmp" -type "componentList" 1 "vtx[20:39]";
+	setAttr ".gtag[7].gtagnm" -type "string" "sides";
+	setAttr ".gtag[7].gtagcmp" -type "componentList" 1 "f[0:19]";
+	setAttr ".gtag[8].gtagnm" -type "string" "top";
+	setAttr ".gtag[8].gtagcmp" -type "componentList" 1 "f[40:89]";
+	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
+	setAttr ".gtag[9].gtagcmp" -type "componentList" 1 "e[20:39]";
+	setAttr ".pv" -type "double2" 0.49999998509883881 0.15624996274709702 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 144 ".uvst[0].uvsp[0:143]" -type "float2" 0.64860266 0.10796607
+		 0.62640899 0.064408496 0.59184152 0.029841021 0.54828393 0.0076473355 0.5 -7.4505806e-08
+		 0.45171607 0.0076473504 0.40815851 0.029841051 0.37359107 0.064408526 0.3513974 0.1079661
+		 0.34374997 0.15625 0.3513974 0.2045339 0.37359107 0.24809146 0.40815854 0.28265893
+		 0.4517161 0.3048526 0.5 0.3125 0.54828387 0.3048526 0.59184146 0.28265893 0.62640893
+		 0.24809146 0.6486026 0.2045339 0.65625 0.15625 0.375 0.3125 0.38749999 0.3125 0.39999998
+		 0.3125 0.41249996 0.3125 0.42499995 0.3125 0.43749994 0.3125 0.44999993 0.3125 0.46249992
+		 0.3125 0.4749999 0.3125 0.48749989 0.3125 0.49999988 0.3125 0.51249987 0.3125 0.52499986
+		 0.3125 0.53749985 0.3125 0.54999983 0.3125 0.56249982 0.3125 0.57499981 0.3125 0.5874998
+		 0.3125 0.59999979 0.3125 0.61249977 0.3125 0.62499976 0.3125 0.375 0.6875 0.38749999
+		 0.6875 0.39999998 0.6875 0.41249996 0.6875 0.42499995 0.6875 0.43749994 0.6875 0.44999993
+		 0.6875 0.46249992 0.6875 0.4749999 0.6875 0.48749989 0.6875 0.49999988 0.6875 0.51249987
+		 0.6875 0.52499986 0.6875 0.53749985 0.6875 0.54999983 0.6875 0.56249982 0.6875 0.57499981
+		 0.6875 0.5874998 0.6875 0.59999979 0.6875 0.61249977 0.6875 0.62499976 0.6875 0.64860266
+		 0.79546607 0.62640899 0.75190848 0.59184152 0.71734101 0.54828393 0.69514734 0.5
+		 0.68749994 0.45171607 0.69514734 0.40815851 0.71734107 0.37359107 0.75190854 0.3513974
+		 0.79546607 0.34374997 0.84375 0.3513974 0.89203393 0.37359107 0.93559146 0.40815854
+		 0.97015893 0.4517161 0.9923526 0.5 1 0.54828387 0.9923526 0.59184146 0.97015893 0.62640893
+		 0.93559146 0.6486026 0.89203393 0.65625 0.84375 0.5 0.15625 0.5 0.84375 0.6486026
+		 0.89203393 0.62640893 0.93559146 0.59184146 0.97015893 0.54828387 0.9923526 0.5 1
+		 0.4517161 0.9923526 0.40815854 0.97015893 0.37359107 0.93559146 0.3513974 0.89203393
+		 0.34374997 0.84375 0.3513974 0.79546607 0.37359107 0.75190854 0.40815851 0.71734107
+		 0.45171607 0.69514734 0.5 0.68749994 0.54828393 0.69514734 0.59184152 0.71734101
+		 0.62640899 0.75190848 0.64860266 0.79546607 0.65625 0.84375 0 0 1 0 1 1 0 1 0 0 1
+		 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0
+		 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 72 ".pt";
+	setAttr ".pt[0]" -type "float3" 0.7194649 -1.5305234 -0.39776766 ;
+	setAttr ".pt[1]" -type "float3" 0.62210208 -1.5305234 -0.58885187 ;
+	setAttr ".pt[2]" -type "float3" 0.47045755 -1.5305234 -0.7404967 ;
+	setAttr ".pt[3]" -type "float3" 0.27937341 -1.5305234 -0.83785915 ;
+	setAttr ".pt[4]" -type "float3" 0.067554511 -1.5305234 -0.8714087 ;
+	setAttr ".pt[5]" -type "float3" -0.14426407 -1.5305234 -0.83785915 ;
+	setAttr ".pt[6]" -type "float3" -0.33534834 -1.5305234 -0.7404967 ;
+	setAttr ".pt[7]" -type "float3" -0.48699307 -1.5305234 -0.58885187 ;
+	setAttr ".pt[8]" -type "float3" -0.58435547 -1.5305234 -0.39776766 ;
+	setAttr ".pt[9]" -type "float3" -0.61790425 -1.5305234 -0.18594895 ;
+	setAttr ".pt[10]" -type "float3" -0.58435547 -1.5305234 0.025869874 ;
+	setAttr ".pt[11]" -type "float3" -0.48699307 -1.5305234 0.21695426 ;
+	setAttr ".pt[12]" -type "float3" -0.33534834 -1.5305234 0.36859924 ;
+	setAttr ".pt[13]" -type "float3" -0.14426368 -1.5305234 0.46596089 ;
+	setAttr ".pt[14]" -type "float3" 0.067554511 -1.5305234 0.49950966 ;
+	setAttr ".pt[15]" -type "float3" 0.27937341 -1.5305234 0.46596089 ;
+	setAttr ".pt[16]" -type "float3" 0.47045758 -1.5305234 0.36859924 ;
+	setAttr ".pt[17]" -type "float3" 0.62210208 -1.5305234 0.21695369 ;
+	setAttr ".pt[18]" -type "float3" 0.71946466 -1.5305234 0.025869874 ;
+	setAttr ".pt[19]" -type "float3" 0.75301272 -1.5305234 -0.18594895 ;
+	setAttr ".pt[20]" -type "float3" 0.20044896 0.028280182 -0.23741423 ;
+	setAttr ".pt[21]" -type "float3" 0.15347539 0.028280182 -0.32960442 ;
+	setAttr ".pt[22]" -type "float3" 0.080312774 0.028280182 -0.40276682 ;
+	setAttr ".pt[23]" -type "float3" 0.044170681 0.028280182 -0.44974074 ;
+	setAttr ".pt[24]" -type "float3" -0.058023177 0.028280182 -0.46592614 ;
+	setAttr ".pt[25]" -type "float3" -0.16021693 0.028280182 -0.44974062 ;
+	setAttr ".pt[26]" -type "float3" -0.25240704 0.028280182 -0.40276682 ;
+	setAttr ".pt[27]" -type "float3" -0.28453907 0.028280182 -0.32960424 ;
+	setAttr ".pt[28]" -type "float3" -0.33151212 0.028280182 -0.23741388 ;
+	setAttr ".pt[29]" -type "float3" -0.34769812 0.028280182 -0.13522035 ;
+	setAttr ".pt[30]" -type "float3" -0.33151212 0.028280182 -0.033026759 ;
+	setAttr ".pt[31]" -type "float3" -0.28453907 0.028280182 0.059163526 ;
+	setAttr ".pt[32]" -type "float3" -0.21137647 0.028280182 0.13232604 ;
+	setAttr ".pt[33]" -type "float3" -0.1602167 0.028280182 0.17929924 ;
+	setAttr ".pt[34]" -type "float3" -0.058023177 0.028280182 0.1954852 ;
+	setAttr ".pt[35]" -type "float3" 0.044170681 0.028280182 0.17929924 ;
+	setAttr ".pt[36]" -type "float3" 0.080312692 0.028280182 0.13232604 ;
+	setAttr ".pt[37]" -type "float3" 0.15347521 0.028280182 0.059163202 ;
+	setAttr ".pt[38]" -type "float3" 0.20044857 0.028280182 -0.033026759 ;
+	setAttr ".pt[39]" -type "float3" 0.21663448 0.028280182 -0.13522035 ;
+	setAttr ".pt[40]" -type "float3" 0.052907463 -1.5194148 -0.15989037 ;
+	setAttr ".pt[41]" -type "float3" 0.19129284 3.7252903e-09 -0.062097982 ;
+	setAttr ".pt[42]" -type "float3" 0.16272196 3.7252903e-09 -0.11817513 ;
+	setAttr ".pt[44]" -type "float3" 0.11821702 3.7252903e-09 -0.16267759 ;
+	setAttr ".pt[45]" -type "float3" 0.062140703 3.7252903e-09 -0.19125006 ;
+	setAttr ".pt[46]" -type "float3" -2.1159649e-05 3.7252903e-09 -0.20109537 ;
+	setAttr ".pt[47]" -type "float3" -0.062183015 3.7252903e-09 -0.19125006 ;
+	setAttr ".pt[48]" -type "float3" -0.11825962 3.7252903e-09 -0.16267759 ;
+	setAttr ".pt[49]" -type "float3" -0.16276257 3.7252903e-09 -0.1181745 ;
+	setAttr ".pt[50]" -type "float3" -0.19133511 3.7252903e-09 -0.062097535 ;
+	setAttr ".pt[51]" -type "float3" -0.20118052 3.7252903e-09 6.4000487e-05 ;
+	setAttr ".pt[52]" -type "float3" -0.19133511 3.7252903e-09 0.062225685 ;
+	setAttr ".pt[53]" -type "float3" -0.16276257 3.7252903e-09 0.11830218 ;
+	setAttr ".pt[54]" -type "float3" -0.11825999 3.7252903e-09 0.16280507 ;
+	setAttr ".pt[55]" -type "float3" -0.14918214 3.7252903e-09 0.0009560138 ;
+	setAttr ".pt[56]" -type "float3" -2.1159649e-05 3.7252903e-09 0.20122309 ;
+	setAttr ".pt[57]" -type "float3" 0.062140524 3.7252903e-09 0.19137798 ;
+	setAttr ".pt[58]" -type "float3" 0.11821702 3.7252903e-09 0.16280507 ;
+	setAttr ".pt[59]" -type "float3" 0.16272196 3.7252903e-09 0.11830218 ;
+	setAttr ".pt[60]" -type "float3" 0.19129284 3.7252903e-09 0.062225685 ;
+	setAttr ".pt[61]" -type "float3" 0.20113923 3.7252903e-09 6.4000487e-05 ;
+	setAttr ".pt[62]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
+	setAttr ".pt[63]" -type "float3" -0.18980239 0.20490396 0 ;
+	setAttr ".pt[64]" -type "float3" -0.18980239 0.20490396 0 ;
+	setAttr ".pt[65]" -type "float3" -0.18980239 0.20490396 0 ;
+	setAttr ".pt[66]" -type "float3" -0.296518 0.21773139 -0.2619687 ;
+	setAttr ".pt[67]" -type "float3" -0.296518 0.21773139 -0.2619687 ;
+	setAttr ".pt[68]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
+	setAttr ".pt[69]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
+	setAttr ".pt[70]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
+	setAttr ".pt[71]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
+	setAttr ".pt[72]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
+	setAttr -s 73 ".vt[0:72]"  0.95105743 -1 -0.30901766 0.80901766 -1 -0.58778572
+		 0.58778572 -1 -0.80901718 0.30901742 -1 -0.95105743 0 -1 -1.000000476837 -0.30901718 -1 -0.95105696
+		 -0.58778524 -1 -0.80901718 -0.80901718 -1 -0.58778572 -0.95105648 -1 -0.30901766
+		 -1 -1 0 -0.95105648 -1 0.30901718 -0.80901718 -1 0.58778572 -0.58778524 -1 0.80901718
+		 -0.3090167 -1 0.95105648 0 -1 1 0.30901742 -1 0.95105648 0.58778548 -1 0.80901718
+		 0.80901694 -1 0.58778477 0.95105672 -1 0.30901718 1 -1 0 0.78157711 0.99999976 -0.0054745674
+		 0.6395371 0.99999976 -0.28424263 0.41830516 0.99999976 -0.50547409 0.30901742 0.99999976 -0.64751434
+		 0 0.99999976 -0.69645739 -0.30901718 0.99999976 -0.64751387 -0.58778524 0.99999976 -0.50547409
+		 -0.68494749 0.99999976 -0.28424215 -0.82698631 0.99999976 -0.0054736137 -0.87592983 0.99999976 0.30354309
+		 -0.82698631 0.99999976 0.61256027 -0.68494749 0.99999976 0.89132881 -0.46371508 0.99999976 1.11256027
+		 -0.3090167 0.99999976 1.25459957 0 0.99999976 1.30354309 0.30901742 0.99999976 1.25459957
+		 0.41830492 0.99999976 1.11256027 0.63953662 0.99999976 0.89132786 0.78157616 0.99999976 0.61256027
+		 0.83051991 0.99999976 0.30354309 0 -1 0 0.26689529 3.4142015 -0.059379578 0.17795134 3.4142015 -0.23395348
+		 0 2.5855639 0 0.039402962 3.4142015 -0.37249422 -0.13516855 3.4142015 -0.46144342
+		 -0.32868481 3.4142015 -0.49209261 -0.52220106 3.4142015 -0.46144342 -0.69677353 3.4142015 -0.37249422
+		 -0.8353157 3.4142015 -0.23395157 -0.92426491 3.4142015 -0.059378147 -0.95491457 3.4142015 0.13413715
+		 -0.92426491 3.4142015 0.32765293 -0.8353157 3.4142015 0.50222492 -0.69677448 3.4142015 0.6407671
+		 -0.52220011 3.4142015 0.72971725 -0.32868481 3.4142015 0.76036644 -0.13516903 3.4142015 0.72971725
+		 0.039402962 3.4142015 0.6407671 0.17795134 3.4142015 0.50222492 0.26689529 3.4142015 0.32765293
+		 0.29754829 3.4142015 0.13413715 0.28967977 3.81481385 -0.067069054 0.20284081 3.8141582 -0.25314331
+		 0.060398102 3.81380868 -0.40092754 -0.11971521 3.81399131 -0.49177265 -0.53921366 3.79808211 0.83713722
+		 -0.33025265 3.80107188 0.85788441 -0.11453342 3.80720496 0.80040741 0.072544098 3.81080174 0.68709469
+		 0.21470833 3.81236672 0.53049088 0.29768157 3.81403708 0.33860779 0.32218552 3.81476712 0.13450241;
+	setAttr -s 161 ".ed[0:160]"  0 1 0 1 2 0 2 3 0 3 4 0 4 5 0 5 6 0 6 7 0
+		 7 8 0 8 9 0 9 10 0 10 11 0 11 12 0 12 13 0 13 14 0 14 15 0 15 16 0 16 17 0 17 18 0
+		 18 19 0 19 0 0 20 21 1 21 22 1 22 23 1 23 24 1 24 25 1 25 26 1 26 27 1 27 28 1 28 29 1
+		 29 30 1 30 31 1 31 32 1 32 33 1 33 34 1 34 35 1 35 36 1 36 37 1 37 38 1 38 39 1 39 20 1
+		 0 20 1 1 21 1 2 22 1 3 23 1 4 24 1 5 25 1 6 26 1 7 27 1 8 28 1 9 29 1 10 30 1 11 31 1
+		 12 32 1 13 33 1 14 34 1 15 35 1 16 36 1 17 37 1 18 38 1 19 39 1 40 0 1 40 1 1 40 2 1
+		 40 3 1 40 4 1 40 5 1 40 6 1 40 7 1 40 8 1 40 9 1 40 10 1 40 11 1 40 12 1 40 13 1
+		 40 14 1 40 15 1 40 16 1 40 17 1 40 18 1 40 19 1 20 41 1 21 42 1 41 42 0 42 43 1 41 43 1
+		 22 44 1 42 44 0 44 43 1 23 45 1 44 45 0 45 43 1 24 46 1 45 46 0 46 43 1 25 47 1 46 47 0
+		 47 43 1 26 48 1 47 48 0 48 43 1 27 49 1 48 49 0 49 43 1 28 50 1 49 50 0 50 43 1 29 51 1
+		 50 51 0 51 43 1 30 52 1 51 52 0 52 43 1 31 53 1 52 53 0 53 43 1 32 54 1 53 54 0 54 43 1
+		 33 55 1 54 55 0 55 43 1 34 56 1 55 56 0 56 43 1 35 57 1 56 57 0 57 43 1 36 58 1 57 58 0
+		 58 43 1 37 59 1 58 59 0 59 43 1 38 60 1 59 60 0 60 43 1 39 61 1 60 61 0 61 43 1 61 41 0
+		 41 62 1 42 63 1 62 63 0 44 64 1 63 64 0 45 65 0 64 65 0 55 66 0 56 67 1 66 67 0 57 68 1
+		 67 68 0 58 69 1 68 69 0 59 70 1 69 70 0 60 71 1 70 71 0 61 72 1 71 72 0 72 62 0;
+	setAttr -s 90 -ch 320 ".fc[0:89]" -type "polyFaces" 
+		f 4 0 41 -21 -41
+		mu 0 4 20 21 42 41
+		f 4 1 42 -22 -42
+		mu 0 4 21 22 43 42
+		f 4 2 43 -23 -43
+		mu 0 4 22 23 44 43
+		f 4 3 44 -24 -44
+		mu 0 4 23 24 45 44
+		f 4 4 45 -25 -45
+		mu 0 4 24 25 46 45
+		f 4 5 46 -26 -46
+		mu 0 4 25 26 47 46
+		f 4 6 47 -27 -47
+		mu 0 4 26 27 48 47
+		f 4 7 48 -28 -48
+		mu 0 4 27 28 49 48
+		f 4 8 49 -29 -49
+		mu 0 4 28 29 50 49
+		f 4 9 50 -30 -50
+		mu 0 4 29 30 51 50
+		f 4 10 51 -31 -51
+		mu 0 4 30 31 52 51
+		f 4 11 52 -32 -52
+		mu 0 4 31 32 53 52
+		f 4 12 53 -33 -53
+		mu 0 4 32 33 54 53
+		f 4 13 54 -34 -54
+		mu 0 4 33 34 55 54
+		f 4 14 55 -35 -55
+		mu 0 4 34 35 56 55
+		f 4 15 56 -36 -56
+		mu 0 4 35 36 57 56
+		f 4 16 57 -37 -57
+		mu 0 4 36 37 58 57
+		f 4 17 58 -38 -58
+		mu 0 4 37 38 59 58
+		f 4 18 59 -39 -59
+		mu 0 4 38 39 60 59
+		f 4 19 40 -40 -60
+		mu 0 4 39 40 61 60
+		f 3 -1 -61 61
+		mu 0 3 1 0 82
+		f 3 -2 -62 62
+		mu 0 3 2 1 82
+		f 3 -3 -63 63
+		mu 0 3 3 2 82
+		f 3 -4 -64 64
+		mu 0 3 4 3 82
+		f 3 -5 -65 65
+		mu 0 3 5 4 82
+		f 3 -6 -66 66
+		mu 0 3 6 5 82
+		f 3 -7 -67 67
+		mu 0 3 7 6 82
+		f 3 -8 -68 68
+		mu 0 3 8 7 82
+		f 3 -9 -69 69
+		mu 0 3 9 8 82
+		f 3 -10 -70 70
+		mu 0 3 10 9 82
+		f 3 -11 -71 71
+		mu 0 3 11 10 82
+		f 3 -12 -72 72
+		mu 0 3 12 11 82
+		f 3 -13 -73 73
+		mu 0 3 13 12 82
+		f 3 -14 -74 74
+		mu 0 3 14 13 82
+		f 3 -15 -75 75
+		mu 0 3 15 14 82
+		f 3 -16 -76 76
+		mu 0 3 16 15 82
+		f 3 -17 -77 77
+		mu 0 3 17 16 82
+		f 3 -18 -78 78
+		mu 0 3 18 17 82
+		f 3 -19 -79 79
+		mu 0 3 19 18 82
+		f 3 -20 -80 60
+		mu 0 3 0 19 82
+		f 3 82 83 -85
+		mu 0 3 84 85 83
+		f 3 86 87 -84
+		mu 0 3 85 86 83
+		f 3 89 90 -88
+		mu 0 3 86 87 83
+		f 3 92 93 -91
+		mu 0 3 87 88 83
+		f 3 95 96 -94
+		mu 0 3 88 89 83
+		f 3 98 99 -97
+		mu 0 3 89 90 83
+		f 3 101 102 -100
+		mu 0 3 90 91 83
+		f 3 104 105 -103
+		mu 0 3 91 92 83
+		f 3 107 108 -106
+		mu 0 3 92 93 83
+		f 3 110 111 -109
+		mu 0 3 93 94 83
+		f 3 113 114 -112
+		mu 0 3 94 95 83
+		f 3 116 117 -115
+		mu 0 3 95 96 83
+		f 3 119 120 -118
+		mu 0 3 96 97 83
+		f 3 122 123 -121
+		mu 0 3 97 98 83
+		f 3 125 126 -124
+		mu 0 3 98 99 83
+		f 3 128 129 -127
+		mu 0 3 99 100 83
+		f 3 131 132 -130
+		mu 0 3 100 101 83
+		f 3 134 135 -133
+		mu 0 3 101 102 83
+		f 3 137 138 -136
+		mu 0 3 102 103 83
+		f 3 139 84 -139
+		mu 0 3 103 84 83
+		f 4 20 81 -83 -81
+		mu 0 4 80 79 85 84
+		f 4 21 85 -87 -82
+		mu 0 4 79 78 86 85
+		f 4 22 88 -90 -86
+		mu 0 4 78 77 87 86
+		f 4 23 91 -93 -89
+		mu 0 4 77 76 88 87
+		f 4 24 94 -96 -92
+		mu 0 4 76 75 89 88
+		f 4 25 97 -99 -95
+		mu 0 4 75 74 90 89
+		f 4 26 100 -102 -98
+		mu 0 4 74 73 91 90
+		f 4 27 103 -105 -101
+		mu 0 4 73 72 92 91
+		f 4 28 106 -108 -104
+		mu 0 4 72 71 93 92
+		f 4 29 109 -111 -107
+		mu 0 4 71 70 94 93
+		f 4 30 112 -114 -110
+		mu 0 4 70 69 95 94
+		f 4 31 115 -117 -113
+		mu 0 4 69 68 96 95
+		f 4 32 118 -120 -116
+		mu 0 4 68 67 97 96
+		f 4 33 121 -123 -119
+		mu 0 4 67 66 98 97
+		f 4 34 124 -126 -122
+		mu 0 4 66 65 99 98
+		f 4 35 127 -129 -125
+		mu 0 4 65 64 100 99
+		f 4 36 130 -132 -128
+		mu 0 4 64 63 101 100
+		f 4 37 133 -135 -131
+		mu 0 4 63 62 102 101
+		f 4 38 136 -138 -134
+		mu 0 4 62 81 103 102
+		f 4 39 80 -140 -137
+		mu 0 4 81 80 84 103
+		f 4 82 141 -143 -141
+		mu 0 4 104 105 106 107
+		f 4 86 143 -145 -142
+		mu 0 4 108 109 110 111
+		f 4 89 145 -147 -144
+		mu 0 4 112 113 114 115
+		f 4 122 148 -150 -148
+		mu 0 4 116 117 118 119
+		f 4 125 150 -152 -149
+		mu 0 4 120 121 122 123
+		f 4 128 152 -154 -151
+		mu 0 4 124 125 126 127
+		f 4 131 154 -156 -153
+		mu 0 4 128 129 130 131
+		f 4 134 156 -158 -155
+		mu 0 4 132 133 134 135
+		f 4 137 158 -160 -157
+		mu 0 4 136 137 138 139
+		f 4 139 140 -161 -159
+		mu 0 4 140 141 142 143;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode mesh -n "polySurfaceShape2" -p "pasted__Leg2";
+	rename -uid "A6F6FE44-4772-70AC-3895-A6A0A81173B5";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 10 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "bottom";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[80:139]";
@@ -15927,10 +15900,14 @@ createNode mesh -n "pasted__Leg2Shape" -p "pasted__Leg2";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode mesh -n "polySurfaceShape1" -p "pasted__Leg2";
-	rename -uid "F7201076-4386-E60E-57EE-EBBFB0E8BE2C";
+createNode transform -n "pasted__Forearm1" -p "group";
+	rename -uid "8B8EEFE1-4790-E122-6247-F0B7F2A3A000";
+	setAttr ".t" -type "double3" -7.3473942339294283 9.8992460571458079 -0.82222490026663952 ;
+	setAttr ".r" -type "double3" 180 0 90 ;
+	setAttr ".s" -type "double3" 0.37132563061611351 1.3025008959860152 0.33465644289028457 ;
+createNode mesh -n "pasted__Forearm1Shape" -p "pasted__Forearm1";
+	rename -uid "EEBAB8F5-444E-BC90-5D81-82825ED13368";
 	setAttr -k off ".v";
-	setAttr ".io" yes;
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 10 ".gtag";
@@ -15945,18 +15922,18 @@ createNode mesh -n "polySurfaceShape1" -p "pasted__Leg2";
 	setAttr ".gtag[4].gtagnm" -type "string" "cylSides";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "vtx[0:39]";
 	setAttr ".gtag[5].gtagnm" -type "string" "cylTopCap";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "vtx[20:39]";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 2 "vtx[20:39]" "vtx[41]";
 	setAttr ".gtag[6].gtagnm" -type "string" "cylTopRing";
 	setAttr ".gtag[6].gtagcmp" -type "componentList" 1 "vtx[20:39]";
 	setAttr ".gtag[7].gtagnm" -type "string" "sides";
-	setAttr ".gtag[7].gtagcmp" -type "componentList" 1 "f[0:19]";
+	setAttr ".gtag[7].gtagcmp" -type "componentList" 2 "f[0:19]" "f[60:119]";
 	setAttr ".gtag[8].gtagnm" -type "string" "top";
-	setAttr ".gtag[8].gtagcmp" -type "componentList" 1 "f[40:89]";
+	setAttr ".gtag[8].gtagcmp" -type "componentList" 1 "f[40:59]";
 	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
 	setAttr ".gtag[9].gtagcmp" -type "componentList" 1 "e[20:39]";
-	setAttr ".pv" -type "double2" 0.49999998509883881 0.15624996274709702 ;
+	setAttr ".pv" -type "double2" 0.49999988079071045 0.42683252692222595 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 144 ".uvst[0].uvsp[0:143]" -type "float2" 0.64860266 0.10796607
+	setAttr -s 147 ".uvst[0].uvsp[0:146]" -type "float2" 0.64860266 0.10796607
 		 0.62640899 0.064408496 0.59184152 0.029841021 0.54828393 0.0076473355 0.5 -7.4505806e-08
 		 0.45171607 0.0076473504 0.40815851 0.029841051 0.37359107 0.064408526 0.3513974 0.1079661
 		 0.34374997 0.15625 0.3513974 0.2045339 0.37359107 0.24809146 0.40815854 0.28265893
@@ -15974,170 +15951,141 @@ createNode mesh -n "polySurfaceShape1" -p "pasted__Leg2";
 		 0.68749994 0.45171607 0.69514734 0.40815851 0.71734107 0.37359107 0.75190854 0.3513974
 		 0.79546607 0.34374997 0.84375 0.3513974 0.89203393 0.37359107 0.93559146 0.40815854
 		 0.97015893 0.4517161 0.9923526 0.5 1 0.54828387 0.9923526 0.59184146 0.97015893 0.62640893
-		 0.93559146 0.6486026 0.89203393 0.65625 0.84375 0.5 0.15625 0.5 0.84375 0.6486026
-		 0.89203393 0.62640893 0.93559146 0.59184146 0.97015893 0.54828387 0.9923526 0.5 1
-		 0.4517161 0.9923526 0.40815854 0.97015893 0.37359107 0.93559146 0.3513974 0.89203393
-		 0.34374997 0.84375 0.3513974 0.79546607 0.37359107 0.75190854 0.40815851 0.71734107
-		 0.45171607 0.69514734 0.5 0.68749994 0.54828393 0.69514734 0.59184152 0.71734101
-		 0.62640899 0.75190848 0.64860266 0.79546607 0.65625 0.84375 0 0 1 0 1 1 0 1 0 0 1
-		 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0
-		 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1;
+		 0.93559146 0.6486026 0.89203393 0.65625 0.84375 0.5 0.15625 0.5 0.84375 0.62499976
+		 0.46522212 0.375 0.46522212 0.61249977 0.46522212 0.59999979 0.46522212 0.5874998
+		 0.46522212 0.57499981 0.46522212 0.56249982 0.46522212 0.54999983 0.46522212 0.53749985
+		 0.46522212 0.52499986 0.46522212 0.51249987 0.46522212 0.49999988 0.46522212 0.48749989
+		 0.46522212 0.4749999 0.46522212 0.46249992 0.46522212 0.44999993 0.46522212 0.43749994
+		 0.46522212 0.42499995 0.46522212 0.41249996 0.46522212 0.39999998 0.46522212 0.38749999
+		 0.46522212 0.62499976 0.51475763 0.375 0.51475763 0.61249977 0.51475763 0.59999979
+		 0.51475763 0.5874998 0.51475763 0.57499981 0.51475763 0.56249982 0.51475763 0.54999983
+		 0.51475763 0.53749985 0.51475763 0.52499986 0.51475763 0.51249987 0.51475763 0.49999988
+		 0.51475763 0.48749989 0.51475763 0.4749999 0.51475763 0.46249992 0.51475763 0.44999993
+		 0.51475763 0.43749994 0.51475763 0.42499995 0.51475763 0.41249996 0.51475763 0.39999998
+		 0.51475763 0.38749999 0.51475763 0.62499976 0.42683253 0.375 0.42683253 0.61249977
+		 0.42683253 0.59999979 0.42683253 0.5874998 0.42683253 0.57499981 0.42683253 0.56249982
+		 0.42683253 0.54999983 0.42683253 0.53749985 0.42683253 0.52499986 0.42683253 0.51249987
+		 0.42683253 0.49999988 0.42683253 0.48749989 0.42683253 0.4749999 0.42683253 0.46249992
+		 0.42683253 0.44999993 0.42683253 0.43749994 0.42683253 0.42499995 0.42683253 0.41249996
+		 0.42683253 0.39999998 0.42683253 0.38749999 0.42683253;
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 72 ".pt";
-	setAttr ".pt[0]" -type "float3" 0.7194649 -1.5305234 -0.39776766 ;
-	setAttr ".pt[1]" -type "float3" 0.62210208 -1.5305234 -0.58885187 ;
-	setAttr ".pt[2]" -type "float3" 0.47045755 -1.5305234 -0.7404967 ;
-	setAttr ".pt[3]" -type "float3" 0.27937341 -1.5305234 -0.83785915 ;
-	setAttr ".pt[4]" -type "float3" 0.067554511 -1.5305234 -0.8714087 ;
-	setAttr ".pt[5]" -type "float3" -0.14426407 -1.5305234 -0.83785915 ;
-	setAttr ".pt[6]" -type "float3" -0.33534834 -1.5305234 -0.7404967 ;
-	setAttr ".pt[7]" -type "float3" -0.48699307 -1.5305234 -0.58885187 ;
-	setAttr ".pt[8]" -type "float3" -0.58435547 -1.5305234 -0.39776766 ;
-	setAttr ".pt[9]" -type "float3" -0.61790425 -1.5305234 -0.18594895 ;
-	setAttr ".pt[10]" -type "float3" -0.58435547 -1.5305234 0.025869874 ;
-	setAttr ".pt[11]" -type "float3" -0.48699307 -1.5305234 0.21695426 ;
-	setAttr ".pt[12]" -type "float3" -0.33534834 -1.5305234 0.36859924 ;
-	setAttr ".pt[13]" -type "float3" -0.14426368 -1.5305234 0.46596089 ;
-	setAttr ".pt[14]" -type "float3" 0.067554511 -1.5305234 0.49950966 ;
-	setAttr ".pt[15]" -type "float3" 0.27937341 -1.5305234 0.46596089 ;
-	setAttr ".pt[16]" -type "float3" 0.47045758 -1.5305234 0.36859924 ;
-	setAttr ".pt[17]" -type "float3" 0.62210208 -1.5305234 0.21695369 ;
-	setAttr ".pt[18]" -type "float3" 0.71946466 -1.5305234 0.025869874 ;
-	setAttr ".pt[19]" -type "float3" 0.75301272 -1.5305234 -0.18594895 ;
-	setAttr ".pt[20]" -type "float3" 0.20044896 0.028280182 -0.23741423 ;
-	setAttr ".pt[21]" -type "float3" 0.15347539 0.028280182 -0.32960442 ;
-	setAttr ".pt[22]" -type "float3" 0.080312774 0.028280182 -0.40276682 ;
-	setAttr ".pt[23]" -type "float3" 0.044170681 0.028280182 -0.44974074 ;
-	setAttr ".pt[24]" -type "float3" -0.058023177 0.028280182 -0.46592614 ;
-	setAttr ".pt[25]" -type "float3" -0.16021693 0.028280182 -0.44974062 ;
-	setAttr ".pt[26]" -type "float3" -0.25240704 0.028280182 -0.40276682 ;
-	setAttr ".pt[27]" -type "float3" -0.28453907 0.028280182 -0.32960424 ;
-	setAttr ".pt[28]" -type "float3" -0.33151212 0.028280182 -0.23741388 ;
-	setAttr ".pt[29]" -type "float3" -0.34769812 0.028280182 -0.13522035 ;
-	setAttr ".pt[30]" -type "float3" -0.33151212 0.028280182 -0.033026759 ;
-	setAttr ".pt[31]" -type "float3" -0.28453907 0.028280182 0.059163526 ;
-	setAttr ".pt[32]" -type "float3" -0.21137647 0.028280182 0.13232604 ;
-	setAttr ".pt[33]" -type "float3" -0.1602167 0.028280182 0.17929924 ;
-	setAttr ".pt[34]" -type "float3" -0.058023177 0.028280182 0.1954852 ;
-	setAttr ".pt[35]" -type "float3" 0.044170681 0.028280182 0.17929924 ;
-	setAttr ".pt[36]" -type "float3" 0.080312692 0.028280182 0.13232604 ;
-	setAttr ".pt[37]" -type "float3" 0.15347521 0.028280182 0.059163202 ;
-	setAttr ".pt[38]" -type "float3" 0.20044857 0.028280182 -0.033026759 ;
-	setAttr ".pt[39]" -type "float3" 0.21663448 0.028280182 -0.13522035 ;
-	setAttr ".pt[40]" -type "float3" 0.052907463 -1.5194148 -0.15989037 ;
-	setAttr ".pt[41]" -type "float3" 0.19129284 3.7252903e-09 -0.062097982 ;
-	setAttr ".pt[42]" -type "float3" 0.16272196 3.7252903e-09 -0.11817513 ;
-	setAttr ".pt[44]" -type "float3" 0.11821702 3.7252903e-09 -0.16267759 ;
-	setAttr ".pt[45]" -type "float3" 0.062140703 3.7252903e-09 -0.19125006 ;
-	setAttr ".pt[46]" -type "float3" -2.1159649e-05 3.7252903e-09 -0.20109537 ;
-	setAttr ".pt[47]" -type "float3" -0.062183015 3.7252903e-09 -0.19125006 ;
-	setAttr ".pt[48]" -type "float3" -0.11825962 3.7252903e-09 -0.16267759 ;
-	setAttr ".pt[49]" -type "float3" -0.16276257 3.7252903e-09 -0.1181745 ;
-	setAttr ".pt[50]" -type "float3" -0.19133511 3.7252903e-09 -0.062097535 ;
-	setAttr ".pt[51]" -type "float3" -0.20118052 3.7252903e-09 6.4000487e-05 ;
-	setAttr ".pt[52]" -type "float3" -0.19133511 3.7252903e-09 0.062225685 ;
-	setAttr ".pt[53]" -type "float3" -0.16276257 3.7252903e-09 0.11830218 ;
-	setAttr ".pt[54]" -type "float3" -0.11825999 3.7252903e-09 0.16280507 ;
-	setAttr ".pt[55]" -type "float3" -0.14918214 3.7252903e-09 0.0009560138 ;
-	setAttr ".pt[56]" -type "float3" -2.1159649e-05 3.7252903e-09 0.20122309 ;
-	setAttr ".pt[57]" -type "float3" 0.062140524 3.7252903e-09 0.19137798 ;
-	setAttr ".pt[58]" -type "float3" 0.11821702 3.7252903e-09 0.16280507 ;
-	setAttr ".pt[59]" -type "float3" 0.16272196 3.7252903e-09 0.11830218 ;
-	setAttr ".pt[60]" -type "float3" 0.19129284 3.7252903e-09 0.062225685 ;
-	setAttr ".pt[61]" -type "float3" 0.20113923 3.7252903e-09 6.4000487e-05 ;
-	setAttr ".pt[62]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
-	setAttr ".pt[63]" -type "float3" -0.18980239 0.20490396 0 ;
-	setAttr ".pt[64]" -type "float3" -0.18980239 0.20490396 0 ;
-	setAttr ".pt[65]" -type "float3" -0.18980239 0.20490396 0 ;
-	setAttr ".pt[66]" -type "float3" -0.296518 0.21773139 -0.2619687 ;
-	setAttr ".pt[67]" -type "float3" -0.296518 0.21773139 -0.2619687 ;
-	setAttr ".pt[68]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
-	setAttr ".pt[69]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
-	setAttr ".pt[70]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
-	setAttr ".pt[71]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
-	setAttr ".pt[72]" -type "float3" -0.25565004 0.20490396 -0.14412549 ;
-	setAttr -s 73 ".vt[0:72]"  0.95105743 -1 -0.30901766 0.80901766 -1 -0.58778572
-		 0.58778572 -1 -0.80901718 0.30901742 -1 -0.95105743 0 -1 -1.000000476837 -0.30901718 -1 -0.95105696
-		 -0.58778524 -1 -0.80901718 -0.80901718 -1 -0.58778572 -0.95105648 -1 -0.30901766
-		 -1 -1 0 -0.95105648 -1 0.30901718 -0.80901718 -1 0.58778572 -0.58778524 -1 0.80901718
-		 -0.3090167 -1 0.95105648 0 -1 1 0.30901742 -1 0.95105648 0.58778548 -1 0.80901718
-		 0.80901694 -1 0.58778477 0.95105672 -1 0.30901718 1 -1 0 0.78157711 0.99999976 -0.0054745674
-		 0.6395371 0.99999976 -0.28424263 0.41830516 0.99999976 -0.50547409 0.30901742 0.99999976 -0.64751434
-		 0 0.99999976 -0.69645739 -0.30901718 0.99999976 -0.64751387 -0.58778524 0.99999976 -0.50547409
-		 -0.68494749 0.99999976 -0.28424215 -0.82698631 0.99999976 -0.0054736137 -0.87592983 0.99999976 0.30354309
-		 -0.82698631 0.99999976 0.61256027 -0.68494749 0.99999976 0.89132881 -0.46371508 0.99999976 1.11256027
-		 -0.3090167 0.99999976 1.25459957 0 0.99999976 1.30354309 0.30901742 0.99999976 1.25459957
-		 0.41830492 0.99999976 1.11256027 0.63953662 0.99999976 0.89132786 0.78157616 0.99999976 0.61256027
-		 0.83051991 0.99999976 0.30354309 0 -1 0 0.26689529 3.4142015 -0.059379578 0.17795134 3.4142015 -0.23395348
-		 0 2.5855639 0 0.039402962 3.4142015 -0.37249422 -0.13516855 3.4142015 -0.46144342
-		 -0.32868481 3.4142015 -0.49209261 -0.52220106 3.4142015 -0.46144342 -0.69677353 3.4142015 -0.37249422
-		 -0.8353157 3.4142015 -0.23395157 -0.92426491 3.4142015 -0.059378147 -0.95491457 3.4142015 0.13413715
-		 -0.92426491 3.4142015 0.32765293 -0.8353157 3.4142015 0.50222492 -0.69677448 3.4142015 0.6407671
-		 -0.52220011 3.4142015 0.72971725 -0.32868481 3.4142015 0.76036644 -0.13516903 3.4142015 0.72971725
-		 0.039402962 3.4142015 0.6407671 0.17795134 3.4142015 0.50222492 0.26689529 3.4142015 0.32765293
-		 0.29754829 3.4142015 0.13413715 0.28967977 3.81481385 -0.067069054 0.20284081 3.8141582 -0.25314331
-		 0.060398102 3.81380868 -0.40092754 -0.11971521 3.81399131 -0.49177265 -0.53921366 3.79808211 0.83713722
-		 -0.33025265 3.80107188 0.85788441 -0.11453342 3.80720496 0.80040741 0.072544098 3.81080174 0.68709469
-		 0.21470833 3.81236672 0.53049088 0.29768157 3.81403708 0.33860779 0.32218552 3.81476712 0.13450241;
-	setAttr -s 161 ".ed[0:160]"  0 1 0 1 2 0 2 3 0 3 4 0 4 5 0 5 6 0 6 7 0
-		 7 8 0 8 9 0 9 10 0 10 11 0 11 12 0 12 13 0 13 14 0 14 15 0 15 16 0 16 17 0 17 18 0
-		 18 19 0 19 0 0 20 21 1 21 22 1 22 23 1 23 24 1 24 25 1 25 26 1 26 27 1 27 28 1 28 29 1
-		 29 30 1 30 31 1 31 32 1 32 33 1 33 34 1 34 35 1 35 36 1 36 37 1 37 38 1 38 39 1 39 20 1
-		 0 20 1 1 21 1 2 22 1 3 23 1 4 24 1 5 25 1 6 26 1 7 27 1 8 28 1 9 29 1 10 30 1 11 31 1
-		 12 32 1 13 33 1 14 34 1 15 35 1 16 36 1 17 37 1 18 38 1 19 39 1 40 0 1 40 1 1 40 2 1
-		 40 3 1 40 4 1 40 5 1 40 6 1 40 7 1 40 8 1 40 9 1 40 10 1 40 11 1 40 12 1 40 13 1
-		 40 14 1 40 15 1 40 16 1 40 17 1 40 18 1 40 19 1 20 41 1 21 42 1 41 42 0 42 43 1 41 43 1
-		 22 44 1 42 44 0 44 43 1 23 45 1 44 45 0 45 43 1 24 46 1 45 46 0 46 43 1 25 47 1 46 47 0
-		 47 43 1 26 48 1 47 48 0 48 43 1 27 49 1 48 49 0 49 43 1 28 50 1 49 50 0 50 43 1 29 51 1
-		 50 51 0 51 43 1 30 52 1 51 52 0 52 43 1 31 53 1 52 53 0 53 43 1 32 54 1 53 54 0 54 43 1
-		 33 55 1 54 55 0 55 43 1 34 56 1 55 56 0 56 43 1 35 57 1 56 57 0 57 43 1 36 58 1 57 58 0
-		 58 43 1 37 59 1 58 59 0 59 43 1 38 60 1 59 60 0 60 43 1 39 61 1 60 61 0 61 43 1 61 41 0
-		 41 62 1 42 63 1 62 63 0 44 64 1 63 64 0 45 65 0 64 65 0 55 66 0 56 67 1 66 67 0 57 68 1
-		 67 68 0 58 69 1 68 69 0 59 70 1 69 70 0 60 71 1 70 71 0 61 72 1 71 72 0 72 62 0;
-	setAttr -s 90 -ch 320 ".fc[0:89]" -type "polyFaces" 
-		f 4 0 41 -21 -41
-		mu 0 4 20 21 42 41
-		f 4 1 42 -22 -42
-		mu 0 4 21 22 43 42
-		f 4 2 43 -23 -43
-		mu 0 4 22 23 44 43
-		f 4 3 44 -24 -44
-		mu 0 4 23 24 45 44
-		f 4 4 45 -25 -45
-		mu 0 4 24 25 46 45
-		f 4 5 46 -26 -46
-		mu 0 4 25 26 47 46
-		f 4 6 47 -27 -47
-		mu 0 4 26 27 48 47
-		f 4 7 48 -28 -48
-		mu 0 4 27 28 49 48
-		f 4 8 49 -29 -49
-		mu 0 4 28 29 50 49
-		f 4 9 50 -30 -50
-		mu 0 4 29 30 51 50
-		f 4 10 51 -31 -51
-		mu 0 4 30 31 52 51
-		f 4 11 52 -32 -52
-		mu 0 4 31 32 53 52
-		f 4 12 53 -33 -53
-		mu 0 4 32 33 54 53
-		f 4 13 54 -34 -54
-		mu 0 4 33 34 55 54
-		f 4 14 55 -35 -55
-		mu 0 4 34 35 56 55
-		f 4 15 56 -36 -56
-		mu 0 4 35 36 57 56
-		f 4 16 57 -37 -57
-		mu 0 4 36 37 58 57
-		f 4 17 58 -38 -58
-		mu 0 4 37 38 59 58
-		f 4 18 59 -39 -59
-		mu 0 4 38 39 60 59
-		f 4 19 40 -40 -60
-		mu 0 4 39 40 61 60
+	setAttr -s 60 ".pt[42:101]" -type "float3"  -0.14594355 0 0.047419887 
+		-0.15345399 0 -2.7439706e-08 -0.14594343 0 -0.047419921 -0.12414691 0 -0.090198025 
+		-0.09019801 0 -0.12414691 -0.047419902 0 -0.14594345 -1.3719855e-08 0 -0.15345402 
+		0.047419883 0 -0.14594346 0.09019798 0 -0.12414692 0.12414691 0 -0.090198047 0.14594343 
+		0 -0.047419932 0.15345399 0 -2.7439706e-08 0.14594343 0 0.04741988 0.12414691 0 0.09019798 
+		0.09019801 0 0.1241469 0.047419887 0 0.14594345 -1.8293139e-08 0 0.15345402 -0.047419935 
+		0 0.14594345 -0.090198055 0 0.12414692 -0.12414701 0 0.090198025 -0.041534636 0 0.013495413 
+		-0.04367207 0 -7.8091738e-09 -0.041534621 0 -0.013495418 -0.03533145 0 -0.025669808 
+		-0.025669806 0 -0.035331458 -0.013495415 0 -0.041534621 -3.9045869e-09 0 -0.043672085 
+		0.013495408 0 -0.041534621 0.025669798 0 -0.035331458 0.035331458 0 -0.025669813 
+		0.04153461 0 -0.013495419 0.04367207 0 -7.8091738e-09 0.04153461 0 0.013495408 0.03533145 
+		0 0.025669798 0.025669806 0 0.03533145 0.013495416 0 0.041534621 -5.2061155e-09 0 
+		0.043672085 -0.013495423 0 0.041534621 -0.025669819 0 0.035331458 -0.035331473 0 
+		0.0256698 -0.10498554 0 0.03411185 -0.11038826 0 -1.9738955e-08 -0.10498548 0 -0.034111869 
+		-0.089305989 0 -0.06488461 -0.064884603 0 -0.089306004 -0.034111854 0 -0.10498548 
+		-9.8694777e-09 0 -0.11038826 0.034111839 0 -0.10498548 0.064884581 0 -0.089306012 
+		0.089305982 0 -0.064884618 0.10498547 0 -0.034111869 0.11038826 0 -1.9738955e-08 
+		0.10498547 0 0.034111835 0.089305989 0 0.064884581 0.064884603 0 0.089305989 0.03411185 
+		0 0.10498548 -1.3159305e-08 0 0.11038826 -0.034111872 0 0.10498548 -0.06488464 0 
+		0.089306012 -0.089306034 0 0.064884603;
+	setAttr -s 102 ".vt[0:101]"  0.95105714 -1 -0.30901718 0.80901754 -1 -0.5877856
+		 0.5877856 -1 -0.80901748 0.30901715 -1 -0.95105702 0 -1 -1.000000476837 -0.30901715 -1 -0.95105696
+		 -0.58778548 -1 -0.8090173 -0.80901724 -1 -0.58778542 -0.95105678 -1 -0.30901706 -1.000000238419 -1 0
+		 -0.95105678 -1 0.30901706 -0.80901718 -1 0.58778536 -0.58778536 -1 0.80901712 -0.30901706 -1 0.95105666
+		 -2.9802322e-08 -1 1.000000119209 0.30901697 -1 0.9510566 0.58778524 -1 0.80901706
+		 0.809017 -1 0.5877853 0.95105654 -1 0.309017 1 -1 0 0.95105714 1 -0.30901718 0.80901754 1 -0.5877856
+		 0.5877856 1 -0.80901748 0.30901715 1 -0.95105702 0 1 -1.000000476837 -0.30901715 1 -0.95105696
+		 -0.58778548 1 -0.8090173 -0.80901724 1 -0.58778542 -0.95105678 1 -0.30901706 -1.000000238419 1 0
+		 -0.95105678 1 0.30901706 -0.80901718 1 0.58778536 -0.58778536 1 0.80901712 -0.30901706 1 0.95105666
+		 -2.9802322e-08 1 1.000000119209 0.30901697 1 0.9510566 0.58778524 1 0.80901706 0.809017 1 0.5877853
+		 0.95105654 1 0.309017 1 1 0 0 -1 0 0 1 0 0.9510572 -0.18548203 -0.30901718 1 -0.18548203 0
+		 0.9510566 -0.18548203 0.309017 0.809017 -0.18548203 0.5877853 0.58778524 -0.18548203 0.80901706
+		 0.30901697 -0.18548203 0.9510566 -2.9802322e-08 -0.18548203 1.000000119209 -0.30901706 -0.18548203 0.95105666
+		 -0.58778536 -0.18548203 0.80901712 -0.80901718 -0.18548203 0.58778536 -0.95105678 -0.18548203 0.30901706
+		 -1.000000238419 -0.18548203 0 -0.95105678 -0.18548203 -0.30901706 -0.80901724 -0.18548203 -0.58778542
+		 -0.58778548 -0.18548203 -0.8090173 -0.30901715 -0.18548203 -0.95105696 0 -0.18548203 -1.000000476837
+		 0.30901715 -0.18548203 -0.95105696 0.5877856 -0.18548203 -0.80901748 0.80901754 -0.18548203 -0.5877856
+		 0.9510572 0.078707397 -0.30901718 1 0.078707397 0 0.9510566 0.078707397 0.309017
+		 0.809017 0.078707397 0.5877853 0.58778524 0.078707397 0.80901706 0.30901697 0.078707397 0.9510566
+		 -2.9802322e-08 0.078707397 1.000000119209 -0.30901706 0.078707397 0.95105666 -0.58778536 0.078707397 0.80901712
+		 -0.80901718 0.078707397 0.58778536 -0.95105672 0.078707397 0.30901706 -1.000000238419 0.078707397 0
+		 -0.95105672 0.078707397 -0.30901706 -0.80901724 0.078707397 -0.58778542 -0.58778548 0.078707397 -0.80901724
+		 -0.30901715 0.078707397 -0.95105696 0 0.078707397 -1.000000476837 0.30901715 0.078707397 -0.95105696
+		 0.5877856 0.078707397 -0.80901748 0.80901754 0.078707397 -0.5877856 0.9510572 -0.3902266 -0.30901718
+		 1 -0.3902266 0 0.9510566 -0.3902266 0.309017 0.809017 -0.3902266 0.5877853 0.58778524 -0.3902266 0.80901706
+		 0.30901697 -0.3902266 0.9510566 -2.9802322e-08 -0.3902266 1.000000119209 -0.30901706 -0.3902266 0.9510566
+		 -0.58778536 -0.3902266 0.80901712 -0.80901718 -0.3902266 0.58778536 -0.95105678 -0.3902266 0.30901706
+		 -1.000000238419 -0.3902266 0 -0.95105678 -0.3902266 -0.30901706 -0.80901724 -0.3902266 -0.58778542
+		 -0.58778548 -0.3902266 -0.8090173 -0.30901715 -0.3902266 -0.95105696 0 -0.3902266 -1.000000476837
+		 0.30901715 -0.3902266 -0.95105696 0.5877856 -0.3902266 -0.80901748 0.80901754 -0.3902266 -0.5877856;
+	setAttr -s 220 ".ed";
+	setAttr ".ed[0:165]"  0 1 0 1 2 0 2 3 0 3 4 0 4 5 0 5 6 0 6 7 0 7 8 0 8 9 0
+		 9 10 0 10 11 0 11 12 0 12 13 0 13 14 0 14 15 0 15 16 0 16 17 0 17 18 0 18 19 0 19 0 0
+		 20 21 0 21 22 0 22 23 0 23 24 0 24 25 0 25 26 0 26 27 0 27 28 0 28 29 0 29 30 0 30 31 0
+		 31 32 0 32 33 0 33 34 0 34 35 0 35 36 0 36 37 0 37 38 0 38 39 0 39 20 0 0 82 1 1 101 1
+		 2 100 1 3 99 1 4 98 1 5 97 1 6 96 1 7 95 1 8 94 1 9 93 1 10 92 1 11 91 1 12 90 1
+		 13 89 1 14 88 1 15 87 1 16 86 1 17 85 1 18 84 1 19 83 1 40 0 1 40 1 1 40 2 1 40 3 1
+		 40 4 1 40 5 1 40 6 1 40 7 1 40 8 1 40 9 1 40 10 1 40 11 1 40 12 1 40 13 1 40 14 1
+		 40 15 1 40 16 1 40 17 1 40 18 1 40 19 1 20 41 1 21 41 1 22 41 1 23 41 1 24 41 1 25 41 1
+		 26 41 1 27 41 1 28 41 1 29 41 1 30 41 1 31 41 1 32 41 1 33 41 1 34 41 1 35 41 1 36 41 1
+		 37 41 1 38 41 1 39 41 1 42 62 1 43 63 1 44 64 1 45 65 1 46 66 1 47 67 1 48 68 1 49 69 1
+		 50 70 1 51 71 1 52 72 1 53 73 1 54 74 1 55 75 1 56 76 1 57 77 1 58 78 1 59 79 1 60 80 1
+		 61 81 1 42 43 1 43 44 1 44 45 1 45 46 1 46 47 1 47 48 1 48 49 1 49 50 1 50 51 1 51 52 1
+		 52 53 1 53 54 1 54 55 1 55 56 1 56 57 1 57 58 1 58 59 1 59 60 1 60 61 1 61 42 1 62 20 1
+		 63 39 1 64 38 1 65 37 1 66 36 1 67 35 1 68 34 1 69 33 1 70 32 1 71 31 1 72 30 1 73 29 1
+		 74 28 1 75 27 1 76 26 1 77 25 1 78 24 1 79 23 1 80 22 1 81 21 1 62 63 1 63 64 1 64 65 1
+		 65 66 1 66 67 1 67 68 1;
+	setAttr ".ed[166:219]" 68 69 1 69 70 1 70 71 1 71 72 1 72 73 1 73 74 1 74 75 1
+		 75 76 1 76 77 1 77 78 1 78 79 1 79 80 1 80 81 1 81 62 1 82 42 1 83 43 1 84 44 1 85 45 1
+		 86 46 1 87 47 1 88 48 1 89 49 1 90 50 1 91 51 1 92 52 1 93 53 1 94 54 1 95 55 1 96 56 1
+		 97 57 1 98 58 1 99 59 1 100 60 1 101 61 1 82 83 1 83 84 1 84 85 1 85 86 1 86 87 1
+		 87 88 1 88 89 1 89 90 1 90 91 1 91 92 1 92 93 1 93 94 1 94 95 1 95 96 1 96 97 1 97 98 1
+		 98 99 1 99 100 1 100 101 1 101 82 1;
+	setAttr -s 120 -ch 440 ".fc[0:119]" -type "polyFaces" 
+		f 4 0 41 219 -41
+		mu 0 4 20 21 146 127
+		f 4 1 42 218 -42
+		mu 0 4 21 22 145 146
+		f 4 2 43 217 -43
+		mu 0 4 22 23 144 145
+		f 4 3 44 216 -44
+		mu 0 4 23 24 143 144
+		f 4 4 45 215 -45
+		mu 0 4 24 25 142 143
+		f 4 5 46 214 -46
+		mu 0 4 25 26 141 142
+		f 4 6 47 213 -47
+		mu 0 4 26 27 140 141
+		f 4 7 48 212 -48
+		mu 0 4 27 28 139 140
+		f 4 8 49 211 -49
+		mu 0 4 28 29 138 139
+		f 4 9 50 210 -50
+		mu 0 4 29 30 137 138
+		f 4 10 51 209 -51
+		mu 0 4 30 31 136 137
+		f 4 11 52 208 -52
+		mu 0 4 31 32 135 136
+		f 4 12 53 207 -53
+		mu 0 4 32 33 134 135
+		f 4 13 54 206 -54
+		mu 0 4 33 34 133 134
+		f 4 14 55 205 -55
+		mu 0 4 34 35 132 133
+		f 4 15 56 204 -56
+		mu 0 4 35 36 131 132
+		f 4 16 57 203 -57
+		mu 0 4 36 37 130 131
+		f 4 17 58 202 -58
+		mu 0 4 37 38 129 130
+		f 4 18 59 201 -59
+		mu 0 4 38 39 128 129
+		f 4 19 40 200 -60
+		mu 0 4 39 40 126 128
 		f 3 -1 -61 61
 		mu 0 3 1 0 82
 		f 3 -2 -62 62
@@ -16178,117 +16126,177 @@ createNode mesh -n "polySurfaceShape1" -p "pasted__Leg2";
 		mu 0 3 19 18 82
 		f 3 -20 -80 60
 		mu 0 3 0 19 82
-		f 3 82 83 -85
-		mu 0 3 84 85 83
-		f 3 86 87 -84
-		mu 0 3 85 86 83
-		f 3 89 90 -88
-		mu 0 3 86 87 83
-		f 3 92 93 -91
-		mu 0 3 87 88 83
-		f 3 95 96 -94
-		mu 0 3 88 89 83
-		f 3 98 99 -97
-		mu 0 3 89 90 83
-		f 3 101 102 -100
-		mu 0 3 90 91 83
-		f 3 104 105 -103
-		mu 0 3 91 92 83
-		f 3 107 108 -106
-		mu 0 3 92 93 83
-		f 3 110 111 -109
-		mu 0 3 93 94 83
-		f 3 113 114 -112
-		mu 0 3 94 95 83
-		f 3 116 117 -115
-		mu 0 3 95 96 83
-		f 3 119 120 -118
-		mu 0 3 96 97 83
-		f 3 122 123 -121
-		mu 0 3 97 98 83
-		f 3 125 126 -124
-		mu 0 3 98 99 83
-		f 3 128 129 -127
-		mu 0 3 99 100 83
-		f 3 131 132 -130
-		mu 0 3 100 101 83
-		f 3 134 135 -133
-		mu 0 3 101 102 83
-		f 3 137 138 -136
-		mu 0 3 102 103 83
-		f 3 139 84 -139
-		mu 0 3 103 84 83
-		f 4 20 81 -83 -81
-		mu 0 4 80 79 85 84
-		f 4 21 85 -87 -82
-		mu 0 4 79 78 86 85
-		f 4 22 88 -90 -86
-		mu 0 4 78 77 87 86
-		f 4 23 91 -93 -89
-		mu 0 4 77 76 88 87
-		f 4 24 94 -96 -92
-		mu 0 4 76 75 89 88
-		f 4 25 97 -99 -95
-		mu 0 4 75 74 90 89
-		f 4 26 100 -102 -98
-		mu 0 4 74 73 91 90
-		f 4 27 103 -105 -101
-		mu 0 4 73 72 92 91
-		f 4 28 106 -108 -104
-		mu 0 4 72 71 93 92
-		f 4 29 109 -111 -107
-		mu 0 4 71 70 94 93
-		f 4 30 112 -114 -110
-		mu 0 4 70 69 95 94
-		f 4 31 115 -117 -113
-		mu 0 4 69 68 96 95
-		f 4 32 118 -120 -116
-		mu 0 4 68 67 97 96
-		f 4 33 121 -123 -119
-		mu 0 4 67 66 98 97
-		f 4 34 124 -126 -122
-		mu 0 4 66 65 99 98
-		f 4 35 127 -129 -125
-		mu 0 4 65 64 100 99
-		f 4 36 130 -132 -128
-		mu 0 4 64 63 101 100
-		f 4 37 133 -135 -131
-		mu 0 4 63 62 102 101
-		f 4 38 136 -138 -134
-		mu 0 4 62 81 103 102
-		f 4 39 80 -140 -137
-		mu 0 4 81 80 84 103
-		f 4 82 141 -143 -141
-		mu 0 4 104 105 106 107
-		f 4 86 143 -145 -142
-		mu 0 4 108 109 110 111
-		f 4 89 145 -147 -144
-		mu 0 4 112 113 114 115
-		f 4 122 148 -150 -148
-		mu 0 4 116 117 118 119
-		f 4 125 150 -152 -149
-		mu 0 4 120 121 122 123
-		f 4 128 152 -154 -151
-		mu 0 4 124 125 126 127
-		f 4 131 154 -156 -153
-		mu 0 4 128 129 130 131
-		f 4 134 156 -158 -155
-		mu 0 4 132 133 134 135
-		f 4 137 158 -160 -157
-		mu 0 4 136 137 138 139
-		f 4 139 140 -161 -159
-		mu 0 4 140 141 142 143;
+		f 3 20 81 -81
+		mu 0 3 80 79 83
+		f 3 21 82 -82
+		mu 0 3 79 78 83
+		f 3 22 83 -83
+		mu 0 3 78 77 83
+		f 3 23 84 -84
+		mu 0 3 77 76 83
+		f 3 24 85 -85
+		mu 0 3 76 75 83
+		f 3 25 86 -86
+		mu 0 3 75 74 83
+		f 3 26 87 -87
+		mu 0 3 74 73 83
+		f 3 27 88 -88
+		mu 0 3 73 72 83
+		f 3 28 89 -89
+		mu 0 3 72 71 83
+		f 3 29 90 -90
+		mu 0 3 71 70 83
+		f 3 30 91 -91
+		mu 0 3 70 69 83
+		f 3 31 92 -92
+		mu 0 3 69 68 83
+		f 3 32 93 -93
+		mu 0 3 68 67 83
+		f 3 33 94 -94
+		mu 0 3 67 66 83
+		f 3 34 95 -95
+		mu 0 3 66 65 83
+		f 3 35 96 -96
+		mu 0 3 65 64 83
+		f 3 36 97 -97
+		mu 0 3 64 63 83
+		f 3 37 98 -98
+		mu 0 3 63 62 83
+		f 3 38 99 -99
+		mu 0 3 62 81 83
+		f 3 39 80 -100
+		mu 0 3 81 80 83
+		f 4 -121 100 160 -102
+		mu 0 4 86 84 105 107
+		f 4 -122 101 161 -103
+		mu 0 4 87 86 107 108
+		f 4 -123 102 162 -104
+		mu 0 4 88 87 108 109
+		f 4 -124 103 163 -105
+		mu 0 4 89 88 109 110
+		f 4 -125 104 164 -106
+		mu 0 4 90 89 110 111
+		f 4 -126 105 165 -107
+		mu 0 4 91 90 111 112
+		f 4 -127 106 166 -108
+		mu 0 4 92 91 112 113
+		f 4 -128 107 167 -109
+		mu 0 4 93 92 113 114
+		f 4 -129 108 168 -110
+		mu 0 4 94 93 114 115
+		f 4 -130 109 169 -111
+		mu 0 4 95 94 115 116
+		f 4 -131 110 170 -112
+		mu 0 4 96 95 116 117
+		f 4 -132 111 171 -113
+		mu 0 4 97 96 117 118
+		f 4 -133 112 172 -114
+		mu 0 4 98 97 118 119
+		f 4 -134 113 173 -115
+		mu 0 4 99 98 119 120
+		f 4 -135 114 174 -116
+		mu 0 4 100 99 120 121
+		f 4 -136 115 175 -117
+		mu 0 4 101 100 121 122
+		f 4 -137 116 176 -118
+		mu 0 4 102 101 122 123
+		f 4 -138 117 177 -119
+		mu 0 4 103 102 123 124
+		f 4 -139 118 178 -120
+		mu 0 4 104 103 124 125
+		f 4 -140 119 179 -101
+		mu 0 4 85 104 125 106
+		f 4 -161 140 -40 -142
+		mu 0 4 107 105 61 60
+		f 4 -162 141 -39 -143
+		mu 0 4 108 107 60 59
+		f 4 -163 142 -38 -144
+		mu 0 4 109 108 59 58
+		f 4 -164 143 -37 -145
+		mu 0 4 110 109 58 57
+		f 4 -165 144 -36 -146
+		mu 0 4 111 110 57 56
+		f 4 -166 145 -35 -147
+		mu 0 4 112 111 56 55
+		f 4 -167 146 -34 -148
+		mu 0 4 113 112 55 54
+		f 4 -168 147 -33 -149
+		mu 0 4 114 113 54 53
+		f 4 -169 148 -32 -150
+		mu 0 4 115 114 53 52
+		f 4 -170 149 -31 -151
+		mu 0 4 116 115 52 51
+		f 4 -171 150 -30 -152
+		mu 0 4 117 116 51 50
+		f 4 -172 151 -29 -153
+		mu 0 4 118 117 50 49
+		f 4 -173 152 -28 -154
+		mu 0 4 119 118 49 48
+		f 4 -174 153 -27 -155
+		mu 0 4 120 119 48 47
+		f 4 -175 154 -26 -156
+		mu 0 4 121 120 47 46
+		f 4 -176 155 -25 -157
+		mu 0 4 122 121 46 45
+		f 4 -177 156 -24 -158
+		mu 0 4 123 122 45 44
+		f 4 -178 157 -23 -159
+		mu 0 4 124 123 44 43
+		f 4 -179 158 -22 -160
+		mu 0 4 125 124 43 42
+		f 4 -180 159 -21 -141
+		mu 0 4 106 125 42 41
+		f 4 -201 180 120 -182
+		mu 0 4 128 126 84 86
+		f 4 -202 181 121 -183
+		mu 0 4 129 128 86 87
+		f 4 -203 182 122 -184
+		mu 0 4 130 129 87 88
+		f 4 -204 183 123 -185
+		mu 0 4 131 130 88 89
+		f 4 -205 184 124 -186
+		mu 0 4 132 131 89 90
+		f 4 -206 185 125 -187
+		mu 0 4 133 132 90 91
+		f 4 -207 186 126 -188
+		mu 0 4 134 133 91 92
+		f 4 -208 187 127 -189
+		mu 0 4 135 134 92 93
+		f 4 -209 188 128 -190
+		mu 0 4 136 135 93 94
+		f 4 -210 189 129 -191
+		mu 0 4 137 136 94 95
+		f 4 -211 190 130 -192
+		mu 0 4 138 137 95 96
+		f 4 -212 191 131 -193
+		mu 0 4 139 138 96 97
+		f 4 -213 192 132 -194
+		mu 0 4 140 139 97 98
+		f 4 -214 193 133 -195
+		mu 0 4 141 140 98 99
+		f 4 -215 194 134 -196
+		mu 0 4 142 141 99 100
+		f 4 -216 195 135 -197
+		mu 0 4 143 142 100 101
+		f 4 -217 196 136 -198
+		mu 0 4 144 143 101 102
+		f 4 -218 197 137 -199
+		mu 0 4 145 144 102 103
+		f 4 -219 198 138 -200
+		mu 0 4 146 145 103 104
+		f 4 -220 199 139 -181
+		mu 0 4 127 146 104 85;
 	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "pasted__ShoulderPiece4" -p "group";
-	rename -uid "59DC61CA-404E-0999-5602-DDA01F3D661A";
-	setAttr ".t" -type "double3" -2.5650062540539946 9.9338674349209626 -0.72588517581397771 ;
-	setAttr ".r" -type "double3" 241.96092907016629 89.086354079926622 153.79096422520166 ;
+	rename -uid "0D859E77-48C2-99C8-6E0A-8A837AD89C6C";
+	setAttr ".t" -type "double3" -2.7264030238054602 9.9535390801228303 -0.72067597310772424 ;
+	setAttr ".r" -type "double3" -0.35000536680649946 44.376533795136702 -89.781487497015931 ;
 	setAttr ".s" -type "double3" 0.79694630694471424 0.9178559286252479 0.74469951086738062 ;
 createNode mesh -n "pasted__ShoulderPiece4Shape" -p "pasted__ShoulderPiece4";
-	rename -uid "790B4490-4F12-BC59-A06A-1EBAF8694364";
+	rename -uid "B652E709-4B38-D9A8-FE49-08B15BBBAF4B";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
@@ -16313,7 +16321,7 @@ createNode mesh -n "pasted__ShoulderPiece4Shape" -p "pasted__ShoulderPiece4";
 	setAttr ".gtag[8].gtagcmp" -type "componentList" 1 "f[80:119]";
 	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
 	setAttr ".gtag[9].gtagcmp" -type "componentList" 0;
-	setAttr ".pv" -type "double2" 0.49999995529651642 0.83512669801712036 ;
+	setAttr ".pv" -type "double2" 0.48890326917171478 0.57359579205513 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 166 ".uvst[0].uvsp[0:165]" -type "float2" 0.60402668 0.12244962
 		 0.58849043 0.091958046 0.56429201 0.067759521 0.53380024 0.052223381 0.5 0.046869762
@@ -16377,20 +16385,20 @@ createNode mesh -n "pasted__ShoulderPiece4Shape" -p "pasted__ShoulderPiece4";
 		0.0063484833 0.081825785 0.27057865 0.0063484833 0.061521851 0.26385951 0.0063484833 
 		0.059059612 0.24550229 0.0063484833 0.052335814 0.22042559 0.0063484833 0.043149911 
 		0.27918294 0.0063484833 0.00027781999 0.27211782 0.0063484833 0.00027744306 0.2528159 
-		0.0063484833 0.00027725508 0.22644886 0.0063484833 0.00027744306 0.27057865 0.0063484833 
-		-0.060966272 0.26385951 0.0063484833 -0.058504958 0.24550229 0.0063484833 -0.051780753 
-		0.22042559 0.0063484833 -0.042595126 0.24560823 0.0063484833 -0.11621512 0.23989236 
+		0.0063484833 0.00027725508 0.22644886 0.0063484833 0.00027744306 0.2706193 0.0065690232 
+		0.057828438 0.26385951 0.0063484833 -0.058504958 0.24550229 0.0063484833 -0.051780753 
+		0.22042559 0.0063484833 -0.042595126 0.24564877 0.0065690232 -0.098679632 0.23989236 
 		0.0063484833 -0.1115336 0.22427689 0.0063484833 -0.098743446 0.2029452 0.0063484833 
-		-0.081271626 0.20671572 0.0063484833 -0.16006082 0.20256312 0.0063484833 -0.153616 
-		0.19121766 0.0063484833 -0.13601302 0.17571926 0.0063484833 -0.11196539 0.1577085 
-		0.0063484833 -0.18821089 0.15552518 0.0063484833 -0.18063641 0.14956054 0.0063484833 
-		-0.15994114 0.1414126 0.0063484833 -0.13167109 0.10338337 0.0063484833 -0.19791143 
-		0.10338337 0.0063484833 -0.18994699 0.10338337 0.0063484833 -0.16818768 0.10338337 
-		0.0063484833 -0.1384605 0.049058173 0.0063484833 -0.18821089 0.051241495 0.0063484833 
-		-0.18063641 0.057206176 0.0063484833 -0.15994114 0.065354012 0.0063484833 -0.13167109 
-		5.0840201e-05 0.0063484833 -0.1600613 0.0042035468 0.0063484833 -0.153616 0.015549027 
-		0.0063484833 -0.13601281 0.031047257 0.0063484833 -0.11196437 -0.038841628 0.0063484833 
-		-0.11621512 -0.03312587 0.0063484833 -0.1115336 -0.017510178 0.0063484833 -0.098743446 
+		-0.081271626 0.20675626 0.0065690232 -0.22288536 0.20256312 0.0063484833 -0.153616 
+		0.19121766 0.0063484833 -0.13601302 0.17571926 0.0063484833 -0.11196539 0.15774904 
+		0.0065690232 -0.30262929 0.15552518 0.0063484833 -0.18063641 0.14956054 0.0063484833 
+		-0.15994114 0.1414126 0.0063484833 -0.13167109 0.10342395 0.0065690232 -0.33010873 
+		0.10342395 0.0065690232 -0.30754635 0.10338337 0.0063484833 -0.16818768 0.10338337 
+		0.0063484833 -0.1384605 0.049098741 0.0065690232 -0.30262929 0.051282063 0.0065690232 
+		-0.28117168 0.057206176 0.0063484833 -0.15994114 0.065354012 0.0063484833 -0.13167109 
+		9.1416849e-05 0.0065690232 -0.22288565 0.0042441236 0.0065690232 -0.20463072 0.015549027 
+		0.0063484833 -0.13601281 0.031047257 0.0063484833 -0.11196437 -0.038801059 0.0065690232 
+		-0.098679632 -0.033085302 0.0065690232 -0.085418552 -0.017510178 0.0063484833 -0.098743446 
 		0.0038212969 0.0063484833 -0.081271626 -0.063812137 0.0063484833 -0.060966272 -0.057092853 
 		0.0063484833 -0.058504958 -0.038735498 0.0063484833 -0.051780753 -0.013658851 0.0063484833 
 		-0.042595126 -0.07241638 0.0063484833 0.00027781999 -0.065351307 0.0063484833 0.00027744306 
@@ -16401,13 +16409,15 @@ createNode mesh -n "pasted__ShoulderPiece4Shape" -p "pasted__ShoulderPiece4";
 		0.034923792 0 0.10904671 0.039565105 0 0.12333113 0.066969603 0 0.092718653 0.075797945 
 		0 0.10486984 0.092401266 0 0.067286983 0.10455243 0 0.076115333 0.10872941 0 0.035241071 
 		0.12301401 0 0.039882638 0.11435573 0 -0.00028200125 0.12937541 0 -0.00028184141 
-		0.10872941 0 -0.035805061 0.12301401 0 -0.040446468 0.092401251 0 -0.067850843 0.10455243 
-		0 -0.076678991 0.066969544 0 -0.093282521 0.075797915 0 -0.10543372 0.034923784 0 
-		-0.10961089 0.039565094 0 -0.12389526 -0.00059928314 0 -0.11523686 -0.00059928314 
-		0 -0.13025646 -0.036122344 0 -0.10961089 -0.04076365 0 -0.12389526 -0.068168104 0 
-		-0.093282521 -0.076996475 0 -0.10543372 -0.093599856 0 -0.067850843 -0.10575104 0 
-		-0.076678991 -0.10992798 0 -0.035805061 -0.1242125 0 -0.040446468 -0.11555423 0 -0.00028200125 
-		-0.13057393 0 -0.00028184141;
+		0.10876999 0.00022054013 0.11557885 0.12305459 0.00022054013 0.10049629 0.092441835 
+		0.00022054013 0.011444588 0.10459302 0.00022054013 -0.017242955 0.067010127 0.00022054013 
+		-0.071196899 0.075838499 0.00022054013 -0.11068267 0.034964353 0.00022054013 -0.12425647 
+		0.039605662 0.00022054013 -0.17067447 -0.00055870658 0.00022054013 -0.1425385 -0.00055870658 
+		0.00022054013 -0.19134511 -0.036081776 0.00022054013 -0.12425647 -0.040723082 0.00022054013 
+		-0.17067447 -0.06812752 0.00022054013 -0.071196899 -0.076955892 0.00022054013 -0.11068267 
+		-0.093559273 0.00022054013 0.011444588 -0.10571045 0.00022054013 -0.017242955 -0.10992798 
+		0 -0.035805061 -0.1242125 0 -0.040446468 -0.11555423 0 -0.00028200125 -0.13057393 
+		0 -0.00028184141;
 	setAttr -s 122 ".vt[0:121]"  0 -1 0 0 1 0 0.95105714 -0.63212633 -0.30901814
 		 0.91283602 -0.81606388 -0.29659748 0.80841392 -0.95071459 -0.26266956 0.66577053 -1 -0.21632195
 		 0.8090176 -0.63212824 -0.58778572 0.7765047 -0.81606436 -0.56416416 0.68767804 -0.95071459 -0.49962616
@@ -16764,18 +16774,160 @@ createNode mesh -n "pasted__ShoulderPiece4Shape" -p "pasted__ShoulderPiece4";
 createNode transform -n "pSphere1";
 	rename -uid "A16F7AC2-4C44-CA35-53E9-91AA23477309";
 	setAttr ".t" -type "double3" -4.1971605868360768 11.288030001496704 -0.66087565863655673 ;
-	setAttr ".s" -type "double3" 0.93428693288220455 1.3003448071359409 1.1533737539339972 ;
+	setAttr ".s" -type "double3" 0.79937339529702256 1.1125715312430302 0.98682349209836961 ;
 createNode mesh -n "pSphereShape1" -p "pSphere1";
 	rename -uid "DEA50CA9-4220-1EBE-8108-BE8BAE528620";
 	setAttr -k off ".v";
+	setAttr -s 6 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.50000005960464478 0.72500002384185791 ;
+	setAttr ".pv" -type "double2" 0.50000005960464478 0.50000005960464478 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 140 ".pt";
+	setAttr ".pt[0]" -type "float3" -0.050376814 0.00383846 0.016368415 ;
+	setAttr ".pt[1]" -type "float3" -0.042853143 0.00383846 0.031134598 ;
+	setAttr ".pt[2]" -type "float3" -0.031134572 0.00383846 0.042853083 ;
+	setAttr ".pt[3]" -type "float3" -0.016368449 0.00383846 0.050376818 ;
+	setAttr ".pt[4]" -type "float3" 4.4850871e-17 0.00383846 0.052969333 ;
+	setAttr ".pt[5]" -type "float3" 0.016368415 0.00383846 0.050376758 ;
+	setAttr ".pt[6]" -type "float3" 0.031134572 0.00383846 0.042853083 ;
+	setAttr ".pt[7]" -type "float3" 0.042853031 0.00383846 0.031134598 ;
+	setAttr ".pt[8]" -type "float3" 0.050376836 0.00383846 0.016368393 ;
+	setAttr ".pt[9]" -type "float3" 0.05296937 0.00383846 -6.393146e-09 ;
+	setAttr ".pt[10]" -type "float3" 0.050376836 0.00383846 -0.016368415 ;
+	setAttr ".pt[11]" -type "float3" 0.042853057 0.00383846 -0.031134546 ;
+	setAttr ".pt[12]" -type "float3" 0.03113457 0.00383846 -0.042853069 ;
+	setAttr ".pt[13]" -type "float3" 0.016368415 0.00383846 -0.050376832 ;
+	setAttr ".pt[14]" -type "float3" 4.4850871e-17 0.00383846 -0.052969303 ;
+	setAttr ".pt[15]" -type "float3" -0.016368415 0.00383846 -0.050376832 ;
+	setAttr ".pt[16]" -type "float3" -0.031134572 0.00383846 -0.042853039 ;
+	setAttr ".pt[17]" -type "float3" -0.042853057 0.00383846 -0.031134566 ;
+	setAttr ".pt[18]" -type "float3" -0.050376836 0.00383846 -0.016368411 ;
+	setAttr ".pt[19]" -type "float3" -0.052969337 0.00383846 -6.393146e-09 ;
+	setAttr ".pt[402]" -type "float3" -0.055705741 0.0039378395 0.017509535 ;
+	setAttr ".pt[403]" -type "float3" -0.059448317 0.0035208606 0.018327326 ;
+	setAttr ".pt[404]" -type "float3" -0.050904389 0.0035293142 0.035024136 ;
+	setAttr ".pt[405]" -type "float3" -0.04758082 0.0039422801 0.033398367 ;
+	setAttr ".pt[406]" -type "float3" -0.037326738 0.0035411639 0.048524685 ;
+	setAttr ".pt[407]" -type "float3" -0.034763247 0.0039483062 0.04614459 ;
+	setAttr ".pt[408]" -type "float3" -0.019791389 0.0035524303 0.057393614 ;
+	setAttr ".pt[409]" -type "float3" -0.018369427 0.0039537926 0.05443592 ;
+	setAttr ".pt[410]" -type "float3" 4.4850871e-17 0.00355716 0.060500517 ;
+	setAttr ".pt[411]" -type "float3" 4.4850871e-17 0.0039559123 0.057317875 ;
+	setAttr ".pt[412]" -type "float3" 0.019790592 0.003552387 0.057392042 ;
+	setAttr ".pt[413]" -type "float3" 0.018366735 0.0039536143 0.054430492 ;
+	setAttr ".pt[414]" -type "float3" 0.037324749 0.0035411173 0.048522856 ;
+	setAttr ".pt[415]" -type "float3" 0.034756467 0.0039481032 0.046138436 ;
+	setAttr ".pt[416]" -type "float3" 0.050902195 0.0035292718 0.035023056 ;
+	setAttr ".pt[417]" -type "float3" 0.047573414 0.0039421245 0.033394836 ;
+	setAttr ".pt[418]" -type "float3" 0.059448317 0.0035208606 0.018327316 ;
+	setAttr ".pt[419]" -type "float3" 0.055705722 0.0039378395 0.017509528 ;
+	setAttr ".pt[420]" -type "float3" 0.062363315 0.0035181609 -9.5897059e-09 ;
+	setAttr ".pt[421]" -type "float3" 0.058492273 0.0039363466 -9.5897059e-09 ;
+	setAttr ".pt[422]" -type "float3" 0.059449591 0.0035213039 -0.018327592 ;
+	setAttr ".pt[423]" -type "float3" 0.05571029 0.0039379299 -0.017510552 ;
+	setAttr ".pt[424]" -type "float3" 0.050904348 0.0035293142 -0.035024136 ;
+	setAttr ".pt[425]" -type "float3" 0.04758082 0.0039422801 -0.03339836 ;
+	setAttr ".pt[426]" -type "float3" 0.037326708 0.0035411639 -0.048524689 ;
+	setAttr ".pt[427]" -type "float3" 0.034763239 0.0039483062 -0.046144627 ;
+	setAttr ".pt[428]" -type "float3" 0.019791389 0.0035524303 -0.057393633 ;
+	setAttr ".pt[429]" -type "float3" 0.018369427 0.0039537926 -0.054435991 ;
+	setAttr ".pt[430]" -type "float3" 4.4850871e-17 0.00355716 -0.060500499 ;
+	setAttr ".pt[431]" -type "float3" 4.4850871e-17 0.0039559123 -0.057317875 ;
+	setAttr ".pt[432]" -type "float3" -0.019790623 0.003552387 -0.057392042 ;
+	setAttr ".pt[433]" -type "float3" -0.01836676 0.0039536143 -0.054430492 ;
+	setAttr ".pt[434]" -type "float3" -0.037324749 0.0035411173 -0.048522837 ;
+	setAttr ".pt[435]" -type "float3" -0.034756467 0.0039481032 -0.046138465 ;
+	setAttr ".pt[436]" -type "float3" -0.050902173 0.0035292718 -0.035023153 ;
+	setAttr ".pt[437]" -type "float3" -0.047573421 0.0039421245 -0.033394732 ;
+	setAttr ".pt[438]" -type "float3" -0.059448317 0.0035208606 -0.018327329 ;
+	setAttr ".pt[439]" -type "float3" -0.055705741 0.0039378395 -0.017509531 ;
+	setAttr ".pt[440]" -type "float3" -0.062363185 0.0035181609 -9.5897059e-09 ;
+	setAttr ".pt[441]" -type "float3" -0.058492262 0.0039363466 -6.393146e-09 ;
+	setAttr ".pt[442]" -type "float3" -0.061600462 0.00017864791 0.018856619 ;
+	setAttr ".pt[443]" -type "float3" -0.052807257 0.00017864791 0.036067881 ;
+	setAttr ".pt[444]" -type "float3" -0.052205175 -0.0038940408 0.035646394 ;
+	setAttr ".pt[445]" -type "float3" -0.060902514 -0.0038756137 0.01863726 ;
+	setAttr ".pt[446]" -type "float3" -0.038788825 0.00017864791 0.050038557 ;
+	setAttr ".pt[447]" -type "float3" -0.038341988 -0.003920415 0.04944925 ;
+	setAttr ".pt[448]" -type "float3" -0.020602051 0.00017864791 0.059265051 ;
+	setAttr ".pt[449]" -type "float3" -0.020362053 -0.00394536 0.058561113 ;
+	setAttr ".pt[450]" -type "float3" 4.4850871e-17 0.00017864791 0.062511295 ;
+	setAttr ".pt[451]" -type "float3" 4.4850871e-17 -0.0039559123 0.061765861 ;
+	setAttr ".pt[452]" -type "float3" 0.020602051 0.00017864791 0.059265051 ;
+	setAttr ".pt[453]" -type "float3" 0.020362053 -0.00394536 0.058560982 ;
+	setAttr ".pt[454]" -type "float3" 0.038788825 0.00017864791 0.050038531 ;
+	setAttr ".pt[455]" -type "float3" 0.038341999 -0.003920415 0.049449246 ;
+	setAttr ".pt[456]" -type "float3" 0.052806962 0.00017864791 0.036067896 ;
+	setAttr ".pt[457]" -type "float3" 0.052205175 -0.0038940408 0.035646304 ;
+	setAttr ".pt[458]" -type "float3" 0.061600309 0.00017864791 0.018856619 ;
+	setAttr ".pt[459]" -type "float3" 0.060902476 -0.0038756137 0.01863726 ;
+	setAttr ".pt[460]" -type "float3" 0.064593971 0.00017864791 -6.3931549e-09 ;
+	setAttr ".pt[461]" -type "float3" 0.063863561 -0.0038691398 -6.3931549e-09 ;
+	setAttr ".pt[462]" -type "float3" 0.061600309 0.00017864791 -0.018856693 ;
+	setAttr ".pt[463]" -type "float3" 0.060902476 -0.0038756137 -0.018637296 ;
+	setAttr ".pt[464]" -type "float3" 0.052806962 0.00017864791 -0.03606794 ;
+	setAttr ".pt[465]" -type "float3" 0.052205168 -0.0038940408 -0.035646379 ;
+	setAttr ".pt[466]" -type "float3" 0.038788743 0.00017864791 -0.050038692 ;
+	setAttr ".pt[467]" -type "float3" 0.038341999 -0.003920415 -0.049449258 ;
+	setAttr ".pt[468]" -type "float3" 0.020602051 0.00017864791 -0.059265051 ;
+	setAttr ".pt[469]" -type "float3" 0.020362053 -0.00394536 -0.058561113 ;
+	setAttr ".pt[470]" -type "float3" 4.4850871e-17 0.00017864791 -0.062511295 ;
+	setAttr ".pt[471]" -type "float3" 4.4850871e-17 -0.0039559123 -0.061765861 ;
+	setAttr ".pt[472]" -type "float3" -0.020602051 0.00017864791 -0.059265051 ;
+	setAttr ".pt[473]" -type "float3" -0.020361993 -0.00394536 -0.058561113 ;
+	setAttr ".pt[474]" -type "float3" -0.038788743 0.00017864791 -0.050038692 ;
+	setAttr ".pt[475]" -type "float3" -0.038341891 -0.003920415 -0.049449246 ;
+	setAttr ".pt[476]" -type "float3" -0.052806962 0.00017864791 -0.036067944 ;
+	setAttr ".pt[477]" -type "float3" -0.052205123 -0.0038940408 -0.035646394 ;
+	setAttr ".pt[478]" -type "float3" -0.061600309 0.00017864791 -0.018856656 ;
+	setAttr ".pt[479]" -type "float3" -0.060902577 -0.0038756137 -0.018637268 ;
+	setAttr ".pt[480]" -type "float3" -0.064593971 0.00017864791 -1.278631e-08 ;
+	setAttr ".pt[481]" -type "float3" -0.06386362 -0.0038691398 -1.5982836e-08 ;
+	setAttr ".pt[482]" -type "float3" -0.061181311 0.0023757683 0.018724125 ;
+	setAttr ".pt[483]" -type "float3" -0.059448399 0.0035208606 0.018327326 ;
+	setAttr ".pt[484]" -type "float3" -0.050904471 0.0035293142 0.035024107 ;
+	setAttr ".pt[485]" -type "float3" -0.052439693 0.0023869921 0.035809614 ;
+	setAttr ".pt[486]" -type "float3" -0.038508028 0.0024022544 0.049668953 ;
+	setAttr ".pt[487]" -type "float3" -0.020445872 0.0024169767 0.058810975 ;
+	setAttr ".pt[488]" -type "float3" 4.4850871e-17 0.0024232473 0.062023941 ;
+	setAttr ".pt[489]" -type "float3" 0.020445872 0.0024169767 0.058810975 ;
+	setAttr ".pt[490]" -type "float3" 0.038508065 0.0024022544 0.04966905 ;
+	setAttr ".pt[491]" -type "float3" 0.052439693 0.0023869921 0.035809614 ;
+	setAttr ".pt[492]" -type "float3" 0.061181311 0.0023757683 0.018724125 ;
+	setAttr ".pt[493]" -type "float3" 0.064157479 0.0023728018 -9.589713e-09 ;
+	setAttr ".pt[494]" -type "float3" 0.061180927 0.0023772416 -0.018724065 ;
+	setAttr ".pt[495]" -type "float3" 0.052439649 0.0023869921 -0.035809681 ;
+	setAttr ".pt[496]" -type "float3" 0.038507976 0.0024022544 -0.049669065 ;
+	setAttr ".pt[497]" -type "float3" 0.020445872 0.0024169767 -0.058810975 ;
+	setAttr ".pt[498]" -type "float3" 4.4850871e-17 0.0024232473 -0.062023941 ;
+	setAttr ".pt[499]" -type "float3" -0.020445872 0.0024169767 -0.058810975 ;
+	setAttr ".pt[500]" -type "float3" -0.038507976 0.0024022544 -0.049669065 ;
+	setAttr ".pt[501]" -type "float3" -0.052439548 0.0023869921 -0.035809629 ;
+	setAttr ".pt[502]" -type "float3" -0.061181311 0.0023757683 -0.018724106 ;
+	setAttr ".pt[503]" -type "float3" -0.064157434 0.0023728234 -9.589713e-09 ;
+	setAttr ".pt[504]" -type "float3" -0.037326708 0.0035411639 0.048524786 ;
+	setAttr ".pt[505]" -type "float3" -0.019791389 0.0035524303 0.057393532 ;
+	setAttr ".pt[506]" -type "float3" 4.4850871e-17 0.00355716 0.060500465 ;
+	setAttr ".pt[507]" -type "float3" 0.019790584 0.003552387 0.057392113 ;
+	setAttr ".pt[508]" -type "float3" 0.037324827 0.0035411173 0.048522763 ;
+	setAttr ".pt[509]" -type "float3" 0.050902158 0.0035292718 0.035023056 ;
+	setAttr ".pt[510]" -type "float3" 0.059448399 0.0035208606 0.018327368 ;
+	setAttr ".pt[511]" -type "float3" 0.062363416 0.0035181609 -9.589713e-09 ;
+	setAttr ".pt[512]" -type "float3" 0.059449606 0.0035213039 -0.018327622 ;
+	setAttr ".pt[513]" -type "float3" 0.050904334 0.0035293142 -0.035024107 ;
+	setAttr ".pt[514]" -type "float3" 0.037326649 0.0035411639 -0.04852479 ;
+	setAttr ".pt[515]" -type "float3" 0.019791389 0.0035524303 -0.057393543 ;
+	setAttr ".pt[516]" -type "float3" 4.4850871e-17 0.00355716 -0.060500555 ;
+	setAttr ".pt[517]" -type "float3" -0.019790623 0.003552387 -0.057392113 ;
+	setAttr ".pt[518]" -type "float3" -0.037324827 0.0035411173 -0.048522931 ;
+	setAttr ".pt[519]" -type "float3" -0.050902259 0.0035292718 -0.035023041 ;
+	setAttr ".pt[520]" -type "float3" -0.059448399 0.0035208606 -0.018327329 ;
+	setAttr ".pt[521]" -type "float3" -0.062363062 0.0035181609 -9.589713e-09 ;
 createNode transform -n "pCylinder1";
 	rename -uid "27C0EBAC-4799-7489-1BA3-C88E1C6163C1";
 	setAttr ".t" -type "double3" -4.2146280552100324 10.441229516696973 -0.82870408731267609 ;
@@ -20210,23 +20362,6472 @@ createNode mesh -n "pSphereShape5" -p "pSphere5";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCube1";
+	rename -uid "1EF81A2D-41D0-C9DD-3298-149E08BE359B";
+	setAttr ".t" -type "double3" -3.3173734794910916 11.886931449634739 -0.62924025573654163 ;
+	setAttr ".s" -type "double3" 0.1869871955404242 0.59908755264196234 0.45320292966496978 ;
+createNode mesh -n "pCubeShape1" -p "pCube1";
+	rename -uid "78C932E7-4A84-F36F-D949-A4B397CA1B86";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.5 0.375 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pCube2";
+	rename -uid "42A25CA9-4FF1-EA21-92C5-D0B6CF5A1E4B";
+	setAttr ".t" -type "double3" -3.4705539487991164 12.165296748203145 -0.62422328015382111 ;
+	setAttr ".r" -type "double3" 0 -1.8239186731455737 0 ;
+	setAttr ".s" -type "double3" 0.14724918116371818 0.13894851532016003 0.25100743421798738 ;
+createNode mesh -n "pCubeShape2" -p "pCube2";
+	rename -uid "050B6BF9-4C58-ECE3-4285-0FB573A4B93B";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pCylinder2";
+	rename -uid "642F2895-42F2-ADBE-701D-A79BDDDD4D5B";
+	setAttr ".t" -type "double3" -3.4688658634424598 12.270226825250839 -0.6229123233211219 ;
+	setAttr ".s" -type "double3" 0.019270901413036508 0.22622977932291802 0.019270901413036508 ;
+createNode mesh -n "pCylinderShape2" -p "pCylinder2";
+	rename -uid "924DAF49-455B-BB7D-759F-47BA9427F496";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pSphere6";
+	rename -uid "58F4B687-4997-1A47-41F0-3EB4316FA0D5";
+	setAttr ".t" -type "double3" -3.4719178935414798 12.539543711084125 -0.63074209946002802 ;
+	setAttr ".s" -type "double3" 0.064704330967114754 0.064704330967114754 0.064704330967114754 ;
+createNode mesh -n "pSphereShape6" -p "pSphere6";
+	rename -uid "E7D06A02-4851-1DD9-6CA3-85AC89CE9EB9";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pSphere7";
+	rename -uid "ABFC2179-409F-3066-C7A8-26A7B92F271E";
+	setAttr ".t" -type "double3" -2.636821970899609 10.151650941316662 -1.1284750475131915 ;
+	setAttr ".r" -type "double3" -3.5640803925706117 -33.73887599858778 93.322565286986517 ;
+	setAttr ".s" -type "double3" 0.46871855091258169 0.56267681684412563 0.20477843520759917 ;
+createNode mesh -n "pSphereShape7" -p "pSphere7";
+	rename -uid "ECE1E3E8-44D0-4E66-66E2-97B7DFE8E9BA";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pSphere8";
+	rename -uid "6B5FFECD-4836-8559-B39F-B18A72F9066D";
+	setAttr ".t" -type "double3" -5.825601004476411 10.137013002171283 -1.2486833633089742 ;
+	setAttr ".r" -type "double3" 1.0633390303070767 -33.738875998587787 93.322565286986659 ;
+	setAttr ".s" -type "double3" 0.46871855091258169 0.56267681684412563 0.20222893126042604 ;
+createNode mesh -n "pSphereShape8" -p "pSphere8";
+	rename -uid "A6D653E2-4F5D-F561-BEA6-88AB2A206825";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 439 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0 0.050000001 0.050000001 0.050000001
+		 0.1 0.050000001 0.15000001 0.050000001 0.2 0.050000001 0.25 0.050000001 0.30000001
+		 0.050000001 0.35000002 0.050000001 0.40000004 0.050000001 0.45000005 0.050000001
+		 0.50000006 0.050000001 0.55000007 0.050000001 0.60000008 0.050000001 0.6500001 0.050000001
+		 0.70000011 0.050000001 0.75000012 0.050000001 0.80000013 0.050000001 0.85000014 0.050000001
+		 0.90000015 0.050000001 0.95000017 0.050000001 1.000000119209 0.050000001 0 0.1 0.050000001
+		 0.1 0.1 0.1 0.15000001 0.1 0.2 0.1 0.25 0.1 0.30000001 0.1 0.35000002 0.1 0.40000004
+		 0.1 0.45000005 0.1 0.50000006 0.1 0.55000007 0.1 0.60000008 0.1 0.6500001 0.1 0.70000011
+		 0.1 0.75000012 0.1 0.80000013 0.1 0.85000014 0.1 0.90000015 0.1 0.95000017 0.1 1.000000119209
+		 0.1 0 0.15000001 0.050000001 0.15000001 0.1 0.15000001 0.15000001 0.15000001 0.2
+		 0.15000001 0.25 0.15000001 0.30000001 0.15000001 0.35000002 0.15000001 0.40000004
+		 0.15000001 0.45000005 0.15000001 0.50000006 0.15000001 0.55000007 0.15000001 0.60000008
+		 0.15000001 0.6500001 0.15000001 0.70000011 0.15000001 0.75000012 0.15000001 0.80000013
+		 0.15000001 0.85000014 0.15000001 0.90000015 0.15000001 0.95000017 0.15000001 1.000000119209
+		 0.15000001 0 0.2 0.050000001 0.2 0.1 0.2 0.15000001 0.2 0.2 0.2 0.25 0.2 0.30000001
+		 0.2 0.35000002 0.2 0.40000004 0.2 0.45000005 0.2 0.50000006 0.2 0.55000007 0.2 0.60000008
+		 0.2 0.6500001 0.2 0.70000011 0.2 0.75000012 0.2 0.80000013 0.2 0.85000014 0.2 0.90000015
+		 0.2 0.95000017 0.2 1.000000119209 0.2 0 0.25 0.050000001 0.25 0.1 0.25 0.15000001
+		 0.25 0.2 0.25 0.25 0.25 0.30000001 0.25 0.35000002 0.25 0.40000004 0.25 0.45000005
+		 0.25 0.50000006 0.25 0.55000007 0.25 0.60000008 0.25 0.6500001 0.25 0.70000011 0.25
+		 0.75000012 0.25 0.80000013 0.25 0.85000014 0.25 0.90000015 0.25 0.95000017 0.25 1.000000119209
+		 0.25 0 0.30000001 0.050000001 0.30000001 0.1 0.30000001 0.15000001 0.30000001 0.2
+		 0.30000001 0.25 0.30000001 0.30000001 0.30000001 0.35000002 0.30000001 0.40000004
+		 0.30000001 0.45000005 0.30000001 0.50000006 0.30000001 0.55000007 0.30000001 0.60000008
+		 0.30000001 0.6500001 0.30000001 0.70000011 0.30000001 0.75000012 0.30000001 0.80000013
+		 0.30000001 0.85000014 0.30000001 0.90000015 0.30000001 0.95000017 0.30000001 1.000000119209
+		 0.30000001 0 0.35000002 0.050000001 0.35000002 0.1 0.35000002 0.15000001 0.35000002
+		 0.2 0.35000002 0.25 0.35000002 0.30000001 0.35000002 0.35000002 0.35000002 0.40000004
+		 0.35000002 0.45000005 0.35000002 0.50000006 0.35000002 0.55000007 0.35000002 0.60000008
+		 0.35000002 0.6500001 0.35000002 0.70000011 0.35000002 0.75000012 0.35000002 0.80000013
+		 0.35000002 0.85000014 0.35000002 0.90000015 0.35000002 0.95000017 0.35000002 1.000000119209
+		 0.35000002 0 0.40000004 0.050000001 0.40000004 0.1 0.40000004 0.15000001 0.40000004
+		 0.2 0.40000004 0.25 0.40000004 0.30000001 0.40000004 0.35000002 0.40000004 0.40000004
+		 0.40000004 0.45000005 0.40000004 0.50000006 0.40000004 0.55000007 0.40000004 0.60000008
+		 0.40000004 0.6500001 0.40000004 0.70000011 0.40000004 0.75000012 0.40000004 0.80000013
+		 0.40000004 0.85000014 0.40000004 0.90000015 0.40000004 0.95000017 0.40000004 1.000000119209
+		 0.40000004 0 0.45000005 0.050000001 0.45000005 0.1 0.45000005 0.15000001 0.45000005
+		 0.2 0.45000005 0.25 0.45000005 0.30000001 0.45000005 0.35000002 0.45000005 0.40000004
+		 0.45000005 0.45000005 0.45000005 0.50000006 0.45000005 0.55000007 0.45000005 0.60000008
+		 0.45000005 0.6500001 0.45000005 0.70000011 0.45000005 0.75000012 0.45000005 0.80000013
+		 0.45000005 0.85000014 0.45000005 0.90000015 0.45000005 0.95000017 0.45000005 1.000000119209
+		 0.45000005 0 0.50000006 0.050000001 0.50000006 0.1 0.50000006 0.15000001 0.50000006
+		 0.2 0.50000006 0.25 0.50000006 0.30000001 0.50000006 0.35000002 0.50000006 0.40000004
+		 0.50000006 0.45000005 0.50000006 0.50000006 0.50000006 0.55000007 0.50000006 0.60000008
+		 0.50000006 0.6500001 0.50000006 0.70000011 0.50000006 0.75000012 0.50000006 0.80000013
+		 0.50000006 0.85000014 0.50000006 0.90000015 0.50000006 0.95000017 0.50000006 1.000000119209
+		 0.50000006 0 0.55000007 0.050000001 0.55000007 0.1 0.55000007 0.15000001 0.55000007
+		 0.2 0.55000007 0.25 0.55000007 0.30000001 0.55000007 0.35000002 0.55000007 0.40000004
+		 0.55000007 0.45000005 0.55000007 0.50000006 0.55000007 0.55000007 0.55000007 0.60000008
+		 0.55000007 0.6500001 0.55000007 0.70000011 0.55000007 0.75000012 0.55000007 0.80000013
+		 0.55000007 0.85000014 0.55000007 0.90000015 0.55000007 0.95000017 0.55000007 1.000000119209
+		 0.55000007 0 0.60000008 0.050000001 0.60000008 0.1 0.60000008 0.15000001 0.60000008
+		 0.2 0.60000008 0.25 0.60000008 0.30000001 0.60000008 0.35000002 0.60000008 0.40000004
+		 0.60000008 0.45000005 0.60000008 0.50000006 0.60000008 0.55000007 0.60000008 0.60000008
+		 0.60000008 0.6500001 0.60000008 0.70000011 0.60000008 0.75000012 0.60000008 0.80000013
+		 0.60000008 0.85000014 0.60000008 0.90000015 0.60000008;
+	setAttr ".uvst[0].uvsp[250:438]" 0.95000017 0.60000008 1.000000119209 0.60000008
+		 0 0.6500001 0.050000001 0.6500001 0.1 0.6500001 0.15000001 0.6500001 0.2 0.6500001
+		 0.25 0.6500001 0.30000001 0.6500001 0.35000002 0.6500001 0.40000004 0.6500001 0.45000005
+		 0.6500001 0.50000006 0.6500001 0.55000007 0.6500001 0.60000008 0.6500001 0.6500001
+		 0.6500001 0.70000011 0.6500001 0.75000012 0.6500001 0.80000013 0.6500001 0.85000014
+		 0.6500001 0.90000015 0.6500001 0.95000017 0.6500001 1.000000119209 0.6500001 0 0.70000011
+		 0.050000001 0.70000011 0.1 0.70000011 0.15000001 0.70000011 0.2 0.70000011 0.25 0.70000011
+		 0.30000001 0.70000011 0.35000002 0.70000011 0.40000004 0.70000011 0.45000005 0.70000011
+		 0.50000006 0.70000011 0.55000007 0.70000011 0.60000008 0.70000011 0.6500001 0.70000011
+		 0.70000011 0.70000011 0.75000012 0.70000011 0.80000013 0.70000011 0.85000014 0.70000011
+		 0.90000015 0.70000011 0.95000017 0.70000011 1.000000119209 0.70000011 0 0.75000012
+		 0.050000001 0.75000012 0.1 0.75000012 0.15000001 0.75000012 0.2 0.75000012 0.25 0.75000012
+		 0.30000001 0.75000012 0.35000002 0.75000012 0.40000004 0.75000012 0.45000005 0.75000012
+		 0.50000006 0.75000012 0.55000007 0.75000012 0.60000008 0.75000012 0.6500001 0.75000012
+		 0.70000011 0.75000012 0.75000012 0.75000012 0.80000013 0.75000012 0.85000014 0.75000012
+		 0.90000015 0.75000012 0.95000017 0.75000012 1.000000119209 0.75000012 0 0.80000013
+		 0.050000001 0.80000013 0.1 0.80000013 0.15000001 0.80000013 0.2 0.80000013 0.25 0.80000013
+		 0.30000001 0.80000013 0.35000002 0.80000013 0.40000004 0.80000013 0.45000005 0.80000013
+		 0.50000006 0.80000013 0.55000007 0.80000013 0.60000008 0.80000013 0.6500001 0.80000013
+		 0.70000011 0.80000013 0.75000012 0.80000013 0.80000013 0.80000013 0.85000014 0.80000013
+		 0.90000015 0.80000013 0.95000017 0.80000013 1.000000119209 0.80000013 0 0.85000014
+		 0.050000001 0.85000014 0.1 0.85000014 0.15000001 0.85000014 0.2 0.85000014 0.25 0.85000014
+		 0.30000001 0.85000014 0.35000002 0.85000014 0.40000004 0.85000014 0.45000005 0.85000014
+		 0.50000006 0.85000014 0.55000007 0.85000014 0.60000008 0.85000014 0.6500001 0.85000014
+		 0.70000011 0.85000014 0.75000012 0.85000014 0.80000013 0.85000014 0.85000014 0.85000014
+		 0.90000015 0.85000014 0.95000017 0.85000014 1.000000119209 0.85000014 0 0.90000015
+		 0.050000001 0.90000015 0.1 0.90000015 0.15000001 0.90000015 0.2 0.90000015 0.25 0.90000015
+		 0.30000001 0.90000015 0.35000002 0.90000015 0.40000004 0.90000015 0.45000005 0.90000015
+		 0.50000006 0.90000015 0.55000007 0.90000015 0.60000008 0.90000015 0.6500001 0.90000015
+		 0.70000011 0.90000015 0.75000012 0.90000015 0.80000013 0.90000015 0.85000014 0.90000015
+		 0.90000015 0.90000015 0.95000017 0.90000015 1.000000119209 0.90000015 0 0.95000017
+		 0.050000001 0.95000017 0.1 0.95000017 0.15000001 0.95000017 0.2 0.95000017 0.25 0.95000017
+		 0.30000001 0.95000017 0.35000002 0.95000017 0.40000004 0.95000017 0.45000005 0.95000017
+		 0.50000006 0.95000017 0.55000007 0.95000017 0.60000008 0.95000017 0.6500001 0.95000017
+		 0.70000011 0.95000017 0.75000012 0.95000017 0.80000013 0.95000017 0.85000014 0.95000017
+		 0.90000015 0.95000017 0.95000017 0.95000017 1.000000119209 0.95000017 0.025 0 0.075000003
+		 0 0.125 0 0.17500001 0 0.22500001 0 0.27500001 0 0.32500002 0 0.375 0 0.42500001
+		 0 0.47500002 0 0.52499998 0 0.57499999 0 0.625 0 0.67500001 0 0.72499996 0 0.77499998
+		 0 0.82499999 0 0.875 0 0.92500001 0 0.97499996 0 0.025 1 0.075000003 1 0.125 1 0.17500001
+		 1 0.22500001 1 0.27500001 1 0.32500002 1 0.375 1 0.42500001 1 0.47500002 1 0.52499998
+		 1 0.57499999 1 0.625 1 0.67500001 1 0.72499996 1 0.77499998 1 0.82499999 1 0.875
+		 1 0.92500001 1 0.97499996 1;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 382 ".vt";
+	setAttr ".vt[0:165]"  0.14877813 -0.98768836 -0.048340943 0.12655823 -0.98768836 -0.091949932
+		 0.091949932 -0.98768836 -0.12655823 0.048340935 -0.98768836 -0.14877811 0 -0.98768836 -0.15643455
+		 -0.048340935 -0.98768836 -0.1487781 -0.091949917 -0.98768836 -0.1265582 -0.12655818 -0.98768836 -0.091949902
+		 -0.14877807 -0.98768836 -0.048340924 -0.15643452 -0.98768836 0 -0.14877807 -0.98768836 0.048340924
+		 -0.12655818 -0.98768836 0.091949895 -0.091949895 -0.98768836 0.12655817 -0.048340924 -0.98768836 0.14877805
+		 -4.6621107e-09 -0.98768836 0.15643449 0.048340909 -0.98768836 0.14877804 0.09194988 -0.98768836 0.12655815
+		 0.12655815 -0.98768836 0.091949888 0.14877804 -0.98768836 0.048340913 0.15643448 -0.98768836 0
+		 0.29389283 -0.95105654 -0.095491566 0.25000018 -0.95105654 -0.18163574 0.18163574 -0.95105654 -0.25000015
+		 0.095491551 -0.95105654 -0.2938928 0 -0.95105654 -0.30901715 -0.095491551 -0.95105654 -0.29389277
+		 -0.18163571 -0.95105654 -0.25000009 -0.25000009 -0.95105654 -0.18163569 -0.29389271 -0.95105654 -0.095491529
+		 -0.30901706 -0.95105654 0 -0.29389271 -0.95105654 0.095491529 -0.25000006 -0.95105654 0.18163568
+		 -0.18163568 -0.95105654 0.25000006 -0.095491529 -0.95105654 0.29389268 -9.2094243e-09 -0.95105654 0.30901703
+		 0.095491499 -0.95105654 0.29389265 0.18163563 -0.95105654 0.25000003 0.25 -0.95105654 0.18163565
+		 0.29389265 -0.95105654 0.095491506 0.309017 -0.95105654 0 0.43177092 -0.89100653 -0.14029087
+		 0.36728629 -0.89100653 -0.2668491 0.2668491 -0.89100653 -0.36728626 0.14029086 -0.89100653 -0.43177086
+		 0 -0.89100653 -0.45399073 -0.14029086 -0.89100653 -0.43177083 -0.26684904 -0.89100653 -0.36728618
+		 -0.36728615 -0.89100653 -0.26684901 -0.43177077 -0.89100653 -0.14029081 -0.45399064 -0.89100653 0
+		 -0.43177077 -0.89100653 0.14029081 -0.36728612 -0.89100653 0.26684898 -0.26684898 -0.89100653 0.36728612
+		 -0.14029081 -0.89100653 0.43177071 -1.3529972e-08 -0.89100653 0.45399058 0.14029078 -0.89100653 0.43177068
+		 0.26684892 -0.89100653 0.36728609 0.36728606 -0.89100653 0.26684895 0.43177065 -0.89100653 0.1402908
+		 0.45399052 -0.89100653 0 0.55901736 -0.809017 -0.18163574 0.47552857 -0.809017 -0.34549171
+		 0.34549171 -0.809017 -0.47552854 0.18163572 -0.809017 -0.5590173 0 -0.809017 -0.58778554
+		 -0.18163572 -0.809017 -0.55901724 -0.34549165 -0.809017 -0.47552842 -0.47552839 -0.809017 -0.34549159
+		 -0.55901712 -0.809017 -0.18163566 -0.58778536 -0.809017 0 -0.55901712 -0.809017 0.18163566
+		 -0.47552836 -0.809017 0.34549156 -0.34549156 -0.809017 0.47552833 -0.18163566 -0.809017 0.55901706
+		 -1.7517365e-08 -0.809017 0.5877853 0.18163562 -0.809017 0.55901706 0.3454915 -0.809017 0.4755283
+		 0.47552827 -0.809017 0.34549153 0.559017 -0.809017 0.18163563 0.58778524 -0.809017 0
+		 0.67249894 -0.70710677 -0.21850814 0.57206178 -0.70710677 -0.41562718 0.41562718 -0.70710677 -0.57206172
+		 0.21850812 -0.70710677 -0.67249888 0 -0.70710677 -0.70710713 -0.21850812 -0.70710677 -0.67249882
+		 -0.41562709 -0.70710677 -0.5720616 -0.57206154 -0.70710677 -0.41562706 -0.6724987 -0.70710677 -0.21850805
+		 -0.70710695 -0.70710677 0 -0.6724987 -0.70710677 0.21850805 -0.57206154 -0.70710677 0.415627
+		 -0.415627 -0.70710677 0.57206148 -0.21850805 -0.70710677 0.67249858 -2.1073424e-08 -0.70710677 0.70710683
+		 0.21850799 -0.70710677 0.67249858 0.41562691 -0.70710677 0.57206142 0.57206142 -0.70710677 0.41562697
+		 0.67249852 -0.70710677 0.21850802 0.70710677 -0.70710677 0 0.7694214 -0.58778524 -0.25000015
+		 0.65450895 -0.58778524 -0.47552854 0.47552854 -0.58778524 -0.65450889 0.25000012 -0.58778524 -0.76942128
+		 0 -0.58778524 -0.80901736 -0.25000012 -0.58778524 -0.76942122 -0.47552845 -0.58778524 -0.65450877
+		 -0.65450871 -0.58778524 -0.47552839 -0.7694211 -0.58778524 -0.25000006 -0.80901718 -0.58778524 0
+		 -0.7694211 -0.58778524 0.25000006 -0.65450865 -0.58778524 0.47552836 -0.47552836 -0.58778524 0.65450859
+		 -0.25000006 -0.58778524 0.76942098 -2.4110586e-08 -0.58778524 0.80901712 0.24999999 -0.58778524 0.76942098
+		 0.47552827 -0.58778524 0.65450853 0.65450853 -0.58778524 0.4755283 0.76942092 -0.58778524 0.25
+		 0.809017 -0.58778524 0 0.8473981 -0.45399052 -0.27533633 0.72083992 -0.45399052 -0.5237208
+		 0.5237208 -0.45399052 -0.72083986 0.2753363 -0.45399052 -0.84739798 0 -0.45399052 -0.89100695
+		 -0.2753363 -0.45399052 -0.84739798 -0.52372068 -0.45399052 -0.72083968 -0.72083962 -0.45399052 -0.52372062
+		 -0.8473978 -0.45399052 -0.27533621 -0.89100677 -0.45399052 0 -0.8473978 -0.45399052 0.27533621
+		 -0.72083962 -0.45399052 0.52372062 -0.52372062 -0.45399052 0.72083956 -0.27533621 -0.45399052 0.84739769
+		 -2.6554064e-08 -0.45399052 0.89100665 0.27533615 -0.45399052 0.84739763 0.5237205 -0.45399052 0.7208395
+		 0.72083944 -0.45399052 0.52372056 0.84739757 -0.45399052 0.27533618 0.89100653 -0.45399052 0
+		 0.90450913 -0.30901697 -0.2938928 0.7694214 -0.30901697 -0.55901736 0.55901736 -0.30901697 -0.76942134
+		 0.29389277 -0.30901697 -0.90450901 0 -0.30901697 -0.95105702 -0.29389277 -0.30901697 -0.90450895
+		 -0.55901724 -0.30901697 -0.76942122 -0.76942116 -0.30901697 -0.55901718 -0.90450877 -0.30901697 -0.29389271
+		 -0.95105678 -0.30901697 0 -0.90450877 -0.30901697 0.29389271 -0.7694211 -0.30901697 0.55901712
+		 -0.55901712 -0.30901697 0.76942104 -0.29389271 -0.30901697 0.90450865 -2.8343694e-08 -0.30901697 0.95105666
+		 0.29389262 -0.30901697 0.90450859 0.559017 -0.30901697 0.76942098 0.76942092 -0.30901697 0.55901706
+		 0.90450853 -0.30901697 0.29389265 0.95105654 -0.30901697 0 0.93934804 -0.15643437 -0.30521268
+		 0.79905719 -0.15643437 -0.580549 0.580549 -0.15643437 -0.79905713 0.30521265 -0.15643437 -0.93934792
+		 0 -0.15643437 -0.98768884 -0.30521265 -0.15643437 -0.93934786;
+	setAttr ".vt[166:331]" -0.58054888 -0.15643437 -0.79905695 -0.79905689 -0.15643437 -0.58054882
+		 -0.93934768 -0.15643437 -0.30521256 -0.9876886 -0.15643437 0 -0.93934768 -0.15643437 0.30521256
+		 -0.79905683 -0.15643437 0.58054876 -0.58054876 -0.15643437 0.79905677 -0.30521256 -0.15643437 0.93934757
+		 -2.9435407e-08 -0.15643437 0.98768848 0.30521247 -0.15643437 0.93934757 0.58054864 -0.15643437 0.79905671
+		 0.79905665 -0.15643437 0.5805487 0.93934751 -0.15643437 0.3052125 0.98768836 -0.15643437 0
+		 0.95105714 0 -0.30901718 0.80901754 0 -0.5877856 0.5877856 0 -0.80901748 0.30901715 0 -0.95105702
+		 0 0 -1.000000476837 -0.30901715 0 -0.95105696 -0.58778548 0 -0.8090173 -0.80901724 0 -0.58778542
+		 -0.95105678 0 -0.30901706 -1.000000238419 0 0 -0.95105678 0 0.30901706 -0.80901718 0 0.58778536
+		 -0.58778536 0 0.80901712 -0.30901706 0 0.95105666 -2.9802322e-08 0 1.000000119209
+		 0.30901697 0 0.9510566 0.58778524 0 0.80901706 0.809017 0 0.5877853 0.95105654 0 0.309017
+		 1 0 0 0.93934804 0.15643437 -0.30521268 0.79905719 0.15643437 -0.580549 0.580549 0.15643437 -0.79905713
+		 0.30521265 0.15643437 -0.93934792 0 0.15643437 -0.98768884 -0.30521265 0.15643437 -0.93934786
+		 -0.58054888 0.15643437 -0.79905695 -0.79905689 0.15643437 -0.58054882 -0.93934768 0.15643437 -0.30521256
+		 -0.9876886 0.15643437 0 -0.93934768 0.15643437 0.30521256 -0.79905683 0.15643437 0.58054876
+		 -0.58054876 0.15643437 0.79905677 -0.30521256 0.15643437 0.93934757 -2.9435407e-08 0.15643437 0.98768848
+		 0.30521247 0.15643437 0.93934757 0.58054864 0.15643437 0.79905671 0.79905665 0.15643437 0.5805487
+		 0.93934751 0.15643437 0.3052125 0.98768836 0.15643437 0 0.90450913 0.30901697 -0.2938928
+		 0.7694214 0.30901697 -0.55901736 0.55901736 0.30901697 -0.76942134 0.29389277 0.30901697 -0.90450901
+		 0 0.30901697 -0.95105702 -0.29389277 0.30901697 -0.90450895 -0.55901724 0.30901697 -0.76942122
+		 -0.76942116 0.30901697 -0.55901718 -0.90450877 0.30901697 -0.29389271 -0.95105678 0.30901697 0
+		 -0.90450877 0.30901697 0.29389271 -0.7694211 0.30901697 0.55901712 -0.55901712 0.30901697 0.76942104
+		 -0.29389271 0.30901697 0.90450865 -2.8343694e-08 0.30901697 0.95105666 0.29389262 0.30901697 0.90450859
+		 0.559017 0.30901697 0.76942098 0.76942092 0.30901697 0.55901706 0.90450853 0.30901697 0.29389265
+		 0.95105654 0.30901697 0 0.8473981 0.45399052 -0.27533633 0.72083992 0.45399052 -0.5237208
+		 0.5237208 0.45399052 -0.72083986 0.2753363 0.45399052 -0.84739798 0 0.45399052 -0.89100695
+		 -0.2753363 0.45399052 -0.84739798 -0.52372068 0.45399052 -0.72083968 -0.72083962 0.45399052 -0.52372062
+		 -0.8473978 0.45399052 -0.27533621 -0.89100677 0.45399052 0 -0.8473978 0.45399052 0.27533621
+		 -0.72083962 0.45399052 0.52372062 -0.52372062 0.45399052 0.72083956 -0.27533621 0.45399052 0.84739769
+		 -2.6554064e-08 0.45399052 0.89100665 0.27533615 0.45399052 0.84739763 0.5237205 0.45399052 0.7208395
+		 0.72083944 0.45399052 0.52372056 0.84739757 0.45399052 0.27533618 0.89100653 0.45399052 0
+		 0.7694214 0.58778524 -0.25000015 0.65450895 0.58778524 -0.47552854 0.47552854 0.58778524 -0.65450889
+		 0.25000012 0.58778524 -0.76942128 0 0.58778524 -0.80901736 -0.25000012 0.58778524 -0.76942122
+		 -0.47552845 0.58778524 -0.65450877 -0.65450871 0.58778524 -0.47552839 -0.7694211 0.58778524 -0.25000006
+		 -0.80901718 0.58778524 0 -0.7694211 0.58778524 0.25000006 -0.65450865 0.58778524 0.47552836
+		 -0.47552836 0.58778524 0.65450859 -0.25000006 0.58778524 0.76942098 -2.4110586e-08 0.58778524 0.80901712
+		 0.24999999 0.58778524 0.76942098 0.47552827 0.58778524 0.65450853 0.65450853 0.58778524 0.4755283
+		 0.76942092 0.58778524 0.25 0.809017 0.58778524 0 0.67249894 0.70710677 -0.21850814
+		 0.57206178 0.70710677 -0.41562718 0.41562718 0.70710677 -0.57206172 0.21850812 0.70710677 -0.67249888
+		 0 0.70710677 -0.70710713 -0.21850812 0.70710677 -0.67249882 -0.41562709 0.70710677 -0.5720616
+		 -0.57206154 0.70710677 -0.41562706 -0.6724987 0.70710677 -0.21850805 -0.70710695 0.70710677 0
+		 -0.6724987 0.70710677 0.21850805 -0.57206154 0.70710677 0.415627 -0.415627 0.70710677 0.57206148
+		 -0.21850805 0.70710677 0.67249858 -2.1073424e-08 0.70710677 0.70710683 0.21850799 0.70710677 0.67249858
+		 0.41562691 0.70710677 0.57206142 0.57206142 0.70710677 0.41562697 0.67249852 0.70710677 0.21850802
+		 0.70710677 0.70710677 0 0.55901736 0.809017 -0.18163574 0.47552857 0.809017 -0.34549171
+		 0.34549171 0.809017 -0.47552854 0.18163572 0.809017 -0.5590173 0 0.809017 -0.58778554
+		 -0.18163572 0.809017 -0.55901724 -0.34549165 0.809017 -0.47552842 -0.47552839 0.809017 -0.34549159
+		 -0.55901712 0.809017 -0.18163566 -0.58778536 0.809017 0 -0.55901712 0.809017 0.18163566
+		 -0.47552836 0.809017 0.34549156 -0.34549156 0.809017 0.47552833 -0.18163566 0.809017 0.55901706
+		 -1.7517365e-08 0.809017 0.5877853 0.18163562 0.809017 0.55901706 0.3454915 0.809017 0.4755283
+		 0.47552827 0.809017 0.34549153 0.559017 0.809017 0.18163563 0.58778524 0.809017 0
+		 0.43177092 0.89100653 -0.14029087 0.36728629 0.89100653 -0.2668491 0.2668491 0.89100653 -0.36728626
+		 0.14029086 0.89100653 -0.43177086 0 0.89100653 -0.45399073 -0.14029086 0.89100653 -0.43177083
+		 -0.26684904 0.89100653 -0.36728618 -0.36728615 0.89100653 -0.26684901 -0.43177077 0.89100653 -0.14029081
+		 -0.45399064 0.89100653 0 -0.43177077 0.89100653 0.14029081 -0.36728612 0.89100653 0.26684898;
+	setAttr ".vt[332:381]" -0.26684898 0.89100653 0.36728612 -0.14029081 0.89100653 0.43177071
+		 -1.3529972e-08 0.89100653 0.45399058 0.14029078 0.89100653 0.43177068 0.26684892 0.89100653 0.36728609
+		 0.36728606 0.89100653 0.26684895 0.43177065 0.89100653 0.1402908 0.45399052 0.89100653 0
+		 0.29389283 0.95105654 -0.095491566 0.25000018 0.95105654 -0.18163574 0.18163574 0.95105654 -0.25000015
+		 0.095491551 0.95105654 -0.2938928 0 0.95105654 -0.30901715 -0.095491551 0.95105654 -0.29389277
+		 -0.18163571 0.95105654 -0.25000009 -0.25000009 0.95105654 -0.18163569 -0.29389271 0.95105654 -0.095491529
+		 -0.30901706 0.95105654 0 -0.29389271 0.95105654 0.095491529 -0.25000006 0.95105654 0.18163568
+		 -0.18163568 0.95105654 0.25000006 -0.095491529 0.95105654 0.29389268 -9.2094243e-09 0.95105654 0.30901703
+		 0.095491499 0.95105654 0.29389265 0.18163563 0.95105654 0.25000003 0.25 0.95105654 0.18163565
+		 0.29389265 0.95105654 0.095491506 0.309017 0.95105654 0 0.14877813 0.98768836 -0.048340943
+		 0.12655823 0.98768836 -0.091949932 0.091949932 0.98768836 -0.12655823 0.048340935 0.98768836 -0.14877811
+		 0 0.98768836 -0.15643455 -0.048340935 0.98768836 -0.1487781 -0.091949917 0.98768836 -0.1265582
+		 -0.12655818 0.98768836 -0.091949902 -0.14877807 0.98768836 -0.048340924 -0.15643452 0.98768836 0
+		 -0.14877807 0.98768836 0.048340924 -0.12655818 0.98768836 0.091949895 -0.091949895 0.98768836 0.12655817
+		 -0.048340924 0.98768836 0.14877805 -4.6621107e-09 0.98768836 0.15643449 0.048340909 0.98768836 0.14877804
+		 0.09194988 0.98768836 0.12655815 0.12655815 0.98768836 0.091949888 0.14877804 0.98768836 0.048340913
+		 0.15643448 0.98768836 0 0 -1 0 0 1 0;
+	setAttr -s 780 ".ed";
+	setAttr ".ed[0:165]"  0 1 1 1 2 1 2 3 1 3 4 1 4 5 1 5 6 1 6 7 1 7 8 1 8 9 1
+		 9 10 1 10 11 1 11 12 1 12 13 1 13 14 1 14 15 1 15 16 1 16 17 1 17 18 1 18 19 1 19 0 1
+		 20 21 1 21 22 1 22 23 1 23 24 1 24 25 1 25 26 1 26 27 1 27 28 1 28 29 1 29 30 1 30 31 1
+		 31 32 1 32 33 1 33 34 1 34 35 1 35 36 1 36 37 1 37 38 1 38 39 1 39 20 1 40 41 1 41 42 1
+		 42 43 1 43 44 1 44 45 1 45 46 1 46 47 1 47 48 1 48 49 1 49 50 1 50 51 1 51 52 1 52 53 1
+		 53 54 1 54 55 1 55 56 1 56 57 1 57 58 1 58 59 1 59 40 1 60 61 1 61 62 1 62 63 1 63 64 1
+		 64 65 1 65 66 1 66 67 1 67 68 1 68 69 1 69 70 1 70 71 1 71 72 1 72 73 1 73 74 1 74 75 1
+		 75 76 1 76 77 1 77 78 1 78 79 1 79 60 1 80 81 1 81 82 1 82 83 1 83 84 1 84 85 1 85 86 1
+		 86 87 1 87 88 1 88 89 1 89 90 1 90 91 1 91 92 1 92 93 1 93 94 1 94 95 1 95 96 1 96 97 1
+		 97 98 1 98 99 1 99 80 1 100 101 1 101 102 1 102 103 1 103 104 1 104 105 1 105 106 1
+		 106 107 1 107 108 1 108 109 1 109 110 1 110 111 1 111 112 1 112 113 1 113 114 1 114 115 1
+		 115 116 1 116 117 1 117 118 1 118 119 1 119 100 1 120 121 1 121 122 1 122 123 1 123 124 1
+		 124 125 1 125 126 1 126 127 1 127 128 1 128 129 1 129 130 1 130 131 1 131 132 1 132 133 1
+		 133 134 1 134 135 1 135 136 1 136 137 1 137 138 1 138 139 1 139 120 1 140 141 1 141 142 1
+		 142 143 1 143 144 1 144 145 1 145 146 1 146 147 1 147 148 1 148 149 1 149 150 1 150 151 1
+		 151 152 1 152 153 1 153 154 1 154 155 1 155 156 1 156 157 1 157 158 1 158 159 1 159 140 1
+		 160 161 1 161 162 1 162 163 1 163 164 1 164 165 1 165 166 1;
+	setAttr ".ed[166:331]" 166 167 1 167 168 1 168 169 1 169 170 1 170 171 1 171 172 1
+		 172 173 1 173 174 1 174 175 1 175 176 1 176 177 1 177 178 1 178 179 1 179 160 1 180 181 1
+		 181 182 1 182 183 1 183 184 1 184 185 1 185 186 1 186 187 1 187 188 1 188 189 1 189 190 1
+		 190 191 1 191 192 1 192 193 1 193 194 1 194 195 1 195 196 1 196 197 1 197 198 1 198 199 1
+		 199 180 1 200 201 1 201 202 1 202 203 1 203 204 1 204 205 1 205 206 1 206 207 1 207 208 1
+		 208 209 1 209 210 1 210 211 1 211 212 1 212 213 1 213 214 1 214 215 1 215 216 1 216 217 1
+		 217 218 1 218 219 1 219 200 1 220 221 1 221 222 1 222 223 1 223 224 1 224 225 1 225 226 1
+		 226 227 1 227 228 1 228 229 1 229 230 1 230 231 1 231 232 1 232 233 1 233 234 1 234 235 1
+		 235 236 1 236 237 1 237 238 1 238 239 1 239 220 1 240 241 1 241 242 1 242 243 1 243 244 1
+		 244 245 1 245 246 1 246 247 1 247 248 1 248 249 1 249 250 1 250 251 1 251 252 1 252 253 1
+		 253 254 1 254 255 1 255 256 1 256 257 1 257 258 1 258 259 1 259 240 1 260 261 1 261 262 1
+		 262 263 1 263 264 1 264 265 1 265 266 1 266 267 1 267 268 1 268 269 1 269 270 1 270 271 1
+		 271 272 1 272 273 1 273 274 1 274 275 1 275 276 1 276 277 1 277 278 1 278 279 1 279 260 1
+		 280 281 1 281 282 1 282 283 1 283 284 1 284 285 1 285 286 1 286 287 1 287 288 1 288 289 1
+		 289 290 1 290 291 1 291 292 1 292 293 1 293 294 1 294 295 1 295 296 1 296 297 1 297 298 1
+		 298 299 1 299 280 1 300 301 1 301 302 1 302 303 1 303 304 1 304 305 1 305 306 1 306 307 1
+		 307 308 1 308 309 1 309 310 1 310 311 1 311 312 1 312 313 1 313 314 1 314 315 1 315 316 1
+		 316 317 1 317 318 1 318 319 1 319 300 1 320 321 1 321 322 1 322 323 1 323 324 1 324 325 1
+		 325 326 1 326 327 1 327 328 1 328 329 1 329 330 1 330 331 1 331 332 1;
+	setAttr ".ed[332:497]" 332 333 1 333 334 1 334 335 1 335 336 1 336 337 1 337 338 1
+		 338 339 1 339 320 1 340 341 1 341 342 1 342 343 1 343 344 1 344 345 1 345 346 1 346 347 1
+		 347 348 1 348 349 1 349 350 1 350 351 1 351 352 1 352 353 1 353 354 1 354 355 1 355 356 1
+		 356 357 1 357 358 1 358 359 1 359 340 1 360 361 1 361 362 1 362 363 1 363 364 1 364 365 1
+		 365 366 1 366 367 1 367 368 1 368 369 1 369 370 1 370 371 1 371 372 1 372 373 1 373 374 1
+		 374 375 1 375 376 1 376 377 1 377 378 1 378 379 1 379 360 1 0 20 1 1 21 1 2 22 1
+		 3 23 1 4 24 1 5 25 1 6 26 1 7 27 1 8 28 1 9 29 1 10 30 1 11 31 1 12 32 1 13 33 1
+		 14 34 1 15 35 1 16 36 1 17 37 1 18 38 1 19 39 1 20 40 1 21 41 1 22 42 1 23 43 1 24 44 1
+		 25 45 1 26 46 1 27 47 1 28 48 1 29 49 1 30 50 1 31 51 1 32 52 1 33 53 1 34 54 1 35 55 1
+		 36 56 1 37 57 1 38 58 1 39 59 1 40 60 1 41 61 1 42 62 1 43 63 1 44 64 1 45 65 1 46 66 1
+		 47 67 1 48 68 1 49 69 1 50 70 1 51 71 1 52 72 1 53 73 1 54 74 1 55 75 1 56 76 1 57 77 1
+		 58 78 1 59 79 1 60 80 1 61 81 1 62 82 1 63 83 1 64 84 1 65 85 1 66 86 1 67 87 1 68 88 1
+		 69 89 1 70 90 1 71 91 1 72 92 1 73 93 1 74 94 1 75 95 1 76 96 1 77 97 1 78 98 1 79 99 1
+		 80 100 1 81 101 1 82 102 1 83 103 1 84 104 1 85 105 1 86 106 1 87 107 1 88 108 1
+		 89 109 1 90 110 1 91 111 1 92 112 1 93 113 1 94 114 1 95 115 1 96 116 1 97 117 1
+		 98 118 1 99 119 1 100 120 1 101 121 1 102 122 1 103 123 1 104 124 1 105 125 1 106 126 1
+		 107 127 1 108 128 1 109 129 1 110 130 1 111 131 1 112 132 1 113 133 1 114 134 1 115 135 1
+		 116 136 1 117 137 1;
+	setAttr ".ed[498:663]" 118 138 1 119 139 1 120 140 1 121 141 1 122 142 1 123 143 1
+		 124 144 1 125 145 1 126 146 1 127 147 1 128 148 1 129 149 1 130 150 1 131 151 1 132 152 1
+		 133 153 1 134 154 1 135 155 1 136 156 1 137 157 1 138 158 1 139 159 1 140 160 1 141 161 1
+		 142 162 1 143 163 1 144 164 1 145 165 1 146 166 1 147 167 1 148 168 1 149 169 1 150 170 1
+		 151 171 1 152 172 1 153 173 1 154 174 1 155 175 1 156 176 1 157 177 1 158 178 1 159 179 1
+		 160 180 1 161 181 1 162 182 1 163 183 1 164 184 1 165 185 1 166 186 1 167 187 1 168 188 1
+		 169 189 1 170 190 1 171 191 1 172 192 1 173 193 1 174 194 1 175 195 1 176 196 1 177 197 1
+		 178 198 1 179 199 1 180 200 1 181 201 1 182 202 1 183 203 1 184 204 1 185 205 1 186 206 1
+		 187 207 1 188 208 1 189 209 1 190 210 1 191 211 1 192 212 1 193 213 1 194 214 1 195 215 1
+		 196 216 1 197 217 1 198 218 1 199 219 1 200 220 1 201 221 1 202 222 1 203 223 1 204 224 1
+		 205 225 1 206 226 1 207 227 1 208 228 1 209 229 1 210 230 1 211 231 1 212 232 1 213 233 1
+		 214 234 1 215 235 1 216 236 1 217 237 1 218 238 1 219 239 1 220 240 1 221 241 1 222 242 1
+		 223 243 1 224 244 1 225 245 1 226 246 1 227 247 1 228 248 1 229 249 1 230 250 1 231 251 1
+		 232 252 1 233 253 1 234 254 1 235 255 1 236 256 1 237 257 1 238 258 1 239 259 1 240 260 1
+		 241 261 1 242 262 1 243 263 1 244 264 1 245 265 1 246 266 1 247 267 1 248 268 1 249 269 1
+		 250 270 1 251 271 1 252 272 1 253 273 1 254 274 1 255 275 1 256 276 1 257 277 1 258 278 1
+		 259 279 1 260 280 1 261 281 1 262 282 1 263 283 1 264 284 1 265 285 1 266 286 1 267 287 1
+		 268 288 1 269 289 1 270 290 1 271 291 1 272 292 1 273 293 1 274 294 1 275 295 1 276 296 1
+		 277 297 1 278 298 1 279 299 1 280 300 1 281 301 1 282 302 1 283 303 1;
+	setAttr ".ed[664:779]" 284 304 1 285 305 1 286 306 1 287 307 1 288 308 1 289 309 1
+		 290 310 1 291 311 1 292 312 1 293 313 1 294 314 1 295 315 1 296 316 1 297 317 1 298 318 1
+		 299 319 1 300 320 1 301 321 1 302 322 1 303 323 1 304 324 1 305 325 1 306 326 1 307 327 1
+		 308 328 1 309 329 1 310 330 1 311 331 1 312 332 1 313 333 1 314 334 1 315 335 1 316 336 1
+		 317 337 1 318 338 1 319 339 1 320 340 1 321 341 1 322 342 1 323 343 1 324 344 1 325 345 1
+		 326 346 1 327 347 1 328 348 1 329 349 1 330 350 1 331 351 1 332 352 1 333 353 1 334 354 1
+		 335 355 1 336 356 1 337 357 1 338 358 1 339 359 1 340 360 1 341 361 1 342 362 1 343 363 1
+		 344 364 1 345 365 1 346 366 1 347 367 1 348 368 1 349 369 1 350 370 1 351 371 1 352 372 1
+		 353 373 1 354 374 1 355 375 1 356 376 1 357 377 1 358 378 1 359 379 1 380 0 1 380 1 1
+		 380 2 1 380 3 1 380 4 1 380 5 1 380 6 1 380 7 1 380 8 1 380 9 1 380 10 1 380 11 1
+		 380 12 1 380 13 1 380 14 1 380 15 1 380 16 1 380 17 1 380 18 1 380 19 1 360 381 1
+		 361 381 1 362 381 1 363 381 1 364 381 1 365 381 1 366 381 1 367 381 1 368 381 1 369 381 1
+		 370 381 1 371 381 1 372 381 1 373 381 1 374 381 1 375 381 1 376 381 1 377 381 1 378 381 1
+		 379 381 1;
+	setAttr -s 400 -ch 1560 ".fc[0:399]" -type "polyFaces" 
+		f 4 0 381 -21 -381
+		mu 0 4 0 1 22 21
+		f 4 1 382 -22 -382
+		mu 0 4 1 2 23 22
+		f 4 2 383 -23 -383
+		mu 0 4 2 3 24 23
+		f 4 3 384 -24 -384
+		mu 0 4 3 4 25 24
+		f 4 4 385 -25 -385
+		mu 0 4 4 5 26 25
+		f 4 5 386 -26 -386
+		mu 0 4 5 6 27 26
+		f 4 6 387 -27 -387
+		mu 0 4 6 7 28 27
+		f 4 7 388 -28 -388
+		mu 0 4 7 8 29 28
+		f 4 8 389 -29 -389
+		mu 0 4 8 9 30 29
+		f 4 9 390 -30 -390
+		mu 0 4 9 10 31 30
+		f 4 10 391 -31 -391
+		mu 0 4 10 11 32 31
+		f 4 11 392 -32 -392
+		mu 0 4 11 12 33 32
+		f 4 12 393 -33 -393
+		mu 0 4 12 13 34 33
+		f 4 13 394 -34 -394
+		mu 0 4 13 14 35 34
+		f 4 14 395 -35 -395
+		mu 0 4 14 15 36 35
+		f 4 15 396 -36 -396
+		mu 0 4 15 16 37 36
+		f 4 16 397 -37 -397
+		mu 0 4 16 17 38 37
+		f 4 17 398 -38 -398
+		mu 0 4 17 18 39 38
+		f 4 18 399 -39 -399
+		mu 0 4 18 19 40 39
+		f 4 19 380 -40 -400
+		mu 0 4 19 20 41 40
+		f 4 20 401 -41 -401
+		mu 0 4 21 22 43 42
+		f 4 21 402 -42 -402
+		mu 0 4 22 23 44 43
+		f 4 22 403 -43 -403
+		mu 0 4 23 24 45 44
+		f 4 23 404 -44 -404
+		mu 0 4 24 25 46 45
+		f 4 24 405 -45 -405
+		mu 0 4 25 26 47 46
+		f 4 25 406 -46 -406
+		mu 0 4 26 27 48 47
+		f 4 26 407 -47 -407
+		mu 0 4 27 28 49 48
+		f 4 27 408 -48 -408
+		mu 0 4 28 29 50 49
+		f 4 28 409 -49 -409
+		mu 0 4 29 30 51 50
+		f 4 29 410 -50 -410
+		mu 0 4 30 31 52 51
+		f 4 30 411 -51 -411
+		mu 0 4 31 32 53 52
+		f 4 31 412 -52 -412
+		mu 0 4 32 33 54 53
+		f 4 32 413 -53 -413
+		mu 0 4 33 34 55 54
+		f 4 33 414 -54 -414
+		mu 0 4 34 35 56 55
+		f 4 34 415 -55 -415
+		mu 0 4 35 36 57 56
+		f 4 35 416 -56 -416
+		mu 0 4 36 37 58 57
+		f 4 36 417 -57 -417
+		mu 0 4 37 38 59 58
+		f 4 37 418 -58 -418
+		mu 0 4 38 39 60 59
+		f 4 38 419 -59 -419
+		mu 0 4 39 40 61 60
+		f 4 39 400 -60 -420
+		mu 0 4 40 41 62 61
+		f 4 40 421 -61 -421
+		mu 0 4 42 43 64 63
+		f 4 41 422 -62 -422
+		mu 0 4 43 44 65 64
+		f 4 42 423 -63 -423
+		mu 0 4 44 45 66 65
+		f 4 43 424 -64 -424
+		mu 0 4 45 46 67 66
+		f 4 44 425 -65 -425
+		mu 0 4 46 47 68 67
+		f 4 45 426 -66 -426
+		mu 0 4 47 48 69 68
+		f 4 46 427 -67 -427
+		mu 0 4 48 49 70 69
+		f 4 47 428 -68 -428
+		mu 0 4 49 50 71 70
+		f 4 48 429 -69 -429
+		mu 0 4 50 51 72 71
+		f 4 49 430 -70 -430
+		mu 0 4 51 52 73 72
+		f 4 50 431 -71 -431
+		mu 0 4 52 53 74 73
+		f 4 51 432 -72 -432
+		mu 0 4 53 54 75 74
+		f 4 52 433 -73 -433
+		mu 0 4 54 55 76 75
+		f 4 53 434 -74 -434
+		mu 0 4 55 56 77 76
+		f 4 54 435 -75 -435
+		mu 0 4 56 57 78 77
+		f 4 55 436 -76 -436
+		mu 0 4 57 58 79 78
+		f 4 56 437 -77 -437
+		mu 0 4 58 59 80 79
+		f 4 57 438 -78 -438
+		mu 0 4 59 60 81 80
+		f 4 58 439 -79 -439
+		mu 0 4 60 61 82 81
+		f 4 59 420 -80 -440
+		mu 0 4 61 62 83 82
+		f 4 60 441 -81 -441
+		mu 0 4 63 64 85 84
+		f 4 61 442 -82 -442
+		mu 0 4 64 65 86 85
+		f 4 62 443 -83 -443
+		mu 0 4 65 66 87 86
+		f 4 63 444 -84 -444
+		mu 0 4 66 67 88 87
+		f 4 64 445 -85 -445
+		mu 0 4 67 68 89 88
+		f 4 65 446 -86 -446
+		mu 0 4 68 69 90 89
+		f 4 66 447 -87 -447
+		mu 0 4 69 70 91 90
+		f 4 67 448 -88 -448
+		mu 0 4 70 71 92 91
+		f 4 68 449 -89 -449
+		mu 0 4 71 72 93 92
+		f 4 69 450 -90 -450
+		mu 0 4 72 73 94 93
+		f 4 70 451 -91 -451
+		mu 0 4 73 74 95 94
+		f 4 71 452 -92 -452
+		mu 0 4 74 75 96 95
+		f 4 72 453 -93 -453
+		mu 0 4 75 76 97 96
+		f 4 73 454 -94 -454
+		mu 0 4 76 77 98 97
+		f 4 74 455 -95 -455
+		mu 0 4 77 78 99 98
+		f 4 75 456 -96 -456
+		mu 0 4 78 79 100 99
+		f 4 76 457 -97 -457
+		mu 0 4 79 80 101 100
+		f 4 77 458 -98 -458
+		mu 0 4 80 81 102 101
+		f 4 78 459 -99 -459
+		mu 0 4 81 82 103 102
+		f 4 79 440 -100 -460
+		mu 0 4 82 83 104 103
+		f 4 80 461 -101 -461
+		mu 0 4 84 85 106 105
+		f 4 81 462 -102 -462
+		mu 0 4 85 86 107 106
+		f 4 82 463 -103 -463
+		mu 0 4 86 87 108 107
+		f 4 83 464 -104 -464
+		mu 0 4 87 88 109 108
+		f 4 84 465 -105 -465
+		mu 0 4 88 89 110 109
+		f 4 85 466 -106 -466
+		mu 0 4 89 90 111 110
+		f 4 86 467 -107 -467
+		mu 0 4 90 91 112 111
+		f 4 87 468 -108 -468
+		mu 0 4 91 92 113 112
+		f 4 88 469 -109 -469
+		mu 0 4 92 93 114 113
+		f 4 89 470 -110 -470
+		mu 0 4 93 94 115 114
+		f 4 90 471 -111 -471
+		mu 0 4 94 95 116 115
+		f 4 91 472 -112 -472
+		mu 0 4 95 96 117 116
+		f 4 92 473 -113 -473
+		mu 0 4 96 97 118 117
+		f 4 93 474 -114 -474
+		mu 0 4 97 98 119 118
+		f 4 94 475 -115 -475
+		mu 0 4 98 99 120 119
+		f 4 95 476 -116 -476
+		mu 0 4 99 100 121 120
+		f 4 96 477 -117 -477
+		mu 0 4 100 101 122 121
+		f 4 97 478 -118 -478
+		mu 0 4 101 102 123 122
+		f 4 98 479 -119 -479
+		mu 0 4 102 103 124 123
+		f 4 99 460 -120 -480
+		mu 0 4 103 104 125 124
+		f 4 100 481 -121 -481
+		mu 0 4 105 106 127 126
+		f 4 101 482 -122 -482
+		mu 0 4 106 107 128 127
+		f 4 102 483 -123 -483
+		mu 0 4 107 108 129 128
+		f 4 103 484 -124 -484
+		mu 0 4 108 109 130 129
+		f 4 104 485 -125 -485
+		mu 0 4 109 110 131 130
+		f 4 105 486 -126 -486
+		mu 0 4 110 111 132 131
+		f 4 106 487 -127 -487
+		mu 0 4 111 112 133 132
+		f 4 107 488 -128 -488
+		mu 0 4 112 113 134 133
+		f 4 108 489 -129 -489
+		mu 0 4 113 114 135 134
+		f 4 109 490 -130 -490
+		mu 0 4 114 115 136 135
+		f 4 110 491 -131 -491
+		mu 0 4 115 116 137 136
+		f 4 111 492 -132 -492
+		mu 0 4 116 117 138 137
+		f 4 112 493 -133 -493
+		mu 0 4 117 118 139 138
+		f 4 113 494 -134 -494
+		mu 0 4 118 119 140 139
+		f 4 114 495 -135 -495
+		mu 0 4 119 120 141 140
+		f 4 115 496 -136 -496
+		mu 0 4 120 121 142 141
+		f 4 116 497 -137 -497
+		mu 0 4 121 122 143 142
+		f 4 117 498 -138 -498
+		mu 0 4 122 123 144 143
+		f 4 118 499 -139 -499
+		mu 0 4 123 124 145 144
+		f 4 119 480 -140 -500
+		mu 0 4 124 125 146 145
+		f 4 120 501 -141 -501
+		mu 0 4 126 127 148 147
+		f 4 121 502 -142 -502
+		mu 0 4 127 128 149 148
+		f 4 122 503 -143 -503
+		mu 0 4 128 129 150 149
+		f 4 123 504 -144 -504
+		mu 0 4 129 130 151 150
+		f 4 124 505 -145 -505
+		mu 0 4 130 131 152 151
+		f 4 125 506 -146 -506
+		mu 0 4 131 132 153 152
+		f 4 126 507 -147 -507
+		mu 0 4 132 133 154 153
+		f 4 127 508 -148 -508
+		mu 0 4 133 134 155 154
+		f 4 128 509 -149 -509
+		mu 0 4 134 135 156 155
+		f 4 129 510 -150 -510
+		mu 0 4 135 136 157 156
+		f 4 130 511 -151 -511
+		mu 0 4 136 137 158 157
+		f 4 131 512 -152 -512
+		mu 0 4 137 138 159 158
+		f 4 132 513 -153 -513
+		mu 0 4 138 139 160 159
+		f 4 133 514 -154 -514
+		mu 0 4 139 140 161 160
+		f 4 134 515 -155 -515
+		mu 0 4 140 141 162 161
+		f 4 135 516 -156 -516
+		mu 0 4 141 142 163 162
+		f 4 136 517 -157 -517
+		mu 0 4 142 143 164 163
+		f 4 137 518 -158 -518
+		mu 0 4 143 144 165 164
+		f 4 138 519 -159 -519
+		mu 0 4 144 145 166 165
+		f 4 139 500 -160 -520
+		mu 0 4 145 146 167 166
+		f 4 140 521 -161 -521
+		mu 0 4 147 148 169 168
+		f 4 141 522 -162 -522
+		mu 0 4 148 149 170 169
+		f 4 142 523 -163 -523
+		mu 0 4 149 150 171 170
+		f 4 143 524 -164 -524
+		mu 0 4 150 151 172 171
+		f 4 144 525 -165 -525
+		mu 0 4 151 152 173 172
+		f 4 145 526 -166 -526
+		mu 0 4 152 153 174 173
+		f 4 146 527 -167 -527
+		mu 0 4 153 154 175 174
+		f 4 147 528 -168 -528
+		mu 0 4 154 155 176 175
+		f 4 148 529 -169 -529
+		mu 0 4 155 156 177 176
+		f 4 149 530 -170 -530
+		mu 0 4 156 157 178 177
+		f 4 150 531 -171 -531
+		mu 0 4 157 158 179 178
+		f 4 151 532 -172 -532
+		mu 0 4 158 159 180 179
+		f 4 152 533 -173 -533
+		mu 0 4 159 160 181 180
+		f 4 153 534 -174 -534
+		mu 0 4 160 161 182 181
+		f 4 154 535 -175 -535
+		mu 0 4 161 162 183 182
+		f 4 155 536 -176 -536
+		mu 0 4 162 163 184 183
+		f 4 156 537 -177 -537
+		mu 0 4 163 164 185 184
+		f 4 157 538 -178 -538
+		mu 0 4 164 165 186 185
+		f 4 158 539 -179 -539
+		mu 0 4 165 166 187 186
+		f 4 159 520 -180 -540
+		mu 0 4 166 167 188 187
+		f 4 160 541 -181 -541
+		mu 0 4 168 169 190 189
+		f 4 161 542 -182 -542
+		mu 0 4 169 170 191 190
+		f 4 162 543 -183 -543
+		mu 0 4 170 171 192 191
+		f 4 163 544 -184 -544
+		mu 0 4 171 172 193 192
+		f 4 164 545 -185 -545
+		mu 0 4 172 173 194 193
+		f 4 165 546 -186 -546
+		mu 0 4 173 174 195 194
+		f 4 166 547 -187 -547
+		mu 0 4 174 175 196 195
+		f 4 167 548 -188 -548
+		mu 0 4 175 176 197 196
+		f 4 168 549 -189 -549
+		mu 0 4 176 177 198 197
+		f 4 169 550 -190 -550
+		mu 0 4 177 178 199 198
+		f 4 170 551 -191 -551
+		mu 0 4 178 179 200 199
+		f 4 171 552 -192 -552
+		mu 0 4 179 180 201 200
+		f 4 172 553 -193 -553
+		mu 0 4 180 181 202 201
+		f 4 173 554 -194 -554
+		mu 0 4 181 182 203 202
+		f 4 174 555 -195 -555
+		mu 0 4 182 183 204 203
+		f 4 175 556 -196 -556
+		mu 0 4 183 184 205 204
+		f 4 176 557 -197 -557
+		mu 0 4 184 185 206 205
+		f 4 177 558 -198 -558
+		mu 0 4 185 186 207 206
+		f 4 178 559 -199 -559
+		mu 0 4 186 187 208 207
+		f 4 179 540 -200 -560
+		mu 0 4 187 188 209 208
+		f 4 180 561 -201 -561
+		mu 0 4 189 190 211 210
+		f 4 181 562 -202 -562
+		mu 0 4 190 191 212 211
+		f 4 182 563 -203 -563
+		mu 0 4 191 192 213 212
+		f 4 183 564 -204 -564
+		mu 0 4 192 193 214 213
+		f 4 184 565 -205 -565
+		mu 0 4 193 194 215 214
+		f 4 185 566 -206 -566
+		mu 0 4 194 195 216 215
+		f 4 186 567 -207 -567
+		mu 0 4 195 196 217 216
+		f 4 187 568 -208 -568
+		mu 0 4 196 197 218 217
+		f 4 188 569 -209 -569
+		mu 0 4 197 198 219 218
+		f 4 189 570 -210 -570
+		mu 0 4 198 199 220 219
+		f 4 190 571 -211 -571
+		mu 0 4 199 200 221 220
+		f 4 191 572 -212 -572
+		mu 0 4 200 201 222 221
+		f 4 192 573 -213 -573
+		mu 0 4 201 202 223 222
+		f 4 193 574 -214 -574
+		mu 0 4 202 203 224 223
+		f 4 194 575 -215 -575
+		mu 0 4 203 204 225 224
+		f 4 195 576 -216 -576
+		mu 0 4 204 205 226 225
+		f 4 196 577 -217 -577
+		mu 0 4 205 206 227 226
+		f 4 197 578 -218 -578
+		mu 0 4 206 207 228 227
+		f 4 198 579 -219 -579
+		mu 0 4 207 208 229 228
+		f 4 199 560 -220 -580
+		mu 0 4 208 209 230 229
+		f 4 200 581 -221 -581
+		mu 0 4 210 211 232 231
+		f 4 201 582 -222 -582
+		mu 0 4 211 212 233 232
+		f 4 202 583 -223 -583
+		mu 0 4 212 213 234 233
+		f 4 203 584 -224 -584
+		mu 0 4 213 214 235 234
+		f 4 204 585 -225 -585
+		mu 0 4 214 215 236 235
+		f 4 205 586 -226 -586
+		mu 0 4 215 216 237 236
+		f 4 206 587 -227 -587
+		mu 0 4 216 217 238 237
+		f 4 207 588 -228 -588
+		mu 0 4 217 218 239 238
+		f 4 208 589 -229 -589
+		mu 0 4 218 219 240 239
+		f 4 209 590 -230 -590
+		mu 0 4 219 220 241 240
+		f 4 210 591 -231 -591
+		mu 0 4 220 221 242 241
+		f 4 211 592 -232 -592
+		mu 0 4 221 222 243 242
+		f 4 212 593 -233 -593
+		mu 0 4 222 223 244 243
+		f 4 213 594 -234 -594
+		mu 0 4 223 224 245 244
+		f 4 214 595 -235 -595
+		mu 0 4 224 225 246 245
+		f 4 215 596 -236 -596
+		mu 0 4 225 226 247 246
+		f 4 216 597 -237 -597
+		mu 0 4 226 227 248 247
+		f 4 217 598 -238 -598
+		mu 0 4 227 228 249 248
+		f 4 218 599 -239 -599
+		mu 0 4 228 229 250 249
+		f 4 219 580 -240 -600
+		mu 0 4 229 230 251 250
+		f 4 220 601 -241 -601
+		mu 0 4 231 232 253 252
+		f 4 221 602 -242 -602
+		mu 0 4 232 233 254 253
+		f 4 222 603 -243 -603
+		mu 0 4 233 234 255 254
+		f 4 223 604 -244 -604
+		mu 0 4 234 235 256 255
+		f 4 224 605 -245 -605
+		mu 0 4 235 236 257 256
+		f 4 225 606 -246 -606
+		mu 0 4 236 237 258 257
+		f 4 226 607 -247 -607
+		mu 0 4 237 238 259 258
+		f 4 227 608 -248 -608
+		mu 0 4 238 239 260 259
+		f 4 228 609 -249 -609
+		mu 0 4 239 240 261 260
+		f 4 229 610 -250 -610
+		mu 0 4 240 241 262 261
+		f 4 230 611 -251 -611
+		mu 0 4 241 242 263 262
+		f 4 231 612 -252 -612
+		mu 0 4 242 243 264 263
+		f 4 232 613 -253 -613
+		mu 0 4 243 244 265 264
+		f 4 233 614 -254 -614
+		mu 0 4 244 245 266 265
+		f 4 234 615 -255 -615
+		mu 0 4 245 246 267 266
+		f 4 235 616 -256 -616
+		mu 0 4 246 247 268 267
+		f 4 236 617 -257 -617
+		mu 0 4 247 248 269 268
+		f 4 237 618 -258 -618
+		mu 0 4 248 249 270 269
+		f 4 238 619 -259 -619
+		mu 0 4 249 250 271 270
+		f 4 239 600 -260 -620
+		mu 0 4 250 251 272 271
+		f 4 240 621 -261 -621
+		mu 0 4 252 253 274 273
+		f 4 241 622 -262 -622
+		mu 0 4 253 254 275 274
+		f 4 242 623 -263 -623
+		mu 0 4 254 255 276 275
+		f 4 243 624 -264 -624
+		mu 0 4 255 256 277 276
+		f 4 244 625 -265 -625
+		mu 0 4 256 257 278 277
+		f 4 245 626 -266 -626
+		mu 0 4 257 258 279 278
+		f 4 246 627 -267 -627
+		mu 0 4 258 259 280 279
+		f 4 247 628 -268 -628
+		mu 0 4 259 260 281 280
+		f 4 248 629 -269 -629
+		mu 0 4 260 261 282 281
+		f 4 249 630 -270 -630
+		mu 0 4 261 262 283 282
+		f 4 250 631 -271 -631
+		mu 0 4 262 263 284 283
+		f 4 251 632 -272 -632
+		mu 0 4 263 264 285 284
+		f 4 252 633 -273 -633
+		mu 0 4 264 265 286 285
+		f 4 253 634 -274 -634
+		mu 0 4 265 266 287 286
+		f 4 254 635 -275 -635
+		mu 0 4 266 267 288 287
+		f 4 255 636 -276 -636
+		mu 0 4 267 268 289 288
+		f 4 256 637 -277 -637
+		mu 0 4 268 269 290 289
+		f 4 257 638 -278 -638
+		mu 0 4 269 270 291 290
+		f 4 258 639 -279 -639
+		mu 0 4 270 271 292 291
+		f 4 259 620 -280 -640
+		mu 0 4 271 272 293 292
+		f 4 260 641 -281 -641
+		mu 0 4 273 274 295 294
+		f 4 261 642 -282 -642
+		mu 0 4 274 275 296 295
+		f 4 262 643 -283 -643
+		mu 0 4 275 276 297 296
+		f 4 263 644 -284 -644
+		mu 0 4 276 277 298 297
+		f 4 264 645 -285 -645
+		mu 0 4 277 278 299 298
+		f 4 265 646 -286 -646
+		mu 0 4 278 279 300 299
+		f 4 266 647 -287 -647
+		mu 0 4 279 280 301 300
+		f 4 267 648 -288 -648
+		mu 0 4 280 281 302 301
+		f 4 268 649 -289 -649
+		mu 0 4 281 282 303 302
+		f 4 269 650 -290 -650
+		mu 0 4 282 283 304 303
+		f 4 270 651 -291 -651
+		mu 0 4 283 284 305 304
+		f 4 271 652 -292 -652
+		mu 0 4 284 285 306 305
+		f 4 272 653 -293 -653
+		mu 0 4 285 286 307 306
+		f 4 273 654 -294 -654
+		mu 0 4 286 287 308 307
+		f 4 274 655 -295 -655
+		mu 0 4 287 288 309 308
+		f 4 275 656 -296 -656
+		mu 0 4 288 289 310 309
+		f 4 276 657 -297 -657
+		mu 0 4 289 290 311 310
+		f 4 277 658 -298 -658
+		mu 0 4 290 291 312 311
+		f 4 278 659 -299 -659
+		mu 0 4 291 292 313 312
+		f 4 279 640 -300 -660
+		mu 0 4 292 293 314 313
+		f 4 280 661 -301 -661
+		mu 0 4 294 295 316 315
+		f 4 281 662 -302 -662
+		mu 0 4 295 296 317 316
+		f 4 282 663 -303 -663
+		mu 0 4 296 297 318 317
+		f 4 283 664 -304 -664
+		mu 0 4 297 298 319 318
+		f 4 284 665 -305 -665
+		mu 0 4 298 299 320 319
+		f 4 285 666 -306 -666
+		mu 0 4 299 300 321 320
+		f 4 286 667 -307 -667
+		mu 0 4 300 301 322 321
+		f 4 287 668 -308 -668
+		mu 0 4 301 302 323 322
+		f 4 288 669 -309 -669
+		mu 0 4 302 303 324 323
+		f 4 289 670 -310 -670
+		mu 0 4 303 304 325 324
+		f 4 290 671 -311 -671
+		mu 0 4 304 305 326 325
+		f 4 291 672 -312 -672
+		mu 0 4 305 306 327 326
+		f 4 292 673 -313 -673
+		mu 0 4 306 307 328 327
+		f 4 293 674 -314 -674
+		mu 0 4 307 308 329 328
+		f 4 294 675 -315 -675
+		mu 0 4 308 309 330 329
+		f 4 295 676 -316 -676
+		mu 0 4 309 310 331 330
+		f 4 296 677 -317 -677
+		mu 0 4 310 311 332 331
+		f 4 297 678 -318 -678
+		mu 0 4 311 312 333 332
+		f 4 298 679 -319 -679
+		mu 0 4 312 313 334 333
+		f 4 299 660 -320 -680
+		mu 0 4 313 314 335 334
+		f 4 300 681 -321 -681
+		mu 0 4 315 316 337 336
+		f 4 301 682 -322 -682
+		mu 0 4 316 317 338 337
+		f 4 302 683 -323 -683
+		mu 0 4 317 318 339 338
+		f 4 303 684 -324 -684
+		mu 0 4 318 319 340 339
+		f 4 304 685 -325 -685
+		mu 0 4 319 320 341 340
+		f 4 305 686 -326 -686
+		mu 0 4 320 321 342 341
+		f 4 306 687 -327 -687
+		mu 0 4 321 322 343 342
+		f 4 307 688 -328 -688
+		mu 0 4 322 323 344 343
+		f 4 308 689 -329 -689
+		mu 0 4 323 324 345 344
+		f 4 309 690 -330 -690
+		mu 0 4 324 325 346 345
+		f 4 310 691 -331 -691
+		mu 0 4 325 326 347 346
+		f 4 311 692 -332 -692
+		mu 0 4 326 327 348 347
+		f 4 312 693 -333 -693
+		mu 0 4 327 328 349 348
+		f 4 313 694 -334 -694
+		mu 0 4 328 329 350 349
+		f 4 314 695 -335 -695
+		mu 0 4 329 330 351 350
+		f 4 315 696 -336 -696
+		mu 0 4 330 331 352 351
+		f 4 316 697 -337 -697
+		mu 0 4 331 332 353 352
+		f 4 317 698 -338 -698
+		mu 0 4 332 333 354 353
+		f 4 318 699 -339 -699
+		mu 0 4 333 334 355 354
+		f 4 319 680 -340 -700
+		mu 0 4 334 335 356 355
+		f 4 320 701 -341 -701
+		mu 0 4 336 337 358 357
+		f 4 321 702 -342 -702
+		mu 0 4 337 338 359 358
+		f 4 322 703 -343 -703
+		mu 0 4 338 339 360 359
+		f 4 323 704 -344 -704
+		mu 0 4 339 340 361 360
+		f 4 324 705 -345 -705
+		mu 0 4 340 341 362 361
+		f 4 325 706 -346 -706
+		mu 0 4 341 342 363 362
+		f 4 326 707 -347 -707
+		mu 0 4 342 343 364 363
+		f 4 327 708 -348 -708
+		mu 0 4 343 344 365 364
+		f 4 328 709 -349 -709
+		mu 0 4 344 345 366 365
+		f 4 329 710 -350 -710
+		mu 0 4 345 346 367 366
+		f 4 330 711 -351 -711
+		mu 0 4 346 347 368 367
+		f 4 331 712 -352 -712
+		mu 0 4 347 348 369 368
+		f 4 332 713 -353 -713
+		mu 0 4 348 349 370 369
+		f 4 333 714 -354 -714
+		mu 0 4 349 350 371 370
+		f 4 334 715 -355 -715
+		mu 0 4 350 351 372 371
+		f 4 335 716 -356 -716
+		mu 0 4 351 352 373 372
+		f 4 336 717 -357 -717
+		mu 0 4 352 353 374 373
+		f 4 337 718 -358 -718
+		mu 0 4 353 354 375 374
+		f 4 338 719 -359 -719
+		mu 0 4 354 355 376 375
+		f 4 339 700 -360 -720
+		mu 0 4 355 356 377 376
+		f 4 340 721 -361 -721
+		mu 0 4 357 358 379 378
+		f 4 341 722 -362 -722
+		mu 0 4 358 359 380 379
+		f 4 342 723 -363 -723
+		mu 0 4 359 360 381 380
+		f 4 343 724 -364 -724
+		mu 0 4 360 361 382 381
+		f 4 344 725 -365 -725
+		mu 0 4 361 362 383 382
+		f 4 345 726 -366 -726
+		mu 0 4 362 363 384 383
+		f 4 346 727 -367 -727
+		mu 0 4 363 364 385 384
+		f 4 347 728 -368 -728
+		mu 0 4 364 365 386 385
+		f 4 348 729 -369 -729
+		mu 0 4 365 366 387 386
+		f 4 349 730 -370 -730
+		mu 0 4 366 367 388 387
+		f 4 350 731 -371 -731
+		mu 0 4 367 368 389 388
+		f 4 351 732 -372 -732
+		mu 0 4 368 369 390 389
+		f 4 352 733 -373 -733
+		mu 0 4 369 370 391 390
+		f 4 353 734 -374 -734
+		mu 0 4 370 371 392 391
+		f 4 354 735 -375 -735
+		mu 0 4 371 372 393 392
+		f 4 355 736 -376 -736
+		mu 0 4 372 373 394 393
+		f 4 356 737 -377 -737
+		mu 0 4 373 374 395 394
+		f 4 357 738 -378 -738
+		mu 0 4 374 375 396 395
+		f 4 358 739 -379 -739
+		mu 0 4 375 376 397 396
+		f 4 359 720 -380 -740
+		mu 0 4 376 377 398 397
+		f 3 -1 -741 741
+		mu 0 3 1 0 399
+		f 3 -2 -742 742
+		mu 0 3 2 1 400
+		f 3 -3 -743 743
+		mu 0 3 3 2 401
+		f 3 -4 -744 744
+		mu 0 3 4 3 402
+		f 3 -5 -745 745
+		mu 0 3 5 4 403
+		f 3 -6 -746 746
+		mu 0 3 6 5 404
+		f 3 -7 -747 747
+		mu 0 3 7 6 405
+		f 3 -8 -748 748
+		mu 0 3 8 7 406
+		f 3 -9 -749 749
+		mu 0 3 9 8 407
+		f 3 -10 -750 750
+		mu 0 3 10 9 408
+		f 3 -11 -751 751
+		mu 0 3 11 10 409
+		f 3 -12 -752 752
+		mu 0 3 12 11 410
+		f 3 -13 -753 753
+		mu 0 3 13 12 411
+		f 3 -14 -754 754
+		mu 0 3 14 13 412
+		f 3 -15 -755 755
+		mu 0 3 15 14 413
+		f 3 -16 -756 756
+		mu 0 3 16 15 414
+		f 3 -17 -757 757
+		mu 0 3 17 16 415
+		f 3 -18 -758 758
+		mu 0 3 18 17 416
+		f 3 -19 -759 759
+		mu 0 3 19 18 417
+		f 3 -20 -760 740
+		mu 0 3 20 19 418
+		f 3 360 761 -761
+		mu 0 3 378 379 419
+		f 3 361 762 -762
+		mu 0 3 379 380 420
+		f 3 362 763 -763
+		mu 0 3 380 381 421
+		f 3 363 764 -764
+		mu 0 3 381 382 422
+		f 3 364 765 -765
+		mu 0 3 382 383 423
+		f 3 365 766 -766
+		mu 0 3 383 384 424
+		f 3 366 767 -767
+		mu 0 3 384 385 425
+		f 3 367 768 -768
+		mu 0 3 385 386 426
+		f 3 368 769 -769
+		mu 0 3 386 387 427
+		f 3 369 770 -770
+		mu 0 3 387 388 428
+		f 3 370 771 -771
+		mu 0 3 388 389 429
+		f 3 371 772 -772
+		mu 0 3 389 390 430
+		f 3 372 773 -773
+		mu 0 3 390 391 431
+		f 3 373 774 -774
+		mu 0 3 391 392 432
+		f 3 374 775 -775
+		mu 0 3 392 393 433
+		f 3 375 776 -776
+		mu 0 3 393 394 434
+		f 3 376 777 -777
+		mu 0 3 394 395 435
+		f 3 377 778 -778
+		mu 0 3 395 396 436
+		f 3 378 779 -779
+		mu 0 3 396 397 437
+		f 3 379 760 -780
+		mu 0 3 397 398 438;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pSphere9";
+	rename -uid "A5395AFE-47AF-D641-A8A0-F7BD85C603B5";
+	setAttr ".t" -type "double3" -4.1960148423287782 11.922073907382314 0.25325972981409028 ;
+	setAttr ".r" -type "double3" -1.3841432438831804 27.078534119184837 90.238975687831697 ;
+	setAttr ".s" -type "double3" 0.36277561894469207 0.33171423147023726 0.1227688286151382 ;
+createNode mesh -n "pSphereShape9" -p "pSphere9";
+	rename -uid "B86F0BD7-415D-0B75-447C-CBAF3E029BFD";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 439 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0 0.050000001 0.050000001 0.050000001
+		 0.1 0.050000001 0.15000001 0.050000001 0.2 0.050000001 0.25 0.050000001 0.30000001
+		 0.050000001 0.35000002 0.050000001 0.40000004 0.050000001 0.45000005 0.050000001
+		 0.50000006 0.050000001 0.55000007 0.050000001 0.60000008 0.050000001 0.6500001 0.050000001
+		 0.70000011 0.050000001 0.75000012 0.050000001 0.80000013 0.050000001 0.85000014 0.050000001
+		 0.90000015 0.050000001 0.95000017 0.050000001 1.000000119209 0.050000001 0 0.1 0.050000001
+		 0.1 0.1 0.1 0.15000001 0.1 0.2 0.1 0.25 0.1 0.30000001 0.1 0.35000002 0.1 0.40000004
+		 0.1 0.45000005 0.1 0.50000006 0.1 0.55000007 0.1 0.60000008 0.1 0.6500001 0.1 0.70000011
+		 0.1 0.75000012 0.1 0.80000013 0.1 0.85000014 0.1 0.90000015 0.1 0.95000017 0.1 1.000000119209
+		 0.1 0 0.15000001 0.050000001 0.15000001 0.1 0.15000001 0.15000001 0.15000001 0.2
+		 0.15000001 0.25 0.15000001 0.30000001 0.15000001 0.35000002 0.15000001 0.40000004
+		 0.15000001 0.45000005 0.15000001 0.50000006 0.15000001 0.55000007 0.15000001 0.60000008
+		 0.15000001 0.6500001 0.15000001 0.70000011 0.15000001 0.75000012 0.15000001 0.80000013
+		 0.15000001 0.85000014 0.15000001 0.90000015 0.15000001 0.95000017 0.15000001 1.000000119209
+		 0.15000001 0 0.2 0.050000001 0.2 0.1 0.2 0.15000001 0.2 0.2 0.2 0.25 0.2 0.30000001
+		 0.2 0.35000002 0.2 0.40000004 0.2 0.45000005 0.2 0.50000006 0.2 0.55000007 0.2 0.60000008
+		 0.2 0.6500001 0.2 0.70000011 0.2 0.75000012 0.2 0.80000013 0.2 0.85000014 0.2 0.90000015
+		 0.2 0.95000017 0.2 1.000000119209 0.2 0 0.25 0.050000001 0.25 0.1 0.25 0.15000001
+		 0.25 0.2 0.25 0.25 0.25 0.30000001 0.25 0.35000002 0.25 0.40000004 0.25 0.45000005
+		 0.25 0.50000006 0.25 0.55000007 0.25 0.60000008 0.25 0.6500001 0.25 0.70000011 0.25
+		 0.75000012 0.25 0.80000013 0.25 0.85000014 0.25 0.90000015 0.25 0.95000017 0.25 1.000000119209
+		 0.25 0 0.30000001 0.050000001 0.30000001 0.1 0.30000001 0.15000001 0.30000001 0.2
+		 0.30000001 0.25 0.30000001 0.30000001 0.30000001 0.35000002 0.30000001 0.40000004
+		 0.30000001 0.45000005 0.30000001 0.50000006 0.30000001 0.55000007 0.30000001 0.60000008
+		 0.30000001 0.6500001 0.30000001 0.70000011 0.30000001 0.75000012 0.30000001 0.80000013
+		 0.30000001 0.85000014 0.30000001 0.90000015 0.30000001 0.95000017 0.30000001 1.000000119209
+		 0.30000001 0 0.35000002 0.050000001 0.35000002 0.1 0.35000002 0.15000001 0.35000002
+		 0.2 0.35000002 0.25 0.35000002 0.30000001 0.35000002 0.35000002 0.35000002 0.40000004
+		 0.35000002 0.45000005 0.35000002 0.50000006 0.35000002 0.55000007 0.35000002 0.60000008
+		 0.35000002 0.6500001 0.35000002 0.70000011 0.35000002 0.75000012 0.35000002 0.80000013
+		 0.35000002 0.85000014 0.35000002 0.90000015 0.35000002 0.95000017 0.35000002 1.000000119209
+		 0.35000002 0 0.40000004 0.050000001 0.40000004 0.1 0.40000004 0.15000001 0.40000004
+		 0.2 0.40000004 0.25 0.40000004 0.30000001 0.40000004 0.35000002 0.40000004 0.40000004
+		 0.40000004 0.45000005 0.40000004 0.50000006 0.40000004 0.55000007 0.40000004 0.60000008
+		 0.40000004 0.6500001 0.40000004 0.70000011 0.40000004 0.75000012 0.40000004 0.80000013
+		 0.40000004 0.85000014 0.40000004 0.90000015 0.40000004 0.95000017 0.40000004 1.000000119209
+		 0.40000004 0 0.45000005 0.050000001 0.45000005 0.1 0.45000005 0.15000001 0.45000005
+		 0.2 0.45000005 0.25 0.45000005 0.30000001 0.45000005 0.35000002 0.45000005 0.40000004
+		 0.45000005 0.45000005 0.45000005 0.50000006 0.45000005 0.55000007 0.45000005 0.60000008
+		 0.45000005 0.6500001 0.45000005 0.70000011 0.45000005 0.75000012 0.45000005 0.80000013
+		 0.45000005 0.85000014 0.45000005 0.90000015 0.45000005 0.95000017 0.45000005 1.000000119209
+		 0.45000005 0 0.50000006 0.050000001 0.50000006 0.1 0.50000006 0.15000001 0.50000006
+		 0.2 0.50000006 0.25 0.50000006 0.30000001 0.50000006 0.35000002 0.50000006 0.40000004
+		 0.50000006 0.45000005 0.50000006 0.50000006 0.50000006 0.55000007 0.50000006 0.60000008
+		 0.50000006 0.6500001 0.50000006 0.70000011 0.50000006 0.75000012 0.50000006 0.80000013
+		 0.50000006 0.85000014 0.50000006 0.90000015 0.50000006 0.95000017 0.50000006 1.000000119209
+		 0.50000006 0 0.55000007 0.050000001 0.55000007 0.1 0.55000007 0.15000001 0.55000007
+		 0.2 0.55000007 0.25 0.55000007 0.30000001 0.55000007 0.35000002 0.55000007 0.40000004
+		 0.55000007 0.45000005 0.55000007 0.50000006 0.55000007 0.55000007 0.55000007 0.60000008
+		 0.55000007 0.6500001 0.55000007 0.70000011 0.55000007 0.75000012 0.55000007 0.80000013
+		 0.55000007 0.85000014 0.55000007 0.90000015 0.55000007 0.95000017 0.55000007 1.000000119209
+		 0.55000007 0 0.60000008 0.050000001 0.60000008 0.1 0.60000008 0.15000001 0.60000008
+		 0.2 0.60000008 0.25 0.60000008 0.30000001 0.60000008 0.35000002 0.60000008 0.40000004
+		 0.60000008 0.45000005 0.60000008 0.50000006 0.60000008 0.55000007 0.60000008 0.60000008
+		 0.60000008 0.6500001 0.60000008 0.70000011 0.60000008 0.75000012 0.60000008 0.80000013
+		 0.60000008 0.85000014 0.60000008 0.90000015 0.60000008;
+	setAttr ".uvst[0].uvsp[250:438]" 0.95000017 0.60000008 1.000000119209 0.60000008
+		 0 0.6500001 0.050000001 0.6500001 0.1 0.6500001 0.15000001 0.6500001 0.2 0.6500001
+		 0.25 0.6500001 0.30000001 0.6500001 0.35000002 0.6500001 0.40000004 0.6500001 0.45000005
+		 0.6500001 0.50000006 0.6500001 0.55000007 0.6500001 0.60000008 0.6500001 0.6500001
+		 0.6500001 0.70000011 0.6500001 0.75000012 0.6500001 0.80000013 0.6500001 0.85000014
+		 0.6500001 0.90000015 0.6500001 0.95000017 0.6500001 1.000000119209 0.6500001 0 0.70000011
+		 0.050000001 0.70000011 0.1 0.70000011 0.15000001 0.70000011 0.2 0.70000011 0.25 0.70000011
+		 0.30000001 0.70000011 0.35000002 0.70000011 0.40000004 0.70000011 0.45000005 0.70000011
+		 0.50000006 0.70000011 0.55000007 0.70000011 0.60000008 0.70000011 0.6500001 0.70000011
+		 0.70000011 0.70000011 0.75000012 0.70000011 0.80000013 0.70000011 0.85000014 0.70000011
+		 0.90000015 0.70000011 0.95000017 0.70000011 1.000000119209 0.70000011 0 0.75000012
+		 0.050000001 0.75000012 0.1 0.75000012 0.15000001 0.75000012 0.2 0.75000012 0.25 0.75000012
+		 0.30000001 0.75000012 0.35000002 0.75000012 0.40000004 0.75000012 0.45000005 0.75000012
+		 0.50000006 0.75000012 0.55000007 0.75000012 0.60000008 0.75000012 0.6500001 0.75000012
+		 0.70000011 0.75000012 0.75000012 0.75000012 0.80000013 0.75000012 0.85000014 0.75000012
+		 0.90000015 0.75000012 0.95000017 0.75000012 1.000000119209 0.75000012 0 0.80000013
+		 0.050000001 0.80000013 0.1 0.80000013 0.15000001 0.80000013 0.2 0.80000013 0.25 0.80000013
+		 0.30000001 0.80000013 0.35000002 0.80000013 0.40000004 0.80000013 0.45000005 0.80000013
+		 0.50000006 0.80000013 0.55000007 0.80000013 0.60000008 0.80000013 0.6500001 0.80000013
+		 0.70000011 0.80000013 0.75000012 0.80000013 0.80000013 0.80000013 0.85000014 0.80000013
+		 0.90000015 0.80000013 0.95000017 0.80000013 1.000000119209 0.80000013 0 0.85000014
+		 0.050000001 0.85000014 0.1 0.85000014 0.15000001 0.85000014 0.2 0.85000014 0.25 0.85000014
+		 0.30000001 0.85000014 0.35000002 0.85000014 0.40000004 0.85000014 0.45000005 0.85000014
+		 0.50000006 0.85000014 0.55000007 0.85000014 0.60000008 0.85000014 0.6500001 0.85000014
+		 0.70000011 0.85000014 0.75000012 0.85000014 0.80000013 0.85000014 0.85000014 0.85000014
+		 0.90000015 0.85000014 0.95000017 0.85000014 1.000000119209 0.85000014 0 0.90000015
+		 0.050000001 0.90000015 0.1 0.90000015 0.15000001 0.90000015 0.2 0.90000015 0.25 0.90000015
+		 0.30000001 0.90000015 0.35000002 0.90000015 0.40000004 0.90000015 0.45000005 0.90000015
+		 0.50000006 0.90000015 0.55000007 0.90000015 0.60000008 0.90000015 0.6500001 0.90000015
+		 0.70000011 0.90000015 0.75000012 0.90000015 0.80000013 0.90000015 0.85000014 0.90000015
+		 0.90000015 0.90000015 0.95000017 0.90000015 1.000000119209 0.90000015 0 0.95000017
+		 0.050000001 0.95000017 0.1 0.95000017 0.15000001 0.95000017 0.2 0.95000017 0.25 0.95000017
+		 0.30000001 0.95000017 0.35000002 0.95000017 0.40000004 0.95000017 0.45000005 0.95000017
+		 0.50000006 0.95000017 0.55000007 0.95000017 0.60000008 0.95000017 0.6500001 0.95000017
+		 0.70000011 0.95000017 0.75000012 0.95000017 0.80000013 0.95000017 0.85000014 0.95000017
+		 0.90000015 0.95000017 0.95000017 0.95000017 1.000000119209 0.95000017 0.025 0 0.075000003
+		 0 0.125 0 0.17500001 0 0.22500001 0 0.27500001 0 0.32500002 0 0.375 0 0.42500001
+		 0 0.47500002 0 0.52499998 0 0.57499999 0 0.625 0 0.67500001 0 0.72499996 0 0.77499998
+		 0 0.82499999 0 0.875 0 0.92500001 0 0.97499996 0 0.025 1 0.075000003 1 0.125 1 0.17500001
+		 1 0.22500001 1 0.27500001 1 0.32500002 1 0.375 1 0.42500001 1 0.47500002 1 0.52499998
+		 1 0.57499999 1 0.625 1 0.67500001 1 0.72499996 1 0.77499998 1 0.82499999 1 0.875
+		 1 0.92500001 1 0.97499996 1;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 382 ".vt";
+	setAttr ".vt[0:165]"  0.14877813 -0.98768836 -0.048340943 0.12655823 -0.98768836 -0.091949932
+		 0.091949932 -0.98768836 -0.12655823 0.048340935 -0.98768836 -0.14877811 0 -0.98768836 -0.15643455
+		 -0.048340935 -0.98768836 -0.1487781 -0.091949917 -0.98768836 -0.1265582 -0.12655818 -0.98768836 -0.091949902
+		 -0.14877807 -0.98768836 -0.048340924 -0.15643452 -0.98768836 0 -0.14877807 -0.98768836 0.048340924
+		 -0.12655818 -0.98768836 0.091949895 -0.091949895 -0.98768836 0.12655817 -0.048340924 -0.98768836 0.14877805
+		 -4.6621107e-09 -0.98768836 0.15643449 0.048340909 -0.98768836 0.14877804 0.09194988 -0.98768836 0.12655815
+		 0.12655815 -0.98768836 0.091949888 0.14877804 -0.98768836 0.048340913 0.15643448 -0.98768836 0
+		 0.29389283 -0.95105654 -0.095491566 0.25000018 -0.95105654 -0.18163574 0.18163574 -0.95105654 -0.25000015
+		 0.095491551 -0.95105654 -0.2938928 0 -0.95105654 -0.30901715 -0.095491551 -0.95105654 -0.29389277
+		 -0.18163571 -0.95105654 -0.25000009 -0.25000009 -0.95105654 -0.18163569 -0.29389271 -0.95105654 -0.095491529
+		 -0.30901706 -0.95105654 0 -0.29389271 -0.95105654 0.095491529 -0.25000006 -0.95105654 0.18163568
+		 -0.18163568 -0.95105654 0.25000006 -0.095491529 -0.95105654 0.29389268 -9.2094243e-09 -0.95105654 0.30901703
+		 0.095491499 -0.95105654 0.29389265 0.18163563 -0.95105654 0.25000003 0.25 -0.95105654 0.18163565
+		 0.29389265 -0.95105654 0.095491506 0.309017 -0.95105654 0 0.43177092 -0.89100653 -0.14029087
+		 0.36728629 -0.89100653 -0.2668491 0.2668491 -0.89100653 -0.36728626 0.14029086 -0.89100653 -0.43177086
+		 0 -0.89100653 -0.45399073 -0.14029086 -0.89100653 -0.43177083 -0.26684904 -0.89100653 -0.36728618
+		 -0.36728615 -0.89100653 -0.26684901 -0.43177077 -0.89100653 -0.14029081 -0.45399064 -0.89100653 0
+		 -0.43177077 -0.89100653 0.14029081 -0.36728612 -0.89100653 0.26684898 -0.26684898 -0.89100653 0.36728612
+		 -0.14029081 -0.89100653 0.43177071 -1.3529972e-08 -0.89100653 0.45399058 0.14029078 -0.89100653 0.43177068
+		 0.26684892 -0.89100653 0.36728609 0.36728606 -0.89100653 0.26684895 0.43177065 -0.89100653 0.1402908
+		 0.45399052 -0.89100653 0 0.55901736 -0.809017 -0.18163574 0.47552857 -0.809017 -0.34549171
+		 0.34549171 -0.809017 -0.47552854 0.18163572 -0.809017 -0.5590173 0 -0.809017 -0.58778554
+		 -0.18163572 -0.809017 -0.55901724 -0.34549165 -0.809017 -0.47552842 -0.47552839 -0.809017 -0.34549159
+		 -0.55901712 -0.809017 -0.18163566 -0.58778536 -0.809017 0 -0.55901712 -0.809017 0.18163566
+		 -0.47552836 -0.809017 0.34549156 -0.34549156 -0.809017 0.47552833 -0.18163566 -0.809017 0.55901706
+		 -1.7517365e-08 -0.809017 0.5877853 0.18163562 -0.809017 0.55901706 0.3454915 -0.809017 0.4755283
+		 0.47552827 -0.809017 0.34549153 0.559017 -0.809017 0.18163563 0.58778524 -0.809017 0
+		 0.67249894 -0.70710677 -0.21850814 0.57206178 -0.70710677 -0.41562718 0.41562718 -0.70710677 -0.57206172
+		 0.21850812 -0.70710677 -0.67249888 0 -0.70710677 -0.70710713 -0.21850812 -0.70710677 -0.67249882
+		 -0.41562709 -0.70710677 -0.5720616 -0.57206154 -0.70710677 -0.41562706 -0.6724987 -0.70710677 -0.21850805
+		 -0.70710695 -0.70710677 0 -0.6724987 -0.70710677 0.21850805 -0.57206154 -0.70710677 0.415627
+		 -0.415627 -0.70710677 0.57206148 -0.21850805 -0.70710677 0.67249858 -2.1073424e-08 -0.70710677 0.70710683
+		 0.21850799 -0.70710677 0.67249858 0.41562691 -0.70710677 0.57206142 0.57206142 -0.70710677 0.41562697
+		 0.67249852 -0.70710677 0.21850802 0.70710677 -0.70710677 0 0.7694214 -0.58778524 -0.25000015
+		 0.65450895 -0.58778524 -0.47552854 0.47552854 -0.58778524 -0.65450889 0.25000012 -0.58778524 -0.76942128
+		 0 -0.58778524 -0.80901736 -0.25000012 -0.58778524 -0.76942122 -0.47552845 -0.58778524 -0.65450877
+		 -0.65450871 -0.58778524 -0.47552839 -0.7694211 -0.58778524 -0.25000006 -0.80901718 -0.58778524 0
+		 -0.7694211 -0.58778524 0.25000006 -0.65450865 -0.58778524 0.47552836 -0.47552836 -0.58778524 0.65450859
+		 -0.25000006 -0.58778524 0.76942098 -2.4110586e-08 -0.58778524 0.80901712 0.24999999 -0.58778524 0.76942098
+		 0.47552827 -0.58778524 0.65450853 0.65450853 -0.58778524 0.4755283 0.76942092 -0.58778524 0.25
+		 0.809017 -0.58778524 0 0.8473981 -0.45399052 -0.27533633 0.72083992 -0.45399052 -0.5237208
+		 0.5237208 -0.45399052 -0.72083986 0.2753363 -0.45399052 -0.84739798 0 -0.45399052 -0.89100695
+		 -0.2753363 -0.45399052 -0.84739798 -0.52372068 -0.45399052 -0.72083968 -0.72083962 -0.45399052 -0.52372062
+		 -0.8473978 -0.45399052 -0.27533621 -0.89100677 -0.45399052 0 -0.8473978 -0.45399052 0.27533621
+		 -0.72083962 -0.45399052 0.52372062 -0.52372062 -0.45399052 0.72083956 -0.27533621 -0.45399052 0.84739769
+		 -2.6554064e-08 -0.45399052 0.89100665 0.27533615 -0.45399052 0.84739763 0.5237205 -0.45399052 0.7208395
+		 0.72083944 -0.45399052 0.52372056 0.84739757 -0.45399052 0.27533618 0.89100653 -0.45399052 0
+		 0.90450913 -0.30901697 -0.2938928 0.7694214 -0.30901697 -0.55901736 0.55901736 -0.30901697 -0.76942134
+		 0.29389277 -0.30901697 -0.90450901 0 -0.30901697 -0.95105702 -0.29389277 -0.30901697 -0.90450895
+		 -0.55901724 -0.30901697 -0.76942122 -0.76942116 -0.30901697 -0.55901718 -0.90450877 -0.30901697 -0.29389271
+		 -0.95105678 -0.30901697 0 -0.90450877 -0.30901697 0.29389271 -0.7694211 -0.30901697 0.55901712
+		 -0.55901712 -0.30901697 0.76942104 -0.29389271 -0.30901697 0.90450865 -2.8343694e-08 -0.30901697 0.95105666
+		 0.29389262 -0.30901697 0.90450859 0.559017 -0.30901697 0.76942098 0.76942092 -0.30901697 0.55901706
+		 0.90450853 -0.30901697 0.29389265 0.95105654 -0.30901697 0 0.93934804 -0.15643437 -0.30521268
+		 0.79905719 -0.15643437 -0.580549 0.580549 -0.15643437 -0.79905713 0.30521265 -0.15643437 -0.93934792
+		 0 -0.15643437 -0.98768884 -0.30521265 -0.15643437 -0.93934786;
+	setAttr ".vt[166:331]" -0.58054888 -0.15643437 -0.79905695 -0.79905689 -0.15643437 -0.58054882
+		 -0.93934768 -0.15643437 -0.30521256 -0.9876886 -0.15643437 0 -0.93934768 -0.15643437 0.30521256
+		 -0.79905683 -0.15643437 0.58054876 -0.58054876 -0.15643437 0.79905677 -0.30521256 -0.15643437 0.93934757
+		 -2.9435407e-08 -0.15643437 0.98768848 0.30521247 -0.15643437 0.93934757 0.58054864 -0.15643437 0.79905671
+		 0.79905665 -0.15643437 0.5805487 0.93934751 -0.15643437 0.3052125 0.98768836 -0.15643437 0
+		 0.95105714 0 -0.30901718 0.80901754 0 -0.5877856 0.5877856 0 -0.80901748 0.30901715 0 -0.95105702
+		 0 0 -1.000000476837 -0.30901715 0 -0.95105696 -0.58778548 0 -0.8090173 -0.80901724 0 -0.58778542
+		 -0.95105678 0 -0.30901706 -1.000000238419 0 0 -0.95105678 0 0.30901706 -0.80901718 0 0.58778536
+		 -0.58778536 0 0.80901712 -0.30901706 0 0.95105666 -2.9802322e-08 0 1.000000119209
+		 0.30901697 0 0.9510566 0.58778524 0 0.80901706 0.809017 0 0.5877853 0.95105654 0 0.309017
+		 1 0 0 0.93934804 0.15643437 -0.30521268 0.79905719 0.15643437 -0.580549 0.580549 0.15643437 -0.79905713
+		 0.30521265 0.15643437 -0.93934792 0 0.15643437 -0.98768884 -0.30521265 0.15643437 -0.93934786
+		 -0.58054888 0.15643437 -0.79905695 -0.79905689 0.15643437 -0.58054882 -0.93934768 0.15643437 -0.30521256
+		 -0.9876886 0.15643437 0 -0.93934768 0.15643437 0.30521256 -0.79905683 0.15643437 0.58054876
+		 -0.58054876 0.15643437 0.79905677 -0.30521256 0.15643437 0.93934757 -2.9435407e-08 0.15643437 0.98768848
+		 0.30521247 0.15643437 0.93934757 0.58054864 0.15643437 0.79905671 0.79905665 0.15643437 0.5805487
+		 0.93934751 0.15643437 0.3052125 0.98768836 0.15643437 0 0.90450913 0.30901697 -0.2938928
+		 0.7694214 0.30901697 -0.55901736 0.55901736 0.30901697 -0.76942134 0.29389277 0.30901697 -0.90450901
+		 0 0.30901697 -0.95105702 -0.29389277 0.30901697 -0.90450895 -0.55901724 0.30901697 -0.76942122
+		 -0.76942116 0.30901697 -0.55901718 -0.90450877 0.30901697 -0.29389271 -0.95105678 0.30901697 0
+		 -0.90450877 0.30901697 0.29389271 -0.7694211 0.30901697 0.55901712 -0.55901712 0.30901697 0.76942104
+		 -0.29389271 0.30901697 0.90450865 -2.8343694e-08 0.30901697 0.95105666 0.29389262 0.30901697 0.90450859
+		 0.559017 0.30901697 0.76942098 0.76942092 0.30901697 0.55901706 0.90450853 0.30901697 0.29389265
+		 0.95105654 0.30901697 0 0.8473981 0.45399052 -0.27533633 0.72083992 0.45399052 -0.5237208
+		 0.5237208 0.45399052 -0.72083986 0.2753363 0.45399052 -0.84739798 0 0.45399052 -0.89100695
+		 -0.2753363 0.45399052 -0.84739798 -0.52372068 0.45399052 -0.72083968 -0.72083962 0.45399052 -0.52372062
+		 -0.8473978 0.45399052 -0.27533621 -0.89100677 0.45399052 0 -0.8473978 0.45399052 0.27533621
+		 -0.72083962 0.45399052 0.52372062 -0.52372062 0.45399052 0.72083956 -0.27533621 0.45399052 0.84739769
+		 -2.6554064e-08 0.45399052 0.89100665 0.27533615 0.45399052 0.84739763 0.5237205 0.45399052 0.7208395
+		 0.72083944 0.45399052 0.52372056 0.84739757 0.45399052 0.27533618 0.89100653 0.45399052 0
+		 0.7694214 0.58778524 -0.25000015 0.65450895 0.58778524 -0.47552854 0.47552854 0.58778524 -0.65450889
+		 0.25000012 0.58778524 -0.76942128 0 0.58778524 -0.80901736 -0.25000012 0.58778524 -0.76942122
+		 -0.47552845 0.58778524 -0.65450877 -0.65450871 0.58778524 -0.47552839 -0.7694211 0.58778524 -0.25000006
+		 -0.80901718 0.58778524 0 -0.7694211 0.58778524 0.25000006 -0.65450865 0.58778524 0.47552836
+		 -0.47552836 0.58778524 0.65450859 -0.25000006 0.58778524 0.76942098 -2.4110586e-08 0.58778524 0.80901712
+		 0.24999999 0.58778524 0.76942098 0.47552827 0.58778524 0.65450853 0.65450853 0.58778524 0.4755283
+		 0.76942092 0.58778524 0.25 0.809017 0.58778524 0 0.67249894 0.70710677 -0.21850814
+		 0.57206178 0.70710677 -0.41562718 0.41562718 0.70710677 -0.57206172 0.21850812 0.70710677 -0.67249888
+		 0 0.70710677 -0.70710713 -0.21850812 0.70710677 -0.67249882 -0.41562709 0.70710677 -0.5720616
+		 -0.57206154 0.70710677 -0.41562706 -0.6724987 0.70710677 -0.21850805 -0.70710695 0.70710677 0
+		 -0.6724987 0.70710677 0.21850805 -0.57206154 0.70710677 0.415627 -0.415627 0.70710677 0.57206148
+		 -0.21850805 0.70710677 0.67249858 -2.1073424e-08 0.70710677 0.70710683 0.21850799 0.70710677 0.67249858
+		 0.41562691 0.70710677 0.57206142 0.57206142 0.70710677 0.41562697 0.67249852 0.70710677 0.21850802
+		 0.70710677 0.70710677 0 0.55901736 0.809017 -0.18163574 0.47552857 0.809017 -0.34549171
+		 0.34549171 0.809017 -0.47552854 0.18163572 0.809017 -0.5590173 0 0.809017 -0.58778554
+		 -0.18163572 0.809017 -0.55901724 -0.34549165 0.809017 -0.47552842 -0.47552839 0.809017 -0.34549159
+		 -0.55901712 0.809017 -0.18163566 -0.58778536 0.809017 0 -0.55901712 0.809017 0.18163566
+		 -0.47552836 0.809017 0.34549156 -0.34549156 0.809017 0.47552833 -0.18163566 0.809017 0.55901706
+		 -1.7517365e-08 0.809017 0.5877853 0.18163562 0.809017 0.55901706 0.3454915 0.809017 0.4755283
+		 0.47552827 0.809017 0.34549153 0.559017 0.809017 0.18163563 0.58778524 0.809017 0
+		 0.43177092 0.89100653 -0.14029087 0.36728629 0.89100653 -0.2668491 0.2668491 0.89100653 -0.36728626
+		 0.14029086 0.89100653 -0.43177086 0 0.89100653 -0.45399073 -0.14029086 0.89100653 -0.43177083
+		 -0.26684904 0.89100653 -0.36728618 -0.36728615 0.89100653 -0.26684901 -0.43177077 0.89100653 -0.14029081
+		 -0.45399064 0.89100653 0 -0.43177077 0.89100653 0.14029081 -0.36728612 0.89100653 0.26684898;
+	setAttr ".vt[332:381]" -0.26684898 0.89100653 0.36728612 -0.14029081 0.89100653 0.43177071
+		 -1.3529972e-08 0.89100653 0.45399058 0.14029078 0.89100653 0.43177068 0.26684892 0.89100653 0.36728609
+		 0.36728606 0.89100653 0.26684895 0.43177065 0.89100653 0.1402908 0.45399052 0.89100653 0
+		 0.29389283 0.95105654 -0.095491566 0.25000018 0.95105654 -0.18163574 0.18163574 0.95105654 -0.25000015
+		 0.095491551 0.95105654 -0.2938928 0 0.95105654 -0.30901715 -0.095491551 0.95105654 -0.29389277
+		 -0.18163571 0.95105654 -0.25000009 -0.25000009 0.95105654 -0.18163569 -0.29389271 0.95105654 -0.095491529
+		 -0.30901706 0.95105654 0 -0.29389271 0.95105654 0.095491529 -0.25000006 0.95105654 0.18163568
+		 -0.18163568 0.95105654 0.25000006 -0.095491529 0.95105654 0.29389268 -9.2094243e-09 0.95105654 0.30901703
+		 0.095491499 0.95105654 0.29389265 0.18163563 0.95105654 0.25000003 0.25 0.95105654 0.18163565
+		 0.29389265 0.95105654 0.095491506 0.309017 0.95105654 0 0.14877813 0.98768836 -0.048340943
+		 0.12655823 0.98768836 -0.091949932 0.091949932 0.98768836 -0.12655823 0.048340935 0.98768836 -0.14877811
+		 0 0.98768836 -0.15643455 -0.048340935 0.98768836 -0.1487781 -0.091949917 0.98768836 -0.1265582
+		 -0.12655818 0.98768836 -0.091949902 -0.14877807 0.98768836 -0.048340924 -0.15643452 0.98768836 0
+		 -0.14877807 0.98768836 0.048340924 -0.12655818 0.98768836 0.091949895 -0.091949895 0.98768836 0.12655817
+		 -0.048340924 0.98768836 0.14877805 -4.6621107e-09 0.98768836 0.15643449 0.048340909 0.98768836 0.14877804
+		 0.09194988 0.98768836 0.12655815 0.12655815 0.98768836 0.091949888 0.14877804 0.98768836 0.048340913
+		 0.15643448 0.98768836 0 0 -1 0 0 1 0;
+	setAttr -s 780 ".ed";
+	setAttr ".ed[0:165]"  0 1 1 1 2 1 2 3 1 3 4 1 4 5 1 5 6 1 6 7 1 7 8 1 8 9 1
+		 9 10 1 10 11 1 11 12 1 12 13 1 13 14 1 14 15 1 15 16 1 16 17 1 17 18 1 18 19 1 19 0 1
+		 20 21 1 21 22 1 22 23 1 23 24 1 24 25 1 25 26 1 26 27 1 27 28 1 28 29 1 29 30 1 30 31 1
+		 31 32 1 32 33 1 33 34 1 34 35 1 35 36 1 36 37 1 37 38 1 38 39 1 39 20 1 40 41 1 41 42 1
+		 42 43 1 43 44 1 44 45 1 45 46 1 46 47 1 47 48 1 48 49 1 49 50 1 50 51 1 51 52 1 52 53 1
+		 53 54 1 54 55 1 55 56 1 56 57 1 57 58 1 58 59 1 59 40 1 60 61 1 61 62 1 62 63 1 63 64 1
+		 64 65 1 65 66 1 66 67 1 67 68 1 68 69 1 69 70 1 70 71 1 71 72 1 72 73 1 73 74 1 74 75 1
+		 75 76 1 76 77 1 77 78 1 78 79 1 79 60 1 80 81 1 81 82 1 82 83 1 83 84 1 84 85 1 85 86 1
+		 86 87 1 87 88 1 88 89 1 89 90 1 90 91 1 91 92 1 92 93 1 93 94 1 94 95 1 95 96 1 96 97 1
+		 97 98 1 98 99 1 99 80 1 100 101 1 101 102 1 102 103 1 103 104 1 104 105 1 105 106 1
+		 106 107 1 107 108 1 108 109 1 109 110 1 110 111 1 111 112 1 112 113 1 113 114 1 114 115 1
+		 115 116 1 116 117 1 117 118 1 118 119 1 119 100 1 120 121 1 121 122 1 122 123 1 123 124 1
+		 124 125 1 125 126 1 126 127 1 127 128 1 128 129 1 129 130 1 130 131 1 131 132 1 132 133 1
+		 133 134 1 134 135 1 135 136 1 136 137 1 137 138 1 138 139 1 139 120 1 140 141 1 141 142 1
+		 142 143 1 143 144 1 144 145 1 145 146 1 146 147 1 147 148 1 148 149 1 149 150 1 150 151 1
+		 151 152 1 152 153 1 153 154 1 154 155 1 155 156 1 156 157 1 157 158 1 158 159 1 159 140 1
+		 160 161 1 161 162 1 162 163 1 163 164 1 164 165 1 165 166 1;
+	setAttr ".ed[166:331]" 166 167 1 167 168 1 168 169 1 169 170 1 170 171 1 171 172 1
+		 172 173 1 173 174 1 174 175 1 175 176 1 176 177 1 177 178 1 178 179 1 179 160 1 180 181 1
+		 181 182 1 182 183 1 183 184 1 184 185 1 185 186 1 186 187 1 187 188 1 188 189 1 189 190 1
+		 190 191 1 191 192 1 192 193 1 193 194 1 194 195 1 195 196 1 196 197 1 197 198 1 198 199 1
+		 199 180 1 200 201 1 201 202 1 202 203 1 203 204 1 204 205 1 205 206 1 206 207 1 207 208 1
+		 208 209 1 209 210 1 210 211 1 211 212 1 212 213 1 213 214 1 214 215 1 215 216 1 216 217 1
+		 217 218 1 218 219 1 219 200 1 220 221 1 221 222 1 222 223 1 223 224 1 224 225 1 225 226 1
+		 226 227 1 227 228 1 228 229 1 229 230 1 230 231 1 231 232 1 232 233 1 233 234 1 234 235 1
+		 235 236 1 236 237 1 237 238 1 238 239 1 239 220 1 240 241 1 241 242 1 242 243 1 243 244 1
+		 244 245 1 245 246 1 246 247 1 247 248 1 248 249 1 249 250 1 250 251 1 251 252 1 252 253 1
+		 253 254 1 254 255 1 255 256 1 256 257 1 257 258 1 258 259 1 259 240 1 260 261 1 261 262 1
+		 262 263 1 263 264 1 264 265 1 265 266 1 266 267 1 267 268 1 268 269 1 269 270 1 270 271 1
+		 271 272 1 272 273 1 273 274 1 274 275 1 275 276 1 276 277 1 277 278 1 278 279 1 279 260 1
+		 280 281 1 281 282 1 282 283 1 283 284 1 284 285 1 285 286 1 286 287 1 287 288 1 288 289 1
+		 289 290 1 290 291 1 291 292 1 292 293 1 293 294 1 294 295 1 295 296 1 296 297 1 297 298 1
+		 298 299 1 299 280 1 300 301 1 301 302 1 302 303 1 303 304 1 304 305 1 305 306 1 306 307 1
+		 307 308 1 308 309 1 309 310 1 310 311 1 311 312 1 312 313 1 313 314 1 314 315 1 315 316 1
+		 316 317 1 317 318 1 318 319 1 319 300 1 320 321 1 321 322 1 322 323 1 323 324 1 324 325 1
+		 325 326 1 326 327 1 327 328 1 328 329 1 329 330 1 330 331 1 331 332 1;
+	setAttr ".ed[332:497]" 332 333 1 333 334 1 334 335 1 335 336 1 336 337 1 337 338 1
+		 338 339 1 339 320 1 340 341 1 341 342 1 342 343 1 343 344 1 344 345 1 345 346 1 346 347 1
+		 347 348 1 348 349 1 349 350 1 350 351 1 351 352 1 352 353 1 353 354 1 354 355 1 355 356 1
+		 356 357 1 357 358 1 358 359 1 359 340 1 360 361 1 361 362 1 362 363 1 363 364 1 364 365 1
+		 365 366 1 366 367 1 367 368 1 368 369 1 369 370 1 370 371 1 371 372 1 372 373 1 373 374 1
+		 374 375 1 375 376 1 376 377 1 377 378 1 378 379 1 379 360 1 0 20 1 1 21 1 2 22 1
+		 3 23 1 4 24 1 5 25 1 6 26 1 7 27 1 8 28 1 9 29 1 10 30 1 11 31 1 12 32 1 13 33 1
+		 14 34 1 15 35 1 16 36 1 17 37 1 18 38 1 19 39 1 20 40 1 21 41 1 22 42 1 23 43 1 24 44 1
+		 25 45 1 26 46 1 27 47 1 28 48 1 29 49 1 30 50 1 31 51 1 32 52 1 33 53 1 34 54 1 35 55 1
+		 36 56 1 37 57 1 38 58 1 39 59 1 40 60 1 41 61 1 42 62 1 43 63 1 44 64 1 45 65 1 46 66 1
+		 47 67 1 48 68 1 49 69 1 50 70 1 51 71 1 52 72 1 53 73 1 54 74 1 55 75 1 56 76 1 57 77 1
+		 58 78 1 59 79 1 60 80 1 61 81 1 62 82 1 63 83 1 64 84 1 65 85 1 66 86 1 67 87 1 68 88 1
+		 69 89 1 70 90 1 71 91 1 72 92 1 73 93 1 74 94 1 75 95 1 76 96 1 77 97 1 78 98 1 79 99 1
+		 80 100 1 81 101 1 82 102 1 83 103 1 84 104 1 85 105 1 86 106 1 87 107 1 88 108 1
+		 89 109 1 90 110 1 91 111 1 92 112 1 93 113 1 94 114 1 95 115 1 96 116 1 97 117 1
+		 98 118 1 99 119 1 100 120 1 101 121 1 102 122 1 103 123 1 104 124 1 105 125 1 106 126 1
+		 107 127 1 108 128 1 109 129 1 110 130 1 111 131 1 112 132 1 113 133 1 114 134 1 115 135 1
+		 116 136 1 117 137 1;
+	setAttr ".ed[498:663]" 118 138 1 119 139 1 120 140 1 121 141 1 122 142 1 123 143 1
+		 124 144 1 125 145 1 126 146 1 127 147 1 128 148 1 129 149 1 130 150 1 131 151 1 132 152 1
+		 133 153 1 134 154 1 135 155 1 136 156 1 137 157 1 138 158 1 139 159 1 140 160 1 141 161 1
+		 142 162 1 143 163 1 144 164 1 145 165 1 146 166 1 147 167 1 148 168 1 149 169 1 150 170 1
+		 151 171 1 152 172 1 153 173 1 154 174 1 155 175 1 156 176 1 157 177 1 158 178 1 159 179 1
+		 160 180 1 161 181 1 162 182 1 163 183 1 164 184 1 165 185 1 166 186 1 167 187 1 168 188 1
+		 169 189 1 170 190 1 171 191 1 172 192 1 173 193 1 174 194 1 175 195 1 176 196 1 177 197 1
+		 178 198 1 179 199 1 180 200 1 181 201 1 182 202 1 183 203 1 184 204 1 185 205 1 186 206 1
+		 187 207 1 188 208 1 189 209 1 190 210 1 191 211 1 192 212 1 193 213 1 194 214 1 195 215 1
+		 196 216 1 197 217 1 198 218 1 199 219 1 200 220 1 201 221 1 202 222 1 203 223 1 204 224 1
+		 205 225 1 206 226 1 207 227 1 208 228 1 209 229 1 210 230 1 211 231 1 212 232 1 213 233 1
+		 214 234 1 215 235 1 216 236 1 217 237 1 218 238 1 219 239 1 220 240 1 221 241 1 222 242 1
+		 223 243 1 224 244 1 225 245 1 226 246 1 227 247 1 228 248 1 229 249 1 230 250 1 231 251 1
+		 232 252 1 233 253 1 234 254 1 235 255 1 236 256 1 237 257 1 238 258 1 239 259 1 240 260 1
+		 241 261 1 242 262 1 243 263 1 244 264 1 245 265 1 246 266 1 247 267 1 248 268 1 249 269 1
+		 250 270 1 251 271 1 252 272 1 253 273 1 254 274 1 255 275 1 256 276 1 257 277 1 258 278 1
+		 259 279 1 260 280 1 261 281 1 262 282 1 263 283 1 264 284 1 265 285 1 266 286 1 267 287 1
+		 268 288 1 269 289 1 270 290 1 271 291 1 272 292 1 273 293 1 274 294 1 275 295 1 276 296 1
+		 277 297 1 278 298 1 279 299 1 280 300 1 281 301 1 282 302 1 283 303 1;
+	setAttr ".ed[664:779]" 284 304 1 285 305 1 286 306 1 287 307 1 288 308 1 289 309 1
+		 290 310 1 291 311 1 292 312 1 293 313 1 294 314 1 295 315 1 296 316 1 297 317 1 298 318 1
+		 299 319 1 300 320 1 301 321 1 302 322 1 303 323 1 304 324 1 305 325 1 306 326 1 307 327 1
+		 308 328 1 309 329 1 310 330 1 311 331 1 312 332 1 313 333 1 314 334 1 315 335 1 316 336 1
+		 317 337 1 318 338 1 319 339 1 320 340 1 321 341 1 322 342 1 323 343 1 324 344 1 325 345 1
+		 326 346 1 327 347 1 328 348 1 329 349 1 330 350 1 331 351 1 332 352 1 333 353 1 334 354 1
+		 335 355 1 336 356 1 337 357 1 338 358 1 339 359 1 340 360 1 341 361 1 342 362 1 343 363 1
+		 344 364 1 345 365 1 346 366 1 347 367 1 348 368 1 349 369 1 350 370 1 351 371 1 352 372 1
+		 353 373 1 354 374 1 355 375 1 356 376 1 357 377 1 358 378 1 359 379 1 380 0 1 380 1 1
+		 380 2 1 380 3 1 380 4 1 380 5 1 380 6 1 380 7 1 380 8 1 380 9 1 380 10 1 380 11 1
+		 380 12 1 380 13 1 380 14 1 380 15 1 380 16 1 380 17 1 380 18 1 380 19 1 360 381 1
+		 361 381 1 362 381 1 363 381 1 364 381 1 365 381 1 366 381 1 367 381 1 368 381 1 369 381 1
+		 370 381 1 371 381 1 372 381 1 373 381 1 374 381 1 375 381 1 376 381 1 377 381 1 378 381 1
+		 379 381 1;
+	setAttr -s 400 -ch 1560 ".fc[0:399]" -type "polyFaces" 
+		f 4 0 381 -21 -381
+		mu 0 4 0 1 22 21
+		f 4 1 382 -22 -382
+		mu 0 4 1 2 23 22
+		f 4 2 383 -23 -383
+		mu 0 4 2 3 24 23
+		f 4 3 384 -24 -384
+		mu 0 4 3 4 25 24
+		f 4 4 385 -25 -385
+		mu 0 4 4 5 26 25
+		f 4 5 386 -26 -386
+		mu 0 4 5 6 27 26
+		f 4 6 387 -27 -387
+		mu 0 4 6 7 28 27
+		f 4 7 388 -28 -388
+		mu 0 4 7 8 29 28
+		f 4 8 389 -29 -389
+		mu 0 4 8 9 30 29
+		f 4 9 390 -30 -390
+		mu 0 4 9 10 31 30
+		f 4 10 391 -31 -391
+		mu 0 4 10 11 32 31
+		f 4 11 392 -32 -392
+		mu 0 4 11 12 33 32
+		f 4 12 393 -33 -393
+		mu 0 4 12 13 34 33
+		f 4 13 394 -34 -394
+		mu 0 4 13 14 35 34
+		f 4 14 395 -35 -395
+		mu 0 4 14 15 36 35
+		f 4 15 396 -36 -396
+		mu 0 4 15 16 37 36
+		f 4 16 397 -37 -397
+		mu 0 4 16 17 38 37
+		f 4 17 398 -38 -398
+		mu 0 4 17 18 39 38
+		f 4 18 399 -39 -399
+		mu 0 4 18 19 40 39
+		f 4 19 380 -40 -400
+		mu 0 4 19 20 41 40
+		f 4 20 401 -41 -401
+		mu 0 4 21 22 43 42
+		f 4 21 402 -42 -402
+		mu 0 4 22 23 44 43
+		f 4 22 403 -43 -403
+		mu 0 4 23 24 45 44
+		f 4 23 404 -44 -404
+		mu 0 4 24 25 46 45
+		f 4 24 405 -45 -405
+		mu 0 4 25 26 47 46
+		f 4 25 406 -46 -406
+		mu 0 4 26 27 48 47
+		f 4 26 407 -47 -407
+		mu 0 4 27 28 49 48
+		f 4 27 408 -48 -408
+		mu 0 4 28 29 50 49
+		f 4 28 409 -49 -409
+		mu 0 4 29 30 51 50
+		f 4 29 410 -50 -410
+		mu 0 4 30 31 52 51
+		f 4 30 411 -51 -411
+		mu 0 4 31 32 53 52
+		f 4 31 412 -52 -412
+		mu 0 4 32 33 54 53
+		f 4 32 413 -53 -413
+		mu 0 4 33 34 55 54
+		f 4 33 414 -54 -414
+		mu 0 4 34 35 56 55
+		f 4 34 415 -55 -415
+		mu 0 4 35 36 57 56
+		f 4 35 416 -56 -416
+		mu 0 4 36 37 58 57
+		f 4 36 417 -57 -417
+		mu 0 4 37 38 59 58
+		f 4 37 418 -58 -418
+		mu 0 4 38 39 60 59
+		f 4 38 419 -59 -419
+		mu 0 4 39 40 61 60
+		f 4 39 400 -60 -420
+		mu 0 4 40 41 62 61
+		f 4 40 421 -61 -421
+		mu 0 4 42 43 64 63
+		f 4 41 422 -62 -422
+		mu 0 4 43 44 65 64
+		f 4 42 423 -63 -423
+		mu 0 4 44 45 66 65
+		f 4 43 424 -64 -424
+		mu 0 4 45 46 67 66
+		f 4 44 425 -65 -425
+		mu 0 4 46 47 68 67
+		f 4 45 426 -66 -426
+		mu 0 4 47 48 69 68
+		f 4 46 427 -67 -427
+		mu 0 4 48 49 70 69
+		f 4 47 428 -68 -428
+		mu 0 4 49 50 71 70
+		f 4 48 429 -69 -429
+		mu 0 4 50 51 72 71
+		f 4 49 430 -70 -430
+		mu 0 4 51 52 73 72
+		f 4 50 431 -71 -431
+		mu 0 4 52 53 74 73
+		f 4 51 432 -72 -432
+		mu 0 4 53 54 75 74
+		f 4 52 433 -73 -433
+		mu 0 4 54 55 76 75
+		f 4 53 434 -74 -434
+		mu 0 4 55 56 77 76
+		f 4 54 435 -75 -435
+		mu 0 4 56 57 78 77
+		f 4 55 436 -76 -436
+		mu 0 4 57 58 79 78
+		f 4 56 437 -77 -437
+		mu 0 4 58 59 80 79
+		f 4 57 438 -78 -438
+		mu 0 4 59 60 81 80
+		f 4 58 439 -79 -439
+		mu 0 4 60 61 82 81
+		f 4 59 420 -80 -440
+		mu 0 4 61 62 83 82
+		f 4 60 441 -81 -441
+		mu 0 4 63 64 85 84
+		f 4 61 442 -82 -442
+		mu 0 4 64 65 86 85
+		f 4 62 443 -83 -443
+		mu 0 4 65 66 87 86
+		f 4 63 444 -84 -444
+		mu 0 4 66 67 88 87
+		f 4 64 445 -85 -445
+		mu 0 4 67 68 89 88
+		f 4 65 446 -86 -446
+		mu 0 4 68 69 90 89
+		f 4 66 447 -87 -447
+		mu 0 4 69 70 91 90
+		f 4 67 448 -88 -448
+		mu 0 4 70 71 92 91
+		f 4 68 449 -89 -449
+		mu 0 4 71 72 93 92
+		f 4 69 450 -90 -450
+		mu 0 4 72 73 94 93
+		f 4 70 451 -91 -451
+		mu 0 4 73 74 95 94
+		f 4 71 452 -92 -452
+		mu 0 4 74 75 96 95
+		f 4 72 453 -93 -453
+		mu 0 4 75 76 97 96
+		f 4 73 454 -94 -454
+		mu 0 4 76 77 98 97
+		f 4 74 455 -95 -455
+		mu 0 4 77 78 99 98
+		f 4 75 456 -96 -456
+		mu 0 4 78 79 100 99
+		f 4 76 457 -97 -457
+		mu 0 4 79 80 101 100
+		f 4 77 458 -98 -458
+		mu 0 4 80 81 102 101
+		f 4 78 459 -99 -459
+		mu 0 4 81 82 103 102
+		f 4 79 440 -100 -460
+		mu 0 4 82 83 104 103
+		f 4 80 461 -101 -461
+		mu 0 4 84 85 106 105
+		f 4 81 462 -102 -462
+		mu 0 4 85 86 107 106
+		f 4 82 463 -103 -463
+		mu 0 4 86 87 108 107
+		f 4 83 464 -104 -464
+		mu 0 4 87 88 109 108
+		f 4 84 465 -105 -465
+		mu 0 4 88 89 110 109
+		f 4 85 466 -106 -466
+		mu 0 4 89 90 111 110
+		f 4 86 467 -107 -467
+		mu 0 4 90 91 112 111
+		f 4 87 468 -108 -468
+		mu 0 4 91 92 113 112
+		f 4 88 469 -109 -469
+		mu 0 4 92 93 114 113
+		f 4 89 470 -110 -470
+		mu 0 4 93 94 115 114
+		f 4 90 471 -111 -471
+		mu 0 4 94 95 116 115
+		f 4 91 472 -112 -472
+		mu 0 4 95 96 117 116
+		f 4 92 473 -113 -473
+		mu 0 4 96 97 118 117
+		f 4 93 474 -114 -474
+		mu 0 4 97 98 119 118
+		f 4 94 475 -115 -475
+		mu 0 4 98 99 120 119
+		f 4 95 476 -116 -476
+		mu 0 4 99 100 121 120
+		f 4 96 477 -117 -477
+		mu 0 4 100 101 122 121
+		f 4 97 478 -118 -478
+		mu 0 4 101 102 123 122
+		f 4 98 479 -119 -479
+		mu 0 4 102 103 124 123
+		f 4 99 460 -120 -480
+		mu 0 4 103 104 125 124
+		f 4 100 481 -121 -481
+		mu 0 4 105 106 127 126
+		f 4 101 482 -122 -482
+		mu 0 4 106 107 128 127
+		f 4 102 483 -123 -483
+		mu 0 4 107 108 129 128
+		f 4 103 484 -124 -484
+		mu 0 4 108 109 130 129
+		f 4 104 485 -125 -485
+		mu 0 4 109 110 131 130
+		f 4 105 486 -126 -486
+		mu 0 4 110 111 132 131
+		f 4 106 487 -127 -487
+		mu 0 4 111 112 133 132
+		f 4 107 488 -128 -488
+		mu 0 4 112 113 134 133
+		f 4 108 489 -129 -489
+		mu 0 4 113 114 135 134
+		f 4 109 490 -130 -490
+		mu 0 4 114 115 136 135
+		f 4 110 491 -131 -491
+		mu 0 4 115 116 137 136
+		f 4 111 492 -132 -492
+		mu 0 4 116 117 138 137
+		f 4 112 493 -133 -493
+		mu 0 4 117 118 139 138
+		f 4 113 494 -134 -494
+		mu 0 4 118 119 140 139
+		f 4 114 495 -135 -495
+		mu 0 4 119 120 141 140
+		f 4 115 496 -136 -496
+		mu 0 4 120 121 142 141
+		f 4 116 497 -137 -497
+		mu 0 4 121 122 143 142
+		f 4 117 498 -138 -498
+		mu 0 4 122 123 144 143
+		f 4 118 499 -139 -499
+		mu 0 4 123 124 145 144
+		f 4 119 480 -140 -500
+		mu 0 4 124 125 146 145
+		f 4 120 501 -141 -501
+		mu 0 4 126 127 148 147
+		f 4 121 502 -142 -502
+		mu 0 4 127 128 149 148
+		f 4 122 503 -143 -503
+		mu 0 4 128 129 150 149
+		f 4 123 504 -144 -504
+		mu 0 4 129 130 151 150
+		f 4 124 505 -145 -505
+		mu 0 4 130 131 152 151
+		f 4 125 506 -146 -506
+		mu 0 4 131 132 153 152
+		f 4 126 507 -147 -507
+		mu 0 4 132 133 154 153
+		f 4 127 508 -148 -508
+		mu 0 4 133 134 155 154
+		f 4 128 509 -149 -509
+		mu 0 4 134 135 156 155
+		f 4 129 510 -150 -510
+		mu 0 4 135 136 157 156
+		f 4 130 511 -151 -511
+		mu 0 4 136 137 158 157
+		f 4 131 512 -152 -512
+		mu 0 4 137 138 159 158
+		f 4 132 513 -153 -513
+		mu 0 4 138 139 160 159
+		f 4 133 514 -154 -514
+		mu 0 4 139 140 161 160
+		f 4 134 515 -155 -515
+		mu 0 4 140 141 162 161
+		f 4 135 516 -156 -516
+		mu 0 4 141 142 163 162
+		f 4 136 517 -157 -517
+		mu 0 4 142 143 164 163
+		f 4 137 518 -158 -518
+		mu 0 4 143 144 165 164
+		f 4 138 519 -159 -519
+		mu 0 4 144 145 166 165
+		f 4 139 500 -160 -520
+		mu 0 4 145 146 167 166
+		f 4 140 521 -161 -521
+		mu 0 4 147 148 169 168
+		f 4 141 522 -162 -522
+		mu 0 4 148 149 170 169
+		f 4 142 523 -163 -523
+		mu 0 4 149 150 171 170
+		f 4 143 524 -164 -524
+		mu 0 4 150 151 172 171
+		f 4 144 525 -165 -525
+		mu 0 4 151 152 173 172
+		f 4 145 526 -166 -526
+		mu 0 4 152 153 174 173
+		f 4 146 527 -167 -527
+		mu 0 4 153 154 175 174
+		f 4 147 528 -168 -528
+		mu 0 4 154 155 176 175
+		f 4 148 529 -169 -529
+		mu 0 4 155 156 177 176
+		f 4 149 530 -170 -530
+		mu 0 4 156 157 178 177
+		f 4 150 531 -171 -531
+		mu 0 4 157 158 179 178
+		f 4 151 532 -172 -532
+		mu 0 4 158 159 180 179
+		f 4 152 533 -173 -533
+		mu 0 4 159 160 181 180
+		f 4 153 534 -174 -534
+		mu 0 4 160 161 182 181
+		f 4 154 535 -175 -535
+		mu 0 4 161 162 183 182
+		f 4 155 536 -176 -536
+		mu 0 4 162 163 184 183
+		f 4 156 537 -177 -537
+		mu 0 4 163 164 185 184
+		f 4 157 538 -178 -538
+		mu 0 4 164 165 186 185
+		f 4 158 539 -179 -539
+		mu 0 4 165 166 187 186
+		f 4 159 520 -180 -540
+		mu 0 4 166 167 188 187
+		f 4 160 541 -181 -541
+		mu 0 4 168 169 190 189
+		f 4 161 542 -182 -542
+		mu 0 4 169 170 191 190
+		f 4 162 543 -183 -543
+		mu 0 4 170 171 192 191
+		f 4 163 544 -184 -544
+		mu 0 4 171 172 193 192
+		f 4 164 545 -185 -545
+		mu 0 4 172 173 194 193
+		f 4 165 546 -186 -546
+		mu 0 4 173 174 195 194
+		f 4 166 547 -187 -547
+		mu 0 4 174 175 196 195
+		f 4 167 548 -188 -548
+		mu 0 4 175 176 197 196
+		f 4 168 549 -189 -549
+		mu 0 4 176 177 198 197
+		f 4 169 550 -190 -550
+		mu 0 4 177 178 199 198
+		f 4 170 551 -191 -551
+		mu 0 4 178 179 200 199
+		f 4 171 552 -192 -552
+		mu 0 4 179 180 201 200
+		f 4 172 553 -193 -553
+		mu 0 4 180 181 202 201
+		f 4 173 554 -194 -554
+		mu 0 4 181 182 203 202
+		f 4 174 555 -195 -555
+		mu 0 4 182 183 204 203
+		f 4 175 556 -196 -556
+		mu 0 4 183 184 205 204
+		f 4 176 557 -197 -557
+		mu 0 4 184 185 206 205
+		f 4 177 558 -198 -558
+		mu 0 4 185 186 207 206
+		f 4 178 559 -199 -559
+		mu 0 4 186 187 208 207
+		f 4 179 540 -200 -560
+		mu 0 4 187 188 209 208
+		f 4 180 561 -201 -561
+		mu 0 4 189 190 211 210
+		f 4 181 562 -202 -562
+		mu 0 4 190 191 212 211
+		f 4 182 563 -203 -563
+		mu 0 4 191 192 213 212
+		f 4 183 564 -204 -564
+		mu 0 4 192 193 214 213
+		f 4 184 565 -205 -565
+		mu 0 4 193 194 215 214
+		f 4 185 566 -206 -566
+		mu 0 4 194 195 216 215
+		f 4 186 567 -207 -567
+		mu 0 4 195 196 217 216
+		f 4 187 568 -208 -568
+		mu 0 4 196 197 218 217
+		f 4 188 569 -209 -569
+		mu 0 4 197 198 219 218
+		f 4 189 570 -210 -570
+		mu 0 4 198 199 220 219
+		f 4 190 571 -211 -571
+		mu 0 4 199 200 221 220
+		f 4 191 572 -212 -572
+		mu 0 4 200 201 222 221
+		f 4 192 573 -213 -573
+		mu 0 4 201 202 223 222
+		f 4 193 574 -214 -574
+		mu 0 4 202 203 224 223
+		f 4 194 575 -215 -575
+		mu 0 4 203 204 225 224
+		f 4 195 576 -216 -576
+		mu 0 4 204 205 226 225
+		f 4 196 577 -217 -577
+		mu 0 4 205 206 227 226
+		f 4 197 578 -218 -578
+		mu 0 4 206 207 228 227
+		f 4 198 579 -219 -579
+		mu 0 4 207 208 229 228
+		f 4 199 560 -220 -580
+		mu 0 4 208 209 230 229
+		f 4 200 581 -221 -581
+		mu 0 4 210 211 232 231
+		f 4 201 582 -222 -582
+		mu 0 4 211 212 233 232
+		f 4 202 583 -223 -583
+		mu 0 4 212 213 234 233
+		f 4 203 584 -224 -584
+		mu 0 4 213 214 235 234
+		f 4 204 585 -225 -585
+		mu 0 4 214 215 236 235
+		f 4 205 586 -226 -586
+		mu 0 4 215 216 237 236
+		f 4 206 587 -227 -587
+		mu 0 4 216 217 238 237
+		f 4 207 588 -228 -588
+		mu 0 4 217 218 239 238
+		f 4 208 589 -229 -589
+		mu 0 4 218 219 240 239
+		f 4 209 590 -230 -590
+		mu 0 4 219 220 241 240
+		f 4 210 591 -231 -591
+		mu 0 4 220 221 242 241
+		f 4 211 592 -232 -592
+		mu 0 4 221 222 243 242
+		f 4 212 593 -233 -593
+		mu 0 4 222 223 244 243
+		f 4 213 594 -234 -594
+		mu 0 4 223 224 245 244
+		f 4 214 595 -235 -595
+		mu 0 4 224 225 246 245
+		f 4 215 596 -236 -596
+		mu 0 4 225 226 247 246
+		f 4 216 597 -237 -597
+		mu 0 4 226 227 248 247
+		f 4 217 598 -238 -598
+		mu 0 4 227 228 249 248
+		f 4 218 599 -239 -599
+		mu 0 4 228 229 250 249
+		f 4 219 580 -240 -600
+		mu 0 4 229 230 251 250
+		f 4 220 601 -241 -601
+		mu 0 4 231 232 253 252
+		f 4 221 602 -242 -602
+		mu 0 4 232 233 254 253
+		f 4 222 603 -243 -603
+		mu 0 4 233 234 255 254
+		f 4 223 604 -244 -604
+		mu 0 4 234 235 256 255
+		f 4 224 605 -245 -605
+		mu 0 4 235 236 257 256
+		f 4 225 606 -246 -606
+		mu 0 4 236 237 258 257
+		f 4 226 607 -247 -607
+		mu 0 4 237 238 259 258
+		f 4 227 608 -248 -608
+		mu 0 4 238 239 260 259
+		f 4 228 609 -249 -609
+		mu 0 4 239 240 261 260
+		f 4 229 610 -250 -610
+		mu 0 4 240 241 262 261
+		f 4 230 611 -251 -611
+		mu 0 4 241 242 263 262
+		f 4 231 612 -252 -612
+		mu 0 4 242 243 264 263
+		f 4 232 613 -253 -613
+		mu 0 4 243 244 265 264
+		f 4 233 614 -254 -614
+		mu 0 4 244 245 266 265
+		f 4 234 615 -255 -615
+		mu 0 4 245 246 267 266
+		f 4 235 616 -256 -616
+		mu 0 4 246 247 268 267
+		f 4 236 617 -257 -617
+		mu 0 4 247 248 269 268
+		f 4 237 618 -258 -618
+		mu 0 4 248 249 270 269
+		f 4 238 619 -259 -619
+		mu 0 4 249 250 271 270
+		f 4 239 600 -260 -620
+		mu 0 4 250 251 272 271
+		f 4 240 621 -261 -621
+		mu 0 4 252 253 274 273
+		f 4 241 622 -262 -622
+		mu 0 4 253 254 275 274
+		f 4 242 623 -263 -623
+		mu 0 4 254 255 276 275
+		f 4 243 624 -264 -624
+		mu 0 4 255 256 277 276
+		f 4 244 625 -265 -625
+		mu 0 4 256 257 278 277
+		f 4 245 626 -266 -626
+		mu 0 4 257 258 279 278
+		f 4 246 627 -267 -627
+		mu 0 4 258 259 280 279
+		f 4 247 628 -268 -628
+		mu 0 4 259 260 281 280
+		f 4 248 629 -269 -629
+		mu 0 4 260 261 282 281
+		f 4 249 630 -270 -630
+		mu 0 4 261 262 283 282
+		f 4 250 631 -271 -631
+		mu 0 4 262 263 284 283
+		f 4 251 632 -272 -632
+		mu 0 4 263 264 285 284
+		f 4 252 633 -273 -633
+		mu 0 4 264 265 286 285
+		f 4 253 634 -274 -634
+		mu 0 4 265 266 287 286
+		f 4 254 635 -275 -635
+		mu 0 4 266 267 288 287
+		f 4 255 636 -276 -636
+		mu 0 4 267 268 289 288
+		f 4 256 637 -277 -637
+		mu 0 4 268 269 290 289
+		f 4 257 638 -278 -638
+		mu 0 4 269 270 291 290
+		f 4 258 639 -279 -639
+		mu 0 4 270 271 292 291
+		f 4 259 620 -280 -640
+		mu 0 4 271 272 293 292
+		f 4 260 641 -281 -641
+		mu 0 4 273 274 295 294
+		f 4 261 642 -282 -642
+		mu 0 4 274 275 296 295
+		f 4 262 643 -283 -643
+		mu 0 4 275 276 297 296
+		f 4 263 644 -284 -644
+		mu 0 4 276 277 298 297
+		f 4 264 645 -285 -645
+		mu 0 4 277 278 299 298
+		f 4 265 646 -286 -646
+		mu 0 4 278 279 300 299
+		f 4 266 647 -287 -647
+		mu 0 4 279 280 301 300
+		f 4 267 648 -288 -648
+		mu 0 4 280 281 302 301
+		f 4 268 649 -289 -649
+		mu 0 4 281 282 303 302
+		f 4 269 650 -290 -650
+		mu 0 4 282 283 304 303
+		f 4 270 651 -291 -651
+		mu 0 4 283 284 305 304
+		f 4 271 652 -292 -652
+		mu 0 4 284 285 306 305
+		f 4 272 653 -293 -653
+		mu 0 4 285 286 307 306
+		f 4 273 654 -294 -654
+		mu 0 4 286 287 308 307
+		f 4 274 655 -295 -655
+		mu 0 4 287 288 309 308
+		f 4 275 656 -296 -656
+		mu 0 4 288 289 310 309
+		f 4 276 657 -297 -657
+		mu 0 4 289 290 311 310
+		f 4 277 658 -298 -658
+		mu 0 4 290 291 312 311
+		f 4 278 659 -299 -659
+		mu 0 4 291 292 313 312
+		f 4 279 640 -300 -660
+		mu 0 4 292 293 314 313
+		f 4 280 661 -301 -661
+		mu 0 4 294 295 316 315
+		f 4 281 662 -302 -662
+		mu 0 4 295 296 317 316
+		f 4 282 663 -303 -663
+		mu 0 4 296 297 318 317
+		f 4 283 664 -304 -664
+		mu 0 4 297 298 319 318
+		f 4 284 665 -305 -665
+		mu 0 4 298 299 320 319
+		f 4 285 666 -306 -666
+		mu 0 4 299 300 321 320
+		f 4 286 667 -307 -667
+		mu 0 4 300 301 322 321
+		f 4 287 668 -308 -668
+		mu 0 4 301 302 323 322
+		f 4 288 669 -309 -669
+		mu 0 4 302 303 324 323
+		f 4 289 670 -310 -670
+		mu 0 4 303 304 325 324
+		f 4 290 671 -311 -671
+		mu 0 4 304 305 326 325
+		f 4 291 672 -312 -672
+		mu 0 4 305 306 327 326
+		f 4 292 673 -313 -673
+		mu 0 4 306 307 328 327
+		f 4 293 674 -314 -674
+		mu 0 4 307 308 329 328
+		f 4 294 675 -315 -675
+		mu 0 4 308 309 330 329
+		f 4 295 676 -316 -676
+		mu 0 4 309 310 331 330
+		f 4 296 677 -317 -677
+		mu 0 4 310 311 332 331
+		f 4 297 678 -318 -678
+		mu 0 4 311 312 333 332
+		f 4 298 679 -319 -679
+		mu 0 4 312 313 334 333
+		f 4 299 660 -320 -680
+		mu 0 4 313 314 335 334
+		f 4 300 681 -321 -681
+		mu 0 4 315 316 337 336
+		f 4 301 682 -322 -682
+		mu 0 4 316 317 338 337
+		f 4 302 683 -323 -683
+		mu 0 4 317 318 339 338
+		f 4 303 684 -324 -684
+		mu 0 4 318 319 340 339
+		f 4 304 685 -325 -685
+		mu 0 4 319 320 341 340
+		f 4 305 686 -326 -686
+		mu 0 4 320 321 342 341
+		f 4 306 687 -327 -687
+		mu 0 4 321 322 343 342
+		f 4 307 688 -328 -688
+		mu 0 4 322 323 344 343
+		f 4 308 689 -329 -689
+		mu 0 4 323 324 345 344
+		f 4 309 690 -330 -690
+		mu 0 4 324 325 346 345
+		f 4 310 691 -331 -691
+		mu 0 4 325 326 347 346
+		f 4 311 692 -332 -692
+		mu 0 4 326 327 348 347
+		f 4 312 693 -333 -693
+		mu 0 4 327 328 349 348
+		f 4 313 694 -334 -694
+		mu 0 4 328 329 350 349
+		f 4 314 695 -335 -695
+		mu 0 4 329 330 351 350
+		f 4 315 696 -336 -696
+		mu 0 4 330 331 352 351
+		f 4 316 697 -337 -697
+		mu 0 4 331 332 353 352
+		f 4 317 698 -338 -698
+		mu 0 4 332 333 354 353
+		f 4 318 699 -339 -699
+		mu 0 4 333 334 355 354
+		f 4 319 680 -340 -700
+		mu 0 4 334 335 356 355
+		f 4 320 701 -341 -701
+		mu 0 4 336 337 358 357
+		f 4 321 702 -342 -702
+		mu 0 4 337 338 359 358
+		f 4 322 703 -343 -703
+		mu 0 4 338 339 360 359
+		f 4 323 704 -344 -704
+		mu 0 4 339 340 361 360
+		f 4 324 705 -345 -705
+		mu 0 4 340 341 362 361
+		f 4 325 706 -346 -706
+		mu 0 4 341 342 363 362
+		f 4 326 707 -347 -707
+		mu 0 4 342 343 364 363
+		f 4 327 708 -348 -708
+		mu 0 4 343 344 365 364
+		f 4 328 709 -349 -709
+		mu 0 4 344 345 366 365
+		f 4 329 710 -350 -710
+		mu 0 4 345 346 367 366
+		f 4 330 711 -351 -711
+		mu 0 4 346 347 368 367
+		f 4 331 712 -352 -712
+		mu 0 4 347 348 369 368
+		f 4 332 713 -353 -713
+		mu 0 4 348 349 370 369
+		f 4 333 714 -354 -714
+		mu 0 4 349 350 371 370
+		f 4 334 715 -355 -715
+		mu 0 4 350 351 372 371
+		f 4 335 716 -356 -716
+		mu 0 4 351 352 373 372
+		f 4 336 717 -357 -717
+		mu 0 4 352 353 374 373
+		f 4 337 718 -358 -718
+		mu 0 4 353 354 375 374
+		f 4 338 719 -359 -719
+		mu 0 4 354 355 376 375
+		f 4 339 700 -360 -720
+		mu 0 4 355 356 377 376
+		f 4 340 721 -361 -721
+		mu 0 4 357 358 379 378
+		f 4 341 722 -362 -722
+		mu 0 4 358 359 380 379
+		f 4 342 723 -363 -723
+		mu 0 4 359 360 381 380
+		f 4 343 724 -364 -724
+		mu 0 4 360 361 382 381
+		f 4 344 725 -365 -725
+		mu 0 4 361 362 383 382
+		f 4 345 726 -366 -726
+		mu 0 4 362 363 384 383
+		f 4 346 727 -367 -727
+		mu 0 4 363 364 385 384
+		f 4 347 728 -368 -728
+		mu 0 4 364 365 386 385
+		f 4 348 729 -369 -729
+		mu 0 4 365 366 387 386
+		f 4 349 730 -370 -730
+		mu 0 4 366 367 388 387
+		f 4 350 731 -371 -731
+		mu 0 4 367 368 389 388
+		f 4 351 732 -372 -732
+		mu 0 4 368 369 390 389
+		f 4 352 733 -373 -733
+		mu 0 4 369 370 391 390
+		f 4 353 734 -374 -734
+		mu 0 4 370 371 392 391
+		f 4 354 735 -375 -735
+		mu 0 4 371 372 393 392
+		f 4 355 736 -376 -736
+		mu 0 4 372 373 394 393
+		f 4 356 737 -377 -737
+		mu 0 4 373 374 395 394
+		f 4 357 738 -378 -738
+		mu 0 4 374 375 396 395
+		f 4 358 739 -379 -739
+		mu 0 4 375 376 397 396
+		f 4 359 720 -380 -740
+		mu 0 4 376 377 398 397
+		f 3 -1 -741 741
+		mu 0 3 1 0 399
+		f 3 -2 -742 742
+		mu 0 3 2 1 400
+		f 3 -3 -743 743
+		mu 0 3 3 2 401
+		f 3 -4 -744 744
+		mu 0 3 4 3 402
+		f 3 -5 -745 745
+		mu 0 3 5 4 403
+		f 3 -6 -746 746
+		mu 0 3 6 5 404
+		f 3 -7 -747 747
+		mu 0 3 7 6 405
+		f 3 -8 -748 748
+		mu 0 3 8 7 406
+		f 3 -9 -749 749
+		mu 0 3 9 8 407
+		f 3 -10 -750 750
+		mu 0 3 10 9 408
+		f 3 -11 -751 751
+		mu 0 3 11 10 409
+		f 3 -12 -752 752
+		mu 0 3 12 11 410
+		f 3 -13 -753 753
+		mu 0 3 13 12 411
+		f 3 -14 -754 754
+		mu 0 3 14 13 412
+		f 3 -15 -755 755
+		mu 0 3 15 14 413
+		f 3 -16 -756 756
+		mu 0 3 16 15 414
+		f 3 -17 -757 757
+		mu 0 3 17 16 415
+		f 3 -18 -758 758
+		mu 0 3 18 17 416
+		f 3 -19 -759 759
+		mu 0 3 19 18 417
+		f 3 -20 -760 740
+		mu 0 3 20 19 418
+		f 3 360 761 -761
+		mu 0 3 378 379 419
+		f 3 361 762 -762
+		mu 0 3 379 380 420
+		f 3 362 763 -763
+		mu 0 3 380 381 421
+		f 3 363 764 -764
+		mu 0 3 381 382 422
+		f 3 364 765 -765
+		mu 0 3 382 383 423
+		f 3 365 766 -766
+		mu 0 3 383 384 424
+		f 3 366 767 -767
+		mu 0 3 384 385 425
+		f 3 367 768 -768
+		mu 0 3 385 386 426
+		f 3 368 769 -769
+		mu 0 3 386 387 427
+		f 3 369 770 -770
+		mu 0 3 387 388 428
+		f 3 370 771 -771
+		mu 0 3 388 389 429
+		f 3 371 772 -772
+		mu 0 3 389 390 430
+		f 3 372 773 -773
+		mu 0 3 390 391 431
+		f 3 373 774 -774
+		mu 0 3 391 392 432
+		f 3 374 775 -775
+		mu 0 3 392 393 433
+		f 3 375 776 -776
+		mu 0 3 393 394 434
+		f 3 376 777 -777
+		mu 0 3 394 395 435
+		f 3 377 778 -778
+		mu 0 3 395 396 436
+		f 3 378 779 -779
+		mu 0 3 396 397 437
+		f 3 379 760 -780
+		mu 0 3 397 398 438;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCube3";
+	rename -uid "89AC0CB6-4A15-F0F8-65F0-E7904551BE2E";
+	setAttr ".t" -type "double3" -4.307215023943078 9.5583845478349865 0.4007340656006918 ;
+	setAttr ".r" -type "double3" -8.9319148450681531 -1.1291892059866928 0.17745871531454049 ;
+	setAttr ".s" -type "double3" 0.45833969089765453 0.18229683442460645 0.078974815003720292 ;
+createNode mesh -n "pCubeShape3" -p "pCube3";
+	rename -uid "8CA225FA-4044-A129-D51F-77A244C7610F";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pCube4";
+	rename -uid "BCCA2E56-4B58-91F5-12E2-B39AEEBA9E97";
+	setAttr ".t" -type "double3" -4.307215023943078 8.6618542004052781 0.4007340656006918 ;
+	setAttr ".r" -type "double3" 9.9697164194235377 -1.1291892059867064 0.17745871531454005 ;
+	setAttr ".s" -type "double3" 0.45833969089765453 0.18229683442460645 0.078974815003720292 ;
+createNode mesh -n "pCubeShape4" -p "pCube4";
+	rename -uid "0FE62ACF-4BCA-1C60-4702-F9AB4AC74DD4";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 8 "f[17:18]" "f[20]" "f[23]" "f[26]" "f[42]" "f[46]" "f[50]" "f[53]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 9 "f[0]" "f[3]" "f[7]" "f[22]" "f[27]" "f[31]" "f[33]" "f[48]" "f[52]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 9 "f[2]" "f[5]" "f[8]" "f[13]" "f[24]" "f[32]" "f[35]" "f[38]" "f[41]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 8 "f[1]" "f[4]" "f[10]" "f[16]" "f[29:30]" "f[37]" "f[43]" "f[49]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 9 "f[6]" "f[9]" "f[15]" "f[21]" "f[28]" "f[34]" "f[39]" "f[45]" "f[51]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 8 "f[11:12]" "f[14]" "f[19]" "f[25]" "f[36]" "f[40]" "f[44]" "f[47]";
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 76 ".uvst[0].uvsp[0:75]" -type "float2" 0.38589454 0.91250944
+		 0.3858943 0.027391434 0.61410558 0.91250896 0.71249104 0.027391434 0.38589442 0.22260952
+		 0.61410558 0.22260952 0.71249104 0.22260952 0.21249151 0.027391434 0.38589442 0.41250896
+		 0.61410546 0.41250849 0.78750849 0.22260952 0.78750896 0.027391434 0.61410546 0.83749151
+		 0.38589442 0.72260761 0.61410546 0.72260761 0.6141057 0.027392387 0.38589442 0.33749104
+		 0.6141057 0.33749151 0.38589442 0.52739048 0.61410546 0.52739048 0.38589442 0.83749104
+		 0.28750896 0.027392387 0.28750944 0.22260952 0.21249151 0.22260952 0.375 0.92819047
+		 0.30319047 0 0.38819942 0 0.38819942 1 0.36610931 0.024037488 0.69680989 0 0.625
+		 0.92819011 0.63388968 0.024035932 0.61180031 1 0.61180031 0 0.30318972 0.25 0.375
+		 0.32181028 0.36610976 0.22596425 0.38532346 0.25045836 0.625 0.32181039 0.69681042
+		 0.25 0.61467707 0.25045788 0.63389021 0.22596428 0.125 0.22916514 0.375 0.52083486
+		 0.375 0.42818916 0.19681084 0.25 0.38532317 0.4995414 0.625 0.52083689 0.875 0.22916308
+		 0.61467683 0.49954197 0.80318892 0.25 0.625 0.42818895 0.19681154 0 0.375 0.82181156
+		 0.375 0.7291643 0.125 0.020835683 0.38532293 0.75045764 0.625 0.8218106 0.8031894
+		 0 0.61467665 0.75045717 0.875 0.020836396 0.625 0.72916359 0.375 1 0.375 0 0.625
+		 0 0.625 1 0.375 0.25 0.625 0.25 0.125 0.25 0.375 0.5 0.625 0.5 0.875 0.25 0.125 0
+		 0.375 0.75 0.625 0.75 0.875 0;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 56 ".vt[0:55]"  -0.48723698 -0.46790695 0.15003777 -0.45642185 -0.49999237 0.15003967
+		 -0.45642233 -0.46790695 0.39749718 -0.45642281 -0.39043427 0.5 -0.48723698 -0.39043045 0.39749718
+		 -0.50000048 -0.39042664 0.15003777 0.4872365 -0.46789932 0.15003777 0.5 -0.39043427 0.15003586
+		 0.4872365 -0.39043427 0.39749718 0.45642233 -0.39042664 0.49999809 0.45642281 -0.46789932 0.39750099
+		 0.45642233 -0.49999237 0.15003586 -0.48723698 0.4679184 0.15003586 -0.50000048 0.39043808 0.15003777
+		 -0.48723745 0.39044189 0.39749527 -0.45642233 0.39044189 0.5 -0.45642233 0.4679184 0.39750099
+		 -0.45642233 0.50000763 0.15003586 0.4872365 0.46791077 0.15003586 0.45642328 0.50000763 0.15003395
+		 0.45642281 0.46791077 0.39749718 0.45642233 0.39044189 0.5 0.4872365 0.39044189 0.39749718
+		 0.5 0.39044189 0.15003586 -0.4872365 0.39044189 -0.39749718 -0.5 0.39044189 -0.15003395
+		 -0.4872365 0.46790695 -0.15003586 -0.45642233 0.5 -0.15003777 -0.45642281 0.46791458 -0.39749527
+		 -0.45642233 0.39044189 -0.5 0.48723602 0.39043427 -0.39750099 0.45642185 0.39044189 -0.49999809
+		 0.45642185 0.46791458 -0.39749718 0.45642185 0.50000763 -0.15003204 0.48723555 0.46791458 -0.15003204
+		 0.5 0.39044189 -0.15003395 -0.4872365 -0.46790314 -0.15003395 -0.49999905 -0.39043427 -0.15003395
+		 -0.4872365 -0.39043427 -0.39749718 -0.45642233 -0.39043045 -0.5 -0.45642281 -0.46790314 -0.39749718
+		 -0.45642233 -0.5 -0.15003586 0.48723555 -0.46790314 -0.15003395 0.45642185 -0.49999237 -0.15003395
+		 0.45642138 -0.46790314 -0.39749718 0.45642185 -0.39042664 -0.49999809 0.48723698 -0.39043045 -0.39749908
+		 0.5 -0.39043045 -0.15003395 -0.48157263 -0.4536705 0.35201836 0.48157263 -0.45366669 0.35201454
+		 -0.48157263 0.45367813 0.35201645 0.48157263 0.45367432 0.35201454 -0.48157263 0.45367432 -0.35201836
+		 0.4815731 0.45367813 -0.35201454 -0.4815731 -0.45366669 -0.35201836 0.4815731 -0.4536705 -0.35201263;
+	setAttr -s 108 ".ed[0:107]"  1 0 1 0 36 0 36 41 1 41 1 1 0 5 1 5 37 1
+		 37 36 1 3 2 1 2 10 0 10 9 1 9 3 1 2 1 1 1 11 1 11 10 1 5 4 1 4 14 0 14 13 1 13 5 1
+		 4 3 1 3 15 1 15 14 1 7 6 1 6 42 0 42 47 1 47 7 1 6 11 1 11 43 1 43 42 1 9 8 1 8 22 0
+		 22 21 1 21 9 1 8 7 1 7 23 1 23 22 1 13 12 1 12 26 0 26 25 1 25 13 1 12 17 1 17 27 1
+		 27 26 1 17 16 1 16 20 0 20 19 1 19 17 1 16 15 1 15 21 1 21 20 1 19 18 1 18 34 0 34 33 1
+		 33 19 1 18 23 1 23 35 1 35 34 1 25 24 1 24 38 0 38 37 1 37 25 1 24 29 1 29 39 1 39 38 1
+		 29 28 1 28 32 0 32 31 1 31 29 1 28 27 1 27 33 1 33 32 1 31 30 1 30 46 0 46 45 1 45 31 1
+		 30 35 1 35 47 1 47 46 1 41 40 1 40 44 0 44 43 1 43 41 1 40 39 1 39 45 1 45 44 1 0 48 0
+		 48 4 0 2 48 0 6 49 0 49 10 0 8 49 0 12 50 0 50 16 0 14 50 0 18 51 0 51 22 0 20 51 0
+		 24 52 0 52 28 0 26 52 0 30 53 0 53 34 0 32 53 0 36 54 0 54 40 0 38 54 0 42 55 0 55 46 0
+		 44 55 0;
+	setAttr -s 54 -ch 216 ".fc[0:53]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 24 53 20
+		f 4 4 5 6 -2
+		mu 0 4 25 21 7 52
+		f 4 7 8 9 10
+		mu 0 4 1 26 33 15
+		f 4 11 12 13 -9
+		mu 0 4 27 0 2 32
+		f 4 14 15 16 17
+		mu 0 4 21 28 36 22
+		f 4 18 19 20 -16
+		mu 0 4 28 1 4 36
+		f 4 21 22 23 24
+		mu 0 4 3 29 58 11
+		f 4 25 26 27 -23
+		mu 0 4 30 2 12 57
+		f 4 28 29 30 31
+		mu 0 4 15 31 41 5
+		f 4 32 33 34 -30
+		mu 0 4 31 3 6 41
+		f 4 35 36 37 38
+		mu 0 4 22 34 45 23
+		f 4 39 40 41 -37
+		mu 0 4 35 16 8 44
+		f 4 42 43 44 45
+		mu 0 4 16 37 40 17
+		f 4 46 47 48 -44
+		mu 0 4 37 4 5 40
+		f 4 49 50 51 52
+		mu 0 4 17 38 51 9
+		f 4 53 54 55 -51
+		mu 0 4 39 6 10 50
+		f 4 56 57 58 59
+		mu 0 4 23 42 55 7
+		f 4 60 61 62 -58
+		mu 0 4 43 18 13 54
+		f 4 63 64 65 66
+		mu 0 4 18 46 49 19
+		f 4 67 68 69 -65
+		mu 0 4 46 8 9 49
+		f 4 70 71 72 73
+		mu 0 4 19 47 61 14
+		f 4 74 75 76 -72
+		mu 0 4 48 10 11 60
+		f 4 77 78 79 80
+		mu 0 4 20 56 59 12
+		f 4 81 82 83 -79
+		mu 0 4 56 13 14 59
+		f 4 -11 -32 -48 -20
+		mu 0 4 1 15 5 4
+		f 4 -46 -53 -69 -41
+		mu 0 4 16 17 9 8
+		f 4 -67 -74 -83 -62
+		mu 0 4 18 19 14 13
+		f 4 -81 -27 -13 -4
+		mu 0 4 20 12 2 0
+		f 4 -25 -76 -55 -34
+		mu 0 4 3 11 10 6
+		f 4 -6 -18 -39 -60
+		mu 0 4 7 21 22 23
+		f 4 -15 -5 84 85
+		mu 0 4 28 21 25 63
+		f 4 -1 -12 86 -85
+		mu 0 4 24 0 27 62
+		f 4 -8 -19 -86 -87
+		mu 0 4 26 1 28 63
+		f 4 -14 -26 87 88
+		mu 0 4 32 2 30 65
+		f 4 -22 -33 89 -88
+		mu 0 4 29 3 31 64
+		f 4 -29 -10 -89 -90
+		mu 0 4 31 15 33 64
+		f 4 -43 -40 90 91
+		mu 0 4 37 16 35 66
+		f 4 -36 -17 92 -91
+		mu 0 4 34 22 36 66
+		f 4 -21 -47 -92 -93
+		mu 0 4 36 4 37 66
+		f 4 -35 -54 93 94
+		mu 0 4 41 6 39 67
+		f 4 -50 -45 95 -94
+		mu 0 4 38 17 40 67
+		f 4 -49 -31 -95 -96
+		mu 0 4 40 5 41 67
+		f 4 -64 -61 96 97
+		mu 0 4 46 18 43 69
+		f 4 -57 -38 98 -97
+		mu 0 4 42 23 45 68
+		f 4 -42 -68 -98 -99
+		mu 0 4 44 8 46 69
+		f 4 -56 -75 99 100
+		mu 0 4 50 10 48 71
+		f 4 -71 -66 101 -100
+		mu 0 4 47 19 49 70
+		f 4 -70 -52 -101 -102
+		mu 0 4 49 9 51 70
+		f 4 -78 -3 102 103
+		mu 0 4 56 20 53 73
+		f 4 -7 -59 104 -103
+		mu 0 4 52 7 55 72
+		f 4 -63 -82 -104 -105
+		mu 0 4 54 13 56 73
+		f 4 -77 -24 105 106
+		mu 0 4 60 11 58 75
+		f 4 -28 -80 107 -106
+		mu 0 4 57 12 59 74
+		f 4 -84 -73 -107 -108
+		mu 0 4 59 14 61 74;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCylinder3";
+	rename -uid "45022AE5-45F4-2990-4FAE-5F89A62FA161";
+	setAttr ".t" -type "double3" -4.1869812752392974 9.5744202722162601 0.43959314885872525 ;
+	setAttr ".r" -type "double3" 90 8.5442067280797023 90 ;
+	setAttr ".s" -type "double3" 0.052832490520416012 0.021803110821572373 0.052832490520416012 ;
+createNode mesh -n "pCylinderShape3" -p "pCylinder3";
+	rename -uid "B9C18B5D-405F-7ACC-EA64-6D806A67C940";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pCylinder4";
+	rename -uid "7DF44EFE-49DC-B97F-B9AF-7F9823BA523A";
+	setAttr ".t" -type "double3" -4.1869812752392974 8.6616536186381889 0.43959314885872525 ;
+	setAttr ".r" -type "double3" 90 -10.988383707949756 90 ;
+	setAttr ".s" -type "double3" 0.052832490520416012 0.021803110821572373 0.052832490520416012 ;
+createNode mesh -n "pCylinderShape4" -p "pCylinder4";
+	rename -uid "7986BA78-4721-B5B0-F896-B9AFBB50AFC1";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 10 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 22 "f[0]" "f[4]" "f[7]" "f[10]" "f[13]" "f[16]" "f[19]" "f[22]" "f[25]" "f[28]" "f[31]" "f[34]" "f[37]" "f[40]" "f[43]" "f[46]" "f[49]" "f[52]" "f[55]" "f[58]" "f[120:139]" "f[200]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottomRing";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[2].gtagnm" -type "string" "cylBottomCap";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[3].gtagnm" -type "string" "cylBottomRing";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[4].gtagnm" -type "string" "cylSides";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[5].gtagnm" -type "string" "cylTopCap";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[6].gtagnm" -type "string" "cylTopRing";
+	setAttr ".gtag[6].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[7].gtagnm" -type "string" "sides";
+	setAttr ".gtag[7].gtagcmp" -type "componentList" 41 "f[1:3]" "f[5:6]" "f[8:9]" "f[11:12]" "f[14:15]" "f[17:18]" "f[20:21]" "f[23:24]" "f[26:27]" "f[29:30]" "f[32:33]" "f[35:36]" "f[38:39]" "f[41:42]" "f[44:45]" "f[47:48]" "f[50:51]" "f[53:54]" "f[56:57]" "f[59]" "f[61:62]" "f[64]" "f[66]" "f[68]" "f[70]" "f[72]" "f[74]" "f[76]" "f[78]" "f[80]" "f[82]" "f[84]" "f[86]" "f[88]" "f[90]" "f[92]" "f[94]" "f[96]" "f[98]" "f[100:119]" "f[160:199]";
+	setAttr ".gtag[8].gtagnm" -type "string" "top";
+	setAttr ".gtag[8].gtagcmp" -type "componentList" 22 "f[60]" "f[63]" "f[65]" "f[67]" "f[69]" "f[71]" "f[73]" "f[75]" "f[77]" "f[79]" "f[81]" "f[83]" "f[85]" "f[87]" "f[89]" "f[91]" "f[93]" "f[95]" "f[97]" "f[99]" "f[140:159]" "f[201]";
+	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
+	setAttr ".gtag[9].gtagcmp" -type "componentList" 0;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 322 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.63060087 0.10342481 0.3781243
+		 0.31250003 0.37755081 0.35301775 0.3760373 0.65638137 0.62187457 0.3125 0.62245101
+		 0.35297775 0.61562425 0.3125 0.60788435 0.065652169 0.61950487 0.081642926 0.55617857
+		 0.12762664 0.39062443 0.31250003 0.3900505 0.35301885 0.57461071 0.03674864 0.59059906
+		 0.048365641 0.54458189 0.11166807 0.4031238 0.3125 0.4025512 0.35301775 0.5340271
+		 0.019540776 0.55282646 0.025650188 0.52862453 0.10007261 0.41562474 0.3125 0.4150508
+		 0.35301796 0.49011755 0.015717721 0.50988245 0.015717719 0.50986105 0.093979806 0.42812446
+		 0.3125 0.4275516 0.35301793 0.44717121 0.025650231 0.46597055 0.019540871 0.49013659
+		 0.093975008 0.44062522 0.3125 0.44005162 0.35301796 0.40940097 0.048365593 0.42538935
+		 0.036748767 0.47137541 0.10007256 0.45312461 0.31250003 0.4525511 0.35301796 0.38049504
+		 0.081642874 0.39211321 0.065652139 0.45541337 0.11166812 0.46562496 0.3125 0.46505117
+		 0.35301796 0.36329082 0.12222414 0.36939675 0.10342476 0.4438214 0.12762663 0.47812504
+		 0.3125 0.47755107 0.35301796 0.35946658 0.16613361 0.35946658 0.14636759 0.43772277
+		 0.14638783 0.49062464 0.3125 0.49005082 0.35301796 0.36939669 0.20907642 0.36329082
+		 0.19027825 0.43772274 0.16611457 0.50312418 0.31250003 0.50255096 0.35301888 0.39211327
+		 0.24684902 0.38049507 0.2308595 0.4438214 0.18487574 0.51562417 0.3125 0.51505035
+		 0.35301796 0.42538935 0.27575368 0.40940094 0.2641356 0.45541334 0.20083426 0.52812392
+		 0.3125 0.52755082 0.35301793 0.46597052 0.2929616 0.44717121 0.28685209 0.47137544
+		 0.21242861 0.54062414 0.3125 0.54005075 0.35301796 0.50988239 0.29678464 0.49011758
+		 0.29678455 0.49013662 0.21852612 0.55312425 0.31250003 0.55255079 0.35301885 0.5528264
+		 0.28685218 0.5340271 0.29296169 0.50986099 0.21852255 0.56562436 0.3125 0.5650512
+		 0.35301796 0.59059912 0.26413566 0.57461077 0.27575383 0.52862453 0.21242861 0.57812423
+		 0.31250003 0.57755053 0.35301796 0.61950493 0.23085949 0.60788441 0.2468491 0.54458189
+		 0.20083427 0.59062433 0.3125 0.59005076 0.35301793 0.63670921 0.19027831 0.63060105
+		 0.20907637 0.55617863 0.18487571 0.60312426 0.3125 0.60255063 0.35301796 0.64053339
+		 0.16613366 0.56227487 0.16611458 0.56227493 0.14638782 0.61505049 0.35301796 0.63670909
+		 0.87777591 0.62187463 0.68749708 0.61562425 0.68749714 0.61504769 0.64701939 0.37754813
+		 0.64701939 0.38494903 0.64697933 0.38437524 0.68749857 0.55617857 0.87237334 0.39062449
+		 0.68749857 0.39004791 0.64701939 0.39744923 0.64697933 0.39687526 0.68749714 0.54458421
+		 0.88833189 0.4031243 0.68749857 0.40254834 0.64701939 0.40994883 0.64697933 0.40937519
+		 0.68749857 0.52862453 0.89992738 0.4156242 0.68749857 0.41504836 0.64701939 0.4224489
+		 0.64697933 0.42187545 0.68749857 0.50986338 0.90602493 0.42812449 0.68749857 0.42754856
+		 0.64701939 0.43494907 0.6469779 0.43437511 0.6875 0.49013901 0.90602016 0.44062525
+		 0.68749714 0.44004929 0.64701939 0.44744924 0.64697933 0.44687614 0.68749714 0.47137308
+		 0.89992738 0.45312464 0.68749857 0.45254895 0.64701939 0.45994985 0.6469779 0.45937586
+		 0.68749857 0.45541573 0.88833195 0.46562523 0.68749714 0.465049 0.64701796 0.4724493
+		 0.6469779 0.47187582 0.68749857 0.44381908 0.87237334 0.47812504 0.68749857 0.47754866
+		 0.64701939 0.48494926 0.64697933 0.48437542 0.68749857 0.43772277 0.85361218 0.49062467
+		 0.68749857 0.49004844 0.64701939 0.49744904 0.64697933 0.49687538 0.68749857 0.43772274
+		 0.83388543 0.50312424 0.68749857 0.50254828 0.64701939 0.50994891 0.64697933 0.5093751
+		 0.6874972 0.44381905 0.81512427 0.51562417 0.68749857 0.51504821 0.64701939 0.52244914
+		 0.64697933 0.52187538 0.68749851 0.4554157 0.79916567 0.52812392 0.68749714 0.52754796
+		 0.64701939 0.53494793 0.64697647 0.53437483 0.68749714 0.47137305 0.78757143 0.5406248
+		 0.6875 0.54004771 0.64701939 0.54744887 0.64697933 0.54687542 0.68749857 0.49013904
+		 0.78147739 0.55312425 0.68749857 0.55254835 0.64702082 0.55994833 0.64697933 0.55937546
+		 0.68749851 0.50986338 0.78147382 0.5656243 0.68749857 0.5650478 0.64702082 0.57244885
+		 0.64697933 0.57187521 0.68749851 0.52862459 0.78757137 0.57812428 0.68749714 0.57754797
+		 0.64702082 0.58494925 0.64697933 0.58437508 0.68749857 0.54458433 0.79916567 0.59062397
+		 0.68749857 0.59004802 0.64701939 0.59744871 0.6469779 0.59687519 0.6875 0.55617863
+		 0.81512427 0.60312432 0.68749714 0.60254782 0.64702082 0.60994881 0.64697933 0.609375
+		 0.68749714 0.64053339 0.85363245 0.56227493 0.85361218 0.56227493 0.83388543 0.38495088
+		 0.35297757 0.39745143 0.35297778 0.40995109 0.35297757 0.42245197 0.35297775 0.43495154
+		 0.35297778 0.4474521 0.35297775 0.45995241 0.35297775 0.47245181 0.35297778 0.48495203
+		 0.35297778 0.49745172 0.35297593 0.50995135 0.35297778 0.5224517 0.35297775 0.53495187
+		 0.35297775 0.54745132 0.35297593 0.55995136 0.35297775 0.57245171 0.35297778 0.58495098
+		 0.35297778 0.59745109 0.35297775 0.60995114 0.35297775 0.62244868 0.64697933 0.63670909
+		 0.12222409 0.64053339 0.14636756 0.63060081 0.89657515 0.61950243 0.91835707 0.60788429
+		 0.93434781 0.590599 0.95163435 0.57460827 0.96325123 0.5528264 0.97434974 0.53402942
+		 0.98045915 0.50988245 0.9842822 0.49011758 0.9842822 0.46597293 0.98045915 0.44717124
+		 0.97434974 0.42538938 0.96325123 0.409401 0.95163441 0.39211321 0.93434787 0.38049269
+		 0.91835713 0.36939675 0.89657527 0.36329082 0.87777591 0.35946658 0.85363239 0.35946658
+		 0.83386636 0.36329082 0.80972177 0.36939669 0.79092354 0.38049266 0.76914054 0.39211327
+		 0.753151 0.40940094 0.7358644 0.42538932 0.72424632 0.44717118 0.71314788 0.4659729
+		 0.70703834;
+	setAttr ".uvst[0].uvsp[250:321]" 0.49011758 0.70321536 0.50988245 0.7032153
+		 0.53402948 0.70703828 0.55282646 0.71314776 0.57460845 0.72424608 0.59059918 0.73586428
+		 0.60788447 0.75315082 0.61950266 0.76914042 0.63060105 0.7909236 0.63670927 0.80972165
+		 0.64053339 0.83386636 0.375 0.34640291 0.375 0.3125 0.38749999 0.3125 0.38437495
+		 0.3125 0.39999998 0.3125 0.39687523 0.3125 0.41249996 0.3125 0.40937516 0.3125 0.42499995
+		 0.3125 0.42187539 0.3125 0.43749994 0.3125 0.43437567 0.31250003 0.44999993 0.3125
+		 0.44687611 0.3125 0.46249992 0.3125 0.4593758 0.31250003 0.4749999 0.3125 0.47187573
+		 0.3125 0.48749989 0.3125 0.48437539 0.3125 0.49999988 0.3125 0.49687538 0.3125 0.51249987
+		 0.3125 0.50937539 0.3125 0.52499986 0.3125 0.52187538 0.3125 0.53749985 0.3125 0.53437477
+		 0.3125 0.54999983 0.3125 0.54687536 0.3125 0.56249982 0.3125 0.55937481 0.3125 0.57499981
+		 0.3125 0.57187575 0.3125 0.5874998 0.3125 0.58437508 0.3125 0.59999979 0.3125 0.59687513
+		 0.31250003 0.61249977 0.3125 0.609375 0.31250003 0.37500009 0.6874975 0.37812436
+		 0.6875 0.38749999 0.68749875 0.39999998 0.68749875 0.41249996 0.68749875 0.42499992
+		 0.68749875 0.43749994 0.68749756 0.44999993 0.68749875 0.46249992 0.68749756 0.4749999
+		 0.68749875 0.48749986 0.68749875 0.49999988 0.68749875 0.51249987 0.68749875 0.52499986
+		 0.68749756 0.53749985 0.6875 0.54999983 0.68749875 0.56249982 0.68749875 0.57499981
+		 0.68749756 0.5874998 0.68749875 0.59999979 0.68749756 0.61249977 0.68749756;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 200 ".vt";
+	setAttr ".vt[0:165]"  0.83583069 -1.000022888184 -0.33808136 0.92204285 -0.78391266 -0.36589813
+		 0.96104431 -0.78413391 -0.2460022 0.87493896 -1.000015258789 -0.21775818 0.69044495 -1.000015258789 -0.57981873
+		 0.76385498 -0.78390503 -0.63291168 0.83799744 -0.78413391 -0.53094482 0.76483154 -1.000007629395 -0.47747803
+		 0.47750854 -1.000007629395 -0.76480103 0.53086853 -0.78391266 -0.83798981 0.63288879 -0.78411865 -0.76390076
+		 0.57983398 -1.000015258789 -0.69045258 0.21777344 -1.000022888184 -0.87493134 0.24595642 -0.78391266 -0.96104431
+		 0.36585999 -0.78412628 -0.92208862 0.33807373 -1.000015258789 -0.83583069 -0.063247681 -1.000015258789 -0.8993988
+		 -0.063079834 -0.78390503 -0.98999786 0.062973022 -0.78413391 -0.99000549 0.063247681 -1.000015258789 -0.8993988
+		 -0.33810425 -1.000015258789 -0.83583069 -0.36592102 -0.78390503 -0.92205048 -0.24601746 -0.78412628 -0.96103668
+		 -0.2177887 -1.000015258789 -0.87493134 -0.57983398 -1.000015258789 -0.69045258 -0.63293457 -0.78390503 -0.76385498
+		 -0.53097534 -0.78413391 -0.83795166 -0.4775238 -1.000015258789 -0.76480103 -0.76483154 -1.000015258789 -0.47747803
+		 -0.8380127 -0.78391266 -0.53089142 -0.76394653 -0.78412628 -0.63286591 -0.69049072 -1.000015258789 -0.57981873
+		 -0.87493896 -1 -0.21775818 -0.96105957 -0.78392029 -0.24594879 -0.92208862 -0.78412628 -0.36582947
+		 -0.83587646 -1.000030517578 -0.33808136 -0.89941406 -1.000015258789 0.063262939 -0.99002075 -0.78391266 0.063064575
+		 -0.99005127 -0.78412628 -0.062980652 -0.89941406 -1.000015258789 -0.063247681 -0.83587646 -1.000030517578 0.33809662
+		 -0.92205811 -0.78390503 0.36591339 -0.96104431 -0.78413391 0.24603271 -0.87493896 -1 0.2177887
+		 -0.69049072 -1.000015258789 0.57983398 -0.7638855 -0.78391266 0.6329422 -0.83798218 -0.78411865 0.53095245
+		 -0.76483154 -1.000015258789 0.47750854 -0.4775238 -1.000015258789 0.76483154 -0.53089905 -0.78391266 0.83802032
+		 -0.63288879 -0.78412628 0.76393127 -0.57983398 -1.000015258789 0.69046783 -0.2177887 -1.000015258789 0.87496185
+		 -0.24595642 -0.78390503 0.96105194 -0.36584473 -0.78413391 0.92211914 -0.33810425 -1.000015258789 0.83586121
+		 0.063247681 -1.000015258789 0.89942932 0.063064575 -0.78390503 0.99002838 -0.06300354 -0.78413391 0.99003601
+		 -0.063247681 -1.000015258789 0.89942932 0.33807373 -1.000015258789 0.83586121 0.36592102 -0.78392029 0.92208099
+		 0.2460022 -0.78413391 0.96105194 0.21777344 -1.000022888184 0.87496185 0.57983398 -1.000015258789 0.69046783
+		 0.63293457 -0.78392029 0.7638855 0.53096008 -0.78412628 0.83798218 0.47750854 -1.000007629395 0.76483154
+		 0.76483154 -1.000007629395 0.47750854 0.8380127 -0.78391266 0.53089905 0.7638855 -0.78412628 0.63289642
+		 0.69044495 -1.000015258789 0.57983398 0.87493896 -1.000015258789 0.2177887 0.96104431 -0.78391266 0.24595642
+		 0.92207336 -0.78412628 0.36585999 0.83583069 -1.000022888184 0.33809662 0.89941406 -1.000015258789 -0.063247681
+		 0.99000549 -0.78391266 -0.063056946 0.98999023 -0.78412628 0.063011169 0.89941406 -1.000015258789 0.063262939
+		 0.87493896 0.99996948 -0.21775818 0.96102905 0.78388214 -0.24594879 0.92208862 0.78409576 -0.36582947
+		 0.83584595 1 -0.33808136 0.76480103 0.99997711 -0.47747803 0.83799744 0.78388977 -0.53089142
+		 0.76391602 0.78409576 -0.63286591 0.69046021 0.99998474 -0.57981873 0.57983398 0.99996948 -0.69045258
+		 0.63291931 0.78388214 -0.76385498 0.53094482 0.78409576 -0.83795166 0.47749329 0.99998474 -0.76480103
+		 0.33808899 0.99998474 -0.83583069 0.3658905 0.78387451 -0.92205048 0.24601746 0.78409576 -0.96103668
+		 0.2177887 0.99998474 -0.87493134 0.063247681 0.99998474 -0.8993988 0.063064575 0.78388214 -0.98999786
+		 -0.06300354 0.78410339 -0.99000549 -0.063247681 0.99998474 -0.8993988 -0.21777344 0.99999237 -0.87493134
+		 -0.24595642 0.78386688 -0.96104431 -0.3658905 0.78409576 -0.92208862 -0.33810425 0.99997711 -0.83583069
+		 -0.47750854 0.99997711 -0.76480103 -0.53089905 0.78388214 -0.83798981 -0.63291931 0.78408813 -0.76390076
+		 -0.57983398 0.99998474 -0.69045258 -0.69047546 0.99998474 -0.57981873 -0.7638855 0.78387451 -0.63291168
+		 -0.83799744 0.78408813 -0.53094482 -0.76486206 0.99997711 -0.47747803 -0.83586121 0.99998474 -0.33808136
+		 -0.92207336 0.78387451 -0.36589813 -0.96104431 0.78409576 -0.2460022 -0.87493896 0.99998474 -0.21775818
+		 -0.89941406 0.99998474 -0.063247681 -0.99003601 0.78387451 -0.063056946 -0.99002075 0.78409576 0.063011169
+		 -0.89941406 0.99998474 0.063262939 -0.87493896 0.99998474 0.2177887 -0.96104431 0.78388977 0.24595642
+		 -0.92210388 0.78409576 0.36585999 -0.83586121 0.99998474 0.33809662 -0.76486206 0.99997711 0.47750854
+		 -0.8380127 0.78388214 0.53089905 -0.76391602 0.78409576 0.63289642 -0.69047546 0.99998474 0.57983398
+		 -0.57983398 0.99998474 0.69046783 -0.63293457 0.78388977 0.7638855 -0.53096008 0.78409576 0.83798218
+		 -0.47750854 0.99997711 0.76483154 -0.33810425 0.99997711 0.83586121 -0.36595154 0.78386688 0.92208099
+		 -0.24603271 0.78410339 0.96105194 -0.21777344 0.99999237 0.87496185 -0.063247681 0.99998474 0.89942932
+		 -0.063064575 0.78388214 0.99002838 0.06300354 0.78410339 0.99003601 0.063247681 0.99998474 0.89942932
+		 0.2177887 0.99998474 0.87496185 0.2459259 0.78387451 0.96105194 0.36584473 0.78410339 0.92211914
+		 0.33808899 0.99998474 0.83586121 0.47749329 0.99998474 0.76483154 0.53089905 0.78388214 0.83802032
+		 0.63288879 0.78410339 0.76393127 0.57983398 0.99996948 0.69046783 0.69046021 0.99998474 0.57983398
+		 0.7638855 0.78388214 0.6329422 0.83796692 0.78409576 0.53095245 0.76480103 0.99997711 0.47750854
+		 0.83584595 1 0.33809662 0.92207336 0.78387451 0.36591339 0.96101379 0.78410339 0.24603271
+		 0.87493896 0.99996948 0.2177887 0.89941406 0.99996948 0.063262939 0.99002075 0.78387451 0.063064575
+		 0.99002075 0.78409576 -0.062980652 0.89941406 0.99996948 -0.063247681 0.39855957 -1.000015258789 0.063140869
+		 0.35952759 -1.000015258789 0.18321228 0.28530884 -1.000015258789 0.28534698 0.18319702 -1 0.35955048
+		 0.063110352 -1.000015258789 0.39855194 -0.06312561 -1.000015258789 0.3985672;
+	setAttr ".vt[166:199]" -0.18319702 -1.000015258789 0.35955048 -0.28536987 -1.000030517578 0.28534698
+		 -0.35954285 -1.000015258789 0.18321228 -0.39857483 -1.000015258789 0.063140869 -0.39857483 -1.000015258789 -0.063110352
+		 -0.35954285 -1.000015258789 -0.18318176 -0.28536987 -1.000030517578 -0.28531647 -0.18319702 -1.000015258789 -0.35953522
+		 -0.06312561 -1.000015258789 -0.39855957 0.063110352 -1.000015258789 -0.39852142 0.18319702 -1 -0.35953522
+		 0.28530884 -1.000015258789 -0.28531647 0.35952759 -1.000015258789 -0.18318176 0.39855957 -1.000015258789 -0.063110352
+		 0.39854431 0.99997711 -0.063110352 0.35954285 0.99998474 -0.18318176 0.28533936 1 -0.28531647
+		 0.18319702 0.99998474 -0.35953522 0.06312561 0.99998474 -0.39855957 -0.063110352 0.99998474 -0.39852142
+		 -0.18321228 0.99997711 -0.35953522 -0.28533936 0.99998474 -0.28531647 -0.35955811 0.99998474 -0.18318176
+		 -0.39859009 0.99998474 -0.063110352 -0.39859009 0.99998474 0.063140869 -0.35955811 0.99998474 0.18321228
+		 -0.28533936 0.99998474 0.28534698 -0.18321228 0.99997711 0.35955048 -0.063110352 0.99998474 0.39855194
+		 0.06312561 0.99998474 0.3985672 0.18319702 0.99998474 0.35955048 0.28533936 1 0.28534698
+		 0.35954285 0.99998474 0.18321228 0.39854431 0.99997711 0.063140869;
+	setAttr -s 400 ".ed";
+	setAttr ".ed[0:165]"  0 3 0 3 179 1 179 178 1 178 0 1 1 0 1 0 7 0 7 6 1 6 1 0
+		 2 1 0 1 82 1 82 81 0 81 2 1 3 2 1 2 77 0 77 76 1 76 3 0 4 7 0 7 178 1 178 177 1 177 4 1
+		 5 4 1 4 11 0 11 10 1 10 5 0 6 5 0 5 86 1 86 85 0 85 6 1 8 11 0 11 177 1 177 176 1
+		 176 8 1 9 8 1 8 15 0 15 14 1 14 9 0 10 9 0 9 90 1 90 89 0 89 10 1 12 15 0 15 176 1
+		 176 175 1 175 12 1 13 12 1 12 19 0 19 18 1 18 13 0 14 13 0 13 94 1 94 93 0 93 14 1
+		 16 19 0 19 175 1 175 174 1 174 16 1 17 16 1 16 23 0 23 22 1 22 17 0 18 17 0 17 98 1
+		 98 97 0 97 18 1 20 23 0 23 174 1 174 173 1 173 20 1 21 20 1 20 27 0 27 26 1 26 21 0
+		 22 21 0 21 102 1 102 101 0 101 22 1 24 27 0 27 173 1 173 172 1 172 24 1 25 24 1 24 31 0
+		 31 30 1 30 25 0 26 25 0 25 106 1 106 105 0 105 26 1 28 31 0 31 172 1 172 171 1 171 28 1
+		 29 28 1 28 35 0 35 34 1 34 29 0 30 29 0 29 110 1 110 109 0 109 30 1 32 35 0 35 171 1
+		 171 170 1 170 32 1 33 32 1 32 39 0 39 38 1 38 33 0 34 33 0 33 114 1 114 113 0 113 34 1
+		 36 39 0 39 170 1 170 169 1 169 36 1 37 36 1 36 43 0 43 42 1 42 37 0 38 37 0 37 118 1
+		 118 117 0 117 38 1 40 43 0 43 169 1 169 168 1 168 40 1 41 40 1 40 47 0 47 46 1 46 41 0
+		 42 41 0 41 122 1 122 121 0 121 42 1 44 47 0 47 168 1 168 167 1 167 44 1 45 44 1 44 51 0
+		 51 50 1 50 45 0 46 45 0 45 126 1 126 125 0 125 46 1 48 51 0 51 167 1 167 166 1 166 48 1
+		 49 48 1 48 55 0 55 54 1 54 49 0 50 49 0 49 130 1 130 129 0 129 50 1 52 55 0 55 166 1
+		 166 165 1 165 52 1 53 52 1 52 59 0;
+	setAttr ".ed[166:331]" 59 58 1 58 53 0 54 53 0 53 134 1 134 133 0 133 54 1
+		 56 59 0 59 165 1 165 164 1 164 56 1 57 56 1 56 63 0 63 62 1 62 57 0 58 57 0 57 138 1
+		 138 137 0 137 58 1 60 63 0 63 164 1 164 163 1 163 60 1 61 60 1 60 67 0 67 66 1 66 61 0
+		 62 61 0 61 142 1 142 141 0 141 62 1 64 67 0 67 163 1 163 162 1 162 64 1 65 64 1 64 71 0
+		 71 70 1 70 65 0 66 65 0 65 146 1 146 145 0 145 66 1 68 71 0 71 162 1 162 161 1 161 68 1
+		 69 68 1 68 75 0 75 74 1 74 69 0 70 69 0 69 150 1 150 149 0 149 70 1 72 75 0 75 161 1
+		 161 160 1 160 72 1 73 72 1 72 79 0 79 78 1 78 73 0 74 73 0 73 154 1 154 153 0 153 74 1
+		 76 79 0 79 160 1 160 179 1 179 76 1 78 77 0 77 158 1 158 157 0 157 78 1 80 83 0 83 181 1
+		 181 180 1 180 80 1 81 80 1 80 159 0 159 158 1 158 81 0 83 82 1 82 85 0 85 84 1 84 83 0
+		 84 87 0 87 182 1 182 181 1 181 84 1 87 86 1 86 89 0 89 88 1 88 87 0 88 91 0 91 183 1
+		 183 182 1 182 88 1 91 90 1 90 93 0 93 92 1 92 91 0 92 95 0 95 184 1 184 183 1 183 92 1
+		 95 94 1 94 97 0 97 96 1 96 95 0 96 99 0 99 185 1 185 184 1 184 96 1 99 98 1 98 101 0
+		 101 100 1 100 99 0 100 103 0 103 186 1 186 185 1 185 100 1 103 102 1 102 105 0 105 104 1
+		 104 103 0 104 107 0 107 187 1 187 186 1 186 104 1 107 106 1 106 109 0 109 108 1 108 107 0
+		 108 111 0 111 188 1 188 187 1 187 108 1 111 110 1 110 113 0 113 112 1 112 111 0 112 115 0
+		 115 189 1 189 188 1 188 112 1 115 114 1 114 117 0 117 116 1 116 115 0 116 119 0 119 190 1
+		 190 189 1 189 116 1 119 118 1 118 121 0 121 120 1 120 119 0 120 123 0 123 191 1 191 190 1
+		 190 120 1 123 122 1 122 125 0 125 124 1 124 123 0;
+	setAttr ".ed[332:399]" 124 127 0 127 192 1 192 191 1 191 124 1 127 126 1 126 129 0
+		 129 128 1 128 127 0 128 131 0 131 193 1 193 192 1 192 128 1 131 130 1 130 133 0 133 132 1
+		 132 131 0 132 135 0 135 194 1 194 193 1 193 132 1 135 134 1 134 137 0 137 136 1 136 135 0
+		 136 139 0 139 195 1 195 194 1 194 136 1 139 138 1 138 141 0 141 140 1 140 139 0 140 143 0
+		 143 196 1 196 195 1 195 140 1 143 142 1 142 145 0 145 144 1 144 143 0 144 147 0 147 197 1
+		 197 196 1 196 144 1 147 146 1 146 149 0 149 148 1 148 147 0 148 151 0 151 198 1 198 197 1
+		 197 148 1 151 150 1 150 153 0 153 152 1 152 151 0 152 155 0 155 199 1 199 198 1 198 152 1
+		 155 154 1 154 157 0 157 156 1 156 155 0 156 159 0 159 180 1 180 199 1 199 156 1;
+	setAttr -s 202 -ch 800 ".fc[0:201]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 221 99 9
+		f 4 4 5 6 7
+		mu 0 4 2 1 264 201
+		f 4 8 9 10 11
+		mu 0 4 261 2 105 3
+		f 4 12 13 14 15
+		mu 0 4 4 5 100 6
+		f 4 16 17 18 19
+		mu 0 4 7 8 9 14
+		f 4 20 21 22 23
+		mu 0 4 11 10 266 202
+		f 4 24 25 26 27
+		mu 0 4 201 11 110 106
+		f 4 28 29 30 31
+		mu 0 4 12 13 14 19
+		f 4 32 33 34 35
+		mu 0 4 16 15 268 203
+		f 4 36 37 38 39
+		mu 0 4 202 16 115 111
+		f 4 40 41 42 43
+		mu 0 4 17 18 19 24
+		f 4 44 45 46 47
+		mu 0 4 21 20 270 204
+		f 4 48 49 50 51
+		mu 0 4 203 21 120 116
+		f 4 52 53 54 55
+		mu 0 4 22 23 24 29
+		f 4 56 57 58 59
+		mu 0 4 26 25 272 205
+		f 4 60 61 62 63
+		mu 0 4 204 26 125 121
+		f 4 64 65 66 67
+		mu 0 4 27 28 29 34
+		f 4 68 69 70 71
+		mu 0 4 31 30 274 206
+		f 4 72 73 74 75
+		mu 0 4 205 31 130 126
+		f 4 76 77 78 79
+		mu 0 4 32 33 34 39
+		f 4 80 81 82 83
+		mu 0 4 36 35 276 207
+		f 4 84 85 86 87
+		mu 0 4 206 36 135 131
+		f 4 88 89 90 91
+		mu 0 4 37 38 39 44
+		f 4 92 93 94 95
+		mu 0 4 41 40 278 208
+		f 4 96 97 98 99
+		mu 0 4 207 41 140 136
+		f 4 100 101 102 103
+		mu 0 4 42 43 44 49
+		f 4 104 105 106 107
+		mu 0 4 46 45 280 209
+		f 4 108 109 110 111
+		mu 0 4 208 46 145 141
+		f 4 112 113 114 115
+		mu 0 4 47 48 49 54
+		f 4 116 117 118 119
+		mu 0 4 51 50 282 210
+		f 4 120 121 122 123
+		mu 0 4 209 51 150 146
+		f 4 124 125 126 127
+		mu 0 4 52 53 54 59
+		f 4 128 129 130 131
+		mu 0 4 56 55 284 211
+		f 4 132 133 134 135
+		mu 0 4 210 56 155 151
+		f 4 136 137 138 139
+		mu 0 4 57 58 59 64
+		f 4 140 141 142 143
+		mu 0 4 61 60 286 212
+		f 4 144 145 146 147
+		mu 0 4 211 61 160 156
+		f 4 148 149 150 151
+		mu 0 4 62 63 64 69
+		f 4 152 153 154 155
+		mu 0 4 66 65 288 213
+		f 4 156 157 158 159
+		mu 0 4 212 66 165 161
+		f 4 160 161 162 163
+		mu 0 4 67 68 69 74
+		f 4 164 165 166 167
+		mu 0 4 71 70 290 214
+		f 4 168 169 170 171
+		mu 0 4 213 71 170 166
+		f 4 172 173 174 175
+		mu 0 4 72 73 74 79
+		f 4 176 177 178 179
+		mu 0 4 76 75 292 215
+		f 4 180 181 182 183
+		mu 0 4 214 76 175 171
+		f 4 184 185 186 187
+		mu 0 4 77 78 79 84
+		f 4 188 189 190 191
+		mu 0 4 81 80 294 216
+		f 4 192 193 194 195
+		mu 0 4 215 81 180 176
+		f 4 196 197 198 199
+		mu 0 4 82 83 84 89
+		f 4 200 201 202 203
+		mu 0 4 86 85 296 217
+		f 4 204 205 206 207
+		mu 0 4 216 86 185 181
+		f 4 208 209 210 211
+		mu 0 4 87 88 89 94
+		f 4 212 213 214 215
+		mu 0 4 91 90 298 218
+		f 4 216 217 218 219
+		mu 0 4 217 91 190 186
+		f 4 220 221 222 223
+		mu 0 4 92 93 94 98
+		f 4 224 225 226 227
+		mu 0 4 96 95 300 219
+		f 4 228 229 230 231
+		mu 0 4 218 96 195 191
+		f 4 232 233 234 235
+		mu 0 4 222 97 98 99
+		f 4 236 237 238 239
+		mu 0 4 219 100 104 196
+		f 4 240 241 242 243
+		mu 0 4 101 223 108 199
+		f 4 244 245 246 247
+		mu 0 4 220 102 103 104
+		f 4 248 249 250 251
+		mu 0 4 302 105 106 107
+		f 4 252 253 254 255
+		mu 0 4 224 225 113 108
+		f 4 256 257 258 259
+		mu 0 4 109 110 111 112
+		f 4 260 261 262 263
+		mu 0 4 226 227 118 113
+		f 4 264 265 266 267
+		mu 0 4 114 115 116 117
+		f 4 268 269 270 271
+		mu 0 4 228 229 123 118
+		f 4 272 273 274 275
+		mu 0 4 119 120 121 122
+		f 4 276 277 278 279
+		mu 0 4 230 231 128 123
+		f 4 280 281 282 283
+		mu 0 4 124 125 126 127
+		f 4 284 285 286 287
+		mu 0 4 232 233 133 128
+		f 4 288 289 290 291
+		mu 0 4 129 130 131 132
+		f 4 292 293 294 295
+		mu 0 4 234 235 138 133
+		f 4 296 297 298 299
+		mu 0 4 134 135 136 137
+		f 4 300 301 302 303
+		mu 0 4 236 237 143 138
+		f 4 304 305 306 307
+		mu 0 4 139 140 141 142
+		f 4 308 309 310 311
+		mu 0 4 238 239 148 143
+		f 4 312 313 314 315
+		mu 0 4 144 145 146 147
+		f 4 316 317 318 319
+		mu 0 4 240 241 153 148
+		f 4 320 321 322 323
+		mu 0 4 149 150 151 152
+		f 4 324 325 326 327
+		mu 0 4 242 243 158 153
+		f 4 328 329 330 331
+		mu 0 4 154 155 156 157
+		f 4 332 333 334 335
+		mu 0 4 244 245 163 158
+		f 4 336 337 338 339
+		mu 0 4 159 160 161 162
+		f 4 340 341 342 343
+		mu 0 4 246 247 168 163
+		f 4 344 345 346 347
+		mu 0 4 164 165 166 167
+		f 4 348 349 350 351
+		mu 0 4 248 249 173 168
+		f 4 352 353 354 355
+		mu 0 4 169 170 171 172
+		f 4 356 357 358 359
+		mu 0 4 250 251 178 173
+		f 4 360 361 362 363
+		mu 0 4 174 175 176 177
+		f 4 364 365 366 367
+		mu 0 4 252 253 183 178
+		f 4 368 369 370 371
+		mu 0 4 179 180 181 182
+		f 4 372 373 374 375
+		mu 0 4 254 255 188 183
+		f 4 376 377 378 379
+		mu 0 4 184 185 186 187
+		f 4 380 381 382 383
+		mu 0 4 256 257 193 188
+		f 4 384 385 386 387
+		mu 0 4 189 190 191 192
+		f 4 388 389 390 391
+		mu 0 4 258 259 200 193
+		f 4 392 393 394 395
+		mu 0 4 194 195 196 197
+		f 4 396 397 398 399
+		mu 0 4 260 198 199 200
+		f 4 -8 -28 -250 -10
+		mu 0 4 2 201 106 105
+		f 4 -24 -40 -258 -26
+		mu 0 4 11 202 111 110
+		f 4 -36 -52 -266 -38
+		mu 0 4 16 203 116 115
+		f 4 -48 -64 -274 -50
+		mu 0 4 21 204 121 120
+		f 4 -60 -76 -282 -62
+		mu 0 4 26 205 126 125
+		f 4 -72 -88 -290 -74
+		mu 0 4 31 206 131 130
+		f 4 -84 -100 -298 -86
+		mu 0 4 36 207 136 135
+		f 4 -96 -112 -306 -98
+		mu 0 4 41 208 141 140
+		f 4 -108 -124 -314 -110
+		mu 0 4 46 209 146 145
+		f 4 -120 -136 -322 -122
+		mu 0 4 51 210 151 150
+		f 4 -132 -148 -330 -134
+		mu 0 4 56 211 156 155
+		f 4 -144 -160 -338 -146
+		mu 0 4 61 212 161 160
+		f 4 -156 -172 -346 -158
+		mu 0 4 66 213 166 165
+		f 4 -168 -184 -354 -170
+		mu 0 4 71 214 171 170
+		f 4 -180 -196 -362 -182
+		mu 0 4 76 215 176 175
+		f 4 -192 -208 -370 -194
+		mu 0 4 81 216 181 180
+		f 4 -204 -220 -378 -206
+		mu 0 4 86 217 186 185
+		f 4 -216 -232 -386 -218
+		mu 0 4 91 218 191 190
+		f 4 -228 -240 -394 -230
+		mu 0 4 96 219 196 195
+		f 4 -14 -12 -248 -238
+		mu 0 4 100 5 220 104
+		f 3 -6 -4 -18
+		mu 0 3 8 0 9
+		f 3 -22 -20 -30
+		mu 0 3 13 7 14
+		f 3 -34 -32 -42
+		mu 0 3 18 12 19
+		f 3 -46 -44 -54
+		mu 0 3 23 17 24
+		f 3 -58 -56 -66
+		mu 0 3 28 22 29
+		f 3 -70 -68 -78
+		mu 0 3 33 27 34
+		f 3 -82 -80 -90
+		mu 0 3 38 32 39
+		f 3 -94 -92 -102
+		mu 0 3 43 37 44
+		f 3 -106 -104 -114
+		mu 0 3 48 42 49
+		f 3 -118 -116 -126
+		mu 0 3 53 47 54
+		f 3 -130 -128 -138
+		mu 0 3 58 52 59
+		f 3 -142 -140 -150
+		mu 0 3 63 57 64
+		f 3 -154 -152 -162
+		mu 0 3 68 62 69
+		f 3 -166 -164 -174
+		mu 0 3 73 67 74
+		f 3 -178 -176 -186
+		mu 0 3 78 72 79
+		f 3 -190 -188 -198
+		mu 0 3 83 77 84
+		f 3 -202 -200 -210
+		mu 0 3 88 82 89
+		f 3 -214 -212 -222
+		mu 0 3 93 87 94
+		f 3 -226 -224 -234
+		mu 0 3 97 92 98
+		f 3 -16 -236 -2
+		mu 0 3 221 222 99
+		f 3 -252 -256 -242
+		mu 0 3 223 224 108
+		f 3 -260 -264 -254
+		mu 0 3 225 226 113
+		f 3 -268 -272 -262
+		mu 0 3 227 228 118
+		f 3 -276 -280 -270
+		mu 0 3 229 230 123
+		f 3 -284 -288 -278
+		mu 0 3 231 232 128
+		f 3 -292 -296 -286
+		mu 0 3 233 234 133
+		f 3 -300 -304 -294
+		mu 0 3 235 236 138
+		f 3 -308 -312 -302
+		mu 0 3 237 238 143
+		f 3 -316 -320 -310
+		mu 0 3 239 240 148
+		f 3 -324 -328 -318
+		mu 0 3 241 242 153
+		f 3 -332 -336 -326
+		mu 0 3 243 244 158
+		f 3 -340 -344 -334
+		mu 0 3 245 246 163
+		f 3 -348 -352 -342
+		mu 0 3 247 248 168
+		f 3 -356 -360 -350
+		mu 0 3 249 250 173
+		f 3 -364 -368 -358
+		mu 0 3 251 252 178
+		f 3 -372 -376 -366
+		mu 0 3 253 254 183
+		f 3 -380 -384 -374
+		mu 0 3 255 256 188
+		f 3 -388 -392 -382
+		mu 0 3 257 258 193
+		f 3 -396 -400 -390
+		mu 0 3 259 260 200
+		f 3 -246 -244 -398
+		mu 0 3 198 101 199
+		f 4 -5 -9 -13 -1
+		mu 0 4 1 2 261 262
+		f 4 -21 -25 -7 -17
+		mu 0 4 263 11 201 264
+		f 4 -33 -37 -23 -29
+		mu 0 4 265 16 202 266
+		f 4 -45 -49 -35 -41
+		mu 0 4 267 21 203 268
+		f 4 -57 -61 -47 -53
+		mu 0 4 269 26 204 270
+		f 4 -69 -73 -59 -65
+		mu 0 4 271 31 205 272
+		f 4 -81 -85 -71 -77
+		mu 0 4 273 36 206 274
+		f 4 -93 -97 -83 -89
+		mu 0 4 275 41 207 276
+		f 4 -105 -109 -95 -101
+		mu 0 4 277 46 208 278
+		f 4 -117 -121 -107 -113
+		mu 0 4 279 51 209 280
+		f 4 -129 -133 -119 -125
+		mu 0 4 281 56 210 282
+		f 4 -141 -145 -131 -137
+		mu 0 4 283 61 211 284
+		f 4 -153 -157 -143 -149
+		mu 0 4 285 66 212 286
+		f 4 -165 -169 -155 -161
+		mu 0 4 287 71 213 288
+		f 4 -177 -181 -167 -173
+		mu 0 4 289 76 214 290
+		f 4 -189 -193 -179 -185
+		mu 0 4 291 81 215 292
+		f 4 -201 -205 -191 -197
+		mu 0 4 293 86 216 294
+		f 4 -213 -217 -203 -209
+		mu 0 4 295 91 217 296
+		f 4 -225 -229 -215 -221
+		mu 0 4 297 96 218 298
+		f 4 -15 -237 -227 -233
+		mu 0 4 299 100 219 300
+		f 4 -245 -11 -249 -241
+		mu 0 4 301 3 105 302
+		f 4 -251 -27 -257 -253
+		mu 0 4 107 106 110 303
+		f 4 -259 -39 -265 -261
+		mu 0 4 112 111 115 304
+		f 4 -267 -51 -273 -269
+		mu 0 4 117 116 120 305
+		f 4 -275 -63 -281 -277
+		mu 0 4 122 121 125 306
+		f 4 -283 -75 -289 -285
+		mu 0 4 127 126 130 307
+		f 4 -291 -87 -297 -293
+		mu 0 4 132 131 135 308
+		f 4 -299 -99 -305 -301
+		mu 0 4 137 136 140 309
+		f 4 -307 -111 -313 -309
+		mu 0 4 142 141 145 310
+		f 4 -315 -123 -321 -317
+		mu 0 4 147 146 150 311
+		f 4 -323 -135 -329 -325
+		mu 0 4 152 151 155 312
+		f 4 -331 -147 -337 -333
+		mu 0 4 157 156 160 313
+		f 4 -339 -159 -345 -341
+		mu 0 4 162 161 165 314
+		f 4 -347 -171 -353 -349
+		mu 0 4 167 166 170 315
+		f 4 -355 -183 -361 -357
+		mu 0 4 172 171 175 316
+		f 4 -363 -195 -369 -365
+		mu 0 4 177 176 180 317
+		f 4 -371 -207 -377 -373
+		mu 0 4 182 181 185 318
+		f 4 -379 -219 -385 -381
+		mu 0 4 187 186 190 319
+		f 4 -387 -231 -393 -389
+		mu 0 4 192 191 195 320
+		f 4 -395 -239 -247 -397
+		mu 0 4 197 196 104 321
+		f 20 -223 -211 -199 -187 -175 -163 -151 -139 -127 -115 -103 -91 -79 -67 -55 -43 -31
+		 -19 -3 -235
+		mu 0 20 98 94 89 84 79 74 69 64 59 54 49 44 39 34 29 24 19 14 9 99
+		f 20 -243 -255 -263 -271 -279 -287 -295 -303 -311 -319 -327 -335 -343 -351 -359 -367
+		 -375 -383 -391 -399
+		mu 0 20 199 108 113 118 123 128 133 138 143 148 153 158 163 168 173 178 183 188 193 200;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCube5";
+	rename -uid "99BD9149-4637-A1B5-60F8-F5A226E51434";
+	setAttr ".t" -type "double3" -1.689353890645271 6.2701927325217177 0.4007340656006918 ;
+	setAttr ".r" -type "double3" 9.9697164194235377 -1.1291892059867064 0.17745871531454005 ;
+	setAttr ".s" -type "double3" 0.45833969089765453 0.18229683442460645 0.078974815003720292 ;
+createNode transform -n "transform1" -p "pCube5";
+	rename -uid "955853B0-48D4-2A75-42C2-55BA7903578F";
+	setAttr ".v" no;
+createNode mesh -n "pCubeShape5" -p "transform1";
+	rename -uid "DEFFD3C5-4BAA-CBCC-0E26-9C8BD86727B2";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".iog[0].og[0].gcl" -type "componentList" 1 "f[0:53]";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 6 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 8 "f[17:18]" "f[20]" "f[23]" "f[26]" "f[42]" "f[46]" "f[50]" "f[53]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 9 "f[0]" "f[3]" "f[7]" "f[22]" "f[27]" "f[31]" "f[33]" "f[48]" "f[52]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 9 "f[2]" "f[5]" "f[8]" "f[13]" "f[24]" "f[32]" "f[35]" "f[38]" "f[41]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 8 "f[1]" "f[4]" "f[10]" "f[16]" "f[29:30]" "f[37]" "f[43]" "f[49]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 9 "f[6]" "f[9]" "f[15]" "f[21]" "f[28]" "f[34]" "f[39]" "f[45]" "f[51]";
+	setAttr ".gtag[5].gtagnm" -type "string" "top";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 8 "f[11:12]" "f[14]" "f[19]" "f[25]" "f[36]" "f[40]" "f[44]" "f[47]";
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 76 ".uvst[0].uvsp[0:75]" -type "float2" 0.38589454 0.91250944
+		 0.3858943 0.027391434 0.61410558 0.91250896 0.71249104 0.027391434 0.38589442 0.22260952
+		 0.61410558 0.22260952 0.71249104 0.22260952 0.21249151 0.027391434 0.38589442 0.41250896
+		 0.61410546 0.41250849 0.78750849 0.22260952 0.78750896 0.027391434 0.61410546 0.83749151
+		 0.38589442 0.72260761 0.61410546 0.72260761 0.6141057 0.027392387 0.38589442 0.33749104
+		 0.6141057 0.33749151 0.38589442 0.52739048 0.61410546 0.52739048 0.38589442 0.83749104
+		 0.28750896 0.027392387 0.28750944 0.22260952 0.21249151 0.22260952 0.375 0.92819047
+		 0.30319047 0 0.38819942 0 0.38819942 1 0.36610931 0.024037488 0.69680989 0 0.625
+		 0.92819011 0.63388968 0.024035932 0.61180031 1 0.61180031 0 0.30318972 0.25 0.375
+		 0.32181028 0.36610976 0.22596425 0.38532346 0.25045836 0.625 0.32181039 0.69681042
+		 0.25 0.61467707 0.25045788 0.63389021 0.22596428 0.125 0.22916514 0.375 0.52083486
+		 0.375 0.42818916 0.19681084 0.25 0.38532317 0.4995414 0.625 0.52083689 0.875 0.22916308
+		 0.61467683 0.49954197 0.80318892 0.25 0.625 0.42818895 0.19681154 0 0.375 0.82181156
+		 0.375 0.7291643 0.125 0.020835683 0.38532293 0.75045764 0.625 0.8218106 0.8031894
+		 0 0.61467665 0.75045717 0.875 0.020836396 0.625 0.72916359 0.375 1 0.375 0 0.625
+		 0 0.625 1 0.375 0.25 0.625 0.25 0.125 0.25 0.375 0.5 0.625 0.5 0.875 0.25 0.125 0
+		 0.375 0.75 0.625 0.75 0.875 0;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 56 ".vt[0:55]"  -0.48723698 -0.46790695 0.15003777 -0.45642185 -0.49999237 0.15003967
+		 -0.45642233 -0.46790695 0.39749718 -0.45642281 -0.39043427 0.5 -0.48723698 -0.39043045 0.39749718
+		 -0.50000048 -0.39042664 0.15003777 0.4872365 -0.46789932 0.15003777 0.5 -0.39043427 0.15003586
+		 0.4872365 -0.39043427 0.39749718 0.45642233 -0.39042664 0.49999809 0.45642281 -0.46789932 0.39750099
+		 0.45642233 -0.49999237 0.15003586 -0.48723698 0.4679184 0.15003586 -0.50000048 0.39043808 0.15003777
+		 -0.48723745 0.39044189 0.39749527 -0.45642233 0.39044189 0.5 -0.45642233 0.4679184 0.39750099
+		 -0.45642233 0.50000763 0.15003586 0.4872365 0.46791077 0.15003586 0.45642328 0.50000763 0.15003395
+		 0.45642281 0.46791077 0.39749718 0.45642233 0.39044189 0.5 0.4872365 0.39044189 0.39749718
+		 0.5 0.39044189 0.15003586 -0.4872365 0.39044189 -0.39749718 -0.5 0.39044189 -0.15003395
+		 -0.4872365 0.46790695 -0.15003586 -0.45642233 0.5 -0.15003777 -0.45642281 0.46791458 -0.39749527
+		 -0.45642233 0.39044189 -0.5 0.48723602 0.39043427 -0.39750099 0.45642185 0.39044189 -0.49999809
+		 0.45642185 0.46791458 -0.39749718 0.45642185 0.50000763 -0.15003204 0.48723555 0.46791458 -0.15003204
+		 0.5 0.39044189 -0.15003395 -0.4872365 -0.46790314 -0.15003395 -0.49999905 -0.39043427 -0.15003395
+		 -0.4872365 -0.39043427 -0.39749718 -0.45642233 -0.39043045 -0.5 -0.45642281 -0.46790314 -0.39749718
+		 -0.45642233 -0.5 -0.15003586 0.48723555 -0.46790314 -0.15003395 0.45642185 -0.49999237 -0.15003395
+		 0.45642138 -0.46790314 -0.39749718 0.45642185 -0.39042664 -0.49999809 0.48723698 -0.39043045 -0.39749908
+		 0.5 -0.39043045 -0.15003395 -0.48157263 -0.4536705 0.35201836 0.48157263 -0.45366669 0.35201454
+		 -0.48157263 0.45367813 0.35201645 0.48157263 0.45367432 0.35201454 -0.48157263 0.45367432 -0.35201836
+		 0.4815731 0.45367813 -0.35201454 -0.4815731 -0.45366669 -0.35201836 0.4815731 -0.4536705 -0.35201263;
+	setAttr -s 108 ".ed[0:107]"  1 0 1 0 36 0 36 41 1 41 1 1 0 5 1 5 37 1
+		 37 36 1 3 2 1 2 10 0 10 9 1 9 3 1 2 1 1 1 11 1 11 10 1 5 4 1 4 14 0 14 13 1 13 5 1
+		 4 3 1 3 15 1 15 14 1 7 6 1 6 42 0 42 47 1 47 7 1 6 11 1 11 43 1 43 42 1 9 8 1 8 22 0
+		 22 21 1 21 9 1 8 7 1 7 23 1 23 22 1 13 12 1 12 26 0 26 25 1 25 13 1 12 17 1 17 27 1
+		 27 26 1 17 16 1 16 20 0 20 19 1 19 17 1 16 15 1 15 21 1 21 20 1 19 18 1 18 34 0 34 33 1
+		 33 19 1 18 23 1 23 35 1 35 34 1 25 24 1 24 38 0 38 37 1 37 25 1 24 29 1 29 39 1 39 38 1
+		 29 28 1 28 32 0 32 31 1 31 29 1 28 27 1 27 33 1 33 32 1 31 30 1 30 46 0 46 45 1 45 31 1
+		 30 35 1 35 47 1 47 46 1 41 40 1 40 44 0 44 43 1 43 41 1 40 39 1 39 45 1 45 44 1 0 48 0
+		 48 4 0 2 48 0 6 49 0 49 10 0 8 49 0 12 50 0 50 16 0 14 50 0 18 51 0 51 22 0 20 51 0
+		 24 52 0 52 28 0 26 52 0 30 53 0 53 34 0 32 53 0 36 54 0 54 40 0 38 54 0 42 55 0 55 46 0
+		 44 55 0;
+	setAttr -s 54 -ch 216 ".fc[0:53]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 24 53 20
+		f 4 4 5 6 -2
+		mu 0 4 25 21 7 52
+		f 4 7 8 9 10
+		mu 0 4 1 26 33 15
+		f 4 11 12 13 -9
+		mu 0 4 27 0 2 32
+		f 4 14 15 16 17
+		mu 0 4 21 28 36 22
+		f 4 18 19 20 -16
+		mu 0 4 28 1 4 36
+		f 4 21 22 23 24
+		mu 0 4 3 29 58 11
+		f 4 25 26 27 -23
+		mu 0 4 30 2 12 57
+		f 4 28 29 30 31
+		mu 0 4 15 31 41 5
+		f 4 32 33 34 -30
+		mu 0 4 31 3 6 41
+		f 4 35 36 37 38
+		mu 0 4 22 34 45 23
+		f 4 39 40 41 -37
+		mu 0 4 35 16 8 44
+		f 4 42 43 44 45
+		mu 0 4 16 37 40 17
+		f 4 46 47 48 -44
+		mu 0 4 37 4 5 40
+		f 4 49 50 51 52
+		mu 0 4 17 38 51 9
+		f 4 53 54 55 -51
+		mu 0 4 39 6 10 50
+		f 4 56 57 58 59
+		mu 0 4 23 42 55 7
+		f 4 60 61 62 -58
+		mu 0 4 43 18 13 54
+		f 4 63 64 65 66
+		mu 0 4 18 46 49 19
+		f 4 67 68 69 -65
+		mu 0 4 46 8 9 49
+		f 4 70 71 72 73
+		mu 0 4 19 47 61 14
+		f 4 74 75 76 -72
+		mu 0 4 48 10 11 60
+		f 4 77 78 79 80
+		mu 0 4 20 56 59 12
+		f 4 81 82 83 -79
+		mu 0 4 56 13 14 59
+		f 4 -11 -32 -48 -20
+		mu 0 4 1 15 5 4
+		f 4 -46 -53 -69 -41
+		mu 0 4 16 17 9 8
+		f 4 -67 -74 -83 -62
+		mu 0 4 18 19 14 13
+		f 4 -81 -27 -13 -4
+		mu 0 4 20 12 2 0
+		f 4 -25 -76 -55 -34
+		mu 0 4 3 11 10 6
+		f 4 -6 -18 -39 -60
+		mu 0 4 7 21 22 23
+		f 4 -15 -5 84 85
+		mu 0 4 28 21 25 63
+		f 4 -1 -12 86 -85
+		mu 0 4 24 0 27 62
+		f 4 -8 -19 -86 -87
+		mu 0 4 26 1 28 63
+		f 4 -14 -26 87 88
+		mu 0 4 32 2 30 65
+		f 4 -22 -33 89 -88
+		mu 0 4 29 3 31 64
+		f 4 -29 -10 -89 -90
+		mu 0 4 31 15 33 64
+		f 4 -43 -40 90 91
+		mu 0 4 37 16 35 66
+		f 4 -36 -17 92 -91
+		mu 0 4 34 22 36 66
+		f 4 -21 -47 -92 -93
+		mu 0 4 36 4 37 66
+		f 4 -35 -54 93 94
+		mu 0 4 41 6 39 67
+		f 4 -50 -45 95 -94
+		mu 0 4 38 17 40 67
+		f 4 -49 -31 -95 -96
+		mu 0 4 40 5 41 67
+		f 4 -64 -61 96 97
+		mu 0 4 46 18 43 69
+		f 4 -57 -38 98 -97
+		mu 0 4 42 23 45 68
+		f 4 -42 -68 -98 -99
+		mu 0 4 44 8 46 69
+		f 4 -56 -75 99 100
+		mu 0 4 50 10 48 71
+		f 4 -71 -66 101 -100
+		mu 0 4 47 19 49 70
+		f 4 -70 -52 -101 -102
+		mu 0 4 49 9 51 70
+		f 4 -78 -3 102 103
+		mu 0 4 56 20 53 73
+		f 4 -7 -59 104 -103
+		mu 0 4 52 7 55 72
+		f 4 -63 -82 -104 -105
+		mu 0 4 54 13 56 73
+		f 4 -77 -24 105 106
+		mu 0 4 60 11 58 75
+		f 4 -28 -80 107 -106
+		mu 0 4 57 12 59 74
+		f 4 -84 -73 -107 -108
+		mu 0 4 59 14 61 74;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCylinder5";
+	rename -uid "0442BE4F-417C-0F3D-71A7-8ABA3233E4D6";
+	setAttr ".t" -type "double3" -1.5691201419414895 6.2699921507546286 0.43959314885872525 ;
+	setAttr ".r" -type "double3" 90 -10.988383707949756 90 ;
+	setAttr ".s" -type "double3" 0.052832490520416012 0.021803110821572373 0.052832490520416012 ;
+createNode transform -n "transform2" -p "pCylinder5";
+	rename -uid "B7928532-4471-AC42-5C14-8BB715138897";
+	setAttr ".v" no;
+createNode mesh -n "pCylinderShape5" -p "transform2";
+	rename -uid "21DFA8A2-4E78-AE42-3384-FFA9DDB7F9A3";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".iog[0].og[0].gcl" -type "componentList" 1 "f[0:201]";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 10 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 22 "f[0]" "f[4]" "f[7]" "f[10]" "f[13]" "f[16]" "f[19]" "f[22]" "f[25]" "f[28]" "f[31]" "f[34]" "f[37]" "f[40]" "f[43]" "f[46]" "f[49]" "f[52]" "f[55]" "f[58]" "f[120:139]" "f[200]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottomRing";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[2].gtagnm" -type "string" "cylBottomCap";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[3].gtagnm" -type "string" "cylBottomRing";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[4].gtagnm" -type "string" "cylSides";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[5].gtagnm" -type "string" "cylTopCap";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[6].gtagnm" -type "string" "cylTopRing";
+	setAttr ".gtag[6].gtagcmp" -type "componentList" 0;
+	setAttr ".gtag[7].gtagnm" -type "string" "sides";
+	setAttr ".gtag[7].gtagcmp" -type "componentList" 41 "f[1:3]" "f[5:6]" "f[8:9]" "f[11:12]" "f[14:15]" "f[17:18]" "f[20:21]" "f[23:24]" "f[26:27]" "f[29:30]" "f[32:33]" "f[35:36]" "f[38:39]" "f[41:42]" "f[44:45]" "f[47:48]" "f[50:51]" "f[53:54]" "f[56:57]" "f[59]" "f[61:62]" "f[64]" "f[66]" "f[68]" "f[70]" "f[72]" "f[74]" "f[76]" "f[78]" "f[80]" "f[82]" "f[84]" "f[86]" "f[88]" "f[90]" "f[92]" "f[94]" "f[96]" "f[98]" "f[100:119]" "f[160:199]";
+	setAttr ".gtag[8].gtagnm" -type "string" "top";
+	setAttr ".gtag[8].gtagcmp" -type "componentList" 22 "f[60]" "f[63]" "f[65]" "f[67]" "f[69]" "f[71]" "f[73]" "f[75]" "f[77]" "f[79]" "f[81]" "f[83]" "f[85]" "f[87]" "f[89]" "f[91]" "f[93]" "f[95]" "f[97]" "f[99]" "f[140:159]" "f[201]";
+	setAttr ".gtag[9].gtagnm" -type "string" "topRing";
+	setAttr ".gtag[9].gtagcmp" -type "componentList" 0;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 322 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.63060087 0.10342481 0.3781243
+		 0.31250003 0.37755081 0.35301775 0.3760373 0.65638137 0.62187457 0.3125 0.62245101
+		 0.35297775 0.61562425 0.3125 0.60788435 0.065652169 0.61950487 0.081642926 0.55617857
+		 0.12762664 0.39062443 0.31250003 0.3900505 0.35301885 0.57461071 0.03674864 0.59059906
+		 0.048365641 0.54458189 0.11166807 0.4031238 0.3125 0.4025512 0.35301775 0.5340271
+		 0.019540776 0.55282646 0.025650188 0.52862453 0.10007261 0.41562474 0.3125 0.4150508
+		 0.35301796 0.49011755 0.015717721 0.50988245 0.015717719 0.50986105 0.093979806 0.42812446
+		 0.3125 0.4275516 0.35301793 0.44717121 0.025650231 0.46597055 0.019540871 0.49013659
+		 0.093975008 0.44062522 0.3125 0.44005162 0.35301796 0.40940097 0.048365593 0.42538935
+		 0.036748767 0.47137541 0.10007256 0.45312461 0.31250003 0.4525511 0.35301796 0.38049504
+		 0.081642874 0.39211321 0.065652139 0.45541337 0.11166812 0.46562496 0.3125 0.46505117
+		 0.35301796 0.36329082 0.12222414 0.36939675 0.10342476 0.4438214 0.12762663 0.47812504
+		 0.3125 0.47755107 0.35301796 0.35946658 0.16613361 0.35946658 0.14636759 0.43772277
+		 0.14638783 0.49062464 0.3125 0.49005082 0.35301796 0.36939669 0.20907642 0.36329082
+		 0.19027825 0.43772274 0.16611457 0.50312418 0.31250003 0.50255096 0.35301888 0.39211327
+		 0.24684902 0.38049507 0.2308595 0.4438214 0.18487574 0.51562417 0.3125 0.51505035
+		 0.35301796 0.42538935 0.27575368 0.40940094 0.2641356 0.45541334 0.20083426 0.52812392
+		 0.3125 0.52755082 0.35301793 0.46597052 0.2929616 0.44717121 0.28685209 0.47137544
+		 0.21242861 0.54062414 0.3125 0.54005075 0.35301796 0.50988239 0.29678464 0.49011758
+		 0.29678455 0.49013662 0.21852612 0.55312425 0.31250003 0.55255079 0.35301885 0.5528264
+		 0.28685218 0.5340271 0.29296169 0.50986099 0.21852255 0.56562436 0.3125 0.5650512
+		 0.35301796 0.59059912 0.26413566 0.57461077 0.27575383 0.52862453 0.21242861 0.57812423
+		 0.31250003 0.57755053 0.35301796 0.61950493 0.23085949 0.60788441 0.2468491 0.54458189
+		 0.20083427 0.59062433 0.3125 0.59005076 0.35301793 0.63670921 0.19027831 0.63060105
+		 0.20907637 0.55617863 0.18487571 0.60312426 0.3125 0.60255063 0.35301796 0.64053339
+		 0.16613366 0.56227487 0.16611458 0.56227493 0.14638782 0.61505049 0.35301796 0.63670909
+		 0.87777591 0.62187463 0.68749708 0.61562425 0.68749714 0.61504769 0.64701939 0.37754813
+		 0.64701939 0.38494903 0.64697933 0.38437524 0.68749857 0.55617857 0.87237334 0.39062449
+		 0.68749857 0.39004791 0.64701939 0.39744923 0.64697933 0.39687526 0.68749714 0.54458421
+		 0.88833189 0.4031243 0.68749857 0.40254834 0.64701939 0.40994883 0.64697933 0.40937519
+		 0.68749857 0.52862453 0.89992738 0.4156242 0.68749857 0.41504836 0.64701939 0.4224489
+		 0.64697933 0.42187545 0.68749857 0.50986338 0.90602493 0.42812449 0.68749857 0.42754856
+		 0.64701939 0.43494907 0.6469779 0.43437511 0.6875 0.49013901 0.90602016 0.44062525
+		 0.68749714 0.44004929 0.64701939 0.44744924 0.64697933 0.44687614 0.68749714 0.47137308
+		 0.89992738 0.45312464 0.68749857 0.45254895 0.64701939 0.45994985 0.6469779 0.45937586
+		 0.68749857 0.45541573 0.88833195 0.46562523 0.68749714 0.465049 0.64701796 0.4724493
+		 0.6469779 0.47187582 0.68749857 0.44381908 0.87237334 0.47812504 0.68749857 0.47754866
+		 0.64701939 0.48494926 0.64697933 0.48437542 0.68749857 0.43772277 0.85361218 0.49062467
+		 0.68749857 0.49004844 0.64701939 0.49744904 0.64697933 0.49687538 0.68749857 0.43772274
+		 0.83388543 0.50312424 0.68749857 0.50254828 0.64701939 0.50994891 0.64697933 0.5093751
+		 0.6874972 0.44381905 0.81512427 0.51562417 0.68749857 0.51504821 0.64701939 0.52244914
+		 0.64697933 0.52187538 0.68749851 0.4554157 0.79916567 0.52812392 0.68749714 0.52754796
+		 0.64701939 0.53494793 0.64697647 0.53437483 0.68749714 0.47137305 0.78757143 0.5406248
+		 0.6875 0.54004771 0.64701939 0.54744887 0.64697933 0.54687542 0.68749857 0.49013904
+		 0.78147739 0.55312425 0.68749857 0.55254835 0.64702082 0.55994833 0.64697933 0.55937546
+		 0.68749851 0.50986338 0.78147382 0.5656243 0.68749857 0.5650478 0.64702082 0.57244885
+		 0.64697933 0.57187521 0.68749851 0.52862459 0.78757137 0.57812428 0.68749714 0.57754797
+		 0.64702082 0.58494925 0.64697933 0.58437508 0.68749857 0.54458433 0.79916567 0.59062397
+		 0.68749857 0.59004802 0.64701939 0.59744871 0.6469779 0.59687519 0.6875 0.55617863
+		 0.81512427 0.60312432 0.68749714 0.60254782 0.64702082 0.60994881 0.64697933 0.609375
+		 0.68749714 0.64053339 0.85363245 0.56227493 0.85361218 0.56227493 0.83388543 0.38495088
+		 0.35297757 0.39745143 0.35297778 0.40995109 0.35297757 0.42245197 0.35297775 0.43495154
+		 0.35297778 0.4474521 0.35297775 0.45995241 0.35297775 0.47245181 0.35297778 0.48495203
+		 0.35297778 0.49745172 0.35297593 0.50995135 0.35297778 0.5224517 0.35297775 0.53495187
+		 0.35297775 0.54745132 0.35297593 0.55995136 0.35297775 0.57245171 0.35297778 0.58495098
+		 0.35297778 0.59745109 0.35297775 0.60995114 0.35297775 0.62244868 0.64697933 0.63670909
+		 0.12222409 0.64053339 0.14636756 0.63060081 0.89657515 0.61950243 0.91835707 0.60788429
+		 0.93434781 0.590599 0.95163435 0.57460827 0.96325123 0.5528264 0.97434974 0.53402942
+		 0.98045915 0.50988245 0.9842822 0.49011758 0.9842822 0.46597293 0.98045915 0.44717124
+		 0.97434974 0.42538938 0.96325123 0.409401 0.95163441 0.39211321 0.93434787 0.38049269
+		 0.91835713 0.36939675 0.89657527 0.36329082 0.87777591 0.35946658 0.85363239 0.35946658
+		 0.83386636 0.36329082 0.80972177 0.36939669 0.79092354 0.38049266 0.76914054 0.39211327
+		 0.753151 0.40940094 0.7358644 0.42538932 0.72424632 0.44717118 0.71314788 0.4659729
+		 0.70703834;
+	setAttr ".uvst[0].uvsp[250:321]" 0.49011758 0.70321536 0.50988245 0.7032153
+		 0.53402948 0.70703828 0.55282646 0.71314776 0.57460845 0.72424608 0.59059918 0.73586428
+		 0.60788447 0.75315082 0.61950266 0.76914042 0.63060105 0.7909236 0.63670927 0.80972165
+		 0.64053339 0.83386636 0.375 0.34640291 0.375 0.3125 0.38749999 0.3125 0.38437495
+		 0.3125 0.39999998 0.3125 0.39687523 0.3125 0.41249996 0.3125 0.40937516 0.3125 0.42499995
+		 0.3125 0.42187539 0.3125 0.43749994 0.3125 0.43437567 0.31250003 0.44999993 0.3125
+		 0.44687611 0.3125 0.46249992 0.3125 0.4593758 0.31250003 0.4749999 0.3125 0.47187573
+		 0.3125 0.48749989 0.3125 0.48437539 0.3125 0.49999988 0.3125 0.49687538 0.3125 0.51249987
+		 0.3125 0.50937539 0.3125 0.52499986 0.3125 0.52187538 0.3125 0.53749985 0.3125 0.53437477
+		 0.3125 0.54999983 0.3125 0.54687536 0.3125 0.56249982 0.3125 0.55937481 0.3125 0.57499981
+		 0.3125 0.57187575 0.3125 0.5874998 0.3125 0.58437508 0.3125 0.59999979 0.3125 0.59687513
+		 0.31250003 0.61249977 0.3125 0.609375 0.31250003 0.37500009 0.6874975 0.37812436
+		 0.6875 0.38749999 0.68749875 0.39999998 0.68749875 0.41249996 0.68749875 0.42499992
+		 0.68749875 0.43749994 0.68749756 0.44999993 0.68749875 0.46249992 0.68749756 0.4749999
+		 0.68749875 0.48749986 0.68749875 0.49999988 0.68749875 0.51249987 0.68749875 0.52499986
+		 0.68749756 0.53749985 0.6875 0.54999983 0.68749875 0.56249982 0.68749875 0.57499981
+		 0.68749756 0.5874998 0.68749875 0.59999979 0.68749756 0.61249977 0.68749756;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 200 ".vt";
+	setAttr ".vt[0:165]"  0.83583069 -1.000022888184 -0.33808136 0.92204285 -0.78391266 -0.36589813
+		 0.96104431 -0.78413391 -0.2460022 0.87493896 -1.000015258789 -0.21775818 0.69044495 -1.000015258789 -0.57981873
+		 0.76385498 -0.78390503 -0.63291168 0.83799744 -0.78413391 -0.53094482 0.76483154 -1.000007629395 -0.47747803
+		 0.47750854 -1.000007629395 -0.76480103 0.53086853 -0.78391266 -0.83798981 0.63288879 -0.78411865 -0.76390076
+		 0.57983398 -1.000015258789 -0.69045258 0.21777344 -1.000022888184 -0.87493134 0.24595642 -0.78391266 -0.96104431
+		 0.36585999 -0.78412628 -0.92208862 0.33807373 -1.000015258789 -0.83583069 -0.063247681 -1.000015258789 -0.8993988
+		 -0.063079834 -0.78390503 -0.98999786 0.062973022 -0.78413391 -0.99000549 0.063247681 -1.000015258789 -0.8993988
+		 -0.33810425 -1.000015258789 -0.83583069 -0.36592102 -0.78390503 -0.92205048 -0.24601746 -0.78412628 -0.96103668
+		 -0.2177887 -1.000015258789 -0.87493134 -0.57983398 -1.000015258789 -0.69045258 -0.63293457 -0.78390503 -0.76385498
+		 -0.53097534 -0.78413391 -0.83795166 -0.4775238 -1.000015258789 -0.76480103 -0.76483154 -1.000015258789 -0.47747803
+		 -0.8380127 -0.78391266 -0.53089142 -0.76394653 -0.78412628 -0.63286591 -0.69049072 -1.000015258789 -0.57981873
+		 -0.87493896 -1 -0.21775818 -0.96105957 -0.78392029 -0.24594879 -0.92208862 -0.78412628 -0.36582947
+		 -0.83587646 -1.000030517578 -0.33808136 -0.89941406 -1.000015258789 0.063262939 -0.99002075 -0.78391266 0.063064575
+		 -0.99005127 -0.78412628 -0.062980652 -0.89941406 -1.000015258789 -0.063247681 -0.83587646 -1.000030517578 0.33809662
+		 -0.92205811 -0.78390503 0.36591339 -0.96104431 -0.78413391 0.24603271 -0.87493896 -1 0.2177887
+		 -0.69049072 -1.000015258789 0.57983398 -0.7638855 -0.78391266 0.6329422 -0.83798218 -0.78411865 0.53095245
+		 -0.76483154 -1.000015258789 0.47750854 -0.4775238 -1.000015258789 0.76483154 -0.53089905 -0.78391266 0.83802032
+		 -0.63288879 -0.78412628 0.76393127 -0.57983398 -1.000015258789 0.69046783 -0.2177887 -1.000015258789 0.87496185
+		 -0.24595642 -0.78390503 0.96105194 -0.36584473 -0.78413391 0.92211914 -0.33810425 -1.000015258789 0.83586121
+		 0.063247681 -1.000015258789 0.89942932 0.063064575 -0.78390503 0.99002838 -0.06300354 -0.78413391 0.99003601
+		 -0.063247681 -1.000015258789 0.89942932 0.33807373 -1.000015258789 0.83586121 0.36592102 -0.78392029 0.92208099
+		 0.2460022 -0.78413391 0.96105194 0.21777344 -1.000022888184 0.87496185 0.57983398 -1.000015258789 0.69046783
+		 0.63293457 -0.78392029 0.7638855 0.53096008 -0.78412628 0.83798218 0.47750854 -1.000007629395 0.76483154
+		 0.76483154 -1.000007629395 0.47750854 0.8380127 -0.78391266 0.53089905 0.7638855 -0.78412628 0.63289642
+		 0.69044495 -1.000015258789 0.57983398 0.87493896 -1.000015258789 0.2177887 0.96104431 -0.78391266 0.24595642
+		 0.92207336 -0.78412628 0.36585999 0.83583069 -1.000022888184 0.33809662 0.89941406 -1.000015258789 -0.063247681
+		 0.99000549 -0.78391266 -0.063056946 0.98999023 -0.78412628 0.063011169 0.89941406 -1.000015258789 0.063262939
+		 0.87493896 0.99996948 -0.21775818 0.96102905 0.78388214 -0.24594879 0.92208862 0.78409576 -0.36582947
+		 0.83584595 1 -0.33808136 0.76480103 0.99997711 -0.47747803 0.83799744 0.78388977 -0.53089142
+		 0.76391602 0.78409576 -0.63286591 0.69046021 0.99998474 -0.57981873 0.57983398 0.99996948 -0.69045258
+		 0.63291931 0.78388214 -0.76385498 0.53094482 0.78409576 -0.83795166 0.47749329 0.99998474 -0.76480103
+		 0.33808899 0.99998474 -0.83583069 0.3658905 0.78387451 -0.92205048 0.24601746 0.78409576 -0.96103668
+		 0.2177887 0.99998474 -0.87493134 0.063247681 0.99998474 -0.8993988 0.063064575 0.78388214 -0.98999786
+		 -0.06300354 0.78410339 -0.99000549 -0.063247681 0.99998474 -0.8993988 -0.21777344 0.99999237 -0.87493134
+		 -0.24595642 0.78386688 -0.96104431 -0.3658905 0.78409576 -0.92208862 -0.33810425 0.99997711 -0.83583069
+		 -0.47750854 0.99997711 -0.76480103 -0.53089905 0.78388214 -0.83798981 -0.63291931 0.78408813 -0.76390076
+		 -0.57983398 0.99998474 -0.69045258 -0.69047546 0.99998474 -0.57981873 -0.7638855 0.78387451 -0.63291168
+		 -0.83799744 0.78408813 -0.53094482 -0.76486206 0.99997711 -0.47747803 -0.83586121 0.99998474 -0.33808136
+		 -0.92207336 0.78387451 -0.36589813 -0.96104431 0.78409576 -0.2460022 -0.87493896 0.99998474 -0.21775818
+		 -0.89941406 0.99998474 -0.063247681 -0.99003601 0.78387451 -0.063056946 -0.99002075 0.78409576 0.063011169
+		 -0.89941406 0.99998474 0.063262939 -0.87493896 0.99998474 0.2177887 -0.96104431 0.78388977 0.24595642
+		 -0.92210388 0.78409576 0.36585999 -0.83586121 0.99998474 0.33809662 -0.76486206 0.99997711 0.47750854
+		 -0.8380127 0.78388214 0.53089905 -0.76391602 0.78409576 0.63289642 -0.69047546 0.99998474 0.57983398
+		 -0.57983398 0.99998474 0.69046783 -0.63293457 0.78388977 0.7638855 -0.53096008 0.78409576 0.83798218
+		 -0.47750854 0.99997711 0.76483154 -0.33810425 0.99997711 0.83586121 -0.36595154 0.78386688 0.92208099
+		 -0.24603271 0.78410339 0.96105194 -0.21777344 0.99999237 0.87496185 -0.063247681 0.99998474 0.89942932
+		 -0.063064575 0.78388214 0.99002838 0.06300354 0.78410339 0.99003601 0.063247681 0.99998474 0.89942932
+		 0.2177887 0.99998474 0.87496185 0.2459259 0.78387451 0.96105194 0.36584473 0.78410339 0.92211914
+		 0.33808899 0.99998474 0.83586121 0.47749329 0.99998474 0.76483154 0.53089905 0.78388214 0.83802032
+		 0.63288879 0.78410339 0.76393127 0.57983398 0.99996948 0.69046783 0.69046021 0.99998474 0.57983398
+		 0.7638855 0.78388214 0.6329422 0.83796692 0.78409576 0.53095245 0.76480103 0.99997711 0.47750854
+		 0.83584595 1 0.33809662 0.92207336 0.78387451 0.36591339 0.96101379 0.78410339 0.24603271
+		 0.87493896 0.99996948 0.2177887 0.89941406 0.99996948 0.063262939 0.99002075 0.78387451 0.063064575
+		 0.99002075 0.78409576 -0.062980652 0.89941406 0.99996948 -0.063247681 0.39855957 -1.000015258789 0.063140869
+		 0.35952759 -1.000015258789 0.18321228 0.28530884 -1.000015258789 0.28534698 0.18319702 -1 0.35955048
+		 0.063110352 -1.000015258789 0.39855194 -0.06312561 -1.000015258789 0.3985672;
+	setAttr ".vt[166:199]" -0.18319702 -1.000015258789 0.35955048 -0.28536987 -1.000030517578 0.28534698
+		 -0.35954285 -1.000015258789 0.18321228 -0.39857483 -1.000015258789 0.063140869 -0.39857483 -1.000015258789 -0.063110352
+		 -0.35954285 -1.000015258789 -0.18318176 -0.28536987 -1.000030517578 -0.28531647 -0.18319702 -1.000015258789 -0.35953522
+		 -0.06312561 -1.000015258789 -0.39855957 0.063110352 -1.000015258789 -0.39852142 0.18319702 -1 -0.35953522
+		 0.28530884 -1.000015258789 -0.28531647 0.35952759 -1.000015258789 -0.18318176 0.39855957 -1.000015258789 -0.063110352
+		 0.39854431 0.99997711 -0.063110352 0.35954285 0.99998474 -0.18318176 0.28533936 1 -0.28531647
+		 0.18319702 0.99998474 -0.35953522 0.06312561 0.99998474 -0.39855957 -0.063110352 0.99998474 -0.39852142
+		 -0.18321228 0.99997711 -0.35953522 -0.28533936 0.99998474 -0.28531647 -0.35955811 0.99998474 -0.18318176
+		 -0.39859009 0.99998474 -0.063110352 -0.39859009 0.99998474 0.063140869 -0.35955811 0.99998474 0.18321228
+		 -0.28533936 0.99998474 0.28534698 -0.18321228 0.99997711 0.35955048 -0.063110352 0.99998474 0.39855194
+		 0.06312561 0.99998474 0.3985672 0.18319702 0.99998474 0.35955048 0.28533936 1 0.28534698
+		 0.35954285 0.99998474 0.18321228 0.39854431 0.99997711 0.063140869;
+	setAttr -s 400 ".ed";
+	setAttr ".ed[0:165]"  0 3 0 3 179 1 179 178 1 178 0 1 1 0 1 0 7 0 7 6 1 6 1 0
+		 2 1 0 1 82 1 82 81 0 81 2 1 3 2 1 2 77 0 77 76 1 76 3 0 4 7 0 7 178 1 178 177 1 177 4 1
+		 5 4 1 4 11 0 11 10 1 10 5 0 6 5 0 5 86 1 86 85 0 85 6 1 8 11 0 11 177 1 177 176 1
+		 176 8 1 9 8 1 8 15 0 15 14 1 14 9 0 10 9 0 9 90 1 90 89 0 89 10 1 12 15 0 15 176 1
+		 176 175 1 175 12 1 13 12 1 12 19 0 19 18 1 18 13 0 14 13 0 13 94 1 94 93 0 93 14 1
+		 16 19 0 19 175 1 175 174 1 174 16 1 17 16 1 16 23 0 23 22 1 22 17 0 18 17 0 17 98 1
+		 98 97 0 97 18 1 20 23 0 23 174 1 174 173 1 173 20 1 21 20 1 20 27 0 27 26 1 26 21 0
+		 22 21 0 21 102 1 102 101 0 101 22 1 24 27 0 27 173 1 173 172 1 172 24 1 25 24 1 24 31 0
+		 31 30 1 30 25 0 26 25 0 25 106 1 106 105 0 105 26 1 28 31 0 31 172 1 172 171 1 171 28 1
+		 29 28 1 28 35 0 35 34 1 34 29 0 30 29 0 29 110 1 110 109 0 109 30 1 32 35 0 35 171 1
+		 171 170 1 170 32 1 33 32 1 32 39 0 39 38 1 38 33 0 34 33 0 33 114 1 114 113 0 113 34 1
+		 36 39 0 39 170 1 170 169 1 169 36 1 37 36 1 36 43 0 43 42 1 42 37 0 38 37 0 37 118 1
+		 118 117 0 117 38 1 40 43 0 43 169 1 169 168 1 168 40 1 41 40 1 40 47 0 47 46 1 46 41 0
+		 42 41 0 41 122 1 122 121 0 121 42 1 44 47 0 47 168 1 168 167 1 167 44 1 45 44 1 44 51 0
+		 51 50 1 50 45 0 46 45 0 45 126 1 126 125 0 125 46 1 48 51 0 51 167 1 167 166 1 166 48 1
+		 49 48 1 48 55 0 55 54 1 54 49 0 50 49 0 49 130 1 130 129 0 129 50 1 52 55 0 55 166 1
+		 166 165 1 165 52 1 53 52 1 52 59 0;
+	setAttr ".ed[166:331]" 59 58 1 58 53 0 54 53 0 53 134 1 134 133 0 133 54 1
+		 56 59 0 59 165 1 165 164 1 164 56 1 57 56 1 56 63 0 63 62 1 62 57 0 58 57 0 57 138 1
+		 138 137 0 137 58 1 60 63 0 63 164 1 164 163 1 163 60 1 61 60 1 60 67 0 67 66 1 66 61 0
+		 62 61 0 61 142 1 142 141 0 141 62 1 64 67 0 67 163 1 163 162 1 162 64 1 65 64 1 64 71 0
+		 71 70 1 70 65 0 66 65 0 65 146 1 146 145 0 145 66 1 68 71 0 71 162 1 162 161 1 161 68 1
+		 69 68 1 68 75 0 75 74 1 74 69 0 70 69 0 69 150 1 150 149 0 149 70 1 72 75 0 75 161 1
+		 161 160 1 160 72 1 73 72 1 72 79 0 79 78 1 78 73 0 74 73 0 73 154 1 154 153 0 153 74 1
+		 76 79 0 79 160 1 160 179 1 179 76 1 78 77 0 77 158 1 158 157 0 157 78 1 80 83 0 83 181 1
+		 181 180 1 180 80 1 81 80 1 80 159 0 159 158 1 158 81 0 83 82 1 82 85 0 85 84 1 84 83 0
+		 84 87 0 87 182 1 182 181 1 181 84 1 87 86 1 86 89 0 89 88 1 88 87 0 88 91 0 91 183 1
+		 183 182 1 182 88 1 91 90 1 90 93 0 93 92 1 92 91 0 92 95 0 95 184 1 184 183 1 183 92 1
+		 95 94 1 94 97 0 97 96 1 96 95 0 96 99 0 99 185 1 185 184 1 184 96 1 99 98 1 98 101 0
+		 101 100 1 100 99 0 100 103 0 103 186 1 186 185 1 185 100 1 103 102 1 102 105 0 105 104 1
+		 104 103 0 104 107 0 107 187 1 187 186 1 186 104 1 107 106 1 106 109 0 109 108 1 108 107 0
+		 108 111 0 111 188 1 188 187 1 187 108 1 111 110 1 110 113 0 113 112 1 112 111 0 112 115 0
+		 115 189 1 189 188 1 188 112 1 115 114 1 114 117 0 117 116 1 116 115 0 116 119 0 119 190 1
+		 190 189 1 189 116 1 119 118 1 118 121 0 121 120 1 120 119 0 120 123 0 123 191 1 191 190 1
+		 190 120 1 123 122 1 122 125 0 125 124 1 124 123 0;
+	setAttr ".ed[332:399]" 124 127 0 127 192 1 192 191 1 191 124 1 127 126 1 126 129 0
+		 129 128 1 128 127 0 128 131 0 131 193 1 193 192 1 192 128 1 131 130 1 130 133 0 133 132 1
+		 132 131 0 132 135 0 135 194 1 194 193 1 193 132 1 135 134 1 134 137 0 137 136 1 136 135 0
+		 136 139 0 139 195 1 195 194 1 194 136 1 139 138 1 138 141 0 141 140 1 140 139 0 140 143 0
+		 143 196 1 196 195 1 195 140 1 143 142 1 142 145 0 145 144 1 144 143 0 144 147 0 147 197 1
+		 197 196 1 196 144 1 147 146 1 146 149 0 149 148 1 148 147 0 148 151 0 151 198 1 198 197 1
+		 197 148 1 151 150 1 150 153 0 153 152 1 152 151 0 152 155 0 155 199 1 199 198 1 198 152 1
+		 155 154 1 154 157 0 157 156 1 156 155 0 156 159 0 159 180 1 180 199 1 199 156 1;
+	setAttr -s 202 -ch 800 ".fc[0:201]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 221 99 9
+		f 4 4 5 6 7
+		mu 0 4 2 1 264 201
+		f 4 8 9 10 11
+		mu 0 4 261 2 105 3
+		f 4 12 13 14 15
+		mu 0 4 4 5 100 6
+		f 4 16 17 18 19
+		mu 0 4 7 8 9 14
+		f 4 20 21 22 23
+		mu 0 4 11 10 266 202
+		f 4 24 25 26 27
+		mu 0 4 201 11 110 106
+		f 4 28 29 30 31
+		mu 0 4 12 13 14 19
+		f 4 32 33 34 35
+		mu 0 4 16 15 268 203
+		f 4 36 37 38 39
+		mu 0 4 202 16 115 111
+		f 4 40 41 42 43
+		mu 0 4 17 18 19 24
+		f 4 44 45 46 47
+		mu 0 4 21 20 270 204
+		f 4 48 49 50 51
+		mu 0 4 203 21 120 116
+		f 4 52 53 54 55
+		mu 0 4 22 23 24 29
+		f 4 56 57 58 59
+		mu 0 4 26 25 272 205
+		f 4 60 61 62 63
+		mu 0 4 204 26 125 121
+		f 4 64 65 66 67
+		mu 0 4 27 28 29 34
+		f 4 68 69 70 71
+		mu 0 4 31 30 274 206
+		f 4 72 73 74 75
+		mu 0 4 205 31 130 126
+		f 4 76 77 78 79
+		mu 0 4 32 33 34 39
+		f 4 80 81 82 83
+		mu 0 4 36 35 276 207
+		f 4 84 85 86 87
+		mu 0 4 206 36 135 131
+		f 4 88 89 90 91
+		mu 0 4 37 38 39 44
+		f 4 92 93 94 95
+		mu 0 4 41 40 278 208
+		f 4 96 97 98 99
+		mu 0 4 207 41 140 136
+		f 4 100 101 102 103
+		mu 0 4 42 43 44 49
+		f 4 104 105 106 107
+		mu 0 4 46 45 280 209
+		f 4 108 109 110 111
+		mu 0 4 208 46 145 141
+		f 4 112 113 114 115
+		mu 0 4 47 48 49 54
+		f 4 116 117 118 119
+		mu 0 4 51 50 282 210
+		f 4 120 121 122 123
+		mu 0 4 209 51 150 146
+		f 4 124 125 126 127
+		mu 0 4 52 53 54 59
+		f 4 128 129 130 131
+		mu 0 4 56 55 284 211
+		f 4 132 133 134 135
+		mu 0 4 210 56 155 151
+		f 4 136 137 138 139
+		mu 0 4 57 58 59 64
+		f 4 140 141 142 143
+		mu 0 4 61 60 286 212
+		f 4 144 145 146 147
+		mu 0 4 211 61 160 156
+		f 4 148 149 150 151
+		mu 0 4 62 63 64 69
+		f 4 152 153 154 155
+		mu 0 4 66 65 288 213
+		f 4 156 157 158 159
+		mu 0 4 212 66 165 161
+		f 4 160 161 162 163
+		mu 0 4 67 68 69 74
+		f 4 164 165 166 167
+		mu 0 4 71 70 290 214
+		f 4 168 169 170 171
+		mu 0 4 213 71 170 166
+		f 4 172 173 174 175
+		mu 0 4 72 73 74 79
+		f 4 176 177 178 179
+		mu 0 4 76 75 292 215
+		f 4 180 181 182 183
+		mu 0 4 214 76 175 171
+		f 4 184 185 186 187
+		mu 0 4 77 78 79 84
+		f 4 188 189 190 191
+		mu 0 4 81 80 294 216
+		f 4 192 193 194 195
+		mu 0 4 215 81 180 176
+		f 4 196 197 198 199
+		mu 0 4 82 83 84 89
+		f 4 200 201 202 203
+		mu 0 4 86 85 296 217
+		f 4 204 205 206 207
+		mu 0 4 216 86 185 181
+		f 4 208 209 210 211
+		mu 0 4 87 88 89 94
+		f 4 212 213 214 215
+		mu 0 4 91 90 298 218
+		f 4 216 217 218 219
+		mu 0 4 217 91 190 186
+		f 4 220 221 222 223
+		mu 0 4 92 93 94 98
+		f 4 224 225 226 227
+		mu 0 4 96 95 300 219
+		f 4 228 229 230 231
+		mu 0 4 218 96 195 191
+		f 4 232 233 234 235
+		mu 0 4 222 97 98 99
+		f 4 236 237 238 239
+		mu 0 4 219 100 104 196
+		f 4 240 241 242 243
+		mu 0 4 101 223 108 199
+		f 4 244 245 246 247
+		mu 0 4 220 102 103 104
+		f 4 248 249 250 251
+		mu 0 4 302 105 106 107
+		f 4 252 253 254 255
+		mu 0 4 224 225 113 108
+		f 4 256 257 258 259
+		mu 0 4 109 110 111 112
+		f 4 260 261 262 263
+		mu 0 4 226 227 118 113
+		f 4 264 265 266 267
+		mu 0 4 114 115 116 117
+		f 4 268 269 270 271
+		mu 0 4 228 229 123 118
+		f 4 272 273 274 275
+		mu 0 4 119 120 121 122
+		f 4 276 277 278 279
+		mu 0 4 230 231 128 123
+		f 4 280 281 282 283
+		mu 0 4 124 125 126 127
+		f 4 284 285 286 287
+		mu 0 4 232 233 133 128
+		f 4 288 289 290 291
+		mu 0 4 129 130 131 132
+		f 4 292 293 294 295
+		mu 0 4 234 235 138 133
+		f 4 296 297 298 299
+		mu 0 4 134 135 136 137
+		f 4 300 301 302 303
+		mu 0 4 236 237 143 138
+		f 4 304 305 306 307
+		mu 0 4 139 140 141 142
+		f 4 308 309 310 311
+		mu 0 4 238 239 148 143
+		f 4 312 313 314 315
+		mu 0 4 144 145 146 147
+		f 4 316 317 318 319
+		mu 0 4 240 241 153 148
+		f 4 320 321 322 323
+		mu 0 4 149 150 151 152
+		f 4 324 325 326 327
+		mu 0 4 242 243 158 153
+		f 4 328 329 330 331
+		mu 0 4 154 155 156 157
+		f 4 332 333 334 335
+		mu 0 4 244 245 163 158
+		f 4 336 337 338 339
+		mu 0 4 159 160 161 162
+		f 4 340 341 342 343
+		mu 0 4 246 247 168 163
+		f 4 344 345 346 347
+		mu 0 4 164 165 166 167
+		f 4 348 349 350 351
+		mu 0 4 248 249 173 168
+		f 4 352 353 354 355
+		mu 0 4 169 170 171 172
+		f 4 356 357 358 359
+		mu 0 4 250 251 178 173
+		f 4 360 361 362 363
+		mu 0 4 174 175 176 177
+		f 4 364 365 366 367
+		mu 0 4 252 253 183 178
+		f 4 368 369 370 371
+		mu 0 4 179 180 181 182
+		f 4 372 373 374 375
+		mu 0 4 254 255 188 183
+		f 4 376 377 378 379
+		mu 0 4 184 185 186 187
+		f 4 380 381 382 383
+		mu 0 4 256 257 193 188
+		f 4 384 385 386 387
+		mu 0 4 189 190 191 192
+		f 4 388 389 390 391
+		mu 0 4 258 259 200 193
+		f 4 392 393 394 395
+		mu 0 4 194 195 196 197
+		f 4 396 397 398 399
+		mu 0 4 260 198 199 200
+		f 4 -8 -28 -250 -10
+		mu 0 4 2 201 106 105
+		f 4 -24 -40 -258 -26
+		mu 0 4 11 202 111 110
+		f 4 -36 -52 -266 -38
+		mu 0 4 16 203 116 115
+		f 4 -48 -64 -274 -50
+		mu 0 4 21 204 121 120
+		f 4 -60 -76 -282 -62
+		mu 0 4 26 205 126 125
+		f 4 -72 -88 -290 -74
+		mu 0 4 31 206 131 130
+		f 4 -84 -100 -298 -86
+		mu 0 4 36 207 136 135
+		f 4 -96 -112 -306 -98
+		mu 0 4 41 208 141 140
+		f 4 -108 -124 -314 -110
+		mu 0 4 46 209 146 145
+		f 4 -120 -136 -322 -122
+		mu 0 4 51 210 151 150
+		f 4 -132 -148 -330 -134
+		mu 0 4 56 211 156 155
+		f 4 -144 -160 -338 -146
+		mu 0 4 61 212 161 160
+		f 4 -156 -172 -346 -158
+		mu 0 4 66 213 166 165
+		f 4 -168 -184 -354 -170
+		mu 0 4 71 214 171 170
+		f 4 -180 -196 -362 -182
+		mu 0 4 76 215 176 175
+		f 4 -192 -208 -370 -194
+		mu 0 4 81 216 181 180
+		f 4 -204 -220 -378 -206
+		mu 0 4 86 217 186 185
+		f 4 -216 -232 -386 -218
+		mu 0 4 91 218 191 190
+		f 4 -228 -240 -394 -230
+		mu 0 4 96 219 196 195
+		f 4 -14 -12 -248 -238
+		mu 0 4 100 5 220 104
+		f 3 -6 -4 -18
+		mu 0 3 8 0 9
+		f 3 -22 -20 -30
+		mu 0 3 13 7 14
+		f 3 -34 -32 -42
+		mu 0 3 18 12 19
+		f 3 -46 -44 -54
+		mu 0 3 23 17 24
+		f 3 -58 -56 -66
+		mu 0 3 28 22 29
+		f 3 -70 -68 -78
+		mu 0 3 33 27 34
+		f 3 -82 -80 -90
+		mu 0 3 38 32 39
+		f 3 -94 -92 -102
+		mu 0 3 43 37 44
+		f 3 -106 -104 -114
+		mu 0 3 48 42 49
+		f 3 -118 -116 -126
+		mu 0 3 53 47 54
+		f 3 -130 -128 -138
+		mu 0 3 58 52 59
+		f 3 -142 -140 -150
+		mu 0 3 63 57 64
+		f 3 -154 -152 -162
+		mu 0 3 68 62 69
+		f 3 -166 -164 -174
+		mu 0 3 73 67 74
+		f 3 -178 -176 -186
+		mu 0 3 78 72 79
+		f 3 -190 -188 -198
+		mu 0 3 83 77 84
+		f 3 -202 -200 -210
+		mu 0 3 88 82 89
+		f 3 -214 -212 -222
+		mu 0 3 93 87 94
+		f 3 -226 -224 -234
+		mu 0 3 97 92 98
+		f 3 -16 -236 -2
+		mu 0 3 221 222 99
+		f 3 -252 -256 -242
+		mu 0 3 223 224 108
+		f 3 -260 -264 -254
+		mu 0 3 225 226 113
+		f 3 -268 -272 -262
+		mu 0 3 227 228 118
+		f 3 -276 -280 -270
+		mu 0 3 229 230 123
+		f 3 -284 -288 -278
+		mu 0 3 231 232 128
+		f 3 -292 -296 -286
+		mu 0 3 233 234 133
+		f 3 -300 -304 -294
+		mu 0 3 235 236 138
+		f 3 -308 -312 -302
+		mu 0 3 237 238 143
+		f 3 -316 -320 -310
+		mu 0 3 239 240 148
+		f 3 -324 -328 -318
+		mu 0 3 241 242 153
+		f 3 -332 -336 -326
+		mu 0 3 243 244 158
+		f 3 -340 -344 -334
+		mu 0 3 245 246 163
+		f 3 -348 -352 -342
+		mu 0 3 247 248 168
+		f 3 -356 -360 -350
+		mu 0 3 249 250 173
+		f 3 -364 -368 -358
+		mu 0 3 251 252 178
+		f 3 -372 -376 -366
+		mu 0 3 253 254 183
+		f 3 -380 -384 -374
+		mu 0 3 255 256 188
+		f 3 -388 -392 -382
+		mu 0 3 257 258 193
+		f 3 -396 -400 -390
+		mu 0 3 259 260 200
+		f 3 -246 -244 -398
+		mu 0 3 198 101 199
+		f 4 -5 -9 -13 -1
+		mu 0 4 1 2 261 262
+		f 4 -21 -25 -7 -17
+		mu 0 4 263 11 201 264
+		f 4 -33 -37 -23 -29
+		mu 0 4 265 16 202 266
+		f 4 -45 -49 -35 -41
+		mu 0 4 267 21 203 268
+		f 4 -57 -61 -47 -53
+		mu 0 4 269 26 204 270
+		f 4 -69 -73 -59 -65
+		mu 0 4 271 31 205 272
+		f 4 -81 -85 -71 -77
+		mu 0 4 273 36 206 274
+		f 4 -93 -97 -83 -89
+		mu 0 4 275 41 207 276
+		f 4 -105 -109 -95 -101
+		mu 0 4 277 46 208 278
+		f 4 -117 -121 -107 -113
+		mu 0 4 279 51 209 280
+		f 4 -129 -133 -119 -125
+		mu 0 4 281 56 210 282
+		f 4 -141 -145 -131 -137
+		mu 0 4 283 61 211 284
+		f 4 -153 -157 -143 -149
+		mu 0 4 285 66 212 286
+		f 4 -165 -169 -155 -161
+		mu 0 4 287 71 213 288
+		f 4 -177 -181 -167 -173
+		mu 0 4 289 76 214 290
+		f 4 -189 -193 -179 -185
+		mu 0 4 291 81 215 292
+		f 4 -201 -205 -191 -197
+		mu 0 4 293 86 216 294
+		f 4 -213 -217 -203 -209
+		mu 0 4 295 91 217 296
+		f 4 -225 -229 -215 -221
+		mu 0 4 297 96 218 298
+		f 4 -15 -237 -227 -233
+		mu 0 4 299 100 219 300
+		f 4 -245 -11 -249 -241
+		mu 0 4 301 3 105 302
+		f 4 -251 -27 -257 -253
+		mu 0 4 107 106 110 303
+		f 4 -259 -39 -265 -261
+		mu 0 4 112 111 115 304
+		f 4 -267 -51 -273 -269
+		mu 0 4 117 116 120 305
+		f 4 -275 -63 -281 -277
+		mu 0 4 122 121 125 306
+		f 4 -283 -75 -289 -285
+		mu 0 4 127 126 130 307
+		f 4 -291 -87 -297 -293
+		mu 0 4 132 131 135 308
+		f 4 -299 -99 -305 -301
+		mu 0 4 137 136 140 309
+		f 4 -307 -111 -313 -309
+		mu 0 4 142 141 145 310
+		f 4 -315 -123 -321 -317
+		mu 0 4 147 146 150 311
+		f 4 -323 -135 -329 -325
+		mu 0 4 152 151 155 312
+		f 4 -331 -147 -337 -333
+		mu 0 4 157 156 160 313
+		f 4 -339 -159 -345 -341
+		mu 0 4 162 161 165 314
+		f 4 -347 -171 -353 -349
+		mu 0 4 167 166 170 315
+		f 4 -355 -183 -361 -357
+		mu 0 4 172 171 175 316
+		f 4 -363 -195 -369 -365
+		mu 0 4 177 176 180 317
+		f 4 -371 -207 -377 -373
+		mu 0 4 182 181 185 318
+		f 4 -379 -219 -385 -381
+		mu 0 4 187 186 190 319
+		f 4 -387 -231 -393 -389
+		mu 0 4 192 191 195 320
+		f 4 -395 -239 -247 -397
+		mu 0 4 197 196 104 321
+		f 20 -223 -211 -199 -187 -175 -163 -151 -139 -127 -115 -103 -91 -79 -67 -55 -43 -31
+		 -19 -3 -235
+		mu 0 20 98 94 89 84 79 74 69 64 59 54 49 44 39 34 29 24 19 14 9 99
+		f 20 -243 -255 -263 -271 -279 -287 -295 -303 -311 -319 -327 -335 -343 -351 -359 -367
+		 -375 -383 -391 -399
+		mu 0 20 199 108 113 118 123 128 133 138 143 148 153 158 163 168 173 178 183 188 193 200;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCylinder6";
+	rename -uid "DA7BBE09-4A12-4090-050D-499251C33173";
+	setAttr ".t" -type "double3" -1.3341434117082409 0.46023562620080227 -0.087056083166043519 ;
+	setAttr ".r" -type "double3" -54.382338130002104 -18.595251176997035 -66.462521640989948 ;
+	setAttr ".s" -type "double3" 2.0878624126330694 1.906514999479936 1.3536210809144298 ;
+	setAttr ".rp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+	setAttr ".rpt" -type "double3" 7.1054273576010019e-15 -3.801403636316536e-13 -1.7763568394002505e-14 ;
+	setAttr ".sp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+createNode mesh -n "pCylinder6Shape" -p "pCylinder6";
+	rename -uid "8994CC20-4D45-EF76-869B-FCA9B37AE024";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "pCylinder7";
+	rename -uid "DC81D9E1-4AA0-8CA5-CCFA-B5AD7ECD6293";
+	setAttr ".t" -type "double3" -1.3341434117082409 0.46023562620080227 -1.7871976001005014 ;
+	setAttr ".r" -type "double3" -142.36933658478952 12.582294483590758 -71.480845418519479 ;
+	setAttr ".s" -type "double3" 2.0878624126330694 1.906514999479936 1.3536210809144298 ;
+	setAttr ".rp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+	setAttr ".rpt" -type "double3" -7.9936057773011271e-14 -5.2935433814127464e-13 -9.7699626167013776e-14 ;
+	setAttr ".sp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+createNode mesh -n "pCylinder7Shape" -p "pCylinder7";
+	rename -uid "E541E99B-4154-9F2E-954B-19836B005016";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 2 ".ciog[0].cog";
+	setAttr -s 7 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 8 "f[219:220]" "f[222]" "f[225]" "f[228]" "f[244]" "f[248]" "f[252]" "f[255]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 31 "f[0]" "f[4]" "f[7]" "f[10]" "f[13]" "f[16]" "f[19]" "f[22]" "f[25]" "f[28]" "f[31]" "f[34]" "f[37]" "f[40]" "f[43]" "f[46]" "f[49]" "f[52]" "f[55]" "f[58]" "f[120:139]" "f[200]" "f[202]" "f[205]" "f[209]" "f[224]" "f[229]" "f[233]" "f[235]" "f[250]" "f[254]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 9 "f[204]" "f[207]" "f[210]" "f[215]" "f[226]" "f[234]" "f[237]" "f[240]" "f[243]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 8 "f[203]" "f[206]" "f[212]" "f[218]" "f[231:232]" "f[239]" "f[245]" "f[251]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 9 "f[208]" "f[211]" "f[217]" "f[223]" "f[230]" "f[236]" "f[241]" "f[247]" "f[253]";
+	setAttr ".gtag[5].gtagnm" -type "string" "sides";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 41 "f[1:3]" "f[5:6]" "f[8:9]" "f[11:12]" "f[14:15]" "f[17:18]" "f[20:21]" "f[23:24]" "f[26:27]" "f[29:30]" "f[32:33]" "f[35:36]" "f[38:39]" "f[41:42]" "f[44:45]" "f[47:48]" "f[50:51]" "f[53:54]" "f[56:57]" "f[59]" "f[61:62]" "f[64]" "f[66]" "f[68]" "f[70]" "f[72]" "f[74]" "f[76]" "f[78]" "f[80]" "f[82]" "f[84]" "f[86]" "f[88]" "f[90]" "f[92]" "f[94]" "f[96]" "f[98]" "f[100:119]" "f[160:199]";
+	setAttr ".gtag[6].gtagnm" -type "string" "top";
+	setAttr ".gtag[6].gtagcmp" -type "componentList" 30 "f[60]" "f[63]" "f[65]" "f[67]" "f[69]" "f[71]" "f[73]" "f[75]" "f[77]" "f[79]" "f[81]" "f[83]" "f[85]" "f[87]" "f[89]" "f[91]" "f[93]" "f[95]" "f[97]" "f[99]" "f[140:159]" "f[201]" "f[213:214]" "f[216]" "f[221]" "f[227]" "f[238]" "f[242]" "f[246]" "f[249]";
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 398 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.63060087 0.10342481 0.3781243
+		 0.31250003 0.37755081 0.35301775 0.3760373 0.65638137 0.62187457 0.3125 0.62245101
+		 0.35297775 0.61562425 0.3125 0.60788435 0.065652169 0.61950487 0.081642926 0.55617857
+		 0.12762664 0.39062443 0.31250003 0.3900505 0.35301885 0.57461071 0.03674864 0.59059906
+		 0.048365641 0.54458189 0.11166807 0.4031238 0.3125 0.4025512 0.35301775 0.5340271
+		 0.019540776 0.55282646 0.025650188 0.52862453 0.10007261 0.41562474 0.3125 0.4150508
+		 0.35301796 0.49011755 0.015717721 0.50988245 0.015717719 0.50986105 0.093979806 0.42812446
+		 0.3125 0.4275516 0.35301793 0.44717121 0.025650231 0.46597055 0.019540871 0.49013659
+		 0.093975008 0.44062522 0.3125 0.44005162 0.35301796 0.40940097 0.048365593 0.42538935
+		 0.036748767 0.47137541 0.10007256 0.45312461 0.31250003 0.4525511 0.35301796 0.38049504
+		 0.081642874 0.39211321 0.065652139 0.45541337 0.11166812 0.46562496 0.3125 0.46505117
+		 0.35301796 0.36329082 0.12222414 0.36939675 0.10342476 0.4438214 0.12762663 0.47812504
+		 0.3125 0.47755107 0.35301796 0.35946658 0.16613361 0.35946658 0.14636759 0.43772277
+		 0.14638783 0.49062464 0.3125 0.49005082 0.35301796 0.36939669 0.20907642 0.36329082
+		 0.19027825 0.43772274 0.16611457 0.50312418 0.31250003 0.50255096 0.35301888 0.39211327
+		 0.24684902 0.38049507 0.2308595 0.4438214 0.18487574 0.51562417 0.3125 0.51505035
+		 0.35301796 0.42538935 0.27575368 0.40940094 0.2641356 0.45541334 0.20083426 0.52812392
+		 0.3125 0.52755082 0.35301793 0.46597052 0.2929616 0.44717121 0.28685209 0.47137544
+		 0.21242861 0.54062414 0.3125 0.54005075 0.35301796 0.50988239 0.29678464 0.49011758
+		 0.29678455 0.49013662 0.21852612 0.55312425 0.31250003 0.55255079 0.35301885 0.5528264
+		 0.28685218 0.5340271 0.29296169 0.50986099 0.21852255 0.56562436 0.3125 0.5650512
+		 0.35301796 0.59059912 0.26413566 0.57461077 0.27575383 0.52862453 0.21242861 0.57812423
+		 0.31250003 0.57755053 0.35301796 0.61950493 0.23085949 0.60788441 0.2468491 0.54458189
+		 0.20083427 0.59062433 0.3125 0.59005076 0.35301793 0.63670921 0.19027831 0.63060105
+		 0.20907637 0.55617863 0.18487571 0.60312426 0.3125 0.60255063 0.35301796 0.64053339
+		 0.16613366 0.56227487 0.16611458 0.56227493 0.14638782 0.61505049 0.35301796 0.63670909
+		 0.87777591 0.62187463 0.68749708 0.61562425 0.68749714 0.61504769 0.64701939 0.37754813
+		 0.64701939 0.38494903 0.64697933 0.38437524 0.68749857 0.55617857 0.87237334 0.39062449
+		 0.68749857 0.39004791 0.64701939 0.39744923 0.64697933 0.39687526 0.68749714 0.54458421
+		 0.88833189 0.4031243 0.68749857 0.40254834 0.64701939 0.40994883 0.64697933 0.40937519
+		 0.68749857 0.52862453 0.89992738 0.4156242 0.68749857 0.41504836 0.64701939 0.4224489
+		 0.64697933 0.42187545 0.68749857 0.50986338 0.90602493 0.42812449 0.68749857 0.42754856
+		 0.64701939 0.43494907 0.6469779 0.43437511 0.6875 0.49013901 0.90602016 0.44062525
+		 0.68749714 0.44004929 0.64701939 0.44744924 0.64697933 0.44687614 0.68749714 0.47137308
+		 0.89992738 0.45312464 0.68749857 0.45254895 0.64701939 0.45994985 0.6469779 0.45937586
+		 0.68749857 0.45541573 0.88833195 0.46562523 0.68749714 0.465049 0.64701796 0.4724493
+		 0.6469779 0.47187582 0.68749857 0.44381908 0.87237334 0.47812504 0.68749857 0.47754866
+		 0.64701939 0.48494926 0.64697933 0.48437542 0.68749857 0.43772277 0.85361218 0.49062467
+		 0.68749857 0.49004844 0.64701939 0.49744904 0.64697933 0.49687538 0.68749857 0.43772274
+		 0.83388543 0.50312424 0.68749857 0.50254828 0.64701939 0.50994891 0.64697933 0.5093751
+		 0.6874972 0.44381905 0.81512427 0.51562417 0.68749857 0.51504821 0.64701939 0.52244914
+		 0.64697933 0.52187538 0.68749851 0.4554157 0.79916567 0.52812392 0.68749714 0.52754796
+		 0.64701939 0.53494793 0.64697647 0.53437483 0.68749714 0.47137305 0.78757143 0.5406248
+		 0.6875 0.54004771 0.64701939 0.54744887 0.64697933 0.54687542 0.68749857 0.49013904
+		 0.78147739 0.55312425 0.68749857 0.55254835 0.64702082 0.55994833 0.64697933 0.55937546
+		 0.68749851 0.50986338 0.78147382 0.5656243 0.68749857 0.5650478 0.64702082 0.57244885
+		 0.64697933 0.57187521 0.68749851 0.52862459 0.78757137 0.57812428 0.68749714 0.57754797
+		 0.64702082 0.58494925 0.64697933 0.58437508 0.68749857 0.54458433 0.79916567 0.59062397
+		 0.68749857 0.59004802 0.64701939 0.59744871 0.6469779 0.59687519 0.6875 0.55617863
+		 0.81512427 0.60312432 0.68749714 0.60254782 0.64702082 0.60994881 0.64697933 0.609375
+		 0.68749714 0.64053339 0.85363245 0.56227493 0.85361218 0.56227493 0.83388543 0.38495088
+		 0.35297757 0.39745143 0.35297778 0.40995109 0.35297757 0.42245197 0.35297775 0.43495154
+		 0.35297778 0.4474521 0.35297775 0.45995241 0.35297775 0.47245181 0.35297778 0.48495203
+		 0.35297778 0.49745172 0.35297593 0.50995135 0.35297778 0.5224517 0.35297775 0.53495187
+		 0.35297775 0.54745132 0.35297593 0.55995136 0.35297775 0.57245171 0.35297778 0.58495098
+		 0.35297778 0.59745109 0.35297775 0.60995114 0.35297775 0.62244868 0.64697933 0.63670909
+		 0.12222409 0.64053339 0.14636756 0.63060081 0.89657515 0.61950243 0.91835707 0.60788429
+		 0.93434781 0.590599 0.95163435 0.57460827 0.96325123 0.5528264 0.97434974 0.53402942
+		 0.98045915 0.50988245 0.9842822 0.49011758 0.9842822 0.46597293 0.98045915 0.44717124
+		 0.97434974 0.42538938 0.96325123 0.409401 0.95163441 0.39211321 0.93434787 0.38049269
+		 0.91835713 0.36939675 0.89657527 0.36329082 0.87777591 0.35946658 0.85363239 0.35946658
+		 0.83386636 0.36329082 0.80972177 0.36939669 0.79092354 0.38049266 0.76914054 0.39211327
+		 0.753151 0.40940094 0.7358644 0.42538932 0.72424632 0.44717118 0.71314788 0.4659729
+		 0.70703834;
+	setAttr ".uvst[0].uvsp[250:397]" 0.49011758 0.70321536 0.50988245 0.7032153
+		 0.53402948 0.70703828 0.55282646 0.71314776 0.57460845 0.72424608 0.59059918 0.73586428
+		 0.60788447 0.75315082 0.61950266 0.76914042 0.63060105 0.7909236 0.63670927 0.80972165
+		 0.64053339 0.83386636 0.375 0.34640291 0.375 0.3125 0.38749999 0.3125 0.38437495
+		 0.3125 0.39999998 0.3125 0.39687523 0.3125 0.41249996 0.3125 0.40937516 0.3125 0.42499995
+		 0.3125 0.42187539 0.3125 0.43749994 0.3125 0.43437567 0.31250003 0.44999993 0.3125
+		 0.44687611 0.3125 0.46249992 0.3125 0.4593758 0.31250003 0.4749999 0.3125 0.47187573
+		 0.3125 0.48749989 0.3125 0.48437539 0.3125 0.49999988 0.3125 0.49687538 0.3125 0.51249987
+		 0.3125 0.50937539 0.3125 0.52499986 0.3125 0.52187538 0.3125 0.53749985 0.3125 0.53437477
+		 0.3125 0.54999983 0.3125 0.54687536 0.3125 0.56249982 0.3125 0.55937481 0.3125 0.57499981
+		 0.3125 0.57187575 0.3125 0.5874998 0.3125 0.58437508 0.3125 0.59999979 0.3125 0.59687513
+		 0.31250003 0.61249977 0.3125 0.609375 0.31250003 0.37500009 0.6874975 0.37812436
+		 0.6875 0.38749999 0.68749875 0.39999998 0.68749875 0.41249996 0.68749875 0.42499992
+		 0.68749875 0.43749994 0.68749756 0.44999993 0.68749875 0.46249992 0.68749756 0.4749999
+		 0.68749875 0.48749986 0.68749875 0.49999988 0.68749875 0.51249987 0.68749875 0.52499986
+		 0.68749756 0.53749985 0.6875 0.54999983 0.68749875 0.56249982 0.68749875 0.57499981
+		 0.68749756 0.5874998 0.68749875 0.59999979 0.68749756 0.61249977 0.68749756 0.38589454
+		 0.91250944 0.375 0.92819047 0.375 0.82181156 0.38589442 0.83749104 0.30319047 0 0.28750896
+		 0.027392387 0.21249151 0.027391434 0.19681154 0 0.3858943 0.027391434 0.38819942
+		 0 0.61180031 0 0.6141057 0.027392387 0.38819942 1 0.61410558 0.91250896 0.61180031
+		 1 0.36610931 0.024037488 0.36610976 0.22596425 0.28750944 0.22260952 0.38589442 0.22260952
+		 0.71249104 0.027391434 0.69680989 0 0.8031894 0 0.78750896 0.027391434 0.625 0.92819011
+		 0.61410546 0.83749151 0.625 0.8218106 0.63388968 0.024035932 0.63389021 0.22596428
+		 0.61410558 0.22260952 0.71249104 0.22260952 0.30318972 0.25 0.19681084 0.25 0.21249151
+		 0.22260952 0.375 0.32181028 0.38589442 0.33749104 0.38589442 0.41250896 0.375 0.42818916
+		 0.38532346 0.25045836 0.61467707 0.25045788 0.6141057 0.33749151 0.625 0.32181039
+		 0.625 0.42818895 0.61410546 0.41250849 0.69681042 0.25 0.78750849 0.22260952 0.80318892
+		 0.25 0.125 0.22916514 0.125 0.020835683 0.375 0.52083486 0.38589442 0.52739048 0.38589442
+		 0.72260761 0.375 0.7291643 0.38532317 0.4995414 0.61467683 0.49954197 0.61410546
+		 0.52739048 0.625 0.52083689 0.625 0.72916359 0.61410546 0.72260761 0.875 0.22916308
+		 0.875 0.020836396 0.38532293 0.75045764 0.61467665 0.75045717 0.375 0 0.375 1 0.625
+		 1 0.625 0 0.375 0.25 0.625 0.25 0.375 0.5 0.125 0.25 0.875 0.25 0.625 0.5 0.375 0.75
+		 0.125 0 0.875 0 0.625 0.75;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 256 ".vt";
+	setAttr ".vt[0:165]"  -1.58698189 6.31749773 0.42660642 -1.5884515 6.32107067 0.43210012
+		 -1.58211708 6.32309437 0.43248814 -1.58062482 6.3195262 0.42700043 -1.59975338 6.3099575 0.4251425
+		 -1.60255849 6.31286669 0.43050724 -1.59717131 6.31671286 0.43124899 -1.59434652 6.31381559 0.42589176
+		 -1.60952652 6.29891348 0.42299831 -1.61339331 6.30078316 0.42816082 -1.60947895 6.3060751 0.42918381
+		 -1.60559845 6.30422068 0.42402861 -1.615345 6.28544283 0.42038235 -1.6198945 6.28600645 0.42529166
+		 -1.61783636 6.29222584 0.42649454 -1.61327922 6.29168224 0.42159396 -1.61663771 6.27086782 0.4175525
+		 -1.6214242 6.26997852 0.4221797 -1.62142467 6.27651691 0.42344418 -1.61663771 6.27742863 0.41882637
+		 -1.61327922 6.25661278 0.41478461 -1.61783445 6.25427198 0.41912997 -1.61989415 6.26049185 0.4203327
+		 -1.615345 6.26285315 0.41599622 -1.60559845 6.24407578 0.4123503 -1.60947657 6.24042368 0.41644102
+		 -1.61339128 6.24571276 0.41746289 -1.60952652 6.24938202 0.41338059 -1.59434652 6.23448133 0.41048729
+		 -1.59716845 6.22978783 0.41437563 -1.60255599 6.2336297 0.41511694 -1.59975338 6.23833656 0.41123593
+		 -1.58062482 6.22877073 0.40937877 -1.58211422 6.22340584 0.41313636 -1.58844781 6.2254281 0.41352439
+		 -1.58698189 6.23079681 0.4097715 -1.56577778 6.22750139 0.40913197 -1.56578827 6.2219038 0.41284487
+		 -1.57244754 6.22190332 0.41283998 -1.57246172 6.22750139 0.40913197 -1.55125773 6.23079681 0.4097715
+		 -1.549788 6.22542858 0.41352943 -1.55612159 6.22340775 0.41313192 -1.55761385 6.22877073 0.40937877
+		 -1.53848612 6.23833656 0.41123593 -1.53568029 6.23363209 0.41512212 -1.54106867 6.22979021 0.41437155
+		 -1.54389215 6.23448133 0.41048729 -1.52871227 6.24938202 0.41338059 -1.52484548 6.24571562 0.4174684
+		 -1.52875972 6.24042702 0.41643676 -1.53264105 6.24407578 0.4123503 -1.52289379 6.26285315 0.41599622
+		 -1.51834536 6.26049376 0.42033803 -1.52040231 6.25427723 0.41912583 -1.52495956 6.25661278 0.41478461
+		 -1.52160108 6.27742863 0.41882637 -1.51681447 6.27652073 0.42345002 -1.51681411 6.26998329 0.42217556
+		 -1.52160108 6.27086782 0.4175525 -1.52495956 6.29168224 0.42159396 -1.52040434 6.29222822 0.42649958
+		 -1.51834536 6.28600979 0.42528737 -1.52289379 6.28544283 0.42038235 -1.53264105 6.30422068 0.42402861
+		 -1.52876222 6.30607653 0.42918852 -1.52484751 6.30078888 0.42815718 -1.52871227 6.29891348 0.42299831
+		 -1.54389215 6.31381559 0.42589176 -1.54107141 6.31671286 0.43125388 -1.53568268 6.31286907 0.43050283
+		 -1.53848612 6.3099575 0.4251425 -1.55761385 6.3195262 0.42700043 -1.55612564 6.32309389 0.43249285
+		 -1.54979086 6.32107353 0.43209583 -1.55125773 6.31749773 0.42660642 -1.57246172 6.32079554 0.4272469
+		 -1.57245159 6.32459593 0.43278453 -1.56579113 6.32459593 0.43277979 -1.56577778 6.32079554 0.4272469
+		 -1.58062482 6.31121445 0.46980685 -1.58211422 6.31657743 0.46604881 -1.58844781 6.3145566 0.46566123
+		 -1.58698189 6.30918646 0.46941382 -1.59434652 6.30550194 0.46869788 -1.59716845 6.3101964 0.46480998
+		 -1.60255599 6.30635357 0.46406835 -1.59975338 6.30164623 0.46794939 -1.60559845 6.29590893 0.46683502
+		 -1.60947657 6.29956007 0.46274459 -1.61339128 6.29427052 0.46172225 -1.60952652 6.29060125 0.46580473
+		 -1.61327922 6.28337097 0.46440086 -1.61783445 6.28571129 0.46005535 -1.61989415 6.27949333 0.45885292
+		 -1.615345 6.27713203 0.46318939 -1.61663771 6.26911688 0.46163312 -1.6214242 6.27000523 0.45700595
+		 -1.62142467 6.26346588 0.45574111 -1.61663771 6.26255608 0.46035925 -1.615345 6.25454187 0.45880327
+		 -1.6198945 6.25397825 0.45389366 -1.61783636 6.24775743 0.45269075 -1.61327922 6.24830103 0.45759118
+		 -1.60952652 6.24107122 0.45618731 -1.61339331 6.23920012 0.4510245 -1.60947895 6.23390818 0.45000151
+		 -1.60559845 6.23576403 0.45515701 -1.59975338 6.23002577 0.45404282 -1.60255849 6.22711658 0.44867805
+		 -1.59717131 6.22327185 0.4479363 -1.59434652 6.22616768 0.45329356 -1.58698189 6.22248554 0.45257872
+		 -1.5884515 6.2189126 0.44708505 -1.58211708 6.21689034 0.44669732 -1.58062482 6.22045898 0.45218518
+		 -1.57246172 6.21918964 0.45193872 -1.57245159 6.21538734 0.44640064 -1.56579113 6.21538734 0.44640553
+		 -1.56577778 6.21918964 0.45193872 -1.55761385 6.22045898 0.45218518 -1.55612564 6.21689129 0.44669291
+		 -1.54979086 6.21890974 0.44708946 -1.55125773 6.22248554 0.45257872 -1.54389215 6.22616768 0.45329356
+		 -1.54107141 6.22327185 0.44793174 -1.53568268 6.2271142 0.44868249 -1.53848612 6.23002577 0.45404282
+		 -1.53264105 6.23576403 0.45515701 -1.52876222 6.23390818 0.44999713 -1.52484751 6.2391963 0.45102844
+		 -1.52871227 6.24107122 0.45618731 -1.52495956 6.24830103 0.45759118 -1.52040434 6.24775505 0.45268524
+		 -1.51834536 6.25397348 0.45389795 -1.52289379 6.25454187 0.45880327 -1.52160108 6.26255608 0.46035925
+		 -1.51681447 6.26346397 0.45573577 -1.51681411 6.27000141 0.45701006 -1.52160108 6.26911688 0.46163312
+		 -1.52289379 6.27713203 0.46318939 -1.51834536 6.27948952 0.45884725 -1.52040231 6.28570795 0.46005979
+		 -1.52495956 6.28337097 0.46440086 -1.52871227 6.29060125 0.46580473 -1.52484548 6.29426908 0.46171722
+		 -1.52875972 6.29955769 0.46274903 -1.53264105 6.29590893 0.46683502 -1.53848612 6.30164623 0.46794939
+		 -1.53568029 6.30635262 0.4640635 -1.54106867 6.31019402 0.4648141 -1.54389215 6.30550194 0.46869788
+		 -1.55125773 6.30918646 0.46941382 -1.549788 6.31455708 0.46565634 -1.55612159 6.31657553 0.46605337
+		 -1.55761385 6.31121445 0.46980685 -1.56577778 6.31248379 0.47005332 -1.56578827 6.3180809 0.4663406
+		 -1.57244754 6.31807995 0.46634534 -1.57246172 6.31248379 0.47005332 -1.56578434 6.29481936 0.42220309
+		 -1.55944061 6.2927947 0.42181003 -1.5540446 6.28894567 0.42106262 -1.55012417 6.28364944 0.42003465
+		 -1.54806364 6.27742147 0.418825 -1.54806292 6.2708745 0.41755375;
+	setAttr ".vt[166:255]" -1.55012417 6.26464701 0.41634458 -1.5540446 6.25934792 0.41531533
+		 -1.55944061 6.25550079 0.41456869 -1.56578434 6.25347662 0.41417563 -1.57245445 6.25347662 0.41417563
+		 -1.57879817 6.25550079 0.41456869 -1.58419418 6.25934792 0.41531533 -1.58811533 6.26464701 0.41634458
+		 -1.59017706 6.2708745 0.41755375 -1.59017503 6.27742147 0.418825 -1.58811533 6.28364944 0.42003465
+		 -1.58419418 6.28894567 0.42106262 -1.57879817 6.2927947 0.42181003 -1.57245445 6.29481936 0.42220309
+		 -1.57245445 6.28650665 0.46500951 -1.57879817 6.28448391 0.46461692 -1.58419418 6.28063536 0.46386999
+		 -1.58811533 6.2753377 0.46284103 -1.59017706 6.26911068 0.46163189 -1.59017503 6.26256323 0.46036065
+		 -1.58811533 6.2563343 0.459151 -1.58419418 6.2510376 0.4581227 -1.57879817 6.24718857 0.45737529
+		 -1.57245445 6.24516392 0.45698223 -1.56578434 6.24516392 0.45698223 -1.55944061 6.24718857 0.45737529
+		 -1.5540446 6.2510376 0.4581227 -1.55012417 6.2563343 0.459151 -1.54806364 6.26256323 0.46036065
+		 -1.54806292 6.26911068 0.46163189 -1.55012417 6.2753377 0.46284103 -1.5540446 6.28063536 0.46386999
+		 -1.55944061 6.28448391 0.46461692 -1.56578434 6.28650665 0.46500951 -1.91230202 6.18344021 0.39323658
+		 -1.89814317 6.17772341 0.39250264 -1.89855003 6.18009949 0.41275913 -1.89879429 6.19260693 0.4231751
+		 -1.91276205 6.19396591 0.41492552 -1.9182421 6.19733334 0.39556617 -1.46575093 6.18482494 0.40203866
+		 -1.45999336 6.19875097 0.40459818 -1.46621108 6.19534826 0.42372724 -1.48048437 6.19390392 0.43142036
+		 -1.48024011 6.18139648 0.42100486 -1.47983372 6.17901897 0.40074751 -1.91340446 6.3514595 0.42276594
+		 -1.91916203 6.33753061 0.42020595 -1.91368222 6.33416462 0.43956542 -1.89971399 6.33280659 0.44781524
+		 -1.89965248 6.34811878 0.44228894 -1.89932144 6.35726452 0.42405683 -1.46685338 6.35284138 0.43156752
+		 -1.48101127 6.35856056 0.43230188 -1.48134255 6.34941292 0.45053357 -1.4814043 6.33410215 0.45606041
+		 -1.46713102 6.33554792 0.44836739 -1.4609133 6.33895063 0.42923832 -1.91249681 6.34503841 0.37774113
+		 -1.91871452 6.3416357 0.39687034 -1.91295695 6.35556173 0.39942986 -1.89887416 6.3613677 0.40072072
+		 -1.89846778 6.35899162 0.3804642 -1.89822352 6.34648418 0.37004811 -1.4659462 6.34641981 0.38654241
+		 -1.47991407 6.34777975 0.37829342 -1.48015809 6.36028719 0.38870925 -1.48056471 6.3626647 0.40896657
+		 -1.46640658 6.35694599 0.40823221 -1.46046603 6.34305477 0.40590274 -1.91185451 6.1875453 0.369901
+		 -1.91779423 6.20143604 0.3722302 -1.91157687 6.20483875 0.35310099 -1.89730358 6.206285 0.34540808
+		 -1.89736533 6.19097376 0.3509348 -1.89769614 6.18182611 0.36916637 -1.46530414 6.18892813 0.37870282
+		 -1.47938669 6.18312311 0.37741193 -1.47905588 6.19226933 0.35917997 -1.47899413 6.20758152 0.35365352
+		 -1.4650259 6.20622253 0.36190277 -1.45954609 6.20285606 0.38126272 -1.91002417 6.18324184 0.40944442
+		 -1.46866417 6.18460941 0.41814378 -1.911093 6.34614849 0.43807518 -1.46973312 6.34751463 0.44677445
+		 -1.9100436 6.35577726 0.3833243 -1.4686836 6.35714483 0.39202425 -1.90897501 6.19287205 0.35469362
+		 -1.46761465 6.19423819 0.36339349;
+	setAttr -s 508 ".ed";
+	setAttr ".ed[0:165]"  0 3 0 3 179 1 179 178 1 178 0 1 1 0 1 0 7 0 7 6 1 6 1 0
+		 2 1 0 1 82 1 82 81 0 81 2 1 3 2 1 2 77 0 77 76 1 76 3 0 4 7 0 7 178 1 178 177 1 177 4 1
+		 5 4 1 4 11 0 11 10 1 10 5 0 6 5 0 5 86 1 86 85 0 85 6 1 8 11 0 11 177 1 177 176 1
+		 176 8 1 9 8 1 8 15 0 15 14 1 14 9 0 10 9 0 9 90 1 90 89 0 89 10 1 12 15 0 15 176 1
+		 176 175 1 175 12 1 13 12 1 12 19 0 19 18 1 18 13 0 14 13 0 13 94 1 94 93 0 93 14 1
+		 16 19 0 19 175 1 175 174 1 174 16 1 17 16 1 16 23 0 23 22 1 22 17 0 18 17 0 17 98 1
+		 98 97 0 97 18 1 20 23 0 23 174 1 174 173 1 173 20 1 21 20 1 20 27 0 27 26 1 26 21 0
+		 22 21 0 21 102 1 102 101 0 101 22 1 24 27 0 27 173 1 173 172 1 172 24 1 25 24 1 24 31 0
+		 31 30 1 30 25 0 26 25 0 25 106 1 106 105 0 105 26 1 28 31 0 31 172 1 172 171 1 171 28 1
+		 29 28 1 28 35 0 35 34 1 34 29 0 30 29 0 29 110 1 110 109 0 109 30 1 32 35 0 35 171 1
+		 171 170 1 170 32 1 33 32 1 32 39 0 39 38 1 38 33 0 34 33 0 33 114 1 114 113 0 113 34 1
+		 36 39 0 39 170 1 170 169 1 169 36 1 37 36 1 36 43 0 43 42 1 42 37 0 38 37 0 37 118 1
+		 118 117 0 117 38 1 40 43 0 43 169 1 169 168 1 168 40 1 41 40 1 40 47 0 47 46 1 46 41 0
+		 42 41 0 41 122 1 122 121 0 121 42 1 44 47 0 47 168 1 168 167 1 167 44 1 45 44 1 44 51 0
+		 51 50 1 50 45 0 46 45 0 45 126 1 126 125 0 125 46 1 48 51 0 51 167 1 167 166 1 166 48 1
+		 49 48 1 48 55 0 55 54 1 54 49 0 50 49 0 49 130 1 130 129 0 129 50 1 52 55 0 55 166 1
+		 166 165 1 165 52 1 53 52 1 52 59 0;
+	setAttr ".ed[166:331]" 59 58 1 58 53 0 54 53 0 53 134 1 134 133 0 133 54 1
+		 56 59 0 59 165 1 165 164 1 164 56 1 57 56 1 56 63 0 63 62 1 62 57 0 58 57 0 57 138 1
+		 138 137 0 137 58 1 60 63 0 63 164 1 164 163 1 163 60 1 61 60 1 60 67 0 67 66 1 66 61 0
+		 62 61 0 61 142 1 142 141 0 141 62 1 64 67 0 67 163 1 163 162 1 162 64 1 65 64 1 64 71 0
+		 71 70 1 70 65 0 66 65 0 65 146 1 146 145 0 145 66 1 68 71 0 71 162 1 162 161 1 161 68 1
+		 69 68 1 68 75 0 75 74 1 74 69 0 70 69 0 69 150 1 150 149 0 149 70 1 72 75 0 75 161 1
+		 161 160 1 160 72 1 73 72 1 72 79 0 79 78 1 78 73 0 74 73 0 73 154 1 154 153 0 153 74 1
+		 76 79 0 79 160 1 160 179 1 179 76 1 78 77 0 77 158 1 158 157 0 157 78 1 80 83 0 83 181 1
+		 181 180 1 180 80 1 81 80 1 80 159 0 159 158 1 158 81 0 83 82 1 82 85 0 85 84 1 84 83 0
+		 84 87 0 87 182 1 182 181 1 181 84 1 87 86 1 86 89 0 89 88 1 88 87 0 88 91 0 91 183 1
+		 183 182 1 182 88 1 91 90 1 90 93 0 93 92 1 92 91 0 92 95 0 95 184 1 184 183 1 183 92 1
+		 95 94 1 94 97 0 97 96 1 96 95 0 96 99 0 99 185 1 185 184 1 184 96 1 99 98 1 98 101 0
+		 101 100 1 100 99 0 100 103 0 103 186 1 186 185 1 185 100 1 103 102 1 102 105 0 105 104 1
+		 104 103 0 104 107 0 107 187 1 187 186 1 186 104 1 107 106 1 106 109 0 109 108 1 108 107 0
+		 108 111 0 111 188 1 188 187 1 187 108 1 111 110 1 110 113 0 113 112 1 112 111 0 112 115 0
+		 115 189 1 189 188 1 188 112 1 115 114 1 114 117 0 117 116 1 116 115 0 116 119 0 119 190 1
+		 190 189 1 189 116 1 119 118 1 118 121 0 121 120 1 120 119 0 120 123 0 123 191 1 191 190 1
+		 190 120 1 123 122 1 122 125 0 125 124 1 124 123 0;
+	setAttr ".ed[332:497]" 124 127 0 127 192 1 192 191 1 191 124 1 127 126 1 126 129 0
+		 129 128 1 128 127 0 128 131 0 131 193 1 193 192 1 192 128 1 131 130 1 130 133 0 133 132 1
+		 132 131 0 132 135 0 135 194 1 194 193 1 193 132 1 135 134 1 134 137 0 137 136 1 136 135 0
+		 136 139 0 139 195 1 195 194 1 194 136 1 139 138 1 138 141 0 141 140 1 140 139 0 140 143 0
+		 143 196 1 196 195 1 195 140 1 143 142 1 142 145 0 145 144 1 144 143 0 144 147 0 147 197 1
+		 197 196 1 196 144 1 147 146 1 146 149 0 149 148 1 148 147 0 148 151 0 151 198 1 198 197 1
+		 197 148 1 151 150 1 150 153 0 153 152 1 152 151 0 152 155 0 155 199 1 199 198 1 198 152 1
+		 155 154 1 154 157 0 157 156 1 156 155 0 156 159 0 159 180 1 180 199 1 199 156 1 201 200 1
+		 200 236 0 236 241 1 241 201 1 200 205 1 205 237 1 237 236 1 203 202 1 202 210 0 210 209 1
+		 209 203 1 202 201 1 201 211 1 211 210 1 205 204 1 204 214 0 214 213 1 213 205 1 204 203 1
+		 203 215 1 215 214 1 207 206 1 206 242 0 242 247 1 247 207 1 206 211 1 211 243 1 243 242 1
+		 209 208 1 208 222 0 222 221 1 221 209 1 208 207 1 207 223 1 223 222 1 213 212 1 212 226 0
+		 226 225 1 225 213 1 212 217 1 217 227 1 227 226 1 217 216 1 216 220 0 220 219 1 219 217 1
+		 216 215 1 215 221 1 221 220 1 219 218 1 218 234 0 234 233 1 233 219 1 218 223 1 223 235 1
+		 235 234 1 225 224 1 224 238 0 238 237 1 237 225 1 224 229 1 229 239 1 239 238 1 229 228 1
+		 228 232 0 232 231 1 231 229 1 228 227 1 227 233 1 233 232 1 231 230 1 230 246 0 246 245 1
+		 245 231 1 230 235 1 235 247 1 247 246 1 241 240 1 240 244 0 244 243 1 243 241 1 240 239 1
+		 239 245 1 245 244 1 200 248 0 248 204 0 202 248 0 206 249 0 249 210 0 208 249 0 212 250 0
+		 250 216 0 214 250 0 218 251 0 251 222 0 220 251 0 224 252 0 252 228 0;
+	setAttr ".ed[498:507]" 226 252 0 230 253 0 253 234 0 232 253 0 236 254 0 254 240 0
+		 238 254 0 242 255 0 255 246 0 244 255 0;
+	setAttr -s 256 -ch 1016 ".fc[0:255]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 221 99 9
+		f 4 4 5 6 7
+		mu 0 4 2 1 264 201
+		f 4 8 9 10 11
+		mu 0 4 261 2 105 3
+		f 4 12 13 14 15
+		mu 0 4 4 5 100 6
+		f 4 16 17 18 19
+		mu 0 4 7 8 9 14
+		f 4 20 21 22 23
+		mu 0 4 11 10 266 202
+		f 4 24 25 26 27
+		mu 0 4 201 11 110 106
+		f 4 28 29 30 31
+		mu 0 4 12 13 14 19
+		f 4 32 33 34 35
+		mu 0 4 16 15 268 203
+		f 4 36 37 38 39
+		mu 0 4 202 16 115 111
+		f 4 40 41 42 43
+		mu 0 4 17 18 19 24
+		f 4 44 45 46 47
+		mu 0 4 21 20 270 204
+		f 4 48 49 50 51
+		mu 0 4 203 21 120 116
+		f 4 52 53 54 55
+		mu 0 4 22 23 24 29
+		f 4 56 57 58 59
+		mu 0 4 26 25 272 205
+		f 4 60 61 62 63
+		mu 0 4 204 26 125 121
+		f 4 64 65 66 67
+		mu 0 4 27 28 29 34
+		f 4 68 69 70 71
+		mu 0 4 31 30 274 206
+		f 4 72 73 74 75
+		mu 0 4 205 31 130 126
+		f 4 76 77 78 79
+		mu 0 4 32 33 34 39
+		f 4 80 81 82 83
+		mu 0 4 36 35 276 207
+		f 4 84 85 86 87
+		mu 0 4 206 36 135 131
+		f 4 88 89 90 91
+		mu 0 4 37 38 39 44
+		f 4 92 93 94 95
+		mu 0 4 41 40 278 208
+		f 4 96 97 98 99
+		mu 0 4 207 41 140 136
+		f 4 100 101 102 103
+		mu 0 4 42 43 44 49
+		f 4 104 105 106 107
+		mu 0 4 46 45 280 209
+		f 4 108 109 110 111
+		mu 0 4 208 46 145 141
+		f 4 112 113 114 115
+		mu 0 4 47 48 49 54
+		f 4 116 117 118 119
+		mu 0 4 51 50 282 210
+		f 4 120 121 122 123
+		mu 0 4 209 51 150 146
+		f 4 124 125 126 127
+		mu 0 4 52 53 54 59
+		f 4 128 129 130 131
+		mu 0 4 56 55 284 211
+		f 4 132 133 134 135
+		mu 0 4 210 56 155 151
+		f 4 136 137 138 139
+		mu 0 4 57 58 59 64
+		f 4 140 141 142 143
+		mu 0 4 61 60 286 212
+		f 4 144 145 146 147
+		mu 0 4 211 61 160 156
+		f 4 148 149 150 151
+		mu 0 4 62 63 64 69
+		f 4 152 153 154 155
+		mu 0 4 66 65 288 213
+		f 4 156 157 158 159
+		mu 0 4 212 66 165 161
+		f 4 160 161 162 163
+		mu 0 4 67 68 69 74
+		f 4 164 165 166 167
+		mu 0 4 71 70 290 214
+		f 4 168 169 170 171
+		mu 0 4 213 71 170 166
+		f 4 172 173 174 175
+		mu 0 4 72 73 74 79
+		f 4 176 177 178 179
+		mu 0 4 76 75 292 215
+		f 4 180 181 182 183
+		mu 0 4 214 76 175 171
+		f 4 184 185 186 187
+		mu 0 4 77 78 79 84
+		f 4 188 189 190 191
+		mu 0 4 81 80 294 216
+		f 4 192 193 194 195
+		mu 0 4 215 81 180 176
+		f 4 196 197 198 199
+		mu 0 4 82 83 84 89
+		f 4 200 201 202 203
+		mu 0 4 86 85 296 217
+		f 4 204 205 206 207
+		mu 0 4 216 86 185 181
+		f 4 208 209 210 211
+		mu 0 4 87 88 89 94
+		f 4 212 213 214 215
+		mu 0 4 91 90 298 218
+		f 4 216 217 218 219
+		mu 0 4 217 91 190 186
+		f 4 220 221 222 223
+		mu 0 4 92 93 94 98
+		f 4 224 225 226 227
+		mu 0 4 96 95 300 219
+		f 4 228 229 230 231
+		mu 0 4 218 96 195 191
+		f 4 232 233 234 235
+		mu 0 4 222 97 98 99
+		f 4 236 237 238 239
+		mu 0 4 219 100 104 196
+		f 4 240 241 242 243
+		mu 0 4 101 223 108 199
+		f 4 244 245 246 247
+		mu 0 4 220 102 103 104
+		f 4 248 249 250 251
+		mu 0 4 302 105 106 107
+		f 4 252 253 254 255
+		mu 0 4 224 225 113 108
+		f 4 256 257 258 259
+		mu 0 4 109 110 111 112
+		f 4 260 261 262 263
+		mu 0 4 226 227 118 113
+		f 4 264 265 266 267
+		mu 0 4 114 115 116 117
+		f 4 268 269 270 271
+		mu 0 4 228 229 123 118
+		f 4 272 273 274 275
+		mu 0 4 119 120 121 122
+		f 4 276 277 278 279
+		mu 0 4 230 231 128 123
+		f 4 280 281 282 283
+		mu 0 4 124 125 126 127
+		f 4 284 285 286 287
+		mu 0 4 232 233 133 128
+		f 4 288 289 290 291
+		mu 0 4 129 130 131 132
+		f 4 292 293 294 295
+		mu 0 4 234 235 138 133
+		f 4 296 297 298 299
+		mu 0 4 134 135 136 137
+		f 4 300 301 302 303
+		mu 0 4 236 237 143 138
+		f 4 304 305 306 307
+		mu 0 4 139 140 141 142
+		f 4 308 309 310 311
+		mu 0 4 238 239 148 143
+		f 4 312 313 314 315
+		mu 0 4 144 145 146 147
+		f 4 316 317 318 319
+		mu 0 4 240 241 153 148
+		f 4 320 321 322 323
+		mu 0 4 149 150 151 152
+		f 4 324 325 326 327
+		mu 0 4 242 243 158 153
+		f 4 328 329 330 331
+		mu 0 4 154 155 156 157
+		f 4 332 333 334 335
+		mu 0 4 244 245 163 158
+		f 4 336 337 338 339
+		mu 0 4 159 160 161 162
+		f 4 340 341 342 343
+		mu 0 4 246 247 168 163
+		f 4 344 345 346 347
+		mu 0 4 164 165 166 167
+		f 4 348 349 350 351
+		mu 0 4 248 249 173 168
+		f 4 352 353 354 355
+		mu 0 4 169 170 171 172
+		f 4 356 357 358 359
+		mu 0 4 250 251 178 173
+		f 4 360 361 362 363
+		mu 0 4 174 175 176 177
+		f 4 364 365 366 367
+		mu 0 4 252 253 183 178
+		f 4 368 369 370 371
+		mu 0 4 179 180 181 182
+		f 4 372 373 374 375
+		mu 0 4 254 255 188 183
+		f 4 376 377 378 379
+		mu 0 4 184 185 186 187
+		f 4 380 381 382 383
+		mu 0 4 256 257 193 188
+		f 4 384 385 386 387
+		mu 0 4 189 190 191 192
+		f 4 388 389 390 391
+		mu 0 4 258 259 200 193
+		f 4 392 393 394 395
+		mu 0 4 194 195 196 197
+		f 4 396 397 398 399
+		mu 0 4 260 198 199 200
+		f 4 -8 -28 -250 -10
+		mu 0 4 2 201 106 105
+		f 4 -24 -40 -258 -26
+		mu 0 4 11 202 111 110
+		f 4 -36 -52 -266 -38
+		mu 0 4 16 203 116 115
+		f 4 -48 -64 -274 -50
+		mu 0 4 21 204 121 120
+		f 4 -60 -76 -282 -62
+		mu 0 4 26 205 126 125
+		f 4 -72 -88 -290 -74
+		mu 0 4 31 206 131 130
+		f 4 -84 -100 -298 -86
+		mu 0 4 36 207 136 135
+		f 4 -96 -112 -306 -98
+		mu 0 4 41 208 141 140
+		f 4 -108 -124 -314 -110
+		mu 0 4 46 209 146 145
+		f 4 -120 -136 -322 -122
+		mu 0 4 51 210 151 150
+		f 4 -132 -148 -330 -134
+		mu 0 4 56 211 156 155
+		f 4 -144 -160 -338 -146
+		mu 0 4 61 212 161 160
+		f 4 -156 -172 -346 -158
+		mu 0 4 66 213 166 165
+		f 4 -168 -184 -354 -170
+		mu 0 4 71 214 171 170
+		f 4 -180 -196 -362 -182
+		mu 0 4 76 215 176 175
+		f 4 -192 -208 -370 -194
+		mu 0 4 81 216 181 180
+		f 4 -204 -220 -378 -206
+		mu 0 4 86 217 186 185
+		f 4 -216 -232 -386 -218
+		mu 0 4 91 218 191 190
+		f 4 -228 -240 -394 -230
+		mu 0 4 96 219 196 195
+		f 4 -14 -12 -248 -238
+		mu 0 4 100 5 220 104
+		f 3 -6 -4 -18
+		mu 0 3 8 0 9
+		f 3 -22 -20 -30
+		mu 0 3 13 7 14
+		f 3 -34 -32 -42
+		mu 0 3 18 12 19
+		f 3 -46 -44 -54
+		mu 0 3 23 17 24
+		f 3 -58 -56 -66
+		mu 0 3 28 22 29
+		f 3 -70 -68 -78
+		mu 0 3 33 27 34
+		f 3 -82 -80 -90
+		mu 0 3 38 32 39
+		f 3 -94 -92 -102
+		mu 0 3 43 37 44
+		f 3 -106 -104 -114
+		mu 0 3 48 42 49
+		f 3 -118 -116 -126
+		mu 0 3 53 47 54
+		f 3 -130 -128 -138
+		mu 0 3 58 52 59
+		f 3 -142 -140 -150
+		mu 0 3 63 57 64
+		f 3 -154 -152 -162
+		mu 0 3 68 62 69
+		f 3 -166 -164 -174
+		mu 0 3 73 67 74
+		f 3 -178 -176 -186
+		mu 0 3 78 72 79
+		f 3 -190 -188 -198
+		mu 0 3 83 77 84
+		f 3 -202 -200 -210
+		mu 0 3 88 82 89
+		f 3 -214 -212 -222
+		mu 0 3 93 87 94
+		f 3 -226 -224 -234
+		mu 0 3 97 92 98
+		f 3 -16 -236 -2
+		mu 0 3 221 222 99
+		f 3 -252 -256 -242
+		mu 0 3 223 224 108
+		f 3 -260 -264 -254
+		mu 0 3 225 226 113
+		f 3 -268 -272 -262
+		mu 0 3 227 228 118
+		f 3 -276 -280 -270
+		mu 0 3 229 230 123
+		f 3 -284 -288 -278
+		mu 0 3 231 232 128
+		f 3 -292 -296 -286
+		mu 0 3 233 234 133
+		f 3 -300 -304 -294
+		mu 0 3 235 236 138
+		f 3 -308 -312 -302
+		mu 0 3 237 238 143
+		f 3 -316 -320 -310
+		mu 0 3 239 240 148
+		f 3 -324 -328 -318
+		mu 0 3 241 242 153
+		f 3 -332 -336 -326
+		mu 0 3 243 244 158
+		f 3 -340 -344 -334
+		mu 0 3 245 246 163
+		f 3 -348 -352 -342
+		mu 0 3 247 248 168
+		f 3 -356 -360 -350
+		mu 0 3 249 250 173
+		f 3 -364 -368 -358
+		mu 0 3 251 252 178
+		f 3 -372 -376 -366
+		mu 0 3 253 254 183
+		f 3 -380 -384 -374
+		mu 0 3 255 256 188
+		f 3 -388 -392 -382
+		mu 0 3 257 258 193
+		f 3 -396 -400 -390
+		mu 0 3 259 260 200
+		f 3 -246 -244 -398
+		mu 0 3 198 101 199
+		f 4 -5 -9 -13 -1
+		mu 0 4 1 2 261 262
+		f 4 -21 -25 -7 -17
+		mu 0 4 263 11 201 264
+		f 4 -33 -37 -23 -29
+		mu 0 4 265 16 202 266
+		f 4 -45 -49 -35 -41
+		mu 0 4 267 21 203 268
+		f 4 -57 -61 -47 -53
+		mu 0 4 269 26 204 270
+		f 4 -69 -73 -59 -65
+		mu 0 4 271 31 205 272
+		f 4 -81 -85 -71 -77
+		mu 0 4 273 36 206 274
+		f 4 -93 -97 -83 -89
+		mu 0 4 275 41 207 276
+		f 4 -105 -109 -95 -101
+		mu 0 4 277 46 208 278
+		f 4 -117 -121 -107 -113
+		mu 0 4 279 51 209 280
+		f 4 -129 -133 -119 -125
+		mu 0 4 281 56 210 282
+		f 4 -141 -145 -131 -137
+		mu 0 4 283 61 211 284
+		f 4 -153 -157 -143 -149
+		mu 0 4 285 66 212 286
+		f 4 -165 -169 -155 -161
+		mu 0 4 287 71 213 288
+		f 4 -177 -181 -167 -173
+		mu 0 4 289 76 214 290
+		f 4 -189 -193 -179 -185
+		mu 0 4 291 81 215 292
+		f 4 -201 -205 -191 -197
+		mu 0 4 293 86 216 294
+		f 4 -213 -217 -203 -209
+		mu 0 4 295 91 217 296
+		f 4 -225 -229 -215 -221
+		mu 0 4 297 96 218 298
+		f 4 -15 -237 -227 -233
+		mu 0 4 299 100 219 300
+		f 4 -245 -11 -249 -241
+		mu 0 4 301 3 105 302
+		f 4 -251 -27 -257 -253
+		mu 0 4 107 106 110 303
+		f 4 -259 -39 -265 -261
+		mu 0 4 112 111 115 304
+		f 4 -267 -51 -273 -269
+		mu 0 4 117 116 120 305
+		f 4 -275 -63 -281 -277
+		mu 0 4 122 121 125 306
+		f 4 -283 -75 -289 -285
+		mu 0 4 127 126 130 307
+		f 4 -291 -87 -297 -293
+		mu 0 4 132 131 135 308
+		f 4 -299 -99 -305 -301
+		mu 0 4 137 136 140 309
+		f 4 -307 -111 -313 -309
+		mu 0 4 142 141 145 310
+		f 4 -315 -123 -321 -317
+		mu 0 4 147 146 150 311
+		f 4 -323 -135 -329 -325
+		mu 0 4 152 151 155 312
+		f 4 -331 -147 -337 -333
+		mu 0 4 157 156 160 313
+		f 4 -339 -159 -345 -341
+		mu 0 4 162 161 165 314
+		f 4 -347 -171 -353 -349
+		mu 0 4 167 166 170 315
+		f 4 -355 -183 -361 -357
+		mu 0 4 172 171 175 316
+		f 4 -363 -195 -369 -365
+		mu 0 4 177 176 180 317
+		f 4 -371 -207 -377 -373
+		mu 0 4 182 181 185 318
+		f 4 -379 -219 -385 -381
+		mu 0 4 187 186 190 319
+		f 4 -387 -231 -393 -389
+		mu 0 4 192 191 195 320
+		f 4 -395 -239 -247 -397
+		mu 0 4 197 196 104 321
+		f 20 -223 -211 -199 -187 -175 -163 -151 -139 -127 -115 -103 -91 -79 -67 -55 -43 -31
+		 -19 -3 -235
+		mu 0 20 98 94 89 84 79 74 69 64 59 54 49 44 39 34 29 24 19 14 9 99
+		f 20 -243 -255 -263 -271 -279 -287 -295 -303 -311 -319 -327 -335 -343 -351 -359 -367
+		 -375 -383 -391 -399
+		mu 0 20 199 108 113 118 123 128 133 138 143 148 153 158 163 168 173 178 183 188 193 200
+		f 4 400 401 402 403
+		mu 0 4 322 323 324 325
+		f 4 404 405 406 -402
+		mu 0 4 326 327 328 329
+		f 4 407 408 409 410
+		mu 0 4 330 331 332 333
+		f 4 411 412 413 -409
+		mu 0 4 334 322 335 336
+		f 4 414 415 416 417
+		mu 0 4 327 337 338 339
+		f 4 418 419 420 -416
+		mu 0 4 337 330 340 338
+		f 4 421 422 423 424
+		mu 0 4 341 342 343 344
+		f 4 425 426 427 -423
+		mu 0 4 345 335 346 347
+		f 4 428 429 430 431
+		mu 0 4 333 348 349 350
+		f 4 432 433 434 -430
+		mu 0 4 348 341 351 349
+		f 4 435 436 437 438
+		mu 0 4 339 352 353 354
+		f 4 439 440 441 -437
+		mu 0 4 355 356 357 358
+		f 4 442 443 444 445
+		mu 0 4 356 359 360 361
+		f 4 446 447 448 -444
+		mu 0 4 359 340 350 360
+		f 4 449 450 451 452
+		mu 0 4 361 362 363 364
+		f 4 453 454 455 -451
+		mu 0 4 365 351 366 367
+		f 4 456 457 458 459
+		mu 0 4 354 368 369 328
+		f 4 460 461 462 -458
+		mu 0 4 370 371 372 373
+		f 4 463 464 465 466
+		mu 0 4 371 374 375 376
+		f 4 467 468 469 -465
+		mu 0 4 374 357 364 375
+		f 4 470 471 472 473
+		mu 0 4 376 377 378 379
+		f 4 474 475 476 -472
+		mu 0 4 380 366 344 381
+		f 4 477 478 479 480
+		mu 0 4 325 382 383 346
+		f 4 481 482 483 -479
+		mu 0 4 382 372 379 383
+		f 4 -411 -432 -448 -420
+		mu 0 4 330 333 350 340
+		f 4 -446 -453 -469 -441
+		mu 0 4 356 361 364 357
+		f 4 -467 -474 -483 -462
+		mu 0 4 371 376 379 372
+		f 4 -481 -427 -413 -404
+		mu 0 4 325 346 335 322
+		f 4 -425 -476 -455 -434
+		mu 0 4 341 344 366 351
+		f 4 -406 -418 -439 -460
+		mu 0 4 328 327 339 354
+		f 4 -415 -405 484 485
+		mu 0 4 337 327 326 384
+		f 4 -401 -412 486 -485
+		mu 0 4 323 322 334 385
+		f 4 -408 -419 -486 -487
+		mu 0 4 331 330 337 384
+		f 4 -414 -426 487 488
+		mu 0 4 336 335 345 386
+		f 4 -422 -433 489 -488
+		mu 0 4 342 341 348 387
+		f 4 -429 -410 -489 -490
+		mu 0 4 348 333 332 387
+		f 4 -443 -440 490 491
+		mu 0 4 359 356 355 388
+		f 4 -436 -417 492 -491
+		mu 0 4 352 339 338 388
+		f 4 -421 -447 -492 -493
+		mu 0 4 338 340 359 388
+		f 4 -435 -454 493 494
+		mu 0 4 349 351 365 389
+		f 4 -450 -445 495 -494
+		mu 0 4 362 361 360 389
+		f 4 -449 -431 -495 -496
+		mu 0 4 360 350 349 389
+		f 4 -464 -461 496 497
+		mu 0 4 374 371 370 390
+		f 4 -457 -438 498 -497
+		mu 0 4 368 354 353 391
+		f 4 -442 -468 -498 -499
+		mu 0 4 358 357 374 390
+		f 4 -456 -475 499 500
+		mu 0 4 367 366 380 392
+		f 4 -471 -466 501 -500
+		mu 0 4 377 376 375 393
+		f 4 -470 -452 -501 -502
+		mu 0 4 375 364 363 393
+		f 4 -478 -403 502 503
+		mu 0 4 382 325 324 394
+		f 4 -407 -459 504 -503
+		mu 0 4 329 328 369 395
+		f 4 -463 -482 -504 -505
+		mu 0 4 373 372 382 394
+		f 4 -477 -424 505 506
+		mu 0 4 381 344 343 396
+		f 4 -428 -480 507 -506
+		mu 0 4 347 346 383 397
+		f 4 -484 -473 -507 -508
+		mu 0 4 383 379 378 397;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCylinder8";
+	rename -uid "8FDDA88E-4F63-C9A9-8EDC-F8B38C8D710E";
+	setAttr ".t" -type "double3" -3.6378497807022869 0.405003325267832 -0.21398767143677866 ;
+	setAttr ".r" -type "double3" 27.507715927706972 -11.662398367517953 -105.38313341330249 ;
+	setAttr ".s" -type "double3" 2.0878624126330694 1.906514999479936 1.3536210809144298 ;
+	setAttr ".rp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+	setAttr ".rpt" -type "double3" 1.7763568394002505e-15 -5.6488147492927965e-13 5.3290705182007514e-15 ;
+	setAttr ".sp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+createNode mesh -n "pCylinder8Shape" -p "pCylinder8";
+	rename -uid "9D659AA4-4544-E5F4-96A2-6AB6D36E7395";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 2 ".ciog[0].cog";
+	setAttr -s 7 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 8 "f[219:220]" "f[222]" "f[225]" "f[228]" "f[244]" "f[248]" "f[252]" "f[255]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 31 "f[0]" "f[4]" "f[7]" "f[10]" "f[13]" "f[16]" "f[19]" "f[22]" "f[25]" "f[28]" "f[31]" "f[34]" "f[37]" "f[40]" "f[43]" "f[46]" "f[49]" "f[52]" "f[55]" "f[58]" "f[120:139]" "f[200]" "f[202]" "f[205]" "f[209]" "f[224]" "f[229]" "f[233]" "f[235]" "f[250]" "f[254]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 9 "f[204]" "f[207]" "f[210]" "f[215]" "f[226]" "f[234]" "f[237]" "f[240]" "f[243]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 8 "f[203]" "f[206]" "f[212]" "f[218]" "f[231:232]" "f[239]" "f[245]" "f[251]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 9 "f[208]" "f[211]" "f[217]" "f[223]" "f[230]" "f[236]" "f[241]" "f[247]" "f[253]";
+	setAttr ".gtag[5].gtagnm" -type "string" "sides";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 41 "f[1:3]" "f[5:6]" "f[8:9]" "f[11:12]" "f[14:15]" "f[17:18]" "f[20:21]" "f[23:24]" "f[26:27]" "f[29:30]" "f[32:33]" "f[35:36]" "f[38:39]" "f[41:42]" "f[44:45]" "f[47:48]" "f[50:51]" "f[53:54]" "f[56:57]" "f[59]" "f[61:62]" "f[64]" "f[66]" "f[68]" "f[70]" "f[72]" "f[74]" "f[76]" "f[78]" "f[80]" "f[82]" "f[84]" "f[86]" "f[88]" "f[90]" "f[92]" "f[94]" "f[96]" "f[98]" "f[100:119]" "f[160:199]";
+	setAttr ".gtag[6].gtagnm" -type "string" "top";
+	setAttr ".gtag[6].gtagcmp" -type "componentList" 30 "f[60]" "f[63]" "f[65]" "f[67]" "f[69]" "f[71]" "f[73]" "f[75]" "f[77]" "f[79]" "f[81]" "f[83]" "f[85]" "f[87]" "f[89]" "f[91]" "f[93]" "f[95]" "f[97]" "f[99]" "f[140:159]" "f[201]" "f[213:214]" "f[216]" "f[221]" "f[227]" "f[238]" "f[242]" "f[246]" "f[249]";
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 398 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.63060087 0.10342481 0.3781243
+		 0.31250003 0.37755081 0.35301775 0.3760373 0.65638137 0.62187457 0.3125 0.62245101
+		 0.35297775 0.61562425 0.3125 0.60788435 0.065652169 0.61950487 0.081642926 0.55617857
+		 0.12762664 0.39062443 0.31250003 0.3900505 0.35301885 0.57461071 0.03674864 0.59059906
+		 0.048365641 0.54458189 0.11166807 0.4031238 0.3125 0.4025512 0.35301775 0.5340271
+		 0.019540776 0.55282646 0.025650188 0.52862453 0.10007261 0.41562474 0.3125 0.4150508
+		 0.35301796 0.49011755 0.015717721 0.50988245 0.015717719 0.50986105 0.093979806 0.42812446
+		 0.3125 0.4275516 0.35301793 0.44717121 0.025650231 0.46597055 0.019540871 0.49013659
+		 0.093975008 0.44062522 0.3125 0.44005162 0.35301796 0.40940097 0.048365593 0.42538935
+		 0.036748767 0.47137541 0.10007256 0.45312461 0.31250003 0.4525511 0.35301796 0.38049504
+		 0.081642874 0.39211321 0.065652139 0.45541337 0.11166812 0.46562496 0.3125 0.46505117
+		 0.35301796 0.36329082 0.12222414 0.36939675 0.10342476 0.4438214 0.12762663 0.47812504
+		 0.3125 0.47755107 0.35301796 0.35946658 0.16613361 0.35946658 0.14636759 0.43772277
+		 0.14638783 0.49062464 0.3125 0.49005082 0.35301796 0.36939669 0.20907642 0.36329082
+		 0.19027825 0.43772274 0.16611457 0.50312418 0.31250003 0.50255096 0.35301888 0.39211327
+		 0.24684902 0.38049507 0.2308595 0.4438214 0.18487574 0.51562417 0.3125 0.51505035
+		 0.35301796 0.42538935 0.27575368 0.40940094 0.2641356 0.45541334 0.20083426 0.52812392
+		 0.3125 0.52755082 0.35301793 0.46597052 0.2929616 0.44717121 0.28685209 0.47137544
+		 0.21242861 0.54062414 0.3125 0.54005075 0.35301796 0.50988239 0.29678464 0.49011758
+		 0.29678455 0.49013662 0.21852612 0.55312425 0.31250003 0.55255079 0.35301885 0.5528264
+		 0.28685218 0.5340271 0.29296169 0.50986099 0.21852255 0.56562436 0.3125 0.5650512
+		 0.35301796 0.59059912 0.26413566 0.57461077 0.27575383 0.52862453 0.21242861 0.57812423
+		 0.31250003 0.57755053 0.35301796 0.61950493 0.23085949 0.60788441 0.2468491 0.54458189
+		 0.20083427 0.59062433 0.3125 0.59005076 0.35301793 0.63670921 0.19027831 0.63060105
+		 0.20907637 0.55617863 0.18487571 0.60312426 0.3125 0.60255063 0.35301796 0.64053339
+		 0.16613366 0.56227487 0.16611458 0.56227493 0.14638782 0.61505049 0.35301796 0.63670909
+		 0.87777591 0.62187463 0.68749708 0.61562425 0.68749714 0.61504769 0.64701939 0.37754813
+		 0.64701939 0.38494903 0.64697933 0.38437524 0.68749857 0.55617857 0.87237334 0.39062449
+		 0.68749857 0.39004791 0.64701939 0.39744923 0.64697933 0.39687526 0.68749714 0.54458421
+		 0.88833189 0.4031243 0.68749857 0.40254834 0.64701939 0.40994883 0.64697933 0.40937519
+		 0.68749857 0.52862453 0.89992738 0.4156242 0.68749857 0.41504836 0.64701939 0.4224489
+		 0.64697933 0.42187545 0.68749857 0.50986338 0.90602493 0.42812449 0.68749857 0.42754856
+		 0.64701939 0.43494907 0.6469779 0.43437511 0.6875 0.49013901 0.90602016 0.44062525
+		 0.68749714 0.44004929 0.64701939 0.44744924 0.64697933 0.44687614 0.68749714 0.47137308
+		 0.89992738 0.45312464 0.68749857 0.45254895 0.64701939 0.45994985 0.6469779 0.45937586
+		 0.68749857 0.45541573 0.88833195 0.46562523 0.68749714 0.465049 0.64701796 0.4724493
+		 0.6469779 0.47187582 0.68749857 0.44381908 0.87237334 0.47812504 0.68749857 0.47754866
+		 0.64701939 0.48494926 0.64697933 0.48437542 0.68749857 0.43772277 0.85361218 0.49062467
+		 0.68749857 0.49004844 0.64701939 0.49744904 0.64697933 0.49687538 0.68749857 0.43772274
+		 0.83388543 0.50312424 0.68749857 0.50254828 0.64701939 0.50994891 0.64697933 0.5093751
+		 0.6874972 0.44381905 0.81512427 0.51562417 0.68749857 0.51504821 0.64701939 0.52244914
+		 0.64697933 0.52187538 0.68749851 0.4554157 0.79916567 0.52812392 0.68749714 0.52754796
+		 0.64701939 0.53494793 0.64697647 0.53437483 0.68749714 0.47137305 0.78757143 0.5406248
+		 0.6875 0.54004771 0.64701939 0.54744887 0.64697933 0.54687542 0.68749857 0.49013904
+		 0.78147739 0.55312425 0.68749857 0.55254835 0.64702082 0.55994833 0.64697933 0.55937546
+		 0.68749851 0.50986338 0.78147382 0.5656243 0.68749857 0.5650478 0.64702082 0.57244885
+		 0.64697933 0.57187521 0.68749851 0.52862459 0.78757137 0.57812428 0.68749714 0.57754797
+		 0.64702082 0.58494925 0.64697933 0.58437508 0.68749857 0.54458433 0.79916567 0.59062397
+		 0.68749857 0.59004802 0.64701939 0.59744871 0.6469779 0.59687519 0.6875 0.55617863
+		 0.81512427 0.60312432 0.68749714 0.60254782 0.64702082 0.60994881 0.64697933 0.609375
+		 0.68749714 0.64053339 0.85363245 0.56227493 0.85361218 0.56227493 0.83388543 0.38495088
+		 0.35297757 0.39745143 0.35297778 0.40995109 0.35297757 0.42245197 0.35297775 0.43495154
+		 0.35297778 0.4474521 0.35297775 0.45995241 0.35297775 0.47245181 0.35297778 0.48495203
+		 0.35297778 0.49745172 0.35297593 0.50995135 0.35297778 0.5224517 0.35297775 0.53495187
+		 0.35297775 0.54745132 0.35297593 0.55995136 0.35297775 0.57245171 0.35297778 0.58495098
+		 0.35297778 0.59745109 0.35297775 0.60995114 0.35297775 0.62244868 0.64697933 0.63670909
+		 0.12222409 0.64053339 0.14636756 0.63060081 0.89657515 0.61950243 0.91835707 0.60788429
+		 0.93434781 0.590599 0.95163435 0.57460827 0.96325123 0.5528264 0.97434974 0.53402942
+		 0.98045915 0.50988245 0.9842822 0.49011758 0.9842822 0.46597293 0.98045915 0.44717124
+		 0.97434974 0.42538938 0.96325123 0.409401 0.95163441 0.39211321 0.93434787 0.38049269
+		 0.91835713 0.36939675 0.89657527 0.36329082 0.87777591 0.35946658 0.85363239 0.35946658
+		 0.83386636 0.36329082 0.80972177 0.36939669 0.79092354 0.38049266 0.76914054 0.39211327
+		 0.753151 0.40940094 0.7358644 0.42538932 0.72424632 0.44717118 0.71314788 0.4659729
+		 0.70703834;
+	setAttr ".uvst[0].uvsp[250:397]" 0.49011758 0.70321536 0.50988245 0.7032153
+		 0.53402948 0.70703828 0.55282646 0.71314776 0.57460845 0.72424608 0.59059918 0.73586428
+		 0.60788447 0.75315082 0.61950266 0.76914042 0.63060105 0.7909236 0.63670927 0.80972165
+		 0.64053339 0.83386636 0.375 0.34640291 0.375 0.3125 0.38749999 0.3125 0.38437495
+		 0.3125 0.39999998 0.3125 0.39687523 0.3125 0.41249996 0.3125 0.40937516 0.3125 0.42499995
+		 0.3125 0.42187539 0.3125 0.43749994 0.3125 0.43437567 0.31250003 0.44999993 0.3125
+		 0.44687611 0.3125 0.46249992 0.3125 0.4593758 0.31250003 0.4749999 0.3125 0.47187573
+		 0.3125 0.48749989 0.3125 0.48437539 0.3125 0.49999988 0.3125 0.49687538 0.3125 0.51249987
+		 0.3125 0.50937539 0.3125 0.52499986 0.3125 0.52187538 0.3125 0.53749985 0.3125 0.53437477
+		 0.3125 0.54999983 0.3125 0.54687536 0.3125 0.56249982 0.3125 0.55937481 0.3125 0.57499981
+		 0.3125 0.57187575 0.3125 0.5874998 0.3125 0.58437508 0.3125 0.59999979 0.3125 0.59687513
+		 0.31250003 0.61249977 0.3125 0.609375 0.31250003 0.37500009 0.6874975 0.37812436
+		 0.6875 0.38749999 0.68749875 0.39999998 0.68749875 0.41249996 0.68749875 0.42499992
+		 0.68749875 0.43749994 0.68749756 0.44999993 0.68749875 0.46249992 0.68749756 0.4749999
+		 0.68749875 0.48749986 0.68749875 0.49999988 0.68749875 0.51249987 0.68749875 0.52499986
+		 0.68749756 0.53749985 0.6875 0.54999983 0.68749875 0.56249982 0.68749875 0.57499981
+		 0.68749756 0.5874998 0.68749875 0.59999979 0.68749756 0.61249977 0.68749756 0.38589454
+		 0.91250944 0.375 0.92819047 0.375 0.82181156 0.38589442 0.83749104 0.30319047 0 0.28750896
+		 0.027392387 0.21249151 0.027391434 0.19681154 0 0.3858943 0.027391434 0.38819942
+		 0 0.61180031 0 0.6141057 0.027392387 0.38819942 1 0.61410558 0.91250896 0.61180031
+		 1 0.36610931 0.024037488 0.36610976 0.22596425 0.28750944 0.22260952 0.38589442 0.22260952
+		 0.71249104 0.027391434 0.69680989 0 0.8031894 0 0.78750896 0.027391434 0.625 0.92819011
+		 0.61410546 0.83749151 0.625 0.8218106 0.63388968 0.024035932 0.63389021 0.22596428
+		 0.61410558 0.22260952 0.71249104 0.22260952 0.30318972 0.25 0.19681084 0.25 0.21249151
+		 0.22260952 0.375 0.32181028 0.38589442 0.33749104 0.38589442 0.41250896 0.375 0.42818916
+		 0.38532346 0.25045836 0.61467707 0.25045788 0.6141057 0.33749151 0.625 0.32181039
+		 0.625 0.42818895 0.61410546 0.41250849 0.69681042 0.25 0.78750849 0.22260952 0.80318892
+		 0.25 0.125 0.22916514 0.125 0.020835683 0.375 0.52083486 0.38589442 0.52739048 0.38589442
+		 0.72260761 0.375 0.7291643 0.38532317 0.4995414 0.61467683 0.49954197 0.61410546
+		 0.52739048 0.625 0.52083689 0.625 0.72916359 0.61410546 0.72260761 0.875 0.22916308
+		 0.875 0.020836396 0.38532293 0.75045764 0.61467665 0.75045717 0.375 0 0.375 1 0.625
+		 1 0.625 0 0.375 0.25 0.625 0.25 0.375 0.5 0.125 0.25 0.875 0.25 0.625 0.5 0.375 0.75
+		 0.125 0 0.875 0 0.625 0.75;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 256 ".vt";
+	setAttr ".vt[0:165]"  -1.58698189 6.31749773 0.42660642 -1.5884515 6.32107067 0.43210012
+		 -1.58211708 6.32309437 0.43248814 -1.58062482 6.3195262 0.42700043 -1.59975338 6.3099575 0.4251425
+		 -1.60255849 6.31286669 0.43050724 -1.59717131 6.31671286 0.43124899 -1.59434652 6.31381559 0.42589176
+		 -1.60952652 6.29891348 0.42299831 -1.61339331 6.30078316 0.42816082 -1.60947895 6.3060751 0.42918381
+		 -1.60559845 6.30422068 0.42402861 -1.615345 6.28544283 0.42038235 -1.6198945 6.28600645 0.42529166
+		 -1.61783636 6.29222584 0.42649454 -1.61327922 6.29168224 0.42159396 -1.61663771 6.27086782 0.4175525
+		 -1.6214242 6.26997852 0.4221797 -1.62142467 6.27651691 0.42344418 -1.61663771 6.27742863 0.41882637
+		 -1.61327922 6.25661278 0.41478461 -1.61783445 6.25427198 0.41912997 -1.61989415 6.26049185 0.4203327
+		 -1.615345 6.26285315 0.41599622 -1.60559845 6.24407578 0.4123503 -1.60947657 6.24042368 0.41644102
+		 -1.61339128 6.24571276 0.41746289 -1.60952652 6.24938202 0.41338059 -1.59434652 6.23448133 0.41048729
+		 -1.59716845 6.22978783 0.41437563 -1.60255599 6.2336297 0.41511694 -1.59975338 6.23833656 0.41123593
+		 -1.58062482 6.22877073 0.40937877 -1.58211422 6.22340584 0.41313636 -1.58844781 6.2254281 0.41352439
+		 -1.58698189 6.23079681 0.4097715 -1.56577778 6.22750139 0.40913197 -1.56578827 6.2219038 0.41284487
+		 -1.57244754 6.22190332 0.41283998 -1.57246172 6.22750139 0.40913197 -1.55125773 6.23079681 0.4097715
+		 -1.549788 6.22542858 0.41352943 -1.55612159 6.22340775 0.41313192 -1.55761385 6.22877073 0.40937877
+		 -1.53848612 6.23833656 0.41123593 -1.53568029 6.23363209 0.41512212 -1.54106867 6.22979021 0.41437155
+		 -1.54389215 6.23448133 0.41048729 -1.52871227 6.24938202 0.41338059 -1.52484548 6.24571562 0.4174684
+		 -1.52875972 6.24042702 0.41643676 -1.53264105 6.24407578 0.4123503 -1.52289379 6.26285315 0.41599622
+		 -1.51834536 6.26049376 0.42033803 -1.52040231 6.25427723 0.41912583 -1.52495956 6.25661278 0.41478461
+		 -1.52160108 6.27742863 0.41882637 -1.51681447 6.27652073 0.42345002 -1.51681411 6.26998329 0.42217556
+		 -1.52160108 6.27086782 0.4175525 -1.52495956 6.29168224 0.42159396 -1.52040434 6.29222822 0.42649958
+		 -1.51834536 6.28600979 0.42528737 -1.52289379 6.28544283 0.42038235 -1.53264105 6.30422068 0.42402861
+		 -1.52876222 6.30607653 0.42918852 -1.52484751 6.30078888 0.42815718 -1.52871227 6.29891348 0.42299831
+		 -1.54389215 6.31381559 0.42589176 -1.54107141 6.31671286 0.43125388 -1.53568268 6.31286907 0.43050283
+		 -1.53848612 6.3099575 0.4251425 -1.55761385 6.3195262 0.42700043 -1.55612564 6.32309389 0.43249285
+		 -1.54979086 6.32107353 0.43209583 -1.55125773 6.31749773 0.42660642 -1.57246172 6.32079554 0.4272469
+		 -1.57245159 6.32459593 0.43278453 -1.56579113 6.32459593 0.43277979 -1.56577778 6.32079554 0.4272469
+		 -1.58062482 6.31121445 0.46980685 -1.58211422 6.31657743 0.46604881 -1.58844781 6.3145566 0.46566123
+		 -1.58698189 6.30918646 0.46941382 -1.59434652 6.30550194 0.46869788 -1.59716845 6.3101964 0.46480998
+		 -1.60255599 6.30635357 0.46406835 -1.59975338 6.30164623 0.46794939 -1.60559845 6.29590893 0.46683502
+		 -1.60947657 6.29956007 0.46274459 -1.61339128 6.29427052 0.46172225 -1.60952652 6.29060125 0.46580473
+		 -1.61327922 6.28337097 0.46440086 -1.61783445 6.28571129 0.46005535 -1.61989415 6.27949333 0.45885292
+		 -1.615345 6.27713203 0.46318939 -1.61663771 6.26911688 0.46163312 -1.6214242 6.27000523 0.45700595
+		 -1.62142467 6.26346588 0.45574111 -1.61663771 6.26255608 0.46035925 -1.615345 6.25454187 0.45880327
+		 -1.6198945 6.25397825 0.45389366 -1.61783636 6.24775743 0.45269075 -1.61327922 6.24830103 0.45759118
+		 -1.60952652 6.24107122 0.45618731 -1.61339331 6.23920012 0.4510245 -1.60947895 6.23390818 0.45000151
+		 -1.60559845 6.23576403 0.45515701 -1.59975338 6.23002577 0.45404282 -1.60255849 6.22711658 0.44867805
+		 -1.59717131 6.22327185 0.4479363 -1.59434652 6.22616768 0.45329356 -1.58698189 6.22248554 0.45257872
+		 -1.5884515 6.2189126 0.44708505 -1.58211708 6.21689034 0.44669732 -1.58062482 6.22045898 0.45218518
+		 -1.57246172 6.21918964 0.45193872 -1.57245159 6.21538734 0.44640064 -1.56579113 6.21538734 0.44640553
+		 -1.56577778 6.21918964 0.45193872 -1.55761385 6.22045898 0.45218518 -1.55612564 6.21689129 0.44669291
+		 -1.54979086 6.21890974 0.44708946 -1.55125773 6.22248554 0.45257872 -1.54389215 6.22616768 0.45329356
+		 -1.54107141 6.22327185 0.44793174 -1.53568268 6.2271142 0.44868249 -1.53848612 6.23002577 0.45404282
+		 -1.53264105 6.23576403 0.45515701 -1.52876222 6.23390818 0.44999713 -1.52484751 6.2391963 0.45102844
+		 -1.52871227 6.24107122 0.45618731 -1.52495956 6.24830103 0.45759118 -1.52040434 6.24775505 0.45268524
+		 -1.51834536 6.25397348 0.45389795 -1.52289379 6.25454187 0.45880327 -1.52160108 6.26255608 0.46035925
+		 -1.51681447 6.26346397 0.45573577 -1.51681411 6.27000141 0.45701006 -1.52160108 6.26911688 0.46163312
+		 -1.52289379 6.27713203 0.46318939 -1.51834536 6.27948952 0.45884725 -1.52040231 6.28570795 0.46005979
+		 -1.52495956 6.28337097 0.46440086 -1.52871227 6.29060125 0.46580473 -1.52484548 6.29426908 0.46171722
+		 -1.52875972 6.29955769 0.46274903 -1.53264105 6.29590893 0.46683502 -1.53848612 6.30164623 0.46794939
+		 -1.53568029 6.30635262 0.4640635 -1.54106867 6.31019402 0.4648141 -1.54389215 6.30550194 0.46869788
+		 -1.55125773 6.30918646 0.46941382 -1.549788 6.31455708 0.46565634 -1.55612159 6.31657553 0.46605337
+		 -1.55761385 6.31121445 0.46980685 -1.56577778 6.31248379 0.47005332 -1.56578827 6.3180809 0.4663406
+		 -1.57244754 6.31807995 0.46634534 -1.57246172 6.31248379 0.47005332 -1.56578434 6.29481936 0.42220309
+		 -1.55944061 6.2927947 0.42181003 -1.5540446 6.28894567 0.42106262 -1.55012417 6.28364944 0.42003465
+		 -1.54806364 6.27742147 0.418825 -1.54806292 6.2708745 0.41755375;
+	setAttr ".vt[166:255]" -1.55012417 6.26464701 0.41634458 -1.5540446 6.25934792 0.41531533
+		 -1.55944061 6.25550079 0.41456869 -1.56578434 6.25347662 0.41417563 -1.57245445 6.25347662 0.41417563
+		 -1.57879817 6.25550079 0.41456869 -1.58419418 6.25934792 0.41531533 -1.58811533 6.26464701 0.41634458
+		 -1.59017706 6.2708745 0.41755375 -1.59017503 6.27742147 0.418825 -1.58811533 6.28364944 0.42003465
+		 -1.58419418 6.28894567 0.42106262 -1.57879817 6.2927947 0.42181003 -1.57245445 6.29481936 0.42220309
+		 -1.57245445 6.28650665 0.46500951 -1.57879817 6.28448391 0.46461692 -1.58419418 6.28063536 0.46386999
+		 -1.58811533 6.2753377 0.46284103 -1.59017706 6.26911068 0.46163189 -1.59017503 6.26256323 0.46036065
+		 -1.58811533 6.2563343 0.459151 -1.58419418 6.2510376 0.4581227 -1.57879817 6.24718857 0.45737529
+		 -1.57245445 6.24516392 0.45698223 -1.56578434 6.24516392 0.45698223 -1.55944061 6.24718857 0.45737529
+		 -1.5540446 6.2510376 0.4581227 -1.55012417 6.2563343 0.459151 -1.54806364 6.26256323 0.46036065
+		 -1.54806292 6.26911068 0.46163189 -1.55012417 6.2753377 0.46284103 -1.5540446 6.28063536 0.46386999
+		 -1.55944061 6.28448391 0.46461692 -1.56578434 6.28650665 0.46500951 -1.91230202 6.18344021 0.39323658
+		 -1.89814317 6.17772341 0.39250264 -1.89855003 6.18009949 0.41275913 -1.89879429 6.19260693 0.4231751
+		 -1.91276205 6.19396591 0.41492552 -1.9182421 6.19733334 0.39556617 -1.46575093 6.18482494 0.40203866
+		 -1.45999336 6.19875097 0.40459818 -1.46621108 6.19534826 0.42372724 -1.48048437 6.19390392 0.43142036
+		 -1.48024011 6.18139648 0.42100486 -1.47983372 6.17901897 0.40074751 -1.91340446 6.3514595 0.42276594
+		 -1.91916203 6.33753061 0.42020595 -1.91368222 6.33416462 0.43956542 -1.89971399 6.33280659 0.44781524
+		 -1.89965248 6.34811878 0.44228894 -1.89932144 6.35726452 0.42405683 -1.46685338 6.35284138 0.43156752
+		 -1.48101127 6.35856056 0.43230188 -1.48134255 6.34941292 0.45053357 -1.4814043 6.33410215 0.45606041
+		 -1.46713102 6.33554792 0.44836739 -1.4609133 6.33895063 0.42923832 -1.91249681 6.34503841 0.37774113
+		 -1.91871452 6.3416357 0.39687034 -1.91295695 6.35556173 0.39942986 -1.89887416 6.3613677 0.40072072
+		 -1.89846778 6.35899162 0.3804642 -1.89822352 6.34648418 0.37004811 -1.4659462 6.34641981 0.38654241
+		 -1.47991407 6.34777975 0.37829342 -1.48015809 6.36028719 0.38870925 -1.48056471 6.3626647 0.40896657
+		 -1.46640658 6.35694599 0.40823221 -1.46046603 6.34305477 0.40590274 -1.91185451 6.1875453 0.369901
+		 -1.91779423 6.20143604 0.3722302 -1.91157687 6.20483875 0.35310099 -1.89730358 6.206285 0.34540808
+		 -1.89736533 6.19097376 0.3509348 -1.89769614 6.18182611 0.36916637 -1.46530414 6.18892813 0.37870282
+		 -1.47938669 6.18312311 0.37741193 -1.47905588 6.19226933 0.35917997 -1.47899413 6.20758152 0.35365352
+		 -1.4650259 6.20622253 0.36190277 -1.45954609 6.20285606 0.38126272 -1.91002417 6.18324184 0.40944442
+		 -1.46866417 6.18460941 0.41814378 -1.911093 6.34614849 0.43807518 -1.46973312 6.34751463 0.44677445
+		 -1.9100436 6.35577726 0.3833243 -1.4686836 6.35714483 0.39202425 -1.90897501 6.19287205 0.35469362
+		 -1.46761465 6.19423819 0.36339349;
+	setAttr -s 508 ".ed";
+	setAttr ".ed[0:165]"  0 3 0 3 179 1 179 178 1 178 0 1 1 0 1 0 7 0 7 6 1 6 1 0
+		 2 1 0 1 82 1 82 81 0 81 2 1 3 2 1 2 77 0 77 76 1 76 3 0 4 7 0 7 178 1 178 177 1 177 4 1
+		 5 4 1 4 11 0 11 10 1 10 5 0 6 5 0 5 86 1 86 85 0 85 6 1 8 11 0 11 177 1 177 176 1
+		 176 8 1 9 8 1 8 15 0 15 14 1 14 9 0 10 9 0 9 90 1 90 89 0 89 10 1 12 15 0 15 176 1
+		 176 175 1 175 12 1 13 12 1 12 19 0 19 18 1 18 13 0 14 13 0 13 94 1 94 93 0 93 14 1
+		 16 19 0 19 175 1 175 174 1 174 16 1 17 16 1 16 23 0 23 22 1 22 17 0 18 17 0 17 98 1
+		 98 97 0 97 18 1 20 23 0 23 174 1 174 173 1 173 20 1 21 20 1 20 27 0 27 26 1 26 21 0
+		 22 21 0 21 102 1 102 101 0 101 22 1 24 27 0 27 173 1 173 172 1 172 24 1 25 24 1 24 31 0
+		 31 30 1 30 25 0 26 25 0 25 106 1 106 105 0 105 26 1 28 31 0 31 172 1 172 171 1 171 28 1
+		 29 28 1 28 35 0 35 34 1 34 29 0 30 29 0 29 110 1 110 109 0 109 30 1 32 35 0 35 171 1
+		 171 170 1 170 32 1 33 32 1 32 39 0 39 38 1 38 33 0 34 33 0 33 114 1 114 113 0 113 34 1
+		 36 39 0 39 170 1 170 169 1 169 36 1 37 36 1 36 43 0 43 42 1 42 37 0 38 37 0 37 118 1
+		 118 117 0 117 38 1 40 43 0 43 169 1 169 168 1 168 40 1 41 40 1 40 47 0 47 46 1 46 41 0
+		 42 41 0 41 122 1 122 121 0 121 42 1 44 47 0 47 168 1 168 167 1 167 44 1 45 44 1 44 51 0
+		 51 50 1 50 45 0 46 45 0 45 126 1 126 125 0 125 46 1 48 51 0 51 167 1 167 166 1 166 48 1
+		 49 48 1 48 55 0 55 54 1 54 49 0 50 49 0 49 130 1 130 129 0 129 50 1 52 55 0 55 166 1
+		 166 165 1 165 52 1 53 52 1 52 59 0;
+	setAttr ".ed[166:331]" 59 58 1 58 53 0 54 53 0 53 134 1 134 133 0 133 54 1
+		 56 59 0 59 165 1 165 164 1 164 56 1 57 56 1 56 63 0 63 62 1 62 57 0 58 57 0 57 138 1
+		 138 137 0 137 58 1 60 63 0 63 164 1 164 163 1 163 60 1 61 60 1 60 67 0 67 66 1 66 61 0
+		 62 61 0 61 142 1 142 141 0 141 62 1 64 67 0 67 163 1 163 162 1 162 64 1 65 64 1 64 71 0
+		 71 70 1 70 65 0 66 65 0 65 146 1 146 145 0 145 66 1 68 71 0 71 162 1 162 161 1 161 68 1
+		 69 68 1 68 75 0 75 74 1 74 69 0 70 69 0 69 150 1 150 149 0 149 70 1 72 75 0 75 161 1
+		 161 160 1 160 72 1 73 72 1 72 79 0 79 78 1 78 73 0 74 73 0 73 154 1 154 153 0 153 74 1
+		 76 79 0 79 160 1 160 179 1 179 76 1 78 77 0 77 158 1 158 157 0 157 78 1 80 83 0 83 181 1
+		 181 180 1 180 80 1 81 80 1 80 159 0 159 158 1 158 81 0 83 82 1 82 85 0 85 84 1 84 83 0
+		 84 87 0 87 182 1 182 181 1 181 84 1 87 86 1 86 89 0 89 88 1 88 87 0 88 91 0 91 183 1
+		 183 182 1 182 88 1 91 90 1 90 93 0 93 92 1 92 91 0 92 95 0 95 184 1 184 183 1 183 92 1
+		 95 94 1 94 97 0 97 96 1 96 95 0 96 99 0 99 185 1 185 184 1 184 96 1 99 98 1 98 101 0
+		 101 100 1 100 99 0 100 103 0 103 186 1 186 185 1 185 100 1 103 102 1 102 105 0 105 104 1
+		 104 103 0 104 107 0 107 187 1 187 186 1 186 104 1 107 106 1 106 109 0 109 108 1 108 107 0
+		 108 111 0 111 188 1 188 187 1 187 108 1 111 110 1 110 113 0 113 112 1 112 111 0 112 115 0
+		 115 189 1 189 188 1 188 112 1 115 114 1 114 117 0 117 116 1 116 115 0 116 119 0 119 190 1
+		 190 189 1 189 116 1 119 118 1 118 121 0 121 120 1 120 119 0 120 123 0 123 191 1 191 190 1
+		 190 120 1 123 122 1 122 125 0 125 124 1 124 123 0;
+	setAttr ".ed[332:497]" 124 127 0 127 192 1 192 191 1 191 124 1 127 126 1 126 129 0
+		 129 128 1 128 127 0 128 131 0 131 193 1 193 192 1 192 128 1 131 130 1 130 133 0 133 132 1
+		 132 131 0 132 135 0 135 194 1 194 193 1 193 132 1 135 134 1 134 137 0 137 136 1 136 135 0
+		 136 139 0 139 195 1 195 194 1 194 136 1 139 138 1 138 141 0 141 140 1 140 139 0 140 143 0
+		 143 196 1 196 195 1 195 140 1 143 142 1 142 145 0 145 144 1 144 143 0 144 147 0 147 197 1
+		 197 196 1 196 144 1 147 146 1 146 149 0 149 148 1 148 147 0 148 151 0 151 198 1 198 197 1
+		 197 148 1 151 150 1 150 153 0 153 152 1 152 151 0 152 155 0 155 199 1 199 198 1 198 152 1
+		 155 154 1 154 157 0 157 156 1 156 155 0 156 159 0 159 180 1 180 199 1 199 156 1 201 200 1
+		 200 236 0 236 241 1 241 201 1 200 205 1 205 237 1 237 236 1 203 202 1 202 210 0 210 209 1
+		 209 203 1 202 201 1 201 211 1 211 210 1 205 204 1 204 214 0 214 213 1 213 205 1 204 203 1
+		 203 215 1 215 214 1 207 206 1 206 242 0 242 247 1 247 207 1 206 211 1 211 243 1 243 242 1
+		 209 208 1 208 222 0 222 221 1 221 209 1 208 207 1 207 223 1 223 222 1 213 212 1 212 226 0
+		 226 225 1 225 213 1 212 217 1 217 227 1 227 226 1 217 216 1 216 220 0 220 219 1 219 217 1
+		 216 215 1 215 221 1 221 220 1 219 218 1 218 234 0 234 233 1 233 219 1 218 223 1 223 235 1
+		 235 234 1 225 224 1 224 238 0 238 237 1 237 225 1 224 229 1 229 239 1 239 238 1 229 228 1
+		 228 232 0 232 231 1 231 229 1 228 227 1 227 233 1 233 232 1 231 230 1 230 246 0 246 245 1
+		 245 231 1 230 235 1 235 247 1 247 246 1 241 240 1 240 244 0 244 243 1 243 241 1 240 239 1
+		 239 245 1 245 244 1 200 248 0 248 204 0 202 248 0 206 249 0 249 210 0 208 249 0 212 250 0
+		 250 216 0 214 250 0 218 251 0 251 222 0 220 251 0 224 252 0 252 228 0;
+	setAttr ".ed[498:507]" 226 252 0 230 253 0 253 234 0 232 253 0 236 254 0 254 240 0
+		 238 254 0 242 255 0 255 246 0 244 255 0;
+	setAttr -s 256 -ch 1016 ".fc[0:255]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 221 99 9
+		f 4 4 5 6 7
+		mu 0 4 2 1 264 201
+		f 4 8 9 10 11
+		mu 0 4 261 2 105 3
+		f 4 12 13 14 15
+		mu 0 4 4 5 100 6
+		f 4 16 17 18 19
+		mu 0 4 7 8 9 14
+		f 4 20 21 22 23
+		mu 0 4 11 10 266 202
+		f 4 24 25 26 27
+		mu 0 4 201 11 110 106
+		f 4 28 29 30 31
+		mu 0 4 12 13 14 19
+		f 4 32 33 34 35
+		mu 0 4 16 15 268 203
+		f 4 36 37 38 39
+		mu 0 4 202 16 115 111
+		f 4 40 41 42 43
+		mu 0 4 17 18 19 24
+		f 4 44 45 46 47
+		mu 0 4 21 20 270 204
+		f 4 48 49 50 51
+		mu 0 4 203 21 120 116
+		f 4 52 53 54 55
+		mu 0 4 22 23 24 29
+		f 4 56 57 58 59
+		mu 0 4 26 25 272 205
+		f 4 60 61 62 63
+		mu 0 4 204 26 125 121
+		f 4 64 65 66 67
+		mu 0 4 27 28 29 34
+		f 4 68 69 70 71
+		mu 0 4 31 30 274 206
+		f 4 72 73 74 75
+		mu 0 4 205 31 130 126
+		f 4 76 77 78 79
+		mu 0 4 32 33 34 39
+		f 4 80 81 82 83
+		mu 0 4 36 35 276 207
+		f 4 84 85 86 87
+		mu 0 4 206 36 135 131
+		f 4 88 89 90 91
+		mu 0 4 37 38 39 44
+		f 4 92 93 94 95
+		mu 0 4 41 40 278 208
+		f 4 96 97 98 99
+		mu 0 4 207 41 140 136
+		f 4 100 101 102 103
+		mu 0 4 42 43 44 49
+		f 4 104 105 106 107
+		mu 0 4 46 45 280 209
+		f 4 108 109 110 111
+		mu 0 4 208 46 145 141
+		f 4 112 113 114 115
+		mu 0 4 47 48 49 54
+		f 4 116 117 118 119
+		mu 0 4 51 50 282 210
+		f 4 120 121 122 123
+		mu 0 4 209 51 150 146
+		f 4 124 125 126 127
+		mu 0 4 52 53 54 59
+		f 4 128 129 130 131
+		mu 0 4 56 55 284 211
+		f 4 132 133 134 135
+		mu 0 4 210 56 155 151
+		f 4 136 137 138 139
+		mu 0 4 57 58 59 64
+		f 4 140 141 142 143
+		mu 0 4 61 60 286 212
+		f 4 144 145 146 147
+		mu 0 4 211 61 160 156
+		f 4 148 149 150 151
+		mu 0 4 62 63 64 69
+		f 4 152 153 154 155
+		mu 0 4 66 65 288 213
+		f 4 156 157 158 159
+		mu 0 4 212 66 165 161
+		f 4 160 161 162 163
+		mu 0 4 67 68 69 74
+		f 4 164 165 166 167
+		mu 0 4 71 70 290 214
+		f 4 168 169 170 171
+		mu 0 4 213 71 170 166
+		f 4 172 173 174 175
+		mu 0 4 72 73 74 79
+		f 4 176 177 178 179
+		mu 0 4 76 75 292 215
+		f 4 180 181 182 183
+		mu 0 4 214 76 175 171
+		f 4 184 185 186 187
+		mu 0 4 77 78 79 84
+		f 4 188 189 190 191
+		mu 0 4 81 80 294 216
+		f 4 192 193 194 195
+		mu 0 4 215 81 180 176
+		f 4 196 197 198 199
+		mu 0 4 82 83 84 89
+		f 4 200 201 202 203
+		mu 0 4 86 85 296 217
+		f 4 204 205 206 207
+		mu 0 4 216 86 185 181
+		f 4 208 209 210 211
+		mu 0 4 87 88 89 94
+		f 4 212 213 214 215
+		mu 0 4 91 90 298 218
+		f 4 216 217 218 219
+		mu 0 4 217 91 190 186
+		f 4 220 221 222 223
+		mu 0 4 92 93 94 98
+		f 4 224 225 226 227
+		mu 0 4 96 95 300 219
+		f 4 228 229 230 231
+		mu 0 4 218 96 195 191
+		f 4 232 233 234 235
+		mu 0 4 222 97 98 99
+		f 4 236 237 238 239
+		mu 0 4 219 100 104 196
+		f 4 240 241 242 243
+		mu 0 4 101 223 108 199
+		f 4 244 245 246 247
+		mu 0 4 220 102 103 104
+		f 4 248 249 250 251
+		mu 0 4 302 105 106 107
+		f 4 252 253 254 255
+		mu 0 4 224 225 113 108
+		f 4 256 257 258 259
+		mu 0 4 109 110 111 112
+		f 4 260 261 262 263
+		mu 0 4 226 227 118 113
+		f 4 264 265 266 267
+		mu 0 4 114 115 116 117
+		f 4 268 269 270 271
+		mu 0 4 228 229 123 118
+		f 4 272 273 274 275
+		mu 0 4 119 120 121 122
+		f 4 276 277 278 279
+		mu 0 4 230 231 128 123
+		f 4 280 281 282 283
+		mu 0 4 124 125 126 127
+		f 4 284 285 286 287
+		mu 0 4 232 233 133 128
+		f 4 288 289 290 291
+		mu 0 4 129 130 131 132
+		f 4 292 293 294 295
+		mu 0 4 234 235 138 133
+		f 4 296 297 298 299
+		mu 0 4 134 135 136 137
+		f 4 300 301 302 303
+		mu 0 4 236 237 143 138
+		f 4 304 305 306 307
+		mu 0 4 139 140 141 142
+		f 4 308 309 310 311
+		mu 0 4 238 239 148 143
+		f 4 312 313 314 315
+		mu 0 4 144 145 146 147
+		f 4 316 317 318 319
+		mu 0 4 240 241 153 148
+		f 4 320 321 322 323
+		mu 0 4 149 150 151 152
+		f 4 324 325 326 327
+		mu 0 4 242 243 158 153
+		f 4 328 329 330 331
+		mu 0 4 154 155 156 157
+		f 4 332 333 334 335
+		mu 0 4 244 245 163 158
+		f 4 336 337 338 339
+		mu 0 4 159 160 161 162
+		f 4 340 341 342 343
+		mu 0 4 246 247 168 163
+		f 4 344 345 346 347
+		mu 0 4 164 165 166 167
+		f 4 348 349 350 351
+		mu 0 4 248 249 173 168
+		f 4 352 353 354 355
+		mu 0 4 169 170 171 172
+		f 4 356 357 358 359
+		mu 0 4 250 251 178 173
+		f 4 360 361 362 363
+		mu 0 4 174 175 176 177
+		f 4 364 365 366 367
+		mu 0 4 252 253 183 178
+		f 4 368 369 370 371
+		mu 0 4 179 180 181 182
+		f 4 372 373 374 375
+		mu 0 4 254 255 188 183
+		f 4 376 377 378 379
+		mu 0 4 184 185 186 187
+		f 4 380 381 382 383
+		mu 0 4 256 257 193 188
+		f 4 384 385 386 387
+		mu 0 4 189 190 191 192
+		f 4 388 389 390 391
+		mu 0 4 258 259 200 193
+		f 4 392 393 394 395
+		mu 0 4 194 195 196 197
+		f 4 396 397 398 399
+		mu 0 4 260 198 199 200
+		f 4 -8 -28 -250 -10
+		mu 0 4 2 201 106 105
+		f 4 -24 -40 -258 -26
+		mu 0 4 11 202 111 110
+		f 4 -36 -52 -266 -38
+		mu 0 4 16 203 116 115
+		f 4 -48 -64 -274 -50
+		mu 0 4 21 204 121 120
+		f 4 -60 -76 -282 -62
+		mu 0 4 26 205 126 125
+		f 4 -72 -88 -290 -74
+		mu 0 4 31 206 131 130
+		f 4 -84 -100 -298 -86
+		mu 0 4 36 207 136 135
+		f 4 -96 -112 -306 -98
+		mu 0 4 41 208 141 140
+		f 4 -108 -124 -314 -110
+		mu 0 4 46 209 146 145
+		f 4 -120 -136 -322 -122
+		mu 0 4 51 210 151 150
+		f 4 -132 -148 -330 -134
+		mu 0 4 56 211 156 155
+		f 4 -144 -160 -338 -146
+		mu 0 4 61 212 161 160
+		f 4 -156 -172 -346 -158
+		mu 0 4 66 213 166 165
+		f 4 -168 -184 -354 -170
+		mu 0 4 71 214 171 170
+		f 4 -180 -196 -362 -182
+		mu 0 4 76 215 176 175
+		f 4 -192 -208 -370 -194
+		mu 0 4 81 216 181 180
+		f 4 -204 -220 -378 -206
+		mu 0 4 86 217 186 185
+		f 4 -216 -232 -386 -218
+		mu 0 4 91 218 191 190
+		f 4 -228 -240 -394 -230
+		mu 0 4 96 219 196 195
+		f 4 -14 -12 -248 -238
+		mu 0 4 100 5 220 104
+		f 3 -6 -4 -18
+		mu 0 3 8 0 9
+		f 3 -22 -20 -30
+		mu 0 3 13 7 14
+		f 3 -34 -32 -42
+		mu 0 3 18 12 19
+		f 3 -46 -44 -54
+		mu 0 3 23 17 24
+		f 3 -58 -56 -66
+		mu 0 3 28 22 29
+		f 3 -70 -68 -78
+		mu 0 3 33 27 34
+		f 3 -82 -80 -90
+		mu 0 3 38 32 39
+		f 3 -94 -92 -102
+		mu 0 3 43 37 44
+		f 3 -106 -104 -114
+		mu 0 3 48 42 49
+		f 3 -118 -116 -126
+		mu 0 3 53 47 54
+		f 3 -130 -128 -138
+		mu 0 3 58 52 59
+		f 3 -142 -140 -150
+		mu 0 3 63 57 64
+		f 3 -154 -152 -162
+		mu 0 3 68 62 69
+		f 3 -166 -164 -174
+		mu 0 3 73 67 74
+		f 3 -178 -176 -186
+		mu 0 3 78 72 79
+		f 3 -190 -188 -198
+		mu 0 3 83 77 84
+		f 3 -202 -200 -210
+		mu 0 3 88 82 89
+		f 3 -214 -212 -222
+		mu 0 3 93 87 94
+		f 3 -226 -224 -234
+		mu 0 3 97 92 98
+		f 3 -16 -236 -2
+		mu 0 3 221 222 99
+		f 3 -252 -256 -242
+		mu 0 3 223 224 108
+		f 3 -260 -264 -254
+		mu 0 3 225 226 113
+		f 3 -268 -272 -262
+		mu 0 3 227 228 118
+		f 3 -276 -280 -270
+		mu 0 3 229 230 123
+		f 3 -284 -288 -278
+		mu 0 3 231 232 128
+		f 3 -292 -296 -286
+		mu 0 3 233 234 133
+		f 3 -300 -304 -294
+		mu 0 3 235 236 138
+		f 3 -308 -312 -302
+		mu 0 3 237 238 143
+		f 3 -316 -320 -310
+		mu 0 3 239 240 148
+		f 3 -324 -328 -318
+		mu 0 3 241 242 153
+		f 3 -332 -336 -326
+		mu 0 3 243 244 158
+		f 3 -340 -344 -334
+		mu 0 3 245 246 163
+		f 3 -348 -352 -342
+		mu 0 3 247 248 168
+		f 3 -356 -360 -350
+		mu 0 3 249 250 173
+		f 3 -364 -368 -358
+		mu 0 3 251 252 178
+		f 3 -372 -376 -366
+		mu 0 3 253 254 183
+		f 3 -380 -384 -374
+		mu 0 3 255 256 188
+		f 3 -388 -392 -382
+		mu 0 3 257 258 193
+		f 3 -396 -400 -390
+		mu 0 3 259 260 200
+		f 3 -246 -244 -398
+		mu 0 3 198 101 199
+		f 4 -5 -9 -13 -1
+		mu 0 4 1 2 261 262
+		f 4 -21 -25 -7 -17
+		mu 0 4 263 11 201 264
+		f 4 -33 -37 -23 -29
+		mu 0 4 265 16 202 266
+		f 4 -45 -49 -35 -41
+		mu 0 4 267 21 203 268
+		f 4 -57 -61 -47 -53
+		mu 0 4 269 26 204 270
+		f 4 -69 -73 -59 -65
+		mu 0 4 271 31 205 272
+		f 4 -81 -85 -71 -77
+		mu 0 4 273 36 206 274
+		f 4 -93 -97 -83 -89
+		mu 0 4 275 41 207 276
+		f 4 -105 -109 -95 -101
+		mu 0 4 277 46 208 278
+		f 4 -117 -121 -107 -113
+		mu 0 4 279 51 209 280
+		f 4 -129 -133 -119 -125
+		mu 0 4 281 56 210 282
+		f 4 -141 -145 -131 -137
+		mu 0 4 283 61 211 284
+		f 4 -153 -157 -143 -149
+		mu 0 4 285 66 212 286
+		f 4 -165 -169 -155 -161
+		mu 0 4 287 71 213 288
+		f 4 -177 -181 -167 -173
+		mu 0 4 289 76 214 290
+		f 4 -189 -193 -179 -185
+		mu 0 4 291 81 215 292
+		f 4 -201 -205 -191 -197
+		mu 0 4 293 86 216 294
+		f 4 -213 -217 -203 -209
+		mu 0 4 295 91 217 296
+		f 4 -225 -229 -215 -221
+		mu 0 4 297 96 218 298
+		f 4 -15 -237 -227 -233
+		mu 0 4 299 100 219 300
+		f 4 -245 -11 -249 -241
+		mu 0 4 301 3 105 302
+		f 4 -251 -27 -257 -253
+		mu 0 4 107 106 110 303
+		f 4 -259 -39 -265 -261
+		mu 0 4 112 111 115 304
+		f 4 -267 -51 -273 -269
+		mu 0 4 117 116 120 305
+		f 4 -275 -63 -281 -277
+		mu 0 4 122 121 125 306
+		f 4 -283 -75 -289 -285
+		mu 0 4 127 126 130 307
+		f 4 -291 -87 -297 -293
+		mu 0 4 132 131 135 308
+		f 4 -299 -99 -305 -301
+		mu 0 4 137 136 140 309
+		f 4 -307 -111 -313 -309
+		mu 0 4 142 141 145 310
+		f 4 -315 -123 -321 -317
+		mu 0 4 147 146 150 311
+		f 4 -323 -135 -329 -325
+		mu 0 4 152 151 155 312
+		f 4 -331 -147 -337 -333
+		mu 0 4 157 156 160 313
+		f 4 -339 -159 -345 -341
+		mu 0 4 162 161 165 314
+		f 4 -347 -171 -353 -349
+		mu 0 4 167 166 170 315
+		f 4 -355 -183 -361 -357
+		mu 0 4 172 171 175 316
+		f 4 -363 -195 -369 -365
+		mu 0 4 177 176 180 317
+		f 4 -371 -207 -377 -373
+		mu 0 4 182 181 185 318
+		f 4 -379 -219 -385 -381
+		mu 0 4 187 186 190 319
+		f 4 -387 -231 -393 -389
+		mu 0 4 192 191 195 320
+		f 4 -395 -239 -247 -397
+		mu 0 4 197 196 104 321
+		f 20 -223 -211 -199 -187 -175 -163 -151 -139 -127 -115 -103 -91 -79 -67 -55 -43 -31
+		 -19 -3 -235
+		mu 0 20 98 94 89 84 79 74 69 64 59 54 49 44 39 34 29 24 19 14 9 99
+		f 20 -243 -255 -263 -271 -279 -287 -295 -303 -311 -319 -327 -335 -343 -351 -359 -367
+		 -375 -383 -391 -399
+		mu 0 20 199 108 113 118 123 128 133 138 143 148 153 158 163 168 173 178 183 188 193 200
+		f 4 400 401 402 403
+		mu 0 4 322 323 324 325
+		f 4 404 405 406 -402
+		mu 0 4 326 327 328 329
+		f 4 407 408 409 410
+		mu 0 4 330 331 332 333
+		f 4 411 412 413 -409
+		mu 0 4 334 322 335 336
+		f 4 414 415 416 417
+		mu 0 4 327 337 338 339
+		f 4 418 419 420 -416
+		mu 0 4 337 330 340 338
+		f 4 421 422 423 424
+		mu 0 4 341 342 343 344
+		f 4 425 426 427 -423
+		mu 0 4 345 335 346 347
+		f 4 428 429 430 431
+		mu 0 4 333 348 349 350
+		f 4 432 433 434 -430
+		mu 0 4 348 341 351 349
+		f 4 435 436 437 438
+		mu 0 4 339 352 353 354
+		f 4 439 440 441 -437
+		mu 0 4 355 356 357 358
+		f 4 442 443 444 445
+		mu 0 4 356 359 360 361
+		f 4 446 447 448 -444
+		mu 0 4 359 340 350 360
+		f 4 449 450 451 452
+		mu 0 4 361 362 363 364
+		f 4 453 454 455 -451
+		mu 0 4 365 351 366 367
+		f 4 456 457 458 459
+		mu 0 4 354 368 369 328
+		f 4 460 461 462 -458
+		mu 0 4 370 371 372 373
+		f 4 463 464 465 466
+		mu 0 4 371 374 375 376
+		f 4 467 468 469 -465
+		mu 0 4 374 357 364 375
+		f 4 470 471 472 473
+		mu 0 4 376 377 378 379
+		f 4 474 475 476 -472
+		mu 0 4 380 366 344 381
+		f 4 477 478 479 480
+		mu 0 4 325 382 383 346
+		f 4 481 482 483 -479
+		mu 0 4 382 372 379 383
+		f 4 -411 -432 -448 -420
+		mu 0 4 330 333 350 340
+		f 4 -446 -453 -469 -441
+		mu 0 4 356 361 364 357
+		f 4 -467 -474 -483 -462
+		mu 0 4 371 376 379 372
+		f 4 -481 -427 -413 -404
+		mu 0 4 325 346 335 322
+		f 4 -425 -476 -455 -434
+		mu 0 4 341 344 366 351
+		f 4 -406 -418 -439 -460
+		mu 0 4 328 327 339 354
+		f 4 -415 -405 484 485
+		mu 0 4 337 327 326 384
+		f 4 -401 -412 486 -485
+		mu 0 4 323 322 334 385
+		f 4 -408 -419 -486 -487
+		mu 0 4 331 330 337 384
+		f 4 -414 -426 487 488
+		mu 0 4 336 335 345 386
+		f 4 -422 -433 489 -488
+		mu 0 4 342 341 348 387
+		f 4 -429 -410 -489 -490
+		mu 0 4 348 333 332 387
+		f 4 -443 -440 490 491
+		mu 0 4 359 356 355 388
+		f 4 -436 -417 492 -491
+		mu 0 4 352 339 338 388
+		f 4 -421 -447 -492 -493
+		mu 0 4 338 340 359 388
+		f 4 -435 -454 493 494
+		mu 0 4 349 351 365 389
+		f 4 -450 -445 495 -494
+		mu 0 4 362 361 360 389
+		f 4 -449 -431 -495 -496
+		mu 0 4 360 350 349 389
+		f 4 -464 -461 496 497
+		mu 0 4 374 371 370 390
+		f 4 -457 -438 498 -497
+		mu 0 4 368 354 353 391
+		f 4 -442 -468 -498 -499
+		mu 0 4 358 357 374 390
+		f 4 -456 -475 499 500
+		mu 0 4 367 366 380 392
+		f 4 -471 -466 501 -500
+		mu 0 4 377 376 375 393
+		f 4 -470 -452 -501 -502
+		mu 0 4 375 364 363 393
+		f 4 -478 -403 502 503
+		mu 0 4 382 325 324 394
+		f 4 -407 -459 504 -503
+		mu 0 4 329 328 369 395
+		f 4 -463 -482 -504 -505
+		mu 0 4 373 372 382 394
+		f 4 -477 -424 505 506
+		mu 0 4 381 344 343 396
+		f 4 -428 -480 507 -506
+		mu 0 4 347 346 383 397
+		f 4 -484 -473 -507 -508
+		mu 0 4 383 379 378 397;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "pCylinder9";
+	rename -uid "546DE713-48A1-877D-92BB-D3B0698D5EE1";
+	setAttr ".t" -type "double3" -3.525016240454133 0.49945631063218343 -1.9842863547552745 ;
+	setAttr ".r" -type "double3" -215.15217035315436 16.849971854261018 -112.36202213721469 ;
+	setAttr ".s" -type "double3" 2.0878624126330694 1.906514999479936 1.3536210809144298 ;
+	setAttr ".rp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+	setAttr ".rpt" -type "double3" -1.5631940186722204e-13 -6.4481753270229092e-13 -9.1482377229112899e-14 ;
+	setAttr ".sp" -type "double3" -1.6893540043941107 6.2701934170788611 0.4062617322493548 ;
+createNode mesh -n "pCylinder9Shape" -p "pCylinder9";
+	rename -uid "1BBDA8D9-4C3C-C5D8-E7DC-7FA417326BED";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr -s 3 ".ciog[0].cog";
+	setAttr -s 7 ".gtag";
+	setAttr ".gtag[0].gtagnm" -type "string" "back";
+	setAttr ".gtag[0].gtagcmp" -type "componentList" 8 "f[219:220]" "f[222]" "f[225]" "f[228]" "f[244]" "f[248]" "f[252]" "f[255]";
+	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
+	setAttr ".gtag[1].gtagcmp" -type "componentList" 31 "f[0]" "f[4]" "f[7]" "f[10]" "f[13]" "f[16]" "f[19]" "f[22]" "f[25]" "f[28]" "f[31]" "f[34]" "f[37]" "f[40]" "f[43]" "f[46]" "f[49]" "f[52]" "f[55]" "f[58]" "f[120:139]" "f[200]" "f[202]" "f[205]" "f[209]" "f[224]" "f[229]" "f[233]" "f[235]" "f[250]" "f[254]";
+	setAttr ".gtag[2].gtagnm" -type "string" "front";
+	setAttr ".gtag[2].gtagcmp" -type "componentList" 9 "f[204]" "f[207]" "f[210]" "f[215]" "f[226]" "f[234]" "f[237]" "f[240]" "f[243]";
+	setAttr ".gtag[3].gtagnm" -type "string" "left";
+	setAttr ".gtag[3].gtagcmp" -type "componentList" 8 "f[203]" "f[206]" "f[212]" "f[218]" "f[231:232]" "f[239]" "f[245]" "f[251]";
+	setAttr ".gtag[4].gtagnm" -type "string" "right";
+	setAttr ".gtag[4].gtagcmp" -type "componentList" 9 "f[208]" "f[211]" "f[217]" "f[223]" "f[230]" "f[236]" "f[241]" "f[247]" "f[253]";
+	setAttr ".gtag[5].gtagnm" -type "string" "sides";
+	setAttr ".gtag[5].gtagcmp" -type "componentList" 41 "f[1:3]" "f[5:6]" "f[8:9]" "f[11:12]" "f[14:15]" "f[17:18]" "f[20:21]" "f[23:24]" "f[26:27]" "f[29:30]" "f[32:33]" "f[35:36]" "f[38:39]" "f[41:42]" "f[44:45]" "f[47:48]" "f[50:51]" "f[53:54]" "f[56:57]" "f[59]" "f[61:62]" "f[64]" "f[66]" "f[68]" "f[70]" "f[72]" "f[74]" "f[76]" "f[78]" "f[80]" "f[82]" "f[84]" "f[86]" "f[88]" "f[90]" "f[92]" "f[94]" "f[96]" "f[98]" "f[100:119]" "f[160:199]";
+	setAttr ".gtag[6].gtagnm" -type "string" "top";
+	setAttr ".gtag[6].gtagcmp" -type "componentList" 30 "f[60]" "f[63]" "f[65]" "f[67]" "f[69]" "f[71]" "f[73]" "f[75]" "f[77]" "f[79]" "f[81]" "f[83]" "f[85]" "f[87]" "f[89]" "f[91]" "f[93]" "f[95]" "f[97]" "f[99]" "f[140:159]" "f[201]" "f[213:214]" "f[216]" "f[221]" "f[227]" "f[238]" "f[242]" "f[246]" "f[249]";
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr -s 398 ".uvst[0].uvsp";
+	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.63060087 0.10342481 0.3781243
+		 0.31250003 0.37755081 0.35301775 0.3760373 0.65638137 0.62187457 0.3125 0.62245101
+		 0.35297775 0.61562425 0.3125 0.60788435 0.065652169 0.61950487 0.081642926 0.55617857
+		 0.12762664 0.39062443 0.31250003 0.3900505 0.35301885 0.57461071 0.03674864 0.59059906
+		 0.048365641 0.54458189 0.11166807 0.4031238 0.3125 0.4025512 0.35301775 0.5340271
+		 0.019540776 0.55282646 0.025650188 0.52862453 0.10007261 0.41562474 0.3125 0.4150508
+		 0.35301796 0.49011755 0.015717721 0.50988245 0.015717719 0.50986105 0.093979806 0.42812446
+		 0.3125 0.4275516 0.35301793 0.44717121 0.025650231 0.46597055 0.019540871 0.49013659
+		 0.093975008 0.44062522 0.3125 0.44005162 0.35301796 0.40940097 0.048365593 0.42538935
+		 0.036748767 0.47137541 0.10007256 0.45312461 0.31250003 0.4525511 0.35301796 0.38049504
+		 0.081642874 0.39211321 0.065652139 0.45541337 0.11166812 0.46562496 0.3125 0.46505117
+		 0.35301796 0.36329082 0.12222414 0.36939675 0.10342476 0.4438214 0.12762663 0.47812504
+		 0.3125 0.47755107 0.35301796 0.35946658 0.16613361 0.35946658 0.14636759 0.43772277
+		 0.14638783 0.49062464 0.3125 0.49005082 0.35301796 0.36939669 0.20907642 0.36329082
+		 0.19027825 0.43772274 0.16611457 0.50312418 0.31250003 0.50255096 0.35301888 0.39211327
+		 0.24684902 0.38049507 0.2308595 0.4438214 0.18487574 0.51562417 0.3125 0.51505035
+		 0.35301796 0.42538935 0.27575368 0.40940094 0.2641356 0.45541334 0.20083426 0.52812392
+		 0.3125 0.52755082 0.35301793 0.46597052 0.2929616 0.44717121 0.28685209 0.47137544
+		 0.21242861 0.54062414 0.3125 0.54005075 0.35301796 0.50988239 0.29678464 0.49011758
+		 0.29678455 0.49013662 0.21852612 0.55312425 0.31250003 0.55255079 0.35301885 0.5528264
+		 0.28685218 0.5340271 0.29296169 0.50986099 0.21852255 0.56562436 0.3125 0.5650512
+		 0.35301796 0.59059912 0.26413566 0.57461077 0.27575383 0.52862453 0.21242861 0.57812423
+		 0.31250003 0.57755053 0.35301796 0.61950493 0.23085949 0.60788441 0.2468491 0.54458189
+		 0.20083427 0.59062433 0.3125 0.59005076 0.35301793 0.63670921 0.19027831 0.63060105
+		 0.20907637 0.55617863 0.18487571 0.60312426 0.3125 0.60255063 0.35301796 0.64053339
+		 0.16613366 0.56227487 0.16611458 0.56227493 0.14638782 0.61505049 0.35301796 0.63670909
+		 0.87777591 0.62187463 0.68749708 0.61562425 0.68749714 0.61504769 0.64701939 0.37754813
+		 0.64701939 0.38494903 0.64697933 0.38437524 0.68749857 0.55617857 0.87237334 0.39062449
+		 0.68749857 0.39004791 0.64701939 0.39744923 0.64697933 0.39687526 0.68749714 0.54458421
+		 0.88833189 0.4031243 0.68749857 0.40254834 0.64701939 0.40994883 0.64697933 0.40937519
+		 0.68749857 0.52862453 0.89992738 0.4156242 0.68749857 0.41504836 0.64701939 0.4224489
+		 0.64697933 0.42187545 0.68749857 0.50986338 0.90602493 0.42812449 0.68749857 0.42754856
+		 0.64701939 0.43494907 0.6469779 0.43437511 0.6875 0.49013901 0.90602016 0.44062525
+		 0.68749714 0.44004929 0.64701939 0.44744924 0.64697933 0.44687614 0.68749714 0.47137308
+		 0.89992738 0.45312464 0.68749857 0.45254895 0.64701939 0.45994985 0.6469779 0.45937586
+		 0.68749857 0.45541573 0.88833195 0.46562523 0.68749714 0.465049 0.64701796 0.4724493
+		 0.6469779 0.47187582 0.68749857 0.44381908 0.87237334 0.47812504 0.68749857 0.47754866
+		 0.64701939 0.48494926 0.64697933 0.48437542 0.68749857 0.43772277 0.85361218 0.49062467
+		 0.68749857 0.49004844 0.64701939 0.49744904 0.64697933 0.49687538 0.68749857 0.43772274
+		 0.83388543 0.50312424 0.68749857 0.50254828 0.64701939 0.50994891 0.64697933 0.5093751
+		 0.6874972 0.44381905 0.81512427 0.51562417 0.68749857 0.51504821 0.64701939 0.52244914
+		 0.64697933 0.52187538 0.68749851 0.4554157 0.79916567 0.52812392 0.68749714 0.52754796
+		 0.64701939 0.53494793 0.64697647 0.53437483 0.68749714 0.47137305 0.78757143 0.5406248
+		 0.6875 0.54004771 0.64701939 0.54744887 0.64697933 0.54687542 0.68749857 0.49013904
+		 0.78147739 0.55312425 0.68749857 0.55254835 0.64702082 0.55994833 0.64697933 0.55937546
+		 0.68749851 0.50986338 0.78147382 0.5656243 0.68749857 0.5650478 0.64702082 0.57244885
+		 0.64697933 0.57187521 0.68749851 0.52862459 0.78757137 0.57812428 0.68749714 0.57754797
+		 0.64702082 0.58494925 0.64697933 0.58437508 0.68749857 0.54458433 0.79916567 0.59062397
+		 0.68749857 0.59004802 0.64701939 0.59744871 0.6469779 0.59687519 0.6875 0.55617863
+		 0.81512427 0.60312432 0.68749714 0.60254782 0.64702082 0.60994881 0.64697933 0.609375
+		 0.68749714 0.64053339 0.85363245 0.56227493 0.85361218 0.56227493 0.83388543 0.38495088
+		 0.35297757 0.39745143 0.35297778 0.40995109 0.35297757 0.42245197 0.35297775 0.43495154
+		 0.35297778 0.4474521 0.35297775 0.45995241 0.35297775 0.47245181 0.35297778 0.48495203
+		 0.35297778 0.49745172 0.35297593 0.50995135 0.35297778 0.5224517 0.35297775 0.53495187
+		 0.35297775 0.54745132 0.35297593 0.55995136 0.35297775 0.57245171 0.35297778 0.58495098
+		 0.35297778 0.59745109 0.35297775 0.60995114 0.35297775 0.62244868 0.64697933 0.63670909
+		 0.12222409 0.64053339 0.14636756 0.63060081 0.89657515 0.61950243 0.91835707 0.60788429
+		 0.93434781 0.590599 0.95163435 0.57460827 0.96325123 0.5528264 0.97434974 0.53402942
+		 0.98045915 0.50988245 0.9842822 0.49011758 0.9842822 0.46597293 0.98045915 0.44717124
+		 0.97434974 0.42538938 0.96325123 0.409401 0.95163441 0.39211321 0.93434787 0.38049269
+		 0.91835713 0.36939675 0.89657527 0.36329082 0.87777591 0.35946658 0.85363239 0.35946658
+		 0.83386636 0.36329082 0.80972177 0.36939669 0.79092354 0.38049266 0.76914054 0.39211327
+		 0.753151 0.40940094 0.7358644 0.42538932 0.72424632 0.44717118 0.71314788 0.4659729
+		 0.70703834;
+	setAttr ".uvst[0].uvsp[250:397]" 0.49011758 0.70321536 0.50988245 0.7032153
+		 0.53402948 0.70703828 0.55282646 0.71314776 0.57460845 0.72424608 0.59059918 0.73586428
+		 0.60788447 0.75315082 0.61950266 0.76914042 0.63060105 0.7909236 0.63670927 0.80972165
+		 0.64053339 0.83386636 0.375 0.34640291 0.375 0.3125 0.38749999 0.3125 0.38437495
+		 0.3125 0.39999998 0.3125 0.39687523 0.3125 0.41249996 0.3125 0.40937516 0.3125 0.42499995
+		 0.3125 0.42187539 0.3125 0.43749994 0.3125 0.43437567 0.31250003 0.44999993 0.3125
+		 0.44687611 0.3125 0.46249992 0.3125 0.4593758 0.31250003 0.4749999 0.3125 0.47187573
+		 0.3125 0.48749989 0.3125 0.48437539 0.3125 0.49999988 0.3125 0.49687538 0.3125 0.51249987
+		 0.3125 0.50937539 0.3125 0.52499986 0.3125 0.52187538 0.3125 0.53749985 0.3125 0.53437477
+		 0.3125 0.54999983 0.3125 0.54687536 0.3125 0.56249982 0.3125 0.55937481 0.3125 0.57499981
+		 0.3125 0.57187575 0.3125 0.5874998 0.3125 0.58437508 0.3125 0.59999979 0.3125 0.59687513
+		 0.31250003 0.61249977 0.3125 0.609375 0.31250003 0.37500009 0.6874975 0.37812436
+		 0.6875 0.38749999 0.68749875 0.39999998 0.68749875 0.41249996 0.68749875 0.42499992
+		 0.68749875 0.43749994 0.68749756 0.44999993 0.68749875 0.46249992 0.68749756 0.4749999
+		 0.68749875 0.48749986 0.68749875 0.49999988 0.68749875 0.51249987 0.68749875 0.52499986
+		 0.68749756 0.53749985 0.6875 0.54999983 0.68749875 0.56249982 0.68749875 0.57499981
+		 0.68749756 0.5874998 0.68749875 0.59999979 0.68749756 0.61249977 0.68749756 0.38589454
+		 0.91250944 0.375 0.92819047 0.375 0.82181156 0.38589442 0.83749104 0.30319047 0 0.28750896
+		 0.027392387 0.21249151 0.027391434 0.19681154 0 0.3858943 0.027391434 0.38819942
+		 0 0.61180031 0 0.6141057 0.027392387 0.38819942 1 0.61410558 0.91250896 0.61180031
+		 1 0.36610931 0.024037488 0.36610976 0.22596425 0.28750944 0.22260952 0.38589442 0.22260952
+		 0.71249104 0.027391434 0.69680989 0 0.8031894 0 0.78750896 0.027391434 0.625 0.92819011
+		 0.61410546 0.83749151 0.625 0.8218106 0.63388968 0.024035932 0.63389021 0.22596428
+		 0.61410558 0.22260952 0.71249104 0.22260952 0.30318972 0.25 0.19681084 0.25 0.21249151
+		 0.22260952 0.375 0.32181028 0.38589442 0.33749104 0.38589442 0.41250896 0.375 0.42818916
+		 0.38532346 0.25045836 0.61467707 0.25045788 0.6141057 0.33749151 0.625 0.32181039
+		 0.625 0.42818895 0.61410546 0.41250849 0.69681042 0.25 0.78750849 0.22260952 0.80318892
+		 0.25 0.125 0.22916514 0.125 0.020835683 0.375 0.52083486 0.38589442 0.52739048 0.38589442
+		 0.72260761 0.375 0.7291643 0.38532317 0.4995414 0.61467683 0.49954197 0.61410546
+		 0.52739048 0.625 0.52083689 0.625 0.72916359 0.61410546 0.72260761 0.875 0.22916308
+		 0.875 0.020836396 0.38532293 0.75045764 0.61467665 0.75045717 0.375 0 0.375 1 0.625
+		 1 0.625 0 0.375 0.25 0.625 0.25 0.375 0.5 0.125 0.25 0.875 0.25 0.625 0.5 0.375 0.75
+		 0.125 0 0.875 0 0.625 0.75;
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 256 ".vt";
+	setAttr ".vt[0:165]"  -1.58698189 6.31749773 0.42660642 -1.5884515 6.32107067 0.43210012
+		 -1.58211708 6.32309437 0.43248814 -1.58062482 6.3195262 0.42700043 -1.59975338 6.3099575 0.4251425
+		 -1.60255849 6.31286669 0.43050724 -1.59717131 6.31671286 0.43124899 -1.59434652 6.31381559 0.42589176
+		 -1.60952652 6.29891348 0.42299831 -1.61339331 6.30078316 0.42816082 -1.60947895 6.3060751 0.42918381
+		 -1.60559845 6.30422068 0.42402861 -1.615345 6.28544283 0.42038235 -1.6198945 6.28600645 0.42529166
+		 -1.61783636 6.29222584 0.42649454 -1.61327922 6.29168224 0.42159396 -1.61663771 6.27086782 0.4175525
+		 -1.6214242 6.26997852 0.4221797 -1.62142467 6.27651691 0.42344418 -1.61663771 6.27742863 0.41882637
+		 -1.61327922 6.25661278 0.41478461 -1.61783445 6.25427198 0.41912997 -1.61989415 6.26049185 0.4203327
+		 -1.615345 6.26285315 0.41599622 -1.60559845 6.24407578 0.4123503 -1.60947657 6.24042368 0.41644102
+		 -1.61339128 6.24571276 0.41746289 -1.60952652 6.24938202 0.41338059 -1.59434652 6.23448133 0.41048729
+		 -1.59716845 6.22978783 0.41437563 -1.60255599 6.2336297 0.41511694 -1.59975338 6.23833656 0.41123593
+		 -1.58062482 6.22877073 0.40937877 -1.58211422 6.22340584 0.41313636 -1.58844781 6.2254281 0.41352439
+		 -1.58698189 6.23079681 0.4097715 -1.56577778 6.22750139 0.40913197 -1.56578827 6.2219038 0.41284487
+		 -1.57244754 6.22190332 0.41283998 -1.57246172 6.22750139 0.40913197 -1.55125773 6.23079681 0.4097715
+		 -1.549788 6.22542858 0.41352943 -1.55612159 6.22340775 0.41313192 -1.55761385 6.22877073 0.40937877
+		 -1.53848612 6.23833656 0.41123593 -1.53568029 6.23363209 0.41512212 -1.54106867 6.22979021 0.41437155
+		 -1.54389215 6.23448133 0.41048729 -1.52871227 6.24938202 0.41338059 -1.52484548 6.24571562 0.4174684
+		 -1.52875972 6.24042702 0.41643676 -1.53264105 6.24407578 0.4123503 -1.52289379 6.26285315 0.41599622
+		 -1.51834536 6.26049376 0.42033803 -1.52040231 6.25427723 0.41912583 -1.52495956 6.25661278 0.41478461
+		 -1.52160108 6.27742863 0.41882637 -1.51681447 6.27652073 0.42345002 -1.51681411 6.26998329 0.42217556
+		 -1.52160108 6.27086782 0.4175525 -1.52495956 6.29168224 0.42159396 -1.52040434 6.29222822 0.42649958
+		 -1.51834536 6.28600979 0.42528737 -1.52289379 6.28544283 0.42038235 -1.53264105 6.30422068 0.42402861
+		 -1.52876222 6.30607653 0.42918852 -1.52484751 6.30078888 0.42815718 -1.52871227 6.29891348 0.42299831
+		 -1.54389215 6.31381559 0.42589176 -1.54107141 6.31671286 0.43125388 -1.53568268 6.31286907 0.43050283
+		 -1.53848612 6.3099575 0.4251425 -1.55761385 6.3195262 0.42700043 -1.55612564 6.32309389 0.43249285
+		 -1.54979086 6.32107353 0.43209583 -1.55125773 6.31749773 0.42660642 -1.57246172 6.32079554 0.4272469
+		 -1.57245159 6.32459593 0.43278453 -1.56579113 6.32459593 0.43277979 -1.56577778 6.32079554 0.4272469
+		 -1.58062482 6.31121445 0.46980685 -1.58211422 6.31657743 0.46604881 -1.58844781 6.3145566 0.46566123
+		 -1.58698189 6.30918646 0.46941382 -1.59434652 6.30550194 0.46869788 -1.59716845 6.3101964 0.46480998
+		 -1.60255599 6.30635357 0.46406835 -1.59975338 6.30164623 0.46794939 -1.60559845 6.29590893 0.46683502
+		 -1.60947657 6.29956007 0.46274459 -1.61339128 6.29427052 0.46172225 -1.60952652 6.29060125 0.46580473
+		 -1.61327922 6.28337097 0.46440086 -1.61783445 6.28571129 0.46005535 -1.61989415 6.27949333 0.45885292
+		 -1.615345 6.27713203 0.46318939 -1.61663771 6.26911688 0.46163312 -1.6214242 6.27000523 0.45700595
+		 -1.62142467 6.26346588 0.45574111 -1.61663771 6.26255608 0.46035925 -1.615345 6.25454187 0.45880327
+		 -1.6198945 6.25397825 0.45389366 -1.61783636 6.24775743 0.45269075 -1.61327922 6.24830103 0.45759118
+		 -1.60952652 6.24107122 0.45618731 -1.61339331 6.23920012 0.4510245 -1.60947895 6.23390818 0.45000151
+		 -1.60559845 6.23576403 0.45515701 -1.59975338 6.23002577 0.45404282 -1.60255849 6.22711658 0.44867805
+		 -1.59717131 6.22327185 0.4479363 -1.59434652 6.22616768 0.45329356 -1.58698189 6.22248554 0.45257872
+		 -1.5884515 6.2189126 0.44708505 -1.58211708 6.21689034 0.44669732 -1.58062482 6.22045898 0.45218518
+		 -1.57246172 6.21918964 0.45193872 -1.57245159 6.21538734 0.44640064 -1.56579113 6.21538734 0.44640553
+		 -1.56577778 6.21918964 0.45193872 -1.55761385 6.22045898 0.45218518 -1.55612564 6.21689129 0.44669291
+		 -1.54979086 6.21890974 0.44708946 -1.55125773 6.22248554 0.45257872 -1.54389215 6.22616768 0.45329356
+		 -1.54107141 6.22327185 0.44793174 -1.53568268 6.2271142 0.44868249 -1.53848612 6.23002577 0.45404282
+		 -1.53264105 6.23576403 0.45515701 -1.52876222 6.23390818 0.44999713 -1.52484751 6.2391963 0.45102844
+		 -1.52871227 6.24107122 0.45618731 -1.52495956 6.24830103 0.45759118 -1.52040434 6.24775505 0.45268524
+		 -1.51834536 6.25397348 0.45389795 -1.52289379 6.25454187 0.45880327 -1.52160108 6.26255608 0.46035925
+		 -1.51681447 6.26346397 0.45573577 -1.51681411 6.27000141 0.45701006 -1.52160108 6.26911688 0.46163312
+		 -1.52289379 6.27713203 0.46318939 -1.51834536 6.27948952 0.45884725 -1.52040231 6.28570795 0.46005979
+		 -1.52495956 6.28337097 0.46440086 -1.52871227 6.29060125 0.46580473 -1.52484548 6.29426908 0.46171722
+		 -1.52875972 6.29955769 0.46274903 -1.53264105 6.29590893 0.46683502 -1.53848612 6.30164623 0.46794939
+		 -1.53568029 6.30635262 0.4640635 -1.54106867 6.31019402 0.4648141 -1.54389215 6.30550194 0.46869788
+		 -1.55125773 6.30918646 0.46941382 -1.549788 6.31455708 0.46565634 -1.55612159 6.31657553 0.46605337
+		 -1.55761385 6.31121445 0.46980685 -1.56577778 6.31248379 0.47005332 -1.56578827 6.3180809 0.4663406
+		 -1.57244754 6.31807995 0.46634534 -1.57246172 6.31248379 0.47005332 -1.56578434 6.29481936 0.42220309
+		 -1.55944061 6.2927947 0.42181003 -1.5540446 6.28894567 0.42106262 -1.55012417 6.28364944 0.42003465
+		 -1.54806364 6.27742147 0.418825 -1.54806292 6.2708745 0.41755375;
+	setAttr ".vt[166:255]" -1.55012417 6.26464701 0.41634458 -1.5540446 6.25934792 0.41531533
+		 -1.55944061 6.25550079 0.41456869 -1.56578434 6.25347662 0.41417563 -1.57245445 6.25347662 0.41417563
+		 -1.57879817 6.25550079 0.41456869 -1.58419418 6.25934792 0.41531533 -1.58811533 6.26464701 0.41634458
+		 -1.59017706 6.2708745 0.41755375 -1.59017503 6.27742147 0.418825 -1.58811533 6.28364944 0.42003465
+		 -1.58419418 6.28894567 0.42106262 -1.57879817 6.2927947 0.42181003 -1.57245445 6.29481936 0.42220309
+		 -1.57245445 6.28650665 0.46500951 -1.57879817 6.28448391 0.46461692 -1.58419418 6.28063536 0.46386999
+		 -1.58811533 6.2753377 0.46284103 -1.59017706 6.26911068 0.46163189 -1.59017503 6.26256323 0.46036065
+		 -1.58811533 6.2563343 0.459151 -1.58419418 6.2510376 0.4581227 -1.57879817 6.24718857 0.45737529
+		 -1.57245445 6.24516392 0.45698223 -1.56578434 6.24516392 0.45698223 -1.55944061 6.24718857 0.45737529
+		 -1.5540446 6.2510376 0.4581227 -1.55012417 6.2563343 0.459151 -1.54806364 6.26256323 0.46036065
+		 -1.54806292 6.26911068 0.46163189 -1.55012417 6.2753377 0.46284103 -1.5540446 6.28063536 0.46386999
+		 -1.55944061 6.28448391 0.46461692 -1.56578434 6.28650665 0.46500951 -1.91230202 6.18344021 0.39323658
+		 -1.89814317 6.17772341 0.39250264 -1.89855003 6.18009949 0.41275913 -1.89879429 6.19260693 0.4231751
+		 -1.91276205 6.19396591 0.41492552 -1.9182421 6.19733334 0.39556617 -1.46575093 6.18482494 0.40203866
+		 -1.45999336 6.19875097 0.40459818 -1.46621108 6.19534826 0.42372724 -1.48048437 6.19390392 0.43142036
+		 -1.48024011 6.18139648 0.42100486 -1.47983372 6.17901897 0.40074751 -1.91340446 6.3514595 0.42276594
+		 -1.91916203 6.33753061 0.42020595 -1.91368222 6.33416462 0.43956542 -1.89971399 6.33280659 0.44781524
+		 -1.89965248 6.34811878 0.44228894 -1.89932144 6.35726452 0.42405683 -1.46685338 6.35284138 0.43156752
+		 -1.48101127 6.35856056 0.43230188 -1.48134255 6.34941292 0.45053357 -1.4814043 6.33410215 0.45606041
+		 -1.46713102 6.33554792 0.44836739 -1.4609133 6.33895063 0.42923832 -1.91249681 6.34503841 0.37774113
+		 -1.91871452 6.3416357 0.39687034 -1.91295695 6.35556173 0.39942986 -1.89887416 6.3613677 0.40072072
+		 -1.89846778 6.35899162 0.3804642 -1.89822352 6.34648418 0.37004811 -1.4659462 6.34641981 0.38654241
+		 -1.47991407 6.34777975 0.37829342 -1.48015809 6.36028719 0.38870925 -1.48056471 6.3626647 0.40896657
+		 -1.46640658 6.35694599 0.40823221 -1.46046603 6.34305477 0.40590274 -1.91185451 6.1875453 0.369901
+		 -1.91779423 6.20143604 0.3722302 -1.91157687 6.20483875 0.35310099 -1.89730358 6.206285 0.34540808
+		 -1.89736533 6.19097376 0.3509348 -1.89769614 6.18182611 0.36916637 -1.46530414 6.18892813 0.37870282
+		 -1.47938669 6.18312311 0.37741193 -1.47905588 6.19226933 0.35917997 -1.47899413 6.20758152 0.35365352
+		 -1.4650259 6.20622253 0.36190277 -1.45954609 6.20285606 0.38126272 -1.91002417 6.18324184 0.40944442
+		 -1.46866417 6.18460941 0.41814378 -1.911093 6.34614849 0.43807518 -1.46973312 6.34751463 0.44677445
+		 -1.9100436 6.35577726 0.3833243 -1.4686836 6.35714483 0.39202425 -1.90897501 6.19287205 0.35469362
+		 -1.46761465 6.19423819 0.36339349;
+	setAttr -s 508 ".ed";
+	setAttr ".ed[0:165]"  0 3 0 3 179 1 179 178 1 178 0 1 1 0 1 0 7 0 7 6 1 6 1 0
+		 2 1 0 1 82 1 82 81 0 81 2 1 3 2 1 2 77 0 77 76 1 76 3 0 4 7 0 7 178 1 178 177 1 177 4 1
+		 5 4 1 4 11 0 11 10 1 10 5 0 6 5 0 5 86 1 86 85 0 85 6 1 8 11 0 11 177 1 177 176 1
+		 176 8 1 9 8 1 8 15 0 15 14 1 14 9 0 10 9 0 9 90 1 90 89 0 89 10 1 12 15 0 15 176 1
+		 176 175 1 175 12 1 13 12 1 12 19 0 19 18 1 18 13 0 14 13 0 13 94 1 94 93 0 93 14 1
+		 16 19 0 19 175 1 175 174 1 174 16 1 17 16 1 16 23 0 23 22 1 22 17 0 18 17 0 17 98 1
+		 98 97 0 97 18 1 20 23 0 23 174 1 174 173 1 173 20 1 21 20 1 20 27 0 27 26 1 26 21 0
+		 22 21 0 21 102 1 102 101 0 101 22 1 24 27 0 27 173 1 173 172 1 172 24 1 25 24 1 24 31 0
+		 31 30 1 30 25 0 26 25 0 25 106 1 106 105 0 105 26 1 28 31 0 31 172 1 172 171 1 171 28 1
+		 29 28 1 28 35 0 35 34 1 34 29 0 30 29 0 29 110 1 110 109 0 109 30 1 32 35 0 35 171 1
+		 171 170 1 170 32 1 33 32 1 32 39 0 39 38 1 38 33 0 34 33 0 33 114 1 114 113 0 113 34 1
+		 36 39 0 39 170 1 170 169 1 169 36 1 37 36 1 36 43 0 43 42 1 42 37 0 38 37 0 37 118 1
+		 118 117 0 117 38 1 40 43 0 43 169 1 169 168 1 168 40 1 41 40 1 40 47 0 47 46 1 46 41 0
+		 42 41 0 41 122 1 122 121 0 121 42 1 44 47 0 47 168 1 168 167 1 167 44 1 45 44 1 44 51 0
+		 51 50 1 50 45 0 46 45 0 45 126 1 126 125 0 125 46 1 48 51 0 51 167 1 167 166 1 166 48 1
+		 49 48 1 48 55 0 55 54 1 54 49 0 50 49 0 49 130 1 130 129 0 129 50 1 52 55 0 55 166 1
+		 166 165 1 165 52 1 53 52 1 52 59 0;
+	setAttr ".ed[166:331]" 59 58 1 58 53 0 54 53 0 53 134 1 134 133 0 133 54 1
+		 56 59 0 59 165 1 165 164 1 164 56 1 57 56 1 56 63 0 63 62 1 62 57 0 58 57 0 57 138 1
+		 138 137 0 137 58 1 60 63 0 63 164 1 164 163 1 163 60 1 61 60 1 60 67 0 67 66 1 66 61 0
+		 62 61 0 61 142 1 142 141 0 141 62 1 64 67 0 67 163 1 163 162 1 162 64 1 65 64 1 64 71 0
+		 71 70 1 70 65 0 66 65 0 65 146 1 146 145 0 145 66 1 68 71 0 71 162 1 162 161 1 161 68 1
+		 69 68 1 68 75 0 75 74 1 74 69 0 70 69 0 69 150 1 150 149 0 149 70 1 72 75 0 75 161 1
+		 161 160 1 160 72 1 73 72 1 72 79 0 79 78 1 78 73 0 74 73 0 73 154 1 154 153 0 153 74 1
+		 76 79 0 79 160 1 160 179 1 179 76 1 78 77 0 77 158 1 158 157 0 157 78 1 80 83 0 83 181 1
+		 181 180 1 180 80 1 81 80 1 80 159 0 159 158 1 158 81 0 83 82 1 82 85 0 85 84 1 84 83 0
+		 84 87 0 87 182 1 182 181 1 181 84 1 87 86 1 86 89 0 89 88 1 88 87 0 88 91 0 91 183 1
+		 183 182 1 182 88 1 91 90 1 90 93 0 93 92 1 92 91 0 92 95 0 95 184 1 184 183 1 183 92 1
+		 95 94 1 94 97 0 97 96 1 96 95 0 96 99 0 99 185 1 185 184 1 184 96 1 99 98 1 98 101 0
+		 101 100 1 100 99 0 100 103 0 103 186 1 186 185 1 185 100 1 103 102 1 102 105 0 105 104 1
+		 104 103 0 104 107 0 107 187 1 187 186 1 186 104 1 107 106 1 106 109 0 109 108 1 108 107 0
+		 108 111 0 111 188 1 188 187 1 187 108 1 111 110 1 110 113 0 113 112 1 112 111 0 112 115 0
+		 115 189 1 189 188 1 188 112 1 115 114 1 114 117 0 117 116 1 116 115 0 116 119 0 119 190 1
+		 190 189 1 189 116 1 119 118 1 118 121 0 121 120 1 120 119 0 120 123 0 123 191 1 191 190 1
+		 190 120 1 123 122 1 122 125 0 125 124 1 124 123 0;
+	setAttr ".ed[332:497]" 124 127 0 127 192 1 192 191 1 191 124 1 127 126 1 126 129 0
+		 129 128 1 128 127 0 128 131 0 131 193 1 193 192 1 192 128 1 131 130 1 130 133 0 133 132 1
+		 132 131 0 132 135 0 135 194 1 194 193 1 193 132 1 135 134 1 134 137 0 137 136 1 136 135 0
+		 136 139 0 139 195 1 195 194 1 194 136 1 139 138 1 138 141 0 141 140 1 140 139 0 140 143 0
+		 143 196 1 196 195 1 195 140 1 143 142 1 142 145 0 145 144 1 144 143 0 144 147 0 147 197 1
+		 197 196 1 196 144 1 147 146 1 146 149 0 149 148 1 148 147 0 148 151 0 151 198 1 198 197 1
+		 197 148 1 151 150 1 150 153 0 153 152 1 152 151 0 152 155 0 155 199 1 199 198 1 198 152 1
+		 155 154 1 154 157 0 157 156 1 156 155 0 156 159 0 159 180 1 180 199 1 199 156 1 201 200 1
+		 200 236 0 236 241 1 241 201 1 200 205 1 205 237 1 237 236 1 203 202 1 202 210 0 210 209 1
+		 209 203 1 202 201 1 201 211 1 211 210 1 205 204 1 204 214 0 214 213 1 213 205 1 204 203 1
+		 203 215 1 215 214 1 207 206 1 206 242 0 242 247 1 247 207 1 206 211 1 211 243 1 243 242 1
+		 209 208 1 208 222 0 222 221 1 221 209 1 208 207 1 207 223 1 223 222 1 213 212 1 212 226 0
+		 226 225 1 225 213 1 212 217 1 217 227 1 227 226 1 217 216 1 216 220 0 220 219 1 219 217 1
+		 216 215 1 215 221 1 221 220 1 219 218 1 218 234 0 234 233 1 233 219 1 218 223 1 223 235 1
+		 235 234 1 225 224 1 224 238 0 238 237 1 237 225 1 224 229 1 229 239 1 239 238 1 229 228 1
+		 228 232 0 232 231 1 231 229 1 228 227 1 227 233 1 233 232 1 231 230 1 230 246 0 246 245 1
+		 245 231 1 230 235 1 235 247 1 247 246 1 241 240 1 240 244 0 244 243 1 243 241 1 240 239 1
+		 239 245 1 245 244 1 200 248 0 248 204 0 202 248 0 206 249 0 249 210 0 208 249 0 212 250 0
+		 250 216 0 214 250 0 218 251 0 251 222 0 220 251 0 224 252 0 252 228 0;
+	setAttr ".ed[498:507]" 226 252 0 230 253 0 253 234 0 232 253 0 236 254 0 254 240 0
+		 238 254 0 242 255 0 255 246 0 244 255 0;
+	setAttr -s 256 -ch 1016 ".fc[0:255]" -type "polyFaces" 
+		f 4 0 1 2 3
+		mu 0 4 0 221 99 9
+		f 4 4 5 6 7
+		mu 0 4 2 1 264 201
+		f 4 8 9 10 11
+		mu 0 4 261 2 105 3
+		f 4 12 13 14 15
+		mu 0 4 4 5 100 6
+		f 4 16 17 18 19
+		mu 0 4 7 8 9 14
+		f 4 20 21 22 23
+		mu 0 4 11 10 266 202
+		f 4 24 25 26 27
+		mu 0 4 201 11 110 106
+		f 4 28 29 30 31
+		mu 0 4 12 13 14 19
+		f 4 32 33 34 35
+		mu 0 4 16 15 268 203
+		f 4 36 37 38 39
+		mu 0 4 202 16 115 111
+		f 4 40 41 42 43
+		mu 0 4 17 18 19 24
+		f 4 44 45 46 47
+		mu 0 4 21 20 270 204
+		f 4 48 49 50 51
+		mu 0 4 203 21 120 116
+		f 4 52 53 54 55
+		mu 0 4 22 23 24 29
+		f 4 56 57 58 59
+		mu 0 4 26 25 272 205
+		f 4 60 61 62 63
+		mu 0 4 204 26 125 121
+		f 4 64 65 66 67
+		mu 0 4 27 28 29 34
+		f 4 68 69 70 71
+		mu 0 4 31 30 274 206
+		f 4 72 73 74 75
+		mu 0 4 205 31 130 126
+		f 4 76 77 78 79
+		mu 0 4 32 33 34 39
+		f 4 80 81 82 83
+		mu 0 4 36 35 276 207
+		f 4 84 85 86 87
+		mu 0 4 206 36 135 131
+		f 4 88 89 90 91
+		mu 0 4 37 38 39 44
+		f 4 92 93 94 95
+		mu 0 4 41 40 278 208
+		f 4 96 97 98 99
+		mu 0 4 207 41 140 136
+		f 4 100 101 102 103
+		mu 0 4 42 43 44 49
+		f 4 104 105 106 107
+		mu 0 4 46 45 280 209
+		f 4 108 109 110 111
+		mu 0 4 208 46 145 141
+		f 4 112 113 114 115
+		mu 0 4 47 48 49 54
+		f 4 116 117 118 119
+		mu 0 4 51 50 282 210
+		f 4 120 121 122 123
+		mu 0 4 209 51 150 146
+		f 4 124 125 126 127
+		mu 0 4 52 53 54 59
+		f 4 128 129 130 131
+		mu 0 4 56 55 284 211
+		f 4 132 133 134 135
+		mu 0 4 210 56 155 151
+		f 4 136 137 138 139
+		mu 0 4 57 58 59 64
+		f 4 140 141 142 143
+		mu 0 4 61 60 286 212
+		f 4 144 145 146 147
+		mu 0 4 211 61 160 156
+		f 4 148 149 150 151
+		mu 0 4 62 63 64 69
+		f 4 152 153 154 155
+		mu 0 4 66 65 288 213
+		f 4 156 157 158 159
+		mu 0 4 212 66 165 161
+		f 4 160 161 162 163
+		mu 0 4 67 68 69 74
+		f 4 164 165 166 167
+		mu 0 4 71 70 290 214
+		f 4 168 169 170 171
+		mu 0 4 213 71 170 166
+		f 4 172 173 174 175
+		mu 0 4 72 73 74 79
+		f 4 176 177 178 179
+		mu 0 4 76 75 292 215
+		f 4 180 181 182 183
+		mu 0 4 214 76 175 171
+		f 4 184 185 186 187
+		mu 0 4 77 78 79 84
+		f 4 188 189 190 191
+		mu 0 4 81 80 294 216
+		f 4 192 193 194 195
+		mu 0 4 215 81 180 176
+		f 4 196 197 198 199
+		mu 0 4 82 83 84 89
+		f 4 200 201 202 203
+		mu 0 4 86 85 296 217
+		f 4 204 205 206 207
+		mu 0 4 216 86 185 181
+		f 4 208 209 210 211
+		mu 0 4 87 88 89 94
+		f 4 212 213 214 215
+		mu 0 4 91 90 298 218
+		f 4 216 217 218 219
+		mu 0 4 217 91 190 186
+		f 4 220 221 222 223
+		mu 0 4 92 93 94 98
+		f 4 224 225 226 227
+		mu 0 4 96 95 300 219
+		f 4 228 229 230 231
+		mu 0 4 218 96 195 191
+		f 4 232 233 234 235
+		mu 0 4 222 97 98 99
+		f 4 236 237 238 239
+		mu 0 4 219 100 104 196
+		f 4 240 241 242 243
+		mu 0 4 101 223 108 199
+		f 4 244 245 246 247
+		mu 0 4 220 102 103 104
+		f 4 248 249 250 251
+		mu 0 4 302 105 106 107
+		f 4 252 253 254 255
+		mu 0 4 224 225 113 108
+		f 4 256 257 258 259
+		mu 0 4 109 110 111 112
+		f 4 260 261 262 263
+		mu 0 4 226 227 118 113
+		f 4 264 265 266 267
+		mu 0 4 114 115 116 117
+		f 4 268 269 270 271
+		mu 0 4 228 229 123 118
+		f 4 272 273 274 275
+		mu 0 4 119 120 121 122
+		f 4 276 277 278 279
+		mu 0 4 230 231 128 123
+		f 4 280 281 282 283
+		mu 0 4 124 125 126 127
+		f 4 284 285 286 287
+		mu 0 4 232 233 133 128
+		f 4 288 289 290 291
+		mu 0 4 129 130 131 132
+		f 4 292 293 294 295
+		mu 0 4 234 235 138 133
+		f 4 296 297 298 299
+		mu 0 4 134 135 136 137
+		f 4 300 301 302 303
+		mu 0 4 236 237 143 138
+		f 4 304 305 306 307
+		mu 0 4 139 140 141 142
+		f 4 308 309 310 311
+		mu 0 4 238 239 148 143
+		f 4 312 313 314 315
+		mu 0 4 144 145 146 147
+		f 4 316 317 318 319
+		mu 0 4 240 241 153 148
+		f 4 320 321 322 323
+		mu 0 4 149 150 151 152
+		f 4 324 325 326 327
+		mu 0 4 242 243 158 153
+		f 4 328 329 330 331
+		mu 0 4 154 155 156 157
+		f 4 332 333 334 335
+		mu 0 4 244 245 163 158
+		f 4 336 337 338 339
+		mu 0 4 159 160 161 162
+		f 4 340 341 342 343
+		mu 0 4 246 247 168 163
+		f 4 344 345 346 347
+		mu 0 4 164 165 166 167
+		f 4 348 349 350 351
+		mu 0 4 248 249 173 168
+		f 4 352 353 354 355
+		mu 0 4 169 170 171 172
+		f 4 356 357 358 359
+		mu 0 4 250 251 178 173
+		f 4 360 361 362 363
+		mu 0 4 174 175 176 177
+		f 4 364 365 366 367
+		mu 0 4 252 253 183 178
+		f 4 368 369 370 371
+		mu 0 4 179 180 181 182
+		f 4 372 373 374 375
+		mu 0 4 254 255 188 183
+		f 4 376 377 378 379
+		mu 0 4 184 185 186 187
+		f 4 380 381 382 383
+		mu 0 4 256 257 193 188
+		f 4 384 385 386 387
+		mu 0 4 189 190 191 192
+		f 4 388 389 390 391
+		mu 0 4 258 259 200 193
+		f 4 392 393 394 395
+		mu 0 4 194 195 196 197
+		f 4 396 397 398 399
+		mu 0 4 260 198 199 200
+		f 4 -8 -28 -250 -10
+		mu 0 4 2 201 106 105
+		f 4 -24 -40 -258 -26
+		mu 0 4 11 202 111 110
+		f 4 -36 -52 -266 -38
+		mu 0 4 16 203 116 115
+		f 4 -48 -64 -274 -50
+		mu 0 4 21 204 121 120
+		f 4 -60 -76 -282 -62
+		mu 0 4 26 205 126 125
+		f 4 -72 -88 -290 -74
+		mu 0 4 31 206 131 130
+		f 4 -84 -100 -298 -86
+		mu 0 4 36 207 136 135
+		f 4 -96 -112 -306 -98
+		mu 0 4 41 208 141 140
+		f 4 -108 -124 -314 -110
+		mu 0 4 46 209 146 145
+		f 4 -120 -136 -322 -122
+		mu 0 4 51 210 151 150
+		f 4 -132 -148 -330 -134
+		mu 0 4 56 211 156 155
+		f 4 -144 -160 -338 -146
+		mu 0 4 61 212 161 160
+		f 4 -156 -172 -346 -158
+		mu 0 4 66 213 166 165
+		f 4 -168 -184 -354 -170
+		mu 0 4 71 214 171 170
+		f 4 -180 -196 -362 -182
+		mu 0 4 76 215 176 175
+		f 4 -192 -208 -370 -194
+		mu 0 4 81 216 181 180
+		f 4 -204 -220 -378 -206
+		mu 0 4 86 217 186 185
+		f 4 -216 -232 -386 -218
+		mu 0 4 91 218 191 190
+		f 4 -228 -240 -394 -230
+		mu 0 4 96 219 196 195
+		f 4 -14 -12 -248 -238
+		mu 0 4 100 5 220 104
+		f 3 -6 -4 -18
+		mu 0 3 8 0 9
+		f 3 -22 -20 -30
+		mu 0 3 13 7 14
+		f 3 -34 -32 -42
+		mu 0 3 18 12 19
+		f 3 -46 -44 -54
+		mu 0 3 23 17 24
+		f 3 -58 -56 -66
+		mu 0 3 28 22 29
+		f 3 -70 -68 -78
+		mu 0 3 33 27 34
+		f 3 -82 -80 -90
+		mu 0 3 38 32 39
+		f 3 -94 -92 -102
+		mu 0 3 43 37 44
+		f 3 -106 -104 -114
+		mu 0 3 48 42 49
+		f 3 -118 -116 -126
+		mu 0 3 53 47 54
+		f 3 -130 -128 -138
+		mu 0 3 58 52 59
+		f 3 -142 -140 -150
+		mu 0 3 63 57 64
+		f 3 -154 -152 -162
+		mu 0 3 68 62 69
+		f 3 -166 -164 -174
+		mu 0 3 73 67 74
+		f 3 -178 -176 -186
+		mu 0 3 78 72 79
+		f 3 -190 -188 -198
+		mu 0 3 83 77 84
+		f 3 -202 -200 -210
+		mu 0 3 88 82 89
+		f 3 -214 -212 -222
+		mu 0 3 93 87 94
+		f 3 -226 -224 -234
+		mu 0 3 97 92 98
+		f 3 -16 -236 -2
+		mu 0 3 221 222 99
+		f 3 -252 -256 -242
+		mu 0 3 223 224 108
+		f 3 -260 -264 -254
+		mu 0 3 225 226 113
+		f 3 -268 -272 -262
+		mu 0 3 227 228 118
+		f 3 -276 -280 -270
+		mu 0 3 229 230 123
+		f 3 -284 -288 -278
+		mu 0 3 231 232 128
+		f 3 -292 -296 -286
+		mu 0 3 233 234 133
+		f 3 -300 -304 -294
+		mu 0 3 235 236 138
+		f 3 -308 -312 -302
+		mu 0 3 237 238 143
+		f 3 -316 -320 -310
+		mu 0 3 239 240 148
+		f 3 -324 -328 -318
+		mu 0 3 241 242 153
+		f 3 -332 -336 -326
+		mu 0 3 243 244 158
+		f 3 -340 -344 -334
+		mu 0 3 245 246 163
+		f 3 -348 -352 -342
+		mu 0 3 247 248 168
+		f 3 -356 -360 -350
+		mu 0 3 249 250 173
+		f 3 -364 -368 -358
+		mu 0 3 251 252 178
+		f 3 -372 -376 -366
+		mu 0 3 253 254 183
+		f 3 -380 -384 -374
+		mu 0 3 255 256 188
+		f 3 -388 -392 -382
+		mu 0 3 257 258 193
+		f 3 -396 -400 -390
+		mu 0 3 259 260 200
+		f 3 -246 -244 -398
+		mu 0 3 198 101 199
+		f 4 -5 -9 -13 -1
+		mu 0 4 1 2 261 262
+		f 4 -21 -25 -7 -17
+		mu 0 4 263 11 201 264
+		f 4 -33 -37 -23 -29
+		mu 0 4 265 16 202 266
+		f 4 -45 -49 -35 -41
+		mu 0 4 267 21 203 268
+		f 4 -57 -61 -47 -53
+		mu 0 4 269 26 204 270
+		f 4 -69 -73 -59 -65
+		mu 0 4 271 31 205 272
+		f 4 -81 -85 -71 -77
+		mu 0 4 273 36 206 274
+		f 4 -93 -97 -83 -89
+		mu 0 4 275 41 207 276
+		f 4 -105 -109 -95 -101
+		mu 0 4 277 46 208 278
+		f 4 -117 -121 -107 -113
+		mu 0 4 279 51 209 280
+		f 4 -129 -133 -119 -125
+		mu 0 4 281 56 210 282
+		f 4 -141 -145 -131 -137
+		mu 0 4 283 61 211 284
+		f 4 -153 -157 -143 -149
+		mu 0 4 285 66 212 286
+		f 4 -165 -169 -155 -161
+		mu 0 4 287 71 213 288
+		f 4 -177 -181 -167 -173
+		mu 0 4 289 76 214 290
+		f 4 -189 -193 -179 -185
+		mu 0 4 291 81 215 292
+		f 4 -201 -205 -191 -197
+		mu 0 4 293 86 216 294
+		f 4 -213 -217 -203 -209
+		mu 0 4 295 91 217 296
+		f 4 -225 -229 -215 -221
+		mu 0 4 297 96 218 298
+		f 4 -15 -237 -227 -233
+		mu 0 4 299 100 219 300
+		f 4 -245 -11 -249 -241
+		mu 0 4 301 3 105 302
+		f 4 -251 -27 -257 -253
+		mu 0 4 107 106 110 303
+		f 4 -259 -39 -265 -261
+		mu 0 4 112 111 115 304
+		f 4 -267 -51 -273 -269
+		mu 0 4 117 116 120 305
+		f 4 -275 -63 -281 -277
+		mu 0 4 122 121 125 306
+		f 4 -283 -75 -289 -285
+		mu 0 4 127 126 130 307
+		f 4 -291 -87 -297 -293
+		mu 0 4 132 131 135 308
+		f 4 -299 -99 -305 -301
+		mu 0 4 137 136 140 309
+		f 4 -307 -111 -313 -309
+		mu 0 4 142 141 145 310
+		f 4 -315 -123 -321 -317
+		mu 0 4 147 146 150 311
+		f 4 -323 -135 -329 -325
+		mu 0 4 152 151 155 312
+		f 4 -331 -147 -337 -333
+		mu 0 4 157 156 160 313
+		f 4 -339 -159 -345 -341
+		mu 0 4 162 161 165 314
+		f 4 -347 -171 -353 -349
+		mu 0 4 167 166 170 315
+		f 4 -355 -183 -361 -357
+		mu 0 4 172 171 175 316
+		f 4 -363 -195 -369 -365
+		mu 0 4 177 176 180 317
+		f 4 -371 -207 -377 -373
+		mu 0 4 182 181 185 318
+		f 4 -379 -219 -385 -381
+		mu 0 4 187 186 190 319
+		f 4 -387 -231 -393 -389
+		mu 0 4 192 191 195 320
+		f 4 -395 -239 -247 -397
+		mu 0 4 197 196 104 321
+		f 20 -223 -211 -199 -187 -175 -163 -151 -139 -127 -115 -103 -91 -79 -67 -55 -43 -31
+		 -19 -3 -235
+		mu 0 20 98 94 89 84 79 74 69 64 59 54 49 44 39 34 29 24 19 14 9 99
+		f 20 -243 -255 -263 -271 -279 -287 -295 -303 -311 -319 -327 -335 -343 -351 -359 -367
+		 -375 -383 -391 -399
+		mu 0 20 199 108 113 118 123 128 133 138 143 148 153 158 163 168 173 178 183 188 193 200
+		f 4 400 401 402 403
+		mu 0 4 322 323 324 325
+		f 4 404 405 406 -402
+		mu 0 4 326 327 328 329
+		f 4 407 408 409 410
+		mu 0 4 330 331 332 333
+		f 4 411 412 413 -409
+		mu 0 4 334 322 335 336
+		f 4 414 415 416 417
+		mu 0 4 327 337 338 339
+		f 4 418 419 420 -416
+		mu 0 4 337 330 340 338
+		f 4 421 422 423 424
+		mu 0 4 341 342 343 344
+		f 4 425 426 427 -423
+		mu 0 4 345 335 346 347
+		f 4 428 429 430 431
+		mu 0 4 333 348 349 350
+		f 4 432 433 434 -430
+		mu 0 4 348 341 351 349
+		f 4 435 436 437 438
+		mu 0 4 339 352 353 354
+		f 4 439 440 441 -437
+		mu 0 4 355 356 357 358
+		f 4 442 443 444 445
+		mu 0 4 356 359 360 361
+		f 4 446 447 448 -444
+		mu 0 4 359 340 350 360
+		f 4 449 450 451 452
+		mu 0 4 361 362 363 364
+		f 4 453 454 455 -451
+		mu 0 4 365 351 366 367
+		f 4 456 457 458 459
+		mu 0 4 354 368 369 328
+		f 4 460 461 462 -458
+		mu 0 4 370 371 372 373
+		f 4 463 464 465 466
+		mu 0 4 371 374 375 376
+		f 4 467 468 469 -465
+		mu 0 4 374 357 364 375
+		f 4 470 471 472 473
+		mu 0 4 376 377 378 379
+		f 4 474 475 476 -472
+		mu 0 4 380 366 344 381
+		f 4 477 478 479 480
+		mu 0 4 325 382 383 346
+		f 4 481 482 483 -479
+		mu 0 4 382 372 379 383
+		f 4 -411 -432 -448 -420
+		mu 0 4 330 333 350 340
+		f 4 -446 -453 -469 -441
+		mu 0 4 356 361 364 357
+		f 4 -467 -474 -483 -462
+		mu 0 4 371 376 379 372
+		f 4 -481 -427 -413 -404
+		mu 0 4 325 346 335 322
+		f 4 -425 -476 -455 -434
+		mu 0 4 341 344 366 351
+		f 4 -406 -418 -439 -460
+		mu 0 4 328 327 339 354
+		f 4 -415 -405 484 485
+		mu 0 4 337 327 326 384
+		f 4 -401 -412 486 -485
+		mu 0 4 323 322 334 385
+		f 4 -408 -419 -486 -487
+		mu 0 4 331 330 337 384
+		f 4 -414 -426 487 488
+		mu 0 4 336 335 345 386
+		f 4 -422 -433 489 -488
+		mu 0 4 342 341 348 387
+		f 4 -429 -410 -489 -490
+		mu 0 4 348 333 332 387
+		f 4 -443 -440 490 491
+		mu 0 4 359 356 355 388
+		f 4 -436 -417 492 -491
+		mu 0 4 352 339 338 388
+		f 4 -421 -447 -492 -493
+		mu 0 4 338 340 359 388
+		f 4 -435 -454 493 494
+		mu 0 4 349 351 365 389
+		f 4 -450 -445 495 -494
+		mu 0 4 362 361 360 389
+		f 4 -449 -431 -495 -496
+		mu 0 4 360 350 349 389
+		f 4 -464 -461 496 497
+		mu 0 4 374 371 370 390
+		f 4 -457 -438 498 -497
+		mu 0 4 368 354 353 391
+		f 4 -442 -468 -498 -499
+		mu 0 4 358 357 374 390
+		f 4 -456 -475 499 500
+		mu 0 4 367 366 380 392
+		f 4 -471 -466 501 -500
+		mu 0 4 377 376 375 393
+		f 4 -470 -452 -501 -502
+		mu 0 4 375 364 363 393
+		f 4 -478 -403 502 503
+		mu 0 4 382 325 324 394
+		f 4 -407 -459 504 -503
+		mu 0 4 329 328 369 395
+		f 4 -463 -482 -504 -505
+		mu 0 4 373 372 382 394
+		f 4 -477 -424 505 506
+		mu 0 4 381 344 343 396
+		f 4 -428 -480 507 -506
+		mu 0 4 347 346 383 397
+		f 4 -484 -473 -507 -508
+		mu 0 4 383 379 378 397;
+	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
+	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
+	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
+	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "B14E124A-46EC-2E0A-6B4B-7DBAF4BC3DFC";
-	setAttr -s 3 ".lnk";
-	setAttr -s 3 ".slnk";
+	rename -uid "AFE2D735-4716-CC67-3449-35AB459EDB2F";
+	setAttr -s 13 ".lnk";
+	setAttr -s 13 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "AE14E191-4343-1C65-34FE-4481DD2D638E";
+	rename -uid "D8EAF814-4304-ED55-4B84-B983360BE201";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "D898E0D9-4F5F-D1D6-C0F0-D78F7C31224E";
+	rename -uid "61039D5E-4F4F-40D6-C950-4486F1F8B358";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "C8A15DB1-419C-A292-7041-488D35499F11";
+	rename -uid "B895831E-4FF3-9CDD-B58D-ABB31509B978";
 	setAttr -s 3 ".dli[1:2]"  4 2;
 	setAttr -s 3 ".dli";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "ABF0E0D5-404A-DF15-4B3D-39ACA29BFE2E";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "BC923C75-4A46-78A2-7DB6-779B3526E9C1";
+	rename -uid "8663FE3B-4B1A-0485-6F78-A8B8926B5AAB";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "91F53981-492E-047C-6B50-3C9E14CC7240";
 	setAttr ".g" yes;
@@ -27014,33 +33615,9 @@ createNode materialInfo -n "GenericMeshMain:materialInfo1";
 createNode shadingEngine -n "GenericMeshMain:lambert1SG";
 	rename -uid "695D1536-4049-3D52-63E3-238E12073837";
 	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
 	setAttr ".ro" yes;
-createNode polyCube -n "pasted__polyCube5";
-	rename -uid "A163B694-4B4E-7300-ADAE-5D8F331FD1E3";
-	setAttr ".cuv" 4;
-createNode polyCube -n "pasted__polyCube6";
-	rename -uid "85696EBD-44F3-64F6-2454-43A9FFBB7F5A";
-	setAttr ".cuv" 4;
-createNode polyCube -n "pasted__polyCube2";
-	rename -uid "671D9A5A-4919-4E01-4BCC-0AAED3E582EB";
-	setAttr ".cuv" 4;
-createNode polySphere -n "pasted__polySphere1";
-	rename -uid "FFC6FC6B-446C-75B8-3E00-05982211ADB8";
-createNode polyCube -n "pasted__polyCube8";
-	rename -uid "6D9F91D9-45A5-E14E-C130-27A6B3494D55";
-	setAttr ".cuv" 4;
-createNode polyCube -n "pasted__polyCube1";
-	rename -uid "5CCCDC98-468B-EDE9-8E9A-EFA8220C47A5";
-	setAttr ".cuv" 4;
-createNode polyCube -n "pasted__polyCube3";
-	rename -uid "CD489A17-4943-3F36-DB29-528DB09AFD39";
-	setAttr ".cuv" 4;
-createNode polyCube -n "pasted__polyCube4";
-	rename -uid "71DDB563-4F78-61AC-6E1F-EB8D8F25C63D";
-	setAttr ".cuv" 4;
-createNode polyCube -n "pasted__polyCube9";
-	rename -uid "DC8C7705-4B31-DDAE-8B16-D0AAC0BE6567";
-	setAttr ".cuv" 4;
+	setAttr -s 2 ".gn";
 createNode script -n "uiConfigurationScriptNode";
 	rename -uid "02B47C54-4D3E-3F9F-D68B-F1977AFF0F13";
 	setAttr ".b" -type "string" (
@@ -27065,7 +33642,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"graphEditor\" (localizedPanelLabel(\"Graph Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Graph Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n"
 		+ "                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 1\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 1\n                -doNotSelectNewObjects 0\n"
 		+ "                -dropIsParent 1\n                -transmitFilters 1\n                -setFilter \"0\" \n                -showSetMembers 0\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 1\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n"
-		+ "\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n                -resultSamples 1\n                -resultScreenSamples 0\n                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n                -limitToSelectedCurves 0\n                -constrainDrag 0\n                -valueLinesToggle 0\n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n"
+		+ "\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n                -resultSamples 1\n                -resultScreenSamples 0\n                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n                -limitToSelectedCurves 0\n                -constrainDrag 0\n                -valueLinesToggle 0\n                -outliner \"graphEditor1OutlineEd\" \n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dope Sheet\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n"
 		+ "                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n"
 		+ "                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
@@ -27189,6 +33766,549 @@ createNode polyBevel3 -n "polyBevel1";
 	setAttr ".sa" 30;
 createNode polySphere -n "polySphere2";
 	rename -uid "A03160D9-4BEB-8F51-47E4-27AC03EF4C75";
+createNode polySplit -n "polySplit1";
+	rename -uid "9509BA73-4DB5-0ACE-D696-3B8F7B9425EC";
+	setAttr -s 21 ".e[0:20]"  0.40725899 0.40725899 0.40725899 0.40725899
+		 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899
+		 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899 0.40725899
+		 0.40725899;
+	setAttr -s 21 ".d[0:20]"  -2147483608 -2147483589 -2147483590 -2147483591 -2147483592 -2147483593 
+		-2147483594 -2147483595 -2147483596 -2147483597 -2147483598 -2147483599 -2147483600 -2147483601 -2147483602 -2147483603 -2147483604 -2147483605 
+		-2147483606 -2147483607 -2147483608;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit2";
+	rename -uid "B0CE7F80-40FF-1053-1A81-0FAD17ACB704";
+	setAttr -s 21 ".e[0:20]"  0.222854 0.222854 0.222854 0.222854 0.222854
+		 0.222854 0.222854 0.222854 0.222854 0.222854 0.222854 0.222854 0.222854 0.222854
+		 0.222854 0.222854 0.222854 0.222854 0.222854 0.222854 0.222854;
+	setAttr -s 21 ".d[0:20]"  -2147483548 -2147483547 -2147483546 -2147483545 -2147483544 -2147483543 
+		-2147483542 -2147483541 -2147483540 -2147483539 -2147483538 -2147483537 -2147483536 -2147483535 -2147483534 -2147483533 -2147483532 -2147483531 
+		-2147483530 -2147483529 -2147483548;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit3";
+	rename -uid "E5C6C60C-4370-A7D9-3B6E-BE93A9569B3C";
+	setAttr -s 21 ".e[0:20]"  0.748631 0.748631 0.748631 0.748631 0.748631
+		 0.748631 0.748631 0.748631 0.748631 0.748631 0.748631 0.748631 0.748631 0.748631
+		 0.748631 0.748631 0.748631 0.748631 0.748631 0.748631 0.748631;
+	setAttr -s 21 ".d[0:20]"  -2147483608 -2147483589 -2147483590 -2147483591 -2147483592 -2147483593 
+		-2147483594 -2147483595 -2147483596 -2147483597 -2147483598 -2147483599 -2147483600 -2147483601 -2147483602 -2147483603 -2147483604 -2147483605 
+		-2147483606 -2147483607 -2147483608;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyBevel3 -n "polyBevel2";
+	rename -uid "0E4ECBFD-459E-3BC1-92E3-2DB7788FB71F";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 20 "e[442]" "e[447]" "e[451]" "e[455]" "e[459]" "e[463]" "e[467]" "e[471]" "e[475]" "e[479]" "e[483]" "e[487]" "e[491]" "e[495]" "e[499]" "e[503]" "e[507]" "e[511]" "e[515]" "e[518]";
+	setAttr ".ix" -type "matrix" 0.79937339529702256 0 0 0 0 1.1125715312430302 0 0 0 0 0.98682349209836961 0
+		 -4.1971605868360768 11.288030001496704 -0.66087565863655673 1;
+	setAttr ".ws" yes;
+	setAttr ".oaf" yes;
+	setAttr ".sg" 2;
+	setAttr ".at" 180;
+	setAttr ".sn" yes;
+	setAttr ".mv" yes;
+	setAttr ".mvt" 0.0001;
+	setAttr ".sa" 30;
+createNode polyExtrudeFace -n "polyExtrudeFace2";
+	rename -uid "A64A5BB1-4518-B8A3-4FB2-C684A1DCF8C0";
+	setAttr ".ics" -type "componentList" 22 "f[0:19]" "f[420]" "f[422:441]" "f[462]" "f[464]" "f[466]" "f[468]" "f[470]" "f[472]" "f[474]" "f[476]" "f[478]" "f[480]" "f[482]" "f[484]" "f[486]" "f[488]" "f[490]" "f[492]" "f[494]" "f[496]" "f[499]";
+	setAttr ".ix" -type "matrix" 0.79937339529702256 0 0 0 0 1.1125715312430302 0 0 0 0 0.98682349209836961 0
+		 -4.1971605868360768 11.288030001496704 -0.66087565863655673 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -4.1971612 11.306006 -0.6608758 ;
+	setAttr ".rs" 43348;
+	setAttr ".c[0]"  0 1 1;
+	setAttr ".cbn" -type "double3" -5.1599640712352537 11.127362337264444 -1.8111289454865263 ;
+	setAttr ".cbx" -type "double3" -3.2343578647787763 11.484649636558585 0.48937739293635785 ;
+createNode polyCube -n "polyCube1";
+	rename -uid "DB651E31-4FFD-114E-DFF4-FE9C1FE3FD4E";
+	setAttr ".cuv" 4;
+createNode polySplit -n "polySplit4";
+	rename -uid "919CA783-4C56-46DB-9DAF-FBB6CE03E0B8";
+	setAttr -s 5 ".e[0:4]"  0.52212298 0.47787699 0.47787699 0.52212298
+		 0.52212298;
+	setAttr -s 5 ".d[0:4]"  -2147483644 -2147483640 -2147483639 -2147483643 -2147483644;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit5";
+	rename -uid "7827A85E-4A0B-BD72-69BB-44847ECFD6E2";
+	setAttr -s 5 ".e[0:4]"  0.76548898 0.234511 0.234511 0.76548898 0.76548898;
+	setAttr -s 5 ".d[0:4]"  -2147483640 -2147483636 -2147483633 -2147483639 -2147483640;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit6";
+	rename -uid "883A3281-4D98-6D59-FE62-F5869992AFF6";
+	setAttr -s 5 ".e[0:4]"  0.64491099 0.35508901 0.35508901 0.64491099
+		 0.64491099;
+	setAttr -s 5 ".d[0:4]"  -2147483640 -2147483627 -2147483626 -2147483639 -2147483640;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit7";
+	rename -uid "2A1C608D-454D-0B93-3A4C-E48DBA559FEC";
+	setAttr -s 5 ".e[0:4]"  0.56027198 0.43972799 0.43972799 0.56027198
+		 0.56027198;
+	setAttr -s 5 ".d[0:4]"  -2147483640 -2147483619 -2147483618 -2147483639 -2147483640;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyCube -n "polyCube2";
+	rename -uid "83D2F692-47F0-1E01-0182-CDA1CFF02612";
+	setAttr ".cuv" 4;
+createNode polyBevel3 -n "polyBevel3";
+	rename -uid "47D67083-4696-84F2-4E79-DEA4415A0E26";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[*]";
+	setAttr ".ix" -type "matrix" 0.14724918116371818 0 0 0 0 0.13894851532016003 0 0
+		 0 0 0.25100743421798738 0 -3.512321444678236 12.193658177241485 -0.61697355482496608 1;
+	setAttr ".ws" yes;
+	setAttr ".oaf" yes;
+	setAttr ".at" 180;
+	setAttr ".sn" yes;
+	setAttr ".mv" yes;
+	setAttr ".mvt" 0.0001;
+	setAttr ".sa" 30;
+createNode polyBevel3 -n "polyBevel4";
+	rename -uid "57A94BEF-432B-AD54-50E0-A6BF590EB0A5";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[*]";
+	setAttr ".ix" -type "matrix" 0.1869871955404242 0 0 0 0 0.59908755264196234 0 0 0 0 0.45320292966496978 0
+		 -3.3173734794910916 11.886931449634739 -0.62924025573654163 1;
+	setAttr ".ws" yes;
+	setAttr ".oaf" yes;
+	setAttr ".at" 180;
+	setAttr ".sn" yes;
+	setAttr ".mv" yes;
+	setAttr ".mvt" 0.0001;
+	setAttr ".sa" 30;
+createNode polyTweak -n "polyTweak2";
+	rename -uid "65A19C58-4323-DCA9-EC79-FE849C884CFD";
+	setAttr ".uopa" yes;
+	setAttr -s 21 ".tk";
+	setAttr ".tk[2]" -type "float3" -0.82521081 0 0 ;
+	setAttr ".tk[3]" -type "float3" -0.82521081 0 0 ;
+	setAttr ".tk[4]" -type "float3" -0.82521081 0 0 ;
+	setAttr ".tk[5]" -type "float3" -0.82521081 0 0 ;
+	setAttr ".tk[8]" -type "float3" -0.10730976 0 0 ;
+	setAttr ".tk[9]" -type "float3" -0.10730976 0 0 ;
+	setAttr ".tk[10]" -type "float3" -0.10730976 0 0 ;
+	setAttr ".tk[11]" -type "float3" -0.10730976 0 0 ;
+	setAttr ".tk[12]" -type "float3" -0.3717438 0 0 ;
+	setAttr ".tk[13]" -type "float3" -0.3717438 0 0 ;
+	setAttr ".tk[14]" -type "float3" -0.3717438 0 0 ;
+	setAttr ".tk[15]" -type "float3" -0.3717438 0 0 ;
+	setAttr ".tk[16]" -type "float3" -0.55825359 0 0 ;
+	setAttr ".tk[17]" -type "float3" -0.55825359 0 0 ;
+	setAttr ".tk[18]" -type "float3" -0.55825359 0 0 ;
+	setAttr ".tk[19]" -type "float3" -0.55825359 0 0 ;
+	setAttr ".tk[20]" -type "float3" -0.68215257 0 0 ;
+	setAttr ".tk[21]" -type "float3" -0.68215257 0 0 ;
+	setAttr ".tk[22]" -type "float3" -0.68215257 0 0 ;
+	setAttr ".tk[23]" -type "float3" -0.68215257 0 0 ;
+createNode polyCylinder -n "polyCylinder2";
+	rename -uid "08C034CD-4748-6612-5D15-03B815A55DEC";
+	setAttr ".sc" 1;
+	setAttr ".cuv" 3;
+createNode polySphere -n "polySphere3";
+	rename -uid "A8D1C198-4F91-7E85-AFB1-13AFD347F155";
+createNode polySphere -n "polySphere4";
+	rename -uid "79795BF6-495F-2E1C-3710-5F8AFDDB414E";
+createNode polyExtrudeFace -n "polyExtrudeFace3";
+	rename -uid "3EDF8AAF-4E3C-77E7-4CBE-4D9D7489C92E";
+	setAttr ".ics" -type "componentList" 7 "f[7]" "f[26]" "f[66:67]" "f[106:107]" "f[113:114]" "f[149:150]" "f[165:166]";
+	setAttr ".ix" -type "matrix" 2.2915197958508076 0 0 0 0 2.4606362103073405 0 0 0 0 2.0877599216900213 0
+		 -4.2059367799109797 9.1995016367816032 -0.56190210208560654 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -4.0531468 9.1717482 0.04610594 ;
+	setAttr ".rs" 63352;
+	setAttr ".c[0]"  0 1 1;
+	setAttr ".cbn" -type "double3" -4.415307312806374 7.9589259039075362 -0.33989147277207055 ;
+	setAttr ".cbx" -type "double3" -3.6909862437122856 10.384569962344377 0.4321033511668414 ;
+createNode polyTweak -n "polyTweak3";
+	rename -uid "51D721D3-4A68-10DC-608B-F798E3E0C5A2";
+	setAttr ".uopa" yes;
+	setAttr -s 226 ".tk";
+	setAttr ".tk[0:165]" -type "float3"  0 -0.050867036 0 -0.03986039 -0.047073372
+		 0.071048334 -0.00021724496 -0.047139652 0.039756708 0.0060171261 -0.047053821 0.040906411
+		 -0.04097037 -0.046854205 0.072473541 -0.084704578 -0.050821006 -3.7252903e-09 0 0.0026909821
+		 0 0 0.0053022131 0 0 0.00039846823 0 0 0.00040223077 0 -0.084704578 0.0053022131
+		 1.3969839e-09 -0.084704578 0.0026935861 1.1175871e-08 0 0.0001644711 0 0 0.032737233
+		 -0.098716751 0 0.029107293 -0.098716751 -0.084704578 0.029107293 -0.098716706 -0.084704578
+		 0.032737233 -0.098716743 0 0.00016502617 0 -0.052812457 -0.047137626 -0.073974177
+		 0 -0.050860561 0 -0.082356922 -0.046987891 -0.055062555 0.082356937 -0.046938069
+		 -0.054896191 -0.084704578 -0.050850727 9.3132257e-10 -0.026976397 -0.047127083 -0.073941648
+		 0 -0.031907335 0 0.056500457 -0.031845912 0 0.056500457 -0.042584099 0 0 -0.042597078
+		 0 -0.084704578 -0.042567499 -1.6763806e-08 -0.05545865 -0.04261414 0 -0.05545865
+		 -0.031828463 0 -0.084704578 -0.031904116 2.9802322e-08 0 0.014118665 -0.098716751
+		 0 -0.013350388 0 0 -0.0025750049 0 0 0.024808045 -0.098716751 0 -0.013362041 0 -0.084704578
+		 0.014110819 -0.098716736 -0.084704578 0.024806764 -0.098716795 0 -0.0025736303 0
+		 0 -0.014119862 0 0 -0.0037147985 0 0 -0.0026808851 0 0.056500457 -0.013441568 0 0
+		 -0.042400889 0 0 -0.042554669 0 0 -0.031798013 0 0 -0.031744286 0 0 -0.042553425
+		 0 -0.084704578 -0.042422958 -1.8626451e-09 -0.084704578 -0.031750694 0 0 -0.031803086
+		 0 -0.05545865 -0.013435258 0 0 -0.0026585856 0 -0.084704578 -0.0036991597 1.3969839e-08
+		 -0.084704578 -0.014116509 -7.8231096e-08 0 -0.042475395 0 -0.027445797 -0.045115627
+		 -0.038609929 -0.049817614 -0.049327411 -0.06059619 -0.081785351 -0.047219507 -0.074239708
+		 -0.03352426 -0.049316131 -0.060424097 -0.084704578 -0.05141075 -1.5832484e-08 0.080268934
+		 -0.046854444 -0.073105164 -0.05607903 -0.045122378 -0.038598537 0 -0.04248631 -5.5879354e-09
+		 0.04282707 -0.045084193 -0.02837396 0 -0.038312554 0 -0.084704578 -0.042578772 1.4901161e-08
+		 -0.084704578 -0.038314544 1.8626451e-09 -0.084704578 -0.031916671 3.3527613e-08 0.056500457
+		 -0.031879149 0 0 -0.022958418 0 0.056500457 -0.013782231 0 0.056500457 -0.022669716
+		 0 0.056500457 -0.038306288 0 0 -0.031821407 0 0 -0.038282402 0 0 -0.042580925 0 -0.05545865
+		 -0.038322009 0 0 -0.042598739 0 0 -0.038288265 0 0 -0.031813748 0 -0.055458635 -0.031866647
+		 -1.4901161e-08 -0.05545865 -0.022653563 0 -0.055458635 -0.013775347 -1.4901161e-08
+		 -0.084704578 -0.022955438 -4.2840838e-08 0 0.020563308 -0.098716751 -0.084704578
+		 0.024756651 -0.098716766 -0.084704578 0.020558197 -0.098716706 -0.084704578 0.014077933
+		 -0.098716915 0 0.014231452 -0.098716751 0 -0.022667563 0 0 -0.031768113 0 0 -0.022603033
+		 0 0 -0.0066930079 0 0 -0.01332104 0 0 -0.0068253339 0 0 -0.0025159516 0 0 -0.0066986927
+		 0 0 -0.0025037103 0 0 -0.0068114572 0 0 -0.013323648 0 0 0.01421889 -0.098716751
+		 0 -0.022612257 0 0 -0.031777039 -3.7252903e-09 -0.084704578 -0.022673396 -3.7252903e-09
+		 0 -0.0080457199 0 -0.084704578 -0.014231315 2.2351742e-08 -0.084704578 -0.0080352891
+		 -3.9115548e-08 -0.084704578 -0.0038806149 2.2351742e-08 0 -0.038132921 0 -0.084704578
+		 -0.031739131 -1.8626451e-08 -0.084704578 -0.038149811 5.5879354e-09 -0.084704578
+		 -0.042388953 -2.0489097e-08 0.010171978 -0.049313158 0.037216071 -0.078032464 -0.047105975
+		 -0.0086019943 -0.071909852 -0.04920809 -0.045520246 0 -0.051386185 0 -0.036624752
+		 -0.049265869 0.059506133 -0.084704578 -0.051366277 -9.3132257e-09 -0.04411795 -0.049109824
+		 0.060772505 -0.082899928 -0.046989739 0.074239194 0.0085236328 -0.046986945 0.063508965
+		 -0.021039313 -0.04518389 0.037201539 0.056500457 -0.042594172 0 0.025819272 -0.045212604
+		 0.020400353 -0.0055727176 -0.049241312 0.038411334 -0.084704578 -0.051376812 9.3132257e-10
+		 0.07024578 -0.04917255 -0.04515969 0.07991305 -0.047054708 -0.0079994155 -0.0025809712
+		 -0.04678487 0.06514243 -0.022589089 -0.045184754 0.020838477 -0.055458635 -0.042591505
+		 -7.4505806e-09 -0.063367397 -0.045043737 0.037787728 0 0.0013932586 0 0 -0.00086809555
+		 0 0 -0.0031976947 0 0 -0.00010589557 0 0 0.0045858175 0 -0.084704578 0.0031246506
+		 -4.6566129e-09 -0.084704578 0.0045858175 1.1734664e-07 -0.084704578 0.00610153 -1.3038516e-08
+		 0 0.0029042438 0 0 0.033228137 -0.098716751 0 0.030384755 -0.098716751 0 4.3864828e-05
+		 0 3.7252903e-09 0.0013971329 -9.3132257e-09 -0.084704578 -9.5464755e-05 -1.8626451e-09
+		 3.7252903e-09 -0.0031744414 -1.3038516e-08 0 -0.0008530342 0 0 0.0029042438 9.3132257e-10
+		 0 4.6100002e-05 0 0 0.030384755 -0.098716803 -0.084704578 0.033228137 -0.098716706
+		 0 0.028286142 -0.098716751 0 0.027303731 -0.098716751 0 0.024960659 -0.098716751
+		 0 -0.00094051147 0 0 0.031275664 -0.098716751 -0.084704578 0.033521395 -0.09871684
+		 -0.084704578 0.031275664 -0.098716736 -0.084704578 0.029381016 -0.098716728 0 0.028286142
+		 -0.098716706 0 -0.00093827257 0 0 0.024958681 -0.098716721 -0.084704578 0.027303731
+		 -0.098716706;
+	setAttr ".tk[166:225]" -0.078121424 -0.04688739 -0.073120371 -0.04282707 -0.045113288
+		 -0.028399326 -0.066010304 -0.049463071 -0.0044892021 -0.082741037 -0.049383439 0.060783945
+		 0.03087195 -0.045221128 0.032658096 0.066429645 -0.049425617 -0.0037433074 -0.028304758
+		 -0.045112088 0.033307217 0 -0.00048447074 0 -0.084704578 0.0050725937 -8.0093741e-08
+		 0 0.03050649 -0.098716751 3.7252903e-09 -0.00046896981 -7.4505806e-09 0 0.03050649
+		 -0.098716751 0 0.027023684 -0.098716751 -0.084704578 0.031679533 -0.098716825 0 0.027023684
+		 -0.098716736 -0.040127628 -0.045104481 -0.037416477 -0.083805613 -0.049561329 -0.059475727
+		 0.040490668 -0.045092545 -0.037425667 -0.084704578 -0.038313307 -2.9802322e-08 0.056500457
+		 -0.022816641 0 0 -0.038306549 0 0 -0.038317032 0 -0.055458635 -0.022804623 -1.4901161e-08
+		 -0.084704578 0.020488638 -0.098716766 0 -0.022632329 0 0 -0.0066211917 0 0 -0.0066169971
+		 0 0 -0.022643102 3.7252903e-09 -0.084704578 -0.0082444493 -1.8626451e-09 -0.084704578
+		 -0.038117513 -1.1175871e-08 -0.084741756 -0.045096219 0.038998507 -0.084704578 0.034135345
+		 -0.098716743 -0.083978586 -0.045125835 -0.038998634 -0.084704578 -0.052027225 -1.4901161e-08
+		 0.042140443 -0.045145191 -0.0043372447 -0.041051682 -0.045162998 -0.0045395847 0
+		 -0.0010137991 0 -0.084704578 0.027397079 -0.098716736 0 -0.0010048472 0 -0.084704578
+		 2.4664681e-05 3.0995579e-09 0 -0.022607004 0 -0.084704578 -0.022681398 -1.4901161e-08
+		 0 -0.022602594 0 -0.084704578 -0.023005692 -1.2293458e-07 0.014023623 -0.048688471
+		 0.057413176 -0.0086820722 -0.048513658 0.058998425 0 0.0031255074 0 3.7252903e-09
+		 0.0031255037 -5.5879354e-09 0 0.030064059 -0.098716751 0 0.030064059 -0.098716766
+		 -0.07240925 -0.048618071 -0.063694701 0.072466239 -0.048588112 -0.063531913 0.056500457
+		 -0.038309261 0 -0.055458635 -0.038319312 -7.4505806e-09 0 0.020781046 -0.098716751
+		 0 0.020773148 -0.098716751 0 -0.0074364296 0 0 -0.038206205 0 0 -0.038219623 0 3.7252903e-09
+		 -0.007420925 -3.7252903e-09;
+createNode polySplit -n "polySplit8";
+	rename -uid "C4CC3431-4C3E-057E-8316-FE8B65C843DF";
+	setAttr -s 33 ".e[0:32]"  0.148048 0.85195202 0.85195202 0.85195202
+		 0.148048 0.85195202 0.85195202 0.85195202 0.148048 0.85195202 0.85195202 0.85195202
+		 0.148048 0.85195202 0.85195202 0.85195202 0.148048 0.85195202 0.85195202 0.85195202
+		 0.148048 0.85195202 0.85195202 0.85195202 0.148048 0.85195202 0.85195202 0.85195202
+		 0.148048 0.85195202 0.85195202 0.85195202 0.148048;
+	setAttr -s 33 ".d[0:32]"  -2147483637 -2147483423 -2147483204 -2147483166 -2147483191 -2147483188 
+		-2147483183 -2147483152 -2147483178 -2147483175 -2147483170 -2147483159 -2147483199 -2147483196 -2147483596 -2147483315 -2147483559 -2147483383 
+		-2147483556 -2147483291 -2147483481 -2147483344 -2147483478 -2147483276 -2147483435 -2147483321 -2147483432 -2147483311 -2147483535 -2147483371 
+		-2147483532 -2147483307 -2147483637;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyCube -n "polyCube3";
+	rename -uid "C67C26EB-499A-0C3D-526C-0DB7EE5E3FAE";
+	setAttr ".cuv" 4;
+createNode polyBevel3 -n "polyBevel5";
+	rename -uid "93137B12-4FDB-04F1-2E26-F280E0B1CC49";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[*]";
+	setAttr ".ix" -type "matrix" 0.63410252062963135 0.0019639732536329705 0.012498614731265678 0
+		 5.4698804987774712e-19 0.24919596382171866 -0.039157476118922209 0 -0.0015754374112473932 0.012256862361728987 0.078001978993360907 0
+		 -4.307215023943078 9.5583845478349865 0.37185501895856432 1;
+	setAttr ".ws" yes;
+	setAttr ".oaf" yes;
+	setAttr ".f" 0.7;
+	setAttr ".sg" 2;
+	setAttr ".at" 180;
+	setAttr ".sn" yes;
+	setAttr ".mv" yes;
+	setAttr ".mvt" 0.0001;
+	setAttr ".sa" 30;
+createNode polyCylinder -n "polyCylinder3";
+	rename -uid "E8DB22F5-4A3E-75AB-B332-85990B240E1E";
+	setAttr ".sc" 1;
+	setAttr ".cuv" 3;
+createNode polyBevel3 -n "polyBevel6";
+	rename -uid "C6A89FEE-4762-E359-F069-D9A0F531948C";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[*]";
+	setAttr ".ix" -type "matrix" 0 0.052246130508982649 -0.0078494523011608322 0 0 0.0032393414871237525 0.021561129567524172 0
+		 0.052832490520416012 0 0 0 -4.1869812752392974 9.5744202722162601 0.43959314885872525 1;
+	setAttr ".ws" yes;
+	setAttr ".oaf" yes;
+	setAttr ".at" 180;
+	setAttr ".sn" yes;
+	setAttr ".mv" yes;
+	setAttr ".mvt" 0.0001;
+	setAttr ".sa" 30;
+createNode polySplit -n "polySplit9";
+	rename -uid "8578C530-49B3-78F9-E82B-5FBA1B4E3239";
+	setAttr -s 41 ".e[0:40]"  0.33650601 0.66349399 0.33650601 0.66349399
+		 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399
+		 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399
+		 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399
+		 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601 0.66349399
+		 0.33650601 0.66349399 0.33650601 0.66349399 0.33650601;
+	setAttr -s 41 ".d[0:40]"  -2147483487 -2147483047 -2147483375 -2147483051 -2147483381 -2147483055 
+		-2147483387 -2147483059 -2147483393 -2147483063 -2147483399 -2147483067 -2147483405 -2147483071 -2147483411 -2147483075 -2147483417 -2147483079 
+		-2147483423 -2147483083 -2147483429 -2147483087 -2147483435 -2147483091 -2147483441 -2147483095 -2147483447 -2147483099 -2147483453 -2147483103 
+		-2147483459 -2147483107 -2147483465 -2147483111 -2147483471 -2147483115 -2147483477 -2147483119 -2147483485 -2147483123 -2147483487;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polySplit -n "polySplit10";
+	rename -uid "F349A212-4986-B7B5-9FB5-0C938486EE6E";
+	setAttr -s 41 ".e[0:40]"  0.32544199 0.67455798 0.32544199 0.67455798
+		 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798
+		 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798
+		 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798
+		 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199 0.67455798
+		 0.32544199 0.67455798 0.32544199 0.67455798 0.32544199;
+	setAttr -s 41 ".d[0:40]"  -2147483487 -2147483047 -2147483375 -2147483051 -2147483381 -2147483055 
+		-2147483387 -2147483059 -2147483393 -2147483063 -2147483399 -2147483067 -2147483405 -2147483071 -2147483411 -2147483075 -2147483417 -2147483079 
+		-2147483423 -2147483083 -2147483429 -2147483087 -2147483435 -2147483091 -2147483441 -2147483095 -2147483447 -2147483099 -2147483453 -2147483103 
+		-2147483459 -2147483107 -2147483465 -2147483111 -2147483471 -2147483115 -2147483477 -2147483119 -2147483485 -2147483123 -2147483487;
+	setAttr ".sma" 180;
+	setAttr ".m2015" yes;
+createNode polyExtrudeFace -n "polyExtrudeFace4";
+	rename -uid "3011B022-4792-0383-59EF-8A8AB3CBCD56";
+	setAttr ".ics" -type "componentList" 6 "f[0:15]" "f[45:46]" "f[48:79]" "f[200:215]" "f[245:246]" "f[248:279]";
+	setAttr ".ix" -type "matrix" 1.0340129785911201 0.089113826576162986 -0.22864214611112341 0
+		 -0.098990896924593813 0.98802770274206542 -0.062591009886905705 0 0.22144645953756587 0.087797221733504488 1.0356903293815107 0
+		 -3.1755502168850529 3.9547558884110012 -0.60761390347620892 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -2.9522884 4.2378249 -0.74620134 ;
+	setAttr ".rs" 53106;
+	setAttr ".lt" -type "double3" -4.7878367936959876e-16 3.1225022567582528e-17 0.099936754391518681 ;
+	setAttr ".c[0]"  0 1 1;
+	setAttr ".cbn" -type "double3" -4.1162878908317033 1.7604234537374852 -2.2023768963483343 ;
+	setAttr ".cbx" -type "double3" -1.4117859765427272 6.6537131115280275 1.006141972783458 ;
+createNode polyExtrudeFace -n "polyExtrudeFace5";
+	rename -uid "46717C56-4C22-20F2-7B8B-BB9D60FE42F9";
+	setAttr ".ics" -type "componentList" 4 "f[32:35]" "f[228:229]" "f[232:233]" "f[236:237]";
+	setAttr ".ix" -type "matrix" 1.0340129785911201 0.089113826576162986 -0.22864214611112341 0
+		 -0.098990896924593813 0.98802770274206542 -0.062591009886905705 0 0.22144645953756587 0.087797221733504488 1.0356903293815107 0
+		 -3.1755502168850529 3.9547558884110012 -0.60761390347620892 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -5.1358833 4.2219024 -0.41391477 ;
+	setAttr ".rs" 40352;
+	setAttr ".lt" -type "double3" -6.5225602696727947e-16 -5.863365348801608e-16 0.10712787806633511 ;
+	setAttr ".c[0]"  0 1 1;
+	setAttr ".cbn" -type "double3" -4.6018839611268518 1.7274053922883881 -1.0953724167164265 ;
+	setAttr ".cbx" -type "double3" -4.3728976442011129 6.0913919437284454 0.14699174694578909 ;
+createNode polyExtrudeFace -n "polyExtrudeFace6";
+	rename -uid "CADECF1F-4E3E-741A-98F5-07B890CBE816";
+	setAttr ".ics" -type "componentList" 8 "f[0:12]" "f[15]" "f[41:42]" "f[44:79]" "f[200:212]" "f[215]" "f[241:242]" "f[244:279]";
+	setAttr ".ix" -type "matrix" -0.87360987087563968 0.039549422172132261 0.60385675592372567 0
+		 0.094233034820001477 0.98787913416440976 0.071627683262478481 0 -0.59672107458526014 0.12008493393400053 -0.87115148668191245 0
+		 -5.0936586881509811 3.9653908646109173 -0.55767855858922732 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -5.1358833 4.2219024 -0.41391477 ;
+	setAttr ".rs" 48500;
+	setAttr ".lt" -type "double3" -6.5225602696727947e-16 -5.863365348801608e-16 0.10712787806633511 ;
+	setAttr ".c[0]"  0 1 1;
+	setAttr ".cbn" -type "double3" -6.7817334401187939 1.7245376506767633 -2.1405076800733545 ;
+	setAttr ".cbx" -type "double3" -4.3096469282131231 6.6754996723761062 0.99338997859214972 ;
+createNode polySmoothFace -n "polySmoothFace3";
+	rename -uid "8DB642BF-4629-9B5E-6BDB-238E4E449346";
+	setAttr ".ics" -type "componentList" 1 "f[*]";
+	setAttr ".sdt" 2;
+	setAttr ".suv" yes;
+	setAttr ".ps" 0.10000000149011612;
+	setAttr ".ro" 1;
+	setAttr ".ma" yes;
+	setAttr ".m08" yes;
+createNode polySmoothFace -n "polySmoothFace4";
+	rename -uid "F2CC19E9-4EF0-FE7A-47D9-3692246D76AA";
+	setAttr ".ics" -type "componentList" 1 "f[*]";
+	setAttr ".sdt" 2;
+	setAttr ".suv" yes;
+	setAttr ".ps" 0.10000000149011612;
+	setAttr ".ro" 1;
+	setAttr ".ma" yes;
+	setAttr ".m08" yes;
+createNode polyUnite -n "polyUnite1";
+	rename -uid "4A5CB368-4C7C-EAB7-623B-F48ADCBA14D4";
+	setAttr -s 2 ".ip";
+	setAttr -s 2 ".im";
+createNode groupId -n "groupId1";
+	rename -uid "6F698621-415A-7AED-3CE0-859651DCD8E4";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId2";
+	rename -uid "D622693C-42E5-E256-D140-2D915A0E6C70";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId3";
+	rename -uid "C84703A3-4BA0-E7A7-5F25-CC9900A1E566";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId4";
+	rename -uid "C87F7231-4708-B113-1B96-169282C1489E";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId6";
+	rename -uid "443B361E-4FDD-E783-0EE8-AF8B6E2EF762";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId8";
+	rename -uid "84B33F5B-474F-1D18-62E6-80B4B7054BD3";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId10";
+	rename -uid "888B062D-4EF6-CB9A-D429-BEBB9E5EF8F2";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId12";
+	rename -uid "A9454F74-49F5-2EAC-5991-AE9235BE0434";
+	setAttr ".ihi" 0;
+createNode lambert -n "lambert2";
+	rename -uid "6E9C4B04-469D-671A-4C90-EB8F6FBD07EE";
+	setAttr ".c" -type "float3" 1 1 0.29500002 ;
+createNode shadingEngine -n "lambert2SG";
+	rename -uid "BBD3284A-408D-B694-55C6-A2A07AC8DEEC";
+	setAttr ".ihi" 0;
+	setAttr -s 7 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo1";
+	rename -uid "8D6E293C-4CC1-0997-033F-3FAC0C64F47A";
+createNode lambert -n "lambert3";
+	rename -uid "1E9F3951-4343-5863-D30F-F2834E98188B";
+	setAttr ".c" -type "float3" 0.12959391 0.022672007 0.208 ;
+createNode shadingEngine -n "lambert3SG";
+	rename -uid "26372FC3-4B81-ECAA-9E15-9FA2AD45E347";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo2";
+	rename -uid "6EB19AA3-4462-F4BA-8F63-5D81A763E45E";
+createNode groupId -n "groupId13";
+	rename -uid "43499155-4DE3-C741-D4D0-CB872A2CC8A3";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts2";
+	rename -uid "94AF4B81-4C04-E94B-C561-D99E811999D0";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 4 "f[386:762]" "f[773:778]" "f[1165:1541]" "f[1552:1557]";
+	setAttr ".irc" -type "componentList" 4 "f[0:385]" "f[763:772]" "f[779:1164]" "f[1542:1551]";
+createNode groupId -n "groupId14";
+	rename -uid "4D18E421-4A9F-3DF8-A53C-23A22A77B302";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId15";
+	rename -uid "EA7274F2-48FF-233A-BCB2-1D8F059DF83A";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts3";
+	rename -uid "603338FA-4BC0-B4A7-F1CA-5ABE83385D01";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 4 "f[0:385]" "f[763:772]" "f[779:1164]" "f[1542:1551]";
+createNode lambert -n "lambert4";
+	rename -uid "1A0BCD4F-4B71-5270-A091-5891545237C0";
+	setAttr ".c" -type "float3" 0.37117621 0.19549999 0.5 ;
+createNode shadingEngine -n "lambert4SG";
+	rename -uid "653E42FF-429C-E855-35C9-99B0CAE930E8";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo3";
+	rename -uid "D7EDFC22-4F21-990C-4D26-CA81D3880C8C";
+createNode groupId -n "groupId16";
+	rename -uid "5424B6D4-4DBB-49FB-727C-3C91E215DCF3";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts4";
+	rename -uid "4EB76D66-4809-FC6F-CDB8-2A8FEDF8D9A9";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 2 "f[200:419]" "f[500:539]";
+	setAttr ".irc" -type "componentList" 2 "f[0:199]" "f[420:499]";
+createNode groupId -n "groupId17";
+	rename -uid "D3468470-45A1-063F-E666-A3A968F2FED0";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId18";
+	rename -uid "55FA4657-44FF-1DD4-CAA1-1085B86916BE";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts5";
+	rename -uid "DF9AC867-4462-1CC9-88AB-F5B397F4C663";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 2 "f[0:19]" "f[420:499]";
+createNode lambert -n "lambert5";
+	rename -uid "AC349D03-44EA-9F3E-E736-F6B0DB9325A0";
+	setAttr ".c" -type "float3" 0.37117621 0.19549999 0.5 ;
+createNode shadingEngine -n "lambert5SG";
+	rename -uid "BA837E92-445C-1E32-7810-4187969FF089";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo4";
+	rename -uid "6D73000D-4B9A-6535-55D8-20A7D89DD11D";
+createNode lambert -n "lambert6";
+	rename -uid "D6F75C8A-4247-E803-6ED0-D2B16E557B9D";
+	setAttr ".c" -type "float3" 1 1 0.29500002 ;
+createNode shadingEngine -n "lambert6SG";
+	rename -uid "5706ED98-4631-CC06-3976-D18777FDB589";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo5";
+	rename -uid "C7B82CC8-4191-2BD9-8216-88B26371E0EF";
+createNode lambert -n "lambert7";
+	rename -uid "2AB413D8-4284-DDD1-57E3-3EBAA0F1772B";
+	setAttr ".c" -type "float3" 0.028999999 0.015658503 0.0064959992 ;
+createNode shadingEngine -n "lambert7SG";
+	rename -uid "354B1EB1-4394-4D7A-BCD3-A5A35C456702";
+	setAttr ".ihi" 0;
+	setAttr -s 13 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo6";
+	rename -uid "D803ACF0-4995-8B5B-BC69-FEBFF7644A40";
+createNode lambert -n "lambert8";
+	rename -uid "047471EE-46A9-BC0E-765D-679B723F8247";
+	setAttr ".c" -type "float3" 0.046305533 0.059999999 0.044639997 ;
+createNode shadingEngine -n "lambert8SG";
+	rename -uid "BA3A0E12-4806-FDC5-399F-C3901D23C224";
+	setAttr ".ihi" 0;
+	setAttr -s 3 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo7";
+	rename -uid "85E7DFC4-4077-BF1C-6F40-20B4CAD6DE80";
+createNode lambert -n "lambert9";
+	rename -uid "21292C6B-47A2-6ACF-786E-4C86100E5D57";
+	setAttr ".c" -type "float3" 0.046305533 0.059999999 0.044639997 ;
+createNode shadingEngine -n "lambert9SG";
+	rename -uid "D5FC6606-459B-883C-34B0-E7A551525602";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo8";
+	rename -uid "06A32E86-4380-2D9E-5260-DBA17F716B25";
+createNode groupId -n "groupId19";
+	rename -uid "ACFAA071-43F7-C39E-ED78-A992D9144C83";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts6";
+	rename -uid "FB215C85-4DB7-4D02-AA16-369FE0A2F1A4";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[20:199]";
+createNode lambert -n "lambert10";
+	rename -uid "67CE8EE2-4B5D-1C85-F742-9B9F32584C12";
+	setAttr ".c" -type "float3" 0.041200001 0.0601 0.038899999 ;
+createNode shadingEngine -n "lambert10SG";
+	rename -uid "9E3632C7-4BB1-F30D-793A-868FBB940BD2";
+	setAttr ".ihi" 0;
+	setAttr -s 3 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo9";
+	rename -uid "71BEEAFA-4854-8301-67B1-6D83A84FBBF9";
+createNode lambert -n "lambert11";
+	rename -uid "89C63EBF-4FFC-D45F-1CEE-7AB48F962096";
+	setAttr ".c" -type "float3" 0.028999999 0.015658503 0.0064959992 ;
+createNode shadingEngine -n "lambert11SG";
+	rename -uid "6BEE2FEB-4E8D-EB6B-D7E1-C283D7C38F24";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo10";
+	rename -uid "C9627866-44B9-5CEE-9031-0089960C4042";
 select -ne :time1;
 	setAttr ".o" 0;
 select -ne :hardwareRenderingGlobals;
@@ -27199,13 +34319,15 @@ select -ne :hardwareRenderingGlobals;
 	setAttr ".fprt" yes;
 	setAttr ".rtfm" 1;
 select -ne :renderPartition;
-	setAttr -s 3 ".st";
+	setAttr -s 13 ".st";
 select -ne :renderGlobalsList1;
 select -ne :defaultShaderList1;
-	setAttr -s 6 ".s";
+	setAttr -s 16 ".s";
 select -ne :postProcessList1;
 	setAttr -s 2 ".p";
 select -ne :defaultRenderingList1;
+select -ne :lambert1;
+	setAttr ".c" -type "float3" 0.1806 0.16590001 0.1558 ;
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -27213,8 +34335,9 @@ select -ne :openPBR_shader1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
 select -ne :initialShadingGroup;
-	setAttr -s 35 ".dsm";
+	setAttr -s 10 ".dsm";
 	setAttr ".ro" yes;
+	setAttr -s 6 ".gn";
 select -ne :initialParticleSE;
 	setAttr ".ro" yes;
 select -ne :defaultRenderGlobals;
@@ -27235,36 +34358,75 @@ select -ne :defaultColorMgtGlobals;
 select -ne :hardwareRenderGlobals;
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
-connectAttr "pasted__polySphere1.out" "pasted__pSphereShape1.i";
-connectAttr "pasted__polyCube1.out" "pasted__pCubeShape1.i";
-connectAttr "pasted__polyCube2.out" "pasted__pCubeShape2.i";
-connectAttr "pasted__polyCube3.out" "pasted__pCubeShape3.i";
-connectAttr "pasted__polyCube4.out" "pasted__pCubeShape4.i";
-connectAttr "pasted__polyCube5.out" "pasted__pCubeShape6.i";
-connectAttr "pasted__polyCube6.out" "pasted__pCubeShape8.i";
-connectAttr "pasted__polyCube8.out" "pasted__pCubeShape12.i";
-connectAttr "pasted__polyCube9.out" "pasted__pCubeShape14.i";
-connectAttr "polySmoothFace2.out" "pasted__ChestPieceShape.i";
-connectAttr "pasted__polyCylinder3.out" "pasted__ForearmShape.i";
+connectAttr "polySplit8.out" "pasted__ChestPieceShape.i";
+connectAttr "polySplit3.out" "pasted__ForearmShape.i";
 connectAttr "pasted__polyBevel8.out" "pasted__WaistShape.i";
-connectAttr "polySmoothFace1.out" "pasted__Leg1Shape.i";
+connectAttr "polySmoothFace4.out" "pasted__Leg1Shape.i";
 connectAttr "pasted__polyBevel12.out" "pasted__BeltShape.i";
 connectAttr "pasted__polySphere5.out" "pasted__EyebrowRShape.i";
 connectAttr "GenericMeshMain:GenericMesh_EdgeFlow:GenericMesh.di" "GenericMeshMain:HumanMesh.do"
 		;
-connectAttr "pasted__deleteComponent14.og" "GenericMeshMain:HumanMeshShape.i";
+connectAttr "groupParts3.og" "GenericMeshMain:HumanMeshShape.i";
+connectAttr "groupId13.id" "GenericMeshMain:HumanMeshShape.iog.og[0].gid";
+connectAttr "GenericMeshMain:lambert1SG.mwc" "GenericMeshMain:HumanMeshShape.iog.og[0].gco"
+		;
+connectAttr "groupId15.id" "GenericMeshMain:HumanMeshShape.iog.og[1].gid";
+connectAttr "lambert3SG.mwc" "GenericMeshMain:HumanMeshShape.iog.og[1].gco";
+connectAttr "groupId14.id" "GenericMeshMain:HumanMeshShape.ciog.cog[0].cgid";
 connectAttr "GenericMeshMain:Eyes.di" "GenericMeshMain:pSphere1.do";
 connectAttr "GenericMeshMain:polySphere1.out" "GenericMeshMain:pSphereShape1.i";
 connectAttr "GenericMeshMain:Eyes.di" "GenericMeshMain:pSphere2.do";
-connectAttr "polyExtrudeFace1.out" "pSphereShape1.i";
+connectAttr "polySmoothFace3.out" "pasted__Leg2Shape.i";
+connectAttr "groupParts6.og" "pSphereShape1.i";
+connectAttr "groupId16.id" "pSphereShape1.iog.og[0].gid";
+connectAttr ":initialShadingGroup.mwc" "pSphereShape1.iog.og[0].gco";
+connectAttr "groupId18.id" "pSphereShape1.iog.og[1].gid";
+connectAttr "lambert4SG.mwc" "pSphereShape1.iog.og[1].gco";
+connectAttr "groupId19.id" "pSphereShape1.iog.og[2].gid";
+connectAttr "lambert9SG.mwc" "pSphereShape1.iog.og[2].gco";
+connectAttr "groupId17.id" "pSphereShape1.ciog.cog[0].cgid";
 connectAttr "polyBevel1.out" "pCylinderShape1.i";
 connectAttr "polySphere2.out" "pSphereShape2.i";
+connectAttr "polyBevel4.out" "pCubeShape1.i";
+connectAttr "polyBevel3.out" "pCubeShape2.i";
+connectAttr "polyCylinder2.out" "pCylinderShape2.i";
+connectAttr "polySphere3.out" "pSphereShape6.i";
+connectAttr "polySphere4.out" "pSphereShape7.i";
+connectAttr "polyBevel5.out" "pCubeShape3.i";
+connectAttr "polyBevel6.out" "pCylinderShape3.i";
+connectAttr "groupId3.id" "pCubeShape5.iog.og[0].gid";
+connectAttr ":initialShadingGroup.mwc" "pCubeShape5.iog.og[0].gco";
+connectAttr "groupId4.id" "pCubeShape5.ciog.cog[0].cgid";
+connectAttr "groupId1.id" "pCylinderShape5.iog.og[0].gid";
+connectAttr ":initialShadingGroup.mwc" "pCylinderShape5.iog.og[0].gco";
+connectAttr "groupId2.id" "pCylinderShape5.ciog.cog[0].cgid";
+connectAttr "polyUnite1.out" "pCylinder6Shape.i";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "GenericMeshMain:lambert1SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert2SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert3SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert4SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert5SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert6SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert7SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert8SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert9SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert10SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert11SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "GenericMeshMain:lambert1SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert2SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert3SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert4SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert5SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert6SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert7SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert8SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert9SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert10SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert11SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr "layerManager.dli[1]" "GenericMeshMain:Eyes.id";
@@ -27310,8 +34472,12 @@ connectAttr "pasted__HumanMeshShape1.o" "pasted__polyTweak1.ip";
 connectAttr "GenericMeshMain:lambert1SG.msg" "GenericMeshMain:materialInfo1.sg";
 connectAttr ":lambert1.msg" "GenericMeshMain:materialInfo1.m";
 connectAttr ":lambert1.oc" "GenericMeshMain:lambert1SG.ss";
-connectAttr "GenericMeshMain:HumanMeshShape.iog" "GenericMeshMain:lambert1SG.dsm"
+connectAttr "GenericMeshMain:HumanMeshShape.iog.og[0]" "GenericMeshMain:lambert1SG.dsm"
 		 -na;
+connectAttr "GenericMeshMain:HumanMeshShape.ciog.cog[0]" "GenericMeshMain:lambert1SG.dsm"
+		 -na;
+connectAttr "groupId13.msg" "GenericMeshMain:lambert1SG.gn" -na;
+connectAttr "groupId14.msg" "GenericMeshMain:lambert1SG.gn" -na;
 connectAttr "polySphere1.out" "deleteComponent1.ig";
 connectAttr "deleteComponent1.og" "deleteComponent2.ig";
 connectAttr "deleteComponent2.og" "deleteComponent3.ig";
@@ -27322,41 +34488,157 @@ connectAttr "polyTweak1.out" "polySmoothFace2.ip";
 connectAttr "pasted__polyBevel1.out" "polyTweak1.ip";
 connectAttr "polyCylinder1.out" "polyBevel1.ip";
 connectAttr "pCylinderShape1.wm" "polyBevel1.mp";
+connectAttr "pasted__polyCylinder3.out" "polySplit1.ip";
+connectAttr "polySplit1.out" "polySplit2.ip";
+connectAttr "polySplit2.out" "polySplit3.ip";
+connectAttr "polyExtrudeFace1.out" "polyBevel2.ip";
+connectAttr "pSphereShape1.wm" "polyBevel2.mp";
+connectAttr "polyBevel2.out" "polyExtrudeFace2.ip";
+connectAttr "pSphereShape1.wm" "polyExtrudeFace2.mp";
+connectAttr "polyCube1.out" "polySplit4.ip";
+connectAttr "polySplit4.out" "polySplit5.ip";
+connectAttr "polySplit5.out" "polySplit6.ip";
+connectAttr "polySplit6.out" "polySplit7.ip";
+connectAttr "polyCube2.out" "polyBevel3.ip";
+connectAttr "pCubeShape2.wm" "polyBevel3.mp";
+connectAttr "polyTweak2.out" "polyBevel4.ip";
+connectAttr "pCubeShape1.wm" "polyBevel4.mp";
+connectAttr "polySplit7.out" "polyTweak2.ip";
+connectAttr "polyTweak3.out" "polyExtrudeFace3.ip";
+connectAttr "pasted__ChestPieceShape.wm" "polyExtrudeFace3.mp";
+connectAttr "polySmoothFace2.out" "polyTweak3.ip";
+connectAttr "polyExtrudeFace3.out" "polySplit8.ip";
+connectAttr "polyCube3.out" "polyBevel5.ip";
+connectAttr "pCubeShape3.wm" "polyBevel5.mp";
+connectAttr "polyCylinder3.out" "polyBevel6.ip";
+connectAttr "pCylinderShape3.wm" "polyBevel6.mp";
+connectAttr "polySurfaceShape2.o" "polySplit9.ip";
+connectAttr "polySmoothFace1.out" "polySplit10.ip";
+connectAttr "polySplit9.out" "polyExtrudeFace4.ip";
+connectAttr "pasted__Leg2Shape.wm" "polyExtrudeFace4.mp";
+connectAttr "polyExtrudeFace4.out" "polyExtrudeFace5.ip";
+connectAttr "pasted__Leg2Shape.wm" "polyExtrudeFace5.mp";
+connectAttr "polySplit10.out" "polyExtrudeFace6.ip";
+connectAttr "pasted__Leg1Shape.wm" "polyExtrudeFace6.mp";
+connectAttr "polyExtrudeFace5.out" "polySmoothFace3.ip";
+connectAttr "polyExtrudeFace6.out" "polySmoothFace4.ip";
+connectAttr "pCylinderShape5.o" "polyUnite1.ip[0]";
+connectAttr "pCubeShape5.o" "polyUnite1.ip[1]";
+connectAttr "pCylinderShape5.wm" "polyUnite1.im[0]";
+connectAttr "pCubeShape5.wm" "polyUnite1.im[1]";
+connectAttr "lambert2.oc" "lambert2SG.ss";
+connectAttr "pSphereShape9.iog" "lambert2SG.dsm" -na;
+connectAttr "pSphereShape5.iog" "lambert2SG.dsm" -na;
+connectAttr "pSphereShape3.iog" "lambert2SG.dsm" -na;
+connectAttr "pSphereShape4.iog" "lambert2SG.dsm" -na;
+connectAttr "pSphereShape2.iog" "lambert2SG.dsm" -na;
+connectAttr "pasted__ShoulderPiece3Shape.iog" "lambert2SG.dsm" -na;
+connectAttr "pasted__ShoulderPiece2Shape.iog" "lambert2SG.dsm" -na;
+connectAttr "lambert2SG.msg" "materialInfo1.sg";
+connectAttr "lambert2.msg" "materialInfo1.m";
+connectAttr "lambert3.oc" "lambert3SG.ss";
+connectAttr "groupId15.msg" "lambert3SG.gn" -na;
+connectAttr "GenericMeshMain:HumanMeshShape.iog.og[1]" "lambert3SG.dsm" -na;
+connectAttr "lambert3SG.msg" "materialInfo2.sg";
+connectAttr "lambert3.msg" "materialInfo2.m";
+connectAttr "pasted__deleteComponent14.og" "groupParts2.ig";
+connectAttr "groupId13.id" "groupParts2.gi";
+connectAttr "groupParts2.og" "groupParts3.ig";
+connectAttr "groupId15.id" "groupParts3.gi";
+connectAttr "lambert4.oc" "lambert4SG.ss";
+connectAttr "groupId18.msg" "lambert4SG.gn" -na;
+connectAttr "pSphereShape1.iog.og[1]" "lambert4SG.dsm" -na;
+connectAttr "lambert4SG.msg" "materialInfo3.sg";
+connectAttr "lambert4.msg" "materialInfo3.m";
+connectAttr "polyExtrudeFace2.out" "groupParts4.ig";
+connectAttr "groupId16.id" "groupParts4.gi";
+connectAttr "groupParts4.og" "groupParts5.ig";
+connectAttr "groupId18.id" "groupParts5.gi";
+connectAttr "lambert5.oc" "lambert5SG.ss";
+connectAttr "pasted__Forearm1Shape.iog" "lambert5SG.dsm" -na;
+connectAttr "pasted__ForearmShape.iog" "lambert5SG.dsm" -na;
+connectAttr "lambert5SG.msg" "materialInfo4.sg";
+connectAttr "lambert5.msg" "materialInfo4.m";
+connectAttr "lambert6.oc" "lambert6SG.ss";
+connectAttr "pSphereShape8.iog" "lambert6SG.dsm" -na;
+connectAttr "pSphereShape7.iog" "lambert6SG.dsm" -na;
+connectAttr "lambert6SG.msg" "materialInfo5.sg";
+connectAttr "lambert6.msg" "materialInfo5.m";
+connectAttr "lambert7.oc" "lambert7SG.ss";
+connectAttr "pSphereShape6.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinderShape2.iog" "lambert7SG.dsm" -na;
+connectAttr "pCubeShape2.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinder9Shape.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinder7Shape.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinder6Shape.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinder8Shape.iog" "lambert7SG.dsm" -na;
+connectAttr "pasted__BeltShape.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinderShape4.iog" "lambert7SG.dsm" -na;
+connectAttr "pCubeShape4.iog" "lambert7SG.dsm" -na;
+connectAttr "pCubeShape3.iog" "lambert7SG.dsm" -na;
+connectAttr "pCylinderShape3.iog" "lambert7SG.dsm" -na;
+connectAttr "pCubeShape1.iog" "lambert7SG.dsm" -na;
+connectAttr "lambert7SG.msg" "materialInfo6.sg";
+connectAttr "lambert7.msg" "materialInfo6.m";
+connectAttr "lambert8.oc" "lambert8SG.ss";
+connectAttr "pasted__ShoulderPiece1Shape.iog" "lambert8SG.dsm" -na;
+connectAttr "pasted__ShoulderPiece4Shape.iog" "lambert8SG.dsm" -na;
+connectAttr "pasted__WaistShape.iog" "lambert8SG.dsm" -na;
+connectAttr "lambert8SG.msg" "materialInfo7.sg";
+connectAttr "lambert8.msg" "materialInfo7.m";
+connectAttr "lambert9.oc" "lambert9SG.ss";
+connectAttr "groupId19.msg" "lambert9SG.gn" -na;
+connectAttr "pSphereShape1.iog.og[2]" "lambert9SG.dsm" -na;
+connectAttr "lambert9SG.msg" "materialInfo8.sg";
+connectAttr "lambert9.msg" "materialInfo8.m";
+connectAttr "groupParts5.og" "groupParts6.ig";
+connectAttr "groupId19.id" "groupParts6.gi";
+connectAttr "lambert10.oc" "lambert10SG.ss";
+connectAttr "pasted__Leg1Shape.iog" "lambert10SG.dsm" -na;
+connectAttr "pasted__Leg2Shape.iog" "lambert10SG.dsm" -na;
+connectAttr "pasted__ChestPieceShape.iog" "lambert10SG.dsm" -na;
+connectAttr "lambert10SG.msg" "materialInfo9.sg";
+connectAttr "lambert10.msg" "materialInfo9.m";
+connectAttr "lambert11.oc" "lambert11SG.ss";
+connectAttr "pCylinderShape1.iog" "lambert11SG.dsm" -na;
+connectAttr "lambert11SG.msg" "materialInfo10.sg";
+connectAttr "lambert11.msg" "materialInfo10.m";
 connectAttr "GenericMeshMain:lambert1SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert2SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert3SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert4SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert5SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert6SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert7SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert8SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert9SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert10SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert11SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert2.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert3.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert4.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert5.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert6.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert7.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert8.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert9.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert10.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert11.msg" ":defaultShaderList1.s" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
-connectAttr "pasted__pSphereShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape3.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape4.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape5.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape6.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape7.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape8.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape9.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape12.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape13.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape14.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__pCubeShape15.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__ChestPieceShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__ShoulderPiece1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__ForearmShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__Forearm1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__WaistShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__Leg1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__BeltShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__ShoulderPiece2Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__ShoulderPiece3Shape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "pasted__EyebrowRShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "pasted__EyebrowLShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "GenericMeshMain:pSphereShape1.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "GenericMeshMain:pSphereShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__Leg2Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCylinderShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape3.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape4.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape5.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pasted__ShoulderPiece4Shape.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "pCylinderShape5.iog.og[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "pCylinderShape5.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "pCubeShape5.iog.og[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "pCubeShape5.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "pSphereShape1.iog.og[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "pSphereShape1.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "groupId1.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId2.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId3.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId4.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId16.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId17.msg" ":initialShadingGroup.gn" -na;
 // End of DixonModel.ma

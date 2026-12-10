@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: RadarModel.ma
-//Last modified: Thu, Nov 12, 2026 06:01:46 PM
+//Last modified: Thu, Dec 10, 2026 03:51:52 PM
 //Codeset: 1252
 file -rdi 1 -ns "GenericMeshMain" -rfn "GenericMeshMainRN" -op "v=0;" -typ "mayaAscii"
 		 "C:/Users/queen/Downloads/GenericMeshMain.ma";
@@ -10,25 +10,24 @@ requires maya "2026";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.5.3";
 requires "Mayatomr" "2010.0m - 3.7.53.5 ";
-requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "58B2A647-4684-33A1-489E-319446A65009";
+fileInfo "UUID" "26885BB0-4935-EC00-D69C-D6B807BFAC20";
 createNode transform -s -n "persp";
 	rename -uid "F7005822-4CB5-87EE-BE46-ED9511C51EAA";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -5.0995125220595785 6.1368806372879234 18.862400616034716 ;
-	setAttr ".r" -type "double3" -1.7999999999999954 -3.1999999999999988 0 ;
+	setAttr ".t" -type "double3" 4.9052793697011694 6.4207565979805743 20.778710477423953 ;
+	setAttr ".r" -type "double3" -0.60000000000000264 742.8 2.6954199661974736e-17 ;
 	setAttr ".rpt" -type "double3" -1.8836610871536389e-17 4.8276519893001769e-17 1.2579035414404436e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "DC46E9F0-47B5-B189-E85C-4592B7F58F8A";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 18.476129302913247;
+	setAttr ".coi" 22.831012351859414;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -84,456 +83,6 @@ createNode camera -s -n "sideShape" -p "side";
 	setAttr ".hc" -type "string" "viewSet -s %camera";
 	setAttr ".o" yes;
 	setAttr ".ai_translator" -type "string" "orthographic";
-createNode transform -n "pSphere1";
-	rename -uid "E3C30265-4899-9D58-E54A-50A7AF36316D";
-	setAttr ".t" -type "double3" 12.344580802586712 9 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.90906696257931408 0.90906696257931408 0.90906696257931408 ;
-createNode mesh -n "pSphereShape1" -p "pSphere1";
-	rename -uid "20CFBA3D-4B84-5918-AF9D-2D9446D3955B";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube1";
-	rename -uid "A84E612A-4C0E-83E0-4124-EBACB6E09F81";
-	setAttr ".t" -type "double3" 12.334011271350558 7.8036688632202713 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.60498472178243468 0.52028061616617161 0.70306574890931772 ;
-createNode mesh -n "pCubeShape1" -p "pCube1";
-	rename -uid "18C96D17-4ECF-CE7E-8C56-F7841F163081";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube2";
-	rename -uid "E7D798C5-4855-E503-F463-91881800AF0C";
-	setAttr ".t" -type "double3" 12.34054355484243 6.7945405422096679 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 1.7809743108436056 1.3356656240752922 1.6616995270063342 ;
-createNode mesh -n "pCubeShape2" -p "pCube2";
-	rename -uid "22D59793-45D3-63F7-56A5-789AF1B49BFE";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube3";
-	rename -uid "515FEF68-4E8F-BD00-CA95-BC94F0491C61";
-	setAttr ".t" -type "double3" 12.300281162130592 5.575579240425161 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.90971216366424368 0.9182847960717142 1 ;
-createNode mesh -n "pCubeShape3" -p "pCube3";
-	rename -uid "E5982BD1-4753-0095-FE9D-67ADD7FFEC00";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube4";
-	rename -uid "4498A1AE-4CCB-2DA2-4F3C-16B2349B6E4A";
-	setAttr ".t" -type "double3" 10.975423926874534 7.2628592344822005 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.8262019459761375 0.8262019459761375 0.8262019459761375 ;
-createNode mesh -n "pCubeShape4" -p "pCube4";
-	rename -uid "76E2AE2D-4F94-9CBC-E7FA-09B26B7E9667";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube5";
-	rename -uid "908A86BC-4F00-ACEE-14CE-54AA3CE875E6";
-	setAttr ".t" -type "double3" 13.697924131063401 7.2628592344822005 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.8262019459761375 0.8262019459761375 0.8262019459761375 ;
-createNode mesh -n "pCubeShape5" -p "pCube5";
-	rename -uid "D41775F1-4982-2A49-122D-6D82D70CEA1C";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pCube6";
-	rename -uid "92F077C1-47A3-96B7-E499-97B4685C61D0";
-	setAttr ".t" -type "double3" 11.762566352886051 3.6539557478829017 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.83284641896361145 2.5236869151392352 1 ;
-createNode mesh -n "pCubeShape6" -p "pCube6";
-	rename -uid "E7846BE9-4630-D070-D847-DAB96BEF0DA9";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube7";
-	rename -uid "AB90D76F-4807-5033-2E14-478D35006395";
-	setAttr ".t" -type "double3" 12.809176123909806 3.6539557478829017 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 0.82170051789384868 2.5236869151392352 1 ;
-createNode mesh -n "pCubeShape7" -p "pCube7";
-	rename -uid "423D85CE-420D-48FE-EB2F-69AEEF9A145D";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pCube8";
-	rename -uid "4DA5802D-4675-06A3-F843-A0809665D962";
-	setAttr ".t" -type "double3" 11.582559988862972 1.227604383648468 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 1.3219867013560742 2.0575681576797806 1.687055425797946 ;
-createNode mesh -n "pCubeShape8" -p "pCube8";
-	rename -uid "391C2363-4C54-A450-8994-27A9517818D0";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube9";
-	rename -uid "3F79903B-41C2-0E3F-2EEA-F3AE86D239AB";
-	setAttr ".t" -type "double3" 12.975687526939694 1.227604383648468 1.9131193195883505 ;
-	setAttr ".s" -type "double3" 1.3219867013560742 2.0575681576797806 1.687055425797946 ;
-createNode mesh -n "pCubeShape9" -p "pCube9";
-	rename -uid "5F3B0628-406B-83AC-34A5-88A89BABE23B";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pCube10";
-	rename -uid "2FF491D1-46C5-1332-50D3-7F85AA2D18FB";
-	setAttr ".t" -type "double3" 11.609509244938469 0.72728534692900038 3.4448330823204421 ;
-	setAttr ".s" -type "double3" 1.300575423273403 1 1 ;
-createNode mesh -n "pCubeShape10" -p "pCube10";
-	rename -uid "BBE4BBBF-488D-B3F5-A2A2-83AC141404AF";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube11";
-	rename -uid "D4B2F6D2-4EC7-1C02-9C38-199A0D15E739";
-	setAttr ".t" -type "double3" 12.991084704297137 0.72728534692900038 3.4448330823204421 ;
-	setAttr ".s" -type "double3" 1.300575423273403 1 1 ;
-createNode mesh -n "pCubeShape11" -p "pCube11";
-	rename -uid "A8D9B7F8-4AAB-035C-7887-F196E3A97331";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pCube12";
-	rename -uid "DE2FA205-4CEB-EF83-DC40-D59DC5CC88A7";
-	setAttr ".t" -type "double3" 9.6551414033550245 6.2192136885354259 1.9131193195883505 ;
-	setAttr ".r" -type "double3" -0.49497275847094913 0.60499643350310128 -52.442387079494431 ;
-	setAttr ".s" -type "double3" 1 1.9864607757357853 1 ;
-createNode mesh -n "pCubeShape12" -p "pCube12";
-	rename -uid "5788EDCB-40ED-B317-FD12-46B46EC7F4E0";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube13";
-	rename -uid "00473EC5-4126-CE15-04EB-20887AB3DD3D";
-	setAttr ".t" -type "double3" 14.984985218288882 6.2192136885354259 1.9131193195883505 ;
-	setAttr ".r" -type "double3" 0.7190130695303224 0.30665086457915391 53.750350104912748 ;
-	setAttr ".s" -type "double3" 1 1.9864607757357853 1 ;
-createNode mesh -n "pCubeShape13" -p "pCube13";
-	rename -uid "C3A20CAC-4CE5-2D3C-4F0A-0EA57545E7FB";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "pCube14";
-	rename -uid "A0D40DEB-4B08-9961-B8A3-F1A63C74D2A3";
-	setAttr ".t" -type "double3" 7.4784112963627845 4.494567587376844 1.9131193195883505 ;
-	setAttr ".r" -type "double3" -120.31866998943919 71.287397462416109 -86.082335795305667 ;
-	setAttr ".s" -type "double3" 1 1 0.35212064060075104 ;
-createNode mesh -n "pCubeShape14" -p "pCube14";
-	rename -uid "A45B8320-4614-A323-EA3F-25AD2BCBC9A2";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-createNode transform -n "pCube15";
-	rename -uid "354B1C33-4FE8-A4A8-BBC6-E392343A3BA9";
-	setAttr ".t" -type "double3" 16.933910794780036 4.6632710489460321 1.8853908606464991 ;
-	setAttr ".r" -type "double3" 12.078516992696775 81.12133435375857 -31.545818560522619 ;
-	setAttr ".s" -type "double3" 1 1 0.35212064060075104 ;
-createNode mesh -n "pCubeShape15" -p "pCube15";
-	rename -uid "B1F7AFCF-4DE5-7957-ECCF-DE867AB59B4C";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr -s 6 ".gtag";
-	setAttr ".gtag[0].gtagnm" -type "string" "back";
-	setAttr ".gtag[0].gtagcmp" -type "componentList" 1 "f[2]";
-	setAttr ".gtag[1].gtagnm" -type "string" "bottom";
-	setAttr ".gtag[1].gtagcmp" -type "componentList" 1 "f[3]";
-	setAttr ".gtag[2].gtagnm" -type "string" "front";
-	setAttr ".gtag[2].gtagcmp" -type "componentList" 1 "f[0]";
-	setAttr ".gtag[3].gtagnm" -type "string" "left";
-	setAttr ".gtag[3].gtagcmp" -type "componentList" 1 "f[5]";
-	setAttr ".gtag[4].gtagnm" -type "string" "right";
-	setAttr ".gtag[4].gtagcmp" -type "componentList" 1 "f[4]";
-	setAttr ".gtag[5].gtagnm" -type "string" "top";
-	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[1]";
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr -s 14 ".uvst[0].uvsp[0:13]" -type "float2" 0.375 0 0.625 0 0.375
-		 0.25 0.625 0.25 0.375 0.5 0.625 0.5 0.375 0.75 0.625 0.75 0.375 1 0.625 1 0.875 0
-		 0.875 0.25 0.125 0 0.125 0.25;
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".vt[0:7]"  -0.5 -0.5 0.5 0.5 -0.5 0.5 -0.5 0.5 0.5 0.5 0.5 0.5
-		 -0.5 0.5 -0.5 0.5 0.5 -0.5 -0.5 -0.5 -0.5 0.5 -0.5 -0.5;
-	setAttr -s 12 ".ed[0:11]"  0 1 0 2 3 0 4 5 0 6 7 0 0 2 0 1 3 0 2 4 0
-		 3 5 0 4 6 0 5 7 0 6 0 0 7 1 0;
-	setAttr -s 6 -ch 24 ".fc[0:5]" -type "polyFaces" 
-		f 4 0 5 -2 -5
-		mu 0 4 0 1 3 2
-		f 4 1 7 -3 -7
-		mu 0 4 2 3 5 4
-		f 4 2 9 -4 -9
-		mu 0 4 4 5 7 6
-		f 4 3 11 -1 -11
-		mu 0 4 6 7 9 8
-		f 4 -12 -10 -8 -6
-		mu 0 4 1 10 11 3
-		f 4 10 4 6 8
-		mu 0 4 12 0 2 13;
-	setAttr ".cd" -type "dataPolyComponent" Index_Data Edge 0 ;
-	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
-	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
-	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "ChestPiece";
 	rename -uid "9CFAAE6E-4FEE-6EC8-0349-D3A5EB479465";
 	setAttr ".t" -type "double3" -4.2449061459454329 7.7593365711764228 -0.56190210208560654 ;
@@ -1035,9 +584,10 @@ createNode transform -n "Boot1";
 	setAttr ".t" -type "double3" 0.051026959400334526 0 -0.6926643699013173 ;
 	setAttr ".rp" -type "double3" -3.2502354383468628 1.1071442365646362 0.84180009365081787 ;
 	setAttr ".sp" -type "double3" -3.2502354383468628 1.1071442365646362 0.84180009365081787 ;
-createNode mesh -n "Boot1Shape" -p "Boot1";
-	rename -uid "E865673F-4B01-7D8A-D258-AFA5ECE66BD3";
+createNode mesh -n "polySurfaceShape2" -p "Boot1";
+	rename -uid "4E1C75B5-481A-CC89-1351-8D8AE7506DB6";
 	setAttr -k off ".v";
+	setAttr ".io" yes;
 	setAttr ".iog[0].og[0].gcl" -type "componentList" 1 "f[0:625]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
@@ -3229,14 +2779,56 @@ createNode mesh -n "Boot1Shape" -p "Boot1";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "polySurface1" -p "Boot1";
+	rename -uid "1C2AA401-4971-B954-394F-BDBE2E91708D";
+createNode mesh -n "polySurfaceShape3" -p "polySurface1";
+	rename -uid "D8EFA5C1-4B90-A7CC-ED4A-018066034153";
+	setAttr -k off ".v";
+	setAttr -s 4 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "polySurface2" -p "Boot1";
+	rename -uid "C4FFFAA9-41FC-02E6-0B14-66B4FE8356DA";
+createNode mesh -n "polySurfaceShape4" -p "polySurface2";
+	rename -uid "738E9643-4D59-012D-B46E-33A583ED80C9";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "transform2" -p "Boot1";
+	rename -uid "9155DC37-4846-CEA6-F1E3-0284290CBF39";
+	setAttr ".v" no;
+createNode mesh -n "Boot1Shape" -p "transform2";
+	rename -uid "E865673F-4B01-7D8A-D258-AFA5ECE66BD3";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr -s 2 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.18716248124837875 0.14132439345121384 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
 createNode transform -n "Boot2";
 	rename -uid "1540C8F8-41FA-A9CB-98E4-DEA3CC7D5CFF";
 	setAttr ".t" -type "double3" -1.9973078843792669 0 -0.6926643699013173 ;
 	setAttr ".rp" -type "double3" -3.2502354383468628 1.1071442365646362 0.84180009365081787 ;
 	setAttr ".sp" -type "double3" -3.2502354383468628 1.1071442365646362 0.84180009365081787 ;
-createNode mesh -n "Boot2Shape" -p "Boot2";
-	rename -uid "44D39D7A-4B9D-2E53-6868-B0BCE8C02766";
+createNode mesh -n "polySurfaceShape5" -p "Boot2";
+	rename -uid "44B4E89A-4D36-06BF-4827-0C8ADEC9DB2B";
 	setAttr -k off ".v";
+	setAttr ".io" yes;
 	setAttr ".iog[0].og[0].gcl" -type "componentList" 1 "f[0:625]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
@@ -5436,6 +5028,47 @@ createNode mesh -n "Boot2Shape" -p "Boot2";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "polySurface3" -p "Boot2";
+	rename -uid "26CE711D-4010-961B-FB47-7E87209C1AF0";
+createNode mesh -n "polySurfaceShape6" -p "polySurface3";
+	rename -uid "D64BA8CA-4230-8BEF-2457-E58CA2821A0F";
+	setAttr -k off ".v";
+	setAttr -s 4 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "polySurface4" -p "Boot2";
+	rename -uid "43395268-4C0F-2758-F7BC-309F1DA13E5D";
+createNode mesh -n "polySurfaceShape7" -p "polySurface4";
+	rename -uid "EC83F699-4B22-5560-4F57-F1B719630580";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "transform3" -p "Boot2";
+	rename -uid "0ACD7895-4E46-C92E-8071-88ADBBA428ED";
+	setAttr ".v" no;
+createNode mesh -n "Boot2Shape" -p "transform3";
+	rename -uid "44D39D7A-4B9D-2E53-6868-B0BCE8C02766";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr -s 2 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.50029174983501434 0.44494132697582245 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
 createNode transform -n "ForearmPiece";
 	rename -uid "89288708-40E2-7E4E-6DE4-819149D00581";
 	setAttr ".t" -type "double3" -0.85484996230952248 8.3959099220182587 -0.86110449767658626 ;
@@ -6318,47 +5951,15 @@ createNode mesh -n "WaistShape" -p "Waist";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 41 ".pt";
-	setAttr ".pt[0]" -type "float3" 0 0 -0.11937353 ;
-	setAttr ".pt[1]" -type "float3" 0 0 -0.13537776 ;
-	setAttr ".pt[2]" -type "float3" 0 0 -0.1480788 ;
-	setAttr ".pt[3]" -type "float3" 0 0 -0.15623337 ;
-	setAttr ".pt[4]" -type "float3" 0 0 -0.15904322 ;
-	setAttr ".pt[5]" -type "float3" 0 0 -0.15623337 ;
-	setAttr ".pt[6]" -type "float3" 0 0 -0.1480788 ;
-	setAttr ".pt[7]" -type "float3" 0 0 -0.13537776 ;
-	setAttr ".pt[8]" -type "float3" 0 0 -0.11937353 ;
-	setAttr ".pt[9]" -type "float3" 0 0 -0.10163271 ;
-	setAttr ".pt[10]" -type "float3" 0 0 -0.083891876 ;
-	setAttr ".pt[11]" -type "float3" 0 0 -0.067887664 ;
-	setAttr ".pt[12]" -type "float3" 0 0 -0.05518664 ;
-	setAttr ".pt[13]" -type "float3" 0 0 -0.047032095 ;
-	setAttr ".pt[14]" -type "float3" 0 0 -0.044222191 ;
-	setAttr ".pt[15]" -type "float3" 0 0 -0.047032095 ;
-	setAttr ".pt[16]" -type "float3" 0 0 -0.05518664 ;
-	setAttr ".pt[17]" -type "float3" 0 0 -0.067887664 ;
-	setAttr ".pt[18]" -type "float3" 0 0 -0.083891876 ;
-	setAttr ".pt[19]" -type "float3" 0 0 -0.10163271 ;
-	setAttr ".pt[20]" -type "float3" 0 0 -0.12048849 ;
-	setAttr ".pt[21]" -type "float3" 0 0 -0.13749856 ;
-	setAttr ".pt[22]" -type "float3" 0 0 -0.15099782 ;
-	setAttr ".pt[23]" -type "float3" 0 0 -0.15966484 ;
-	setAttr ".pt[24]" -type "float3" 0 0 -0.1626513 ;
-	setAttr ".pt[25]" -type "float3" 0 0 -0.15966484 ;
-	setAttr ".pt[26]" -type "float3" 0 0 -0.15099779 ;
-	setAttr ".pt[27]" -type "float3" 0 0 -0.13749853 ;
-	setAttr ".pt[28]" -type "float3" 0 0 -0.12048849 ;
-	setAttr ".pt[29]" -type "float3" 0 0 -0.10163271 ;
-	setAttr ".pt[30]" -type "float3" 0 0 -0.082776926 ;
-	setAttr ".pt[31]" -type "float3" 0 0 -0.065766916 ;
-	setAttr ".pt[32]" -type "float3" 0 0 -0.052267682 ;
-	setAttr ".pt[33]" -type "float3" 0 0 -0.043600649 ;
-	setAttr ".pt[34]" -type "float3" 0 0 -0.040614113 ;
-	setAttr ".pt[35]" -type "float3" 0 0 -0.043600649 ;
-	setAttr ".pt[36]" -type "float3" 0 0 -0.052267682 ;
-	setAttr ".pt[37]" -type "float3" 0 0 -0.065766916 ;
-	setAttr ".pt[38]" -type "float3" 0 0 -0.082776926 ;
-	setAttr ".pt[39]" -type "float3" 0 0 -0.10163271 ;
+	setAttr -s 40 ".pt[0:39]" -type "float3"  0 0 -0.11937353 0 0 -0.13537776 
+		0 0 -0.1480788 0 0 -0.15623337 0 0 -0.15904322 0 0 -0.15623337 0 0 -0.1480788 0 0 
+		-0.13537776 0 0 -0.11937353 0 0 -0.10163271 0 0 -0.083891876 0 0 -0.067887664 0 0 
+		-0.05518664 0 0 -0.047032095 0 0 -0.044222191 0 0 -0.047032095 0 0 -0.05518664 0 
+		0 -0.067887664 0 0 -0.083891876 0 0 -0.10163271 0 0 -0.12048849 0 0 -0.13749856 0 
+		0 -0.15099782 0 0 -0.15966484 0 0 -0.1626513 0 0 -0.15966484 0 0 -0.15099779 0 0 
+		-0.13749853 0 0 -0.12048849 0 0 -0.10163271 0 0 -0.082776926 0 0 -0.065766916 0 0 
+		-0.052267682 0 0 -0.043600649 0 0 -0.040614113 0 0 -0.043600649 0 0 -0.052267682 
+		0 0 -0.065766916 0 0 -0.082776926 0 0 -0.10163271;
 createNode transform -n "Leg";
 	rename -uid "FBB5BAFB-4D42-FF56-6223-76B881A9AA78";
 	setAttr ".t" -type "double3" -3.226271507460722 2.8112509165338331 -0.6926643699013173 ;
@@ -6721,11 +6322,8 @@ createNode mesh -n "ClothMaskShape" -p "ClothMask";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 6 ".pt";
-	setAttr ".pt[5]" -type "float3" -0.053740997 0 -0.067607298 ;
-	setAttr ".pt[6]" -type "float3" -0.053740997 0 -0.067607298 ;
-	setAttr ".pt[7]" -type "float3" -0.053740997 0 -0.067607298 ;
-	setAttr ".pt[8]" -type "float3" -0.053740997 0 -0.067607298 ;
+	setAttr -s 4 ".pt[5:8]" -type "float3"  -0.053740997 0 -0.067607298 
+		-0.053740997 0 -0.067607298 -0.053740997 0 -0.067607298 -0.053740997 0 -0.067607298;
 createNode transform -n "Belt";
 	rename -uid "007720A4-4BFC-7106-98A1-BE8CDF32C439";
 	setAttr ".t" -type "double3" -4.2178030294032922 6.3720525981930782 -0.54218770086555157 ;
@@ -6937,227 +6535,97 @@ createNode mesh -n "polySurfaceShape1" -p "Headphones";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 221 ".pt";
-	setAttr ".pt[142]" -type "float3" -0.13252889 0.26255316 -0.20801596 ;
-	setAttr ".pt[143]" -type "float3" -0.14940208 0.015328445 0.08971969 ;
-	setAttr ".pt[144]" -type "float3" -0.10959694 -0.23486459 0.34223807 ;
-	setAttr ".pt[145]" -type "float3" -0.047748379 -0.3454048 0.4538033 ;
-	setAttr ".pt[146]" -type "float3" 0.0059480984 -0.37873641 0.48744416 ;
-	setAttr ".pt[147]" -type "float3" 0.059915401 -0.31299207 0.42109033 ;
-	setAttr ".pt[148]" -type "float3" 0.12087724 -0.22667728 0.33397257 ;
-	setAttr ".pt[149]" -type "float3" 0.14981826 -0.036216002 0.14174336 ;
-	setAttr ".pt[150]" -type "float3" 0.14193389 0.23672901 -0.13373663 ;
-	setAttr ".pt[151]" -type "float3" 0.13058205 0.43222237 -0.33104432 ;
-	setAttr ".pt[152]" -type "float3" -0.13683996 0.40984389 -0.37342724 ;
-	setAttr ".pt[153]" -type "float3" -0.13492309 0.18835948 -0.32678175 ;
-	setAttr ".pt[154]" -type "float3" -0.15089503 -0.049794085 -0.0077326363 ;
-	setAttr ".pt[155]" -type "float3" -0.1111265 -0.29410094 0.24913989 ;
-	setAttr ".pt[156]" -type "float3" -0.048897438 -0.40220058 0.36961409 ;
-	setAttr ".pt[157]" -type "float3" 0.0059480984 -0.43896711 0.39890608 ;
-	setAttr ".pt[158]" -type "float3" 0.061051257 -0.37081257 0.3395704 ;
-	setAttr ".pt[159]" -type "float3" 0.12243699 -0.28365627 0.24631701 ;
-	setAttr ".pt[160]" -type "float3" 0.15151435 -0.095444292 0.045745023 ;
-	setAttr ".pt[161]" -type "float3" 0.14389122 0.17331825 -0.23810846 ;
-	setAttr ".pt[162]" -type "float3" 0.13306835 0.36581743 -0.45680955 ;
-	setAttr ".pt[163]" -type "float3" -0.13917306 0.33735275 -0.51071799 ;
-	setAttr ".pt[164]" -type "float3" -0.14187136 0.10644579 -0.4187994 ;
-	setAttr ".pt[165]" -type "float3" -0.15522766 -0.12637505 -0.077649087 ;
-	setAttr ".pt[166]" -type "float3" -0.11556537 -0.36069149 0.17842801 ;
-	setAttr ".pt[167]" -type "float3" -0.052232385 -0.46954143 0.3099252 ;
-	setAttr ".pt[168]" -type "float3" 0.0059480984 -0.51088959 0.33678591 ;
-	setAttr ".pt[169]" -type "float3" 0.064347714 -0.44225109 0.28548479 ;
-	setAttr ".pt[170]" -type "float3" 0.12696321 -0.34900799 0.18132456 ;
-	setAttr ".pt[171]" -type "float3" 0.1564367 -0.16002093 -0.029605292 ;
-	setAttr ".pt[172]" -type "float3" 0.14957152 0.10528418 -0.32133543 ;
-	setAttr ".pt[173]" -type "float3" 0.14028384 0.30591106 -0.57026559 ;
-	setAttr ".pt[174]" -type "float3" -0.14594428 0.27195662 -0.6345706 ;
-	setAttr ".pt[175]" -type "float3" -0.1526937 0.024829758 -0.47506291 ;
-	setAttr ".pt[176]" -type "float3" -0.16197589 -0.20691639 -0.11318098 ;
-	setAttr ".pt[177]" -type "float3" -0.12247898 -0.42811602 0.13702767 ;
-	setAttr ".pt[178]" -type "float3" -0.057426605 -0.54083723 0.28057119 ;
-	setAttr ".pt[179]" -type "float3" 0.0059480984 -0.58746487 0.30716407 ;
-	setAttr ".pt[180]" -type "float3" 0.069482051 -0.52031344 0.26413202 ;
-	setAttr ".pt[181]" -type "float3" 0.13401318 -0.41634119 0.14535683 ;
-	setAttr ".pt[182]" -type "float3" 0.16410343 -0.22361994 -0.076938599 ;
-	setAttr ".pt[183]" -type "float3" 0.15841918 0.039289828 -0.37526801 ;
-	setAttr ".pt[184]" -type "float3" 0.15152222 0.25837046 -0.66030341 ;
-	setAttr ".pt[185]" -type "float3" -0.15649034 0.22005831 -0.73285937 ;
-	setAttr ".pt[186]" -type "float3" -0.16633044 -0.048499331 -0.49006277 ;
-	setAttr ".pt[187]" -type "float3" -0.17047948 -0.28353247 -0.11086045 ;
-	setAttr ".pt[188]" -type "float3" -0.13119057 -0.48977804 0.12898579 ;
-	setAttr ".pt[189]" -type "float3" -0.063971698 -0.609106 0.28443027 ;
-	setAttr ".pt[190]" -type "float3" 0.0059480984 -0.66119677 0.3129431 ;
-	setAttr ".pt[191]" -type "float3" 0.075951532 -0.59736079 0.27759764 ;
-	setAttr ".pt[192]" -type "float3" 0.1428965 -0.47906077 0.14193481 ;
-	setAttr ".pt[193]" -type "float3" 0.17376429 -0.2800197 -0.091615103 ;
-	setAttr ".pt[194]" -type "float3" 0.16956753 -0.018209029 -0.39462814 ;
-	setAttr ".pt[195]" -type "float3" 0.16568348 0.22784637 -0.71811193 ;
-	setAttr ".pt[196]" -type "float3" -0.16977921 0.1867374 -0.79596549 ;
-	setAttr ".pt[197]" -type "float3" -0.18144709 -0.1063628 -0.46233338 ;
-	setAttr ".pt[198]" -type "float3" -0.17990522 -0.34872773 -0.070904955 ;
-	setAttr ".pt[199]" -type "float3" -0.14084764 -0.53963679 0.15509623 ;
-	setAttr ".pt[200]" -type "float3" -0.071227066 -0.66766959 0.32112324 ;
-	setAttr ".pt[201]" -type "float3" 0.0059480984 -0.72486895 0.35355684 ;
-	setAttr ".pt[202]" -type "float3" 0.083123356 -0.66584855 0.32457006 ;
-	setAttr ".pt[203]" -type "float3" 0.15274382 -0.53102988 0.17139608 ;
-	setAttr ".pt[204]" -type "float3" 0.18447281 -0.32369846 -0.072205514 ;
-	setAttr ".pt[205]" -type "float3" 0.18192571 -0.061579786 -0.37752271 ;
-	setAttr ".pt[206]" -type "float3" 0.18138134 0.21732794 -0.73803079 ;
-	setAttr ".pt[207]" -type "float3" -0.18450999 0.17525677 -0.81771076 ;
-	setAttr ".pt[208]" -type "float3" -0.19656365 -0.14309672 -0.39458618 ;
-	setAttr ".pt[209]" -type "float3" -0.18933129 -0.39611709 0.0027699489 ;
-	setAttr ".pt[210]" -type "float3" -0.15050459 -0.57281429 0.21279678 ;
-	setAttr ".pt[211]" -type "float3" -0.078482412 -0.71078938 0.38705751 ;
-	setAttr ".pt[212]" -type "float3" 0.0059480984 -0.77224618 0.42502114 ;
-	setAttr ".pt[213]" -type "float3" 0.09029489 -0.71907562 0.40044436 ;
-	setAttr ".pt[214]" -type "float3" 0.16259123 -0.56715733 0.2308491 ;
-	setAttr ".pt[215]" -type "float3" 0.19518177 -0.35037977 -0.020603202 ;
-	setAttr ".pt[216]" -type "float3" 0.19428387 -0.086581469 -0.32562006 ;
-	setAttr ".pt[217]" -type "float3" 0.19707903 0.22784637 -0.71811193 ;
-	setAttr ".pt[218]" -type "float3" -0.19924094 0.1867374 -0.79596549 ;
-	setAttr ".pt[219]" -type "float3" -0.21020037 -0.15510637 -0.29345602 ;
-	setAttr ".pt[220]" -type "float3" -0.19783455 -0.42106378 0.10295194 ;
-	setAttr ".pt[221]" -type "float3" -0.1592163 -0.58606356 0.29644069 ;
-	setAttr ".pt[222]" -type "float3" -0.085027553 -0.73424906 0.47577989 ;
-	setAttr ".pt[223]" -type "float3" 0.0059480984 -0.79869133 0.52035373 ;
-	setAttr ".pt[224]" -type "float3" 0.096764497 -0.75182933 0.4977946 ;
-	setAttr ".pt[225]" -type "float3" 0.17147467 -0.58391267 0.31448495 ;
-	setAttr ".pt[226]" -type "float3" 0.20484243 -0.3574537 0.058137309 ;
-	setAttr ".pt[227]" -type "float3" 0.2054323 -0.090763882 -0.24400669 ;
-	setAttr ".pt[228]" -type "float3" 0.21124034 0.25837046 -0.66030341 ;
-	setAttr ".pt[229]" -type "float3" -0.21252981 0.22005831 -0.73285937 ;
-	setAttr ".pt[230]" -type "float3" -0.22102259 -0.14121492 -0.16883884 ;
-	setAttr ".pt[231]" -type "float3" -0.20458281 -0.42112291 0.21983796 ;
-	setAttr ".pt[232]" -type "float3" -0.16612986 -0.57808512 0.39784154 ;
-	setAttr ".pt[233]" -type "float3" -0.090221666 -0.73575383 0.57860494 ;
-	setAttr ".pt[234]" -type "float3" 0.0059480984 -0.80161816 0.63021284 ;
-	setAttr ".pt[235]" -type "float3" 0.10189883 -0.76090258 0.6070962 ;
-	setAttr ".pt[236]" -type "float3" 0.17852443 -0.57965046 0.41410765 ;
-	setAttr ".pt[237]" -type "float3" 0.21250926 -0.34422484 0.15630764 ;
-	setAttr ".pt[238]" -type "float3" 0.21427988 -0.073718682 -0.14067027 ;
-	setAttr ".pt[239]" -type "float3" 0.22247837 0.30591106 -0.57026559 ;
-	setAttr ".pt[240]" -type "float3" -0.22307603 0.27195662 -0.6345706 ;
-	setAttr ".pt[241]" -type "float3" -0.22797059 -0.10278228 -0.032935999 ;
-	setAttr ".pt[242]" -type "float3" -0.20891564 -0.39629185 0.34198153 ;
-	setAttr ".pt[243]" -type "float3" -0.17056872 -0.54966408 0.50707525 ;
-	setAttr ".pt[244]" -type "float3" -0.093556598 -0.71514899 0.68546945 ;
-	setAttr ".pt[245]" -type "float3" 0.0059480984 -0.78073806 0.74384969 ;
-	setAttr ".pt[246]" -type "float3" 0.10519516 -0.74541122 0.71764493 ;
-	setAttr ".pt[247]" -type "float3" 0.18305068 -0.55478936 0.51997036 ;
-	setAttr ".pt[248]" -type "float3" 0.21743158 -0.31199005 0.26430321 ;
-	setAttr ".pt[249]" -type "float3" 0.21996021 -0.037112333 -0.025726818 ;
-	setAttr ".pt[250]" -type "float3" 0.22969399 0.36581743 -0.45680955 ;
-	setAttr ".pt[251]" -type "float3" -0.22984695 0.33735275 -0.51071799 ;
-	setAttr ".pt[252]" -type "float3" -0.23036501 -0.043571819 0.10095232 ;
-	setAttr ".pt[253]" -type "float3" -0.21040855 -0.34900048 0.45743346 ;
-	setAttr ".pt[254]" -type "float3" -0.17209817 -0.50357854 0.61344528 ;
-	setAttr ".pt[255]" -type "float3" -0.094705798 -0.67445832 0.78591108 ;
-	setAttr ".pt[256]" -type "float3" 0.0059480984 -0.73809952 0.85014105 ;
-	setAttr ".pt[257]" -type "float3" 0.10633114 -0.70687062 0.81862438 ;
-	setAttr ".pt[258]" -type "float3" 0.18461022 -0.51176745 0.62170964 ;
-	setAttr ".pt[259]" -type "float3" 0.21912776 -0.26390579 0.37154576 ;
-	setAttr ".pt[260]" -type "float3" 0.22191761 0.015470126 0.089577354 ;
-	setAttr ".pt[261]" -type "float3" 0.23218057 0.43222237 -0.33104432 ;
-	setAttr ".pt[262]" -type "float3" -0.23218058 0.40984389 -0.37342724 ;
-	setAttr ".pt[263]" -type "float3" -0.22797059 0.03062251 0.21971685 ;
-	setAttr ".pt[264]" -type "float3" -0.20891564 -0.28387752 0.55488342 ;
-	setAttr ".pt[265]" -type "float3" -0.17056872 -0.44434249 0.70654219 ;
-	setAttr ".pt[266]" -type "float3" -0.093556598 -0.61766177 0.87009525 ;
-	setAttr ".pt[267]" -type "float3" 0.0059480984 -0.6778658 0.93867868 ;
-	setAttr ".pt[268]" -type "float3" 0.10519516 -0.64904982 0.90014374 ;
-	setAttr ".pt[269]" -type "float3" 0.18305068 -0.45478797 0.70936245 ;
-	setAttr ".pt[270]" -type "float3" 0.21743158 -0.20467561 0.46754313 ;
-	setAttr ".pt[271]" -type "float3" 0.21996021 0.078880027 0.19394989 ;
-	setAttr ".pt[272]" -type "float3" 0.22969399 0.49862966 -0.20527844 ;
-	setAttr ".pt[273]" -type "float3" -0.22984695 0.48233604 -0.23613758 ;
-	setAttr ".pt[274]" -type "float3" -0.22102259 0.11253512 0.31173456 ;
-	setAttr ".pt[275]" -type "float3" -0.20458281 -0.20729707 0.62479955 ;
-	setAttr ".pt[276]" -type "float3" -0.16612986 -0.37775299 0.7772525 ;
-	setAttr ".pt[277]" -type "float3" -0.090221666 -0.55032188 0.9297905 ;
-	setAttr ".pt[278]" -type "float3" 0.0059480984 -0.60594326 1.0007972 ;
-	setAttr ".pt[279]" -type "float3" 0.10189883 -0.57761258 0.95422614 ;
-	setAttr ".pt[280]" -type "float3" 0.17852443 -0.38943544 0.77435619 ;
-	setAttr ".pt[281]" -type "float3" 0.21250926 -0.14010121 0.54289383 ;
-	setAttr ".pt[282]" -type "float3" 0.21427988 0.14691216 0.27717754 ;
-	setAttr ".pt[283]" -type "float3" 0.22247837 0.55853504 -0.091826342 ;
-	setAttr ".pt[284]" -type "float3" -0.22307603 0.54773229 -0.11228381 ;
-	setAttr ".pt[285]" -type "float3" -0.21020037 0.19415212 0.36799425 ;
-	setAttr ".pt[286]" -type "float3" -0.19783455 -0.12675725 0.66033697 ;
-	setAttr ".pt[287]" -type "float3" -0.1592163 -0.3103281 0.81865466 ;
-	setAttr ".pt[288]" -type "float3" -0.085027553 -0.47902691 0.9591428 ;
-	setAttr ".pt[289]" -type "float3" 0.0059480984 -0.5293687 1.0304209 ;
-	setAttr ".pt[290]" -type "float3" 0.096764497 -0.49954897 0.97558135 ;
-	setAttr ".pt[291]" -type "float3" 0.17147467 -0.32210296 0.81032288 ;
-	setAttr ".pt[292]" -type "float3" 0.20484243 -0.07650052 0.59022838 ;
-	setAttr ".pt[293]" -type "float3" 0.2054323 0.21290855 0.33111012 ;
-	setAttr ".pt[294]" -type "float3" 0.21124034 0.60607809 -0.0017869454 ;
-	setAttr ".pt[295]" -type "float3" -0.21252981 0.59963089 -0.013995907 ;
-	setAttr ".pt[296]" -type "float3" -0.19656365 0.26748013 0.38299808 ;
-	setAttr ".pt[297]" -type "float3" -0.18933129 -0.050139137 0.65801144 ;
-	setAttr ".pt[298]" -type "float3" -0.15050459 -0.24866594 0.82669312 ;
-	setAttr ".pt[299]" -type "float3" -0.078482412 -0.41075629 0.95528471 ;
-	setAttr ".pt[300]" -type "float3" 0.0059480984 -0.45563704 1.0246414 ;
-	setAttr ".pt[301]" -type "float3" 0.09029489 -0.42250127 0.96211398 ;
-	setAttr ".pt[302]" -type "float3" 0.16259123 -0.25938284 0.81374419 ;
-	setAttr ".pt[303]" -type "float3" 0.19518177 -0.020101223 0.60490775 ;
-	setAttr ".pt[304]" -type "float3" 0.19428387 0.27040565 0.35047171 ;
-	setAttr ".pt[305]" -type "float3" 0.19707903 0.63659948 0.056025397 ;
-	setAttr ".pt[306]" -type "float3" -0.19924094 0.63295132 0.049111731 ;
-	setAttr ".pt[307]" -type "float3" -0.18144709 0.32534397 0.35526988 ;
-	setAttr ".pt[308]" -type "float3" -0.17990522 0.015054741 0.61805826 ;
-	setAttr ".pt[309]" -type "float3" -0.14084764 -0.19880699 0.80058473 ;
-	setAttr ".pt[310]" -type "float3" -0.071227066 -0.35219589 0.91859341 ;
-	setAttr ".pt[311]" -type "float3" 0.0059480984 -0.39196515 0.98402995 ;
-	setAttr ".pt[312]" -type "float3" 0.083123356 -0.35401553 0.91514444 ;
-	setAttr ".pt[313]" -type "float3" 0.15274382 -0.2074137 0.78428555 ;
-	setAttr ".pt[314]" -type "float3" 0.18447281 0.023576764 0.58549625 ;
-	setAttr ".pt[315]" -type "float3" 0.18192591 0.31377745 0.33336508 ;
-	setAttr ".pt[316]" -type "float3" 0.18138134 0.64711803 0.075941481 ;
-	setAttr ".pt[317]" -type "float3" -0.18450999 0.64443165 0.070856117 ;
-	setAttr ".pt[318]" -type "float3" -0.16633044 0.36207801 0.28752518 ;
-	setAttr ".pt[319]" -type "float3" -0.17047939 0.062446102 0.54438084 ;
-	setAttr ".pt[320]" -type "float3" -0.13119057 -0.16562977 0.74288791 ;
-	setAttr ".pt[321]" -type "float3" -0.063971698 -0.30907479 0.85265899 ;
-	setAttr ".pt[322]" -type "float3" 0.0059480984 -0.34458899 0.91256189 ;
-	setAttr ".pt[323]" -type "float3" 0.075951532 -0.30078906 0.83927137 ;
-	setAttr ".pt[324]" -type "float3" 0.1428965 -0.17128561 0.72483051 ;
-	setAttr ".pt[325]" -type "float3" 0.17376429 0.050259452 0.53389186 ;
-	setAttr ".pt[326]" -type "float3" 0.16956753 0.33877963 0.28146362 ;
-	setAttr ".pt[327]" -type "float3" 0.16568348 0.63659948 0.056025397 ;
-	setAttr ".pt[328]" -type "float3" -0.16977921 0.63295132 0.049111731 ;
-	setAttr ".pt[329]" -type "float3" -0.1526937 0.37408835 0.18638997 ;
-	setAttr ".pt[330]" -type "float3" -0.16197589 0.087391898 0.44419953 ;
-	setAttr ".pt[331]" -type "float3" -0.12247898 -0.15237975 0.6592412 ;
-	setAttr ".pt[332]" -type "float3" -0.057426605 -0.28561479 0.76393485 ;
-	setAttr ".pt[333]" -type "float3" 0.0059480984 -0.31814212 0.81723058 ;
-	setAttr ".pt[334]" -type "float3" 0.069482051 -0.26803523 0.74191755 ;
-	setAttr ".pt[335]" -type "float3" 0.13401307 -0.15453057 0.64119786 ;
-	setAttr ".pt[336]" -type "float3" 0.16410343 0.05733189 0.45515084 ;
-	setAttr ".pt[337]" -type "float3" 0.15841903 0.34296334 0.1998512 ;
-	setAttr ".pt[338]" -type "float3" 0.15152222 0.60607809 -0.0017864686 ;
-	setAttr ".pt[339]" -type "float3" -0.15649034 0.59963089 -0.013995907 ;
-	setAttr ".pt[340]" -type "float3" -0.14187136 0.36019665 0.061776053 ;
-	setAttr ".pt[341]" -type "float3" -0.15522766 0.087450877 0.32731616 ;
-	setAttr ".pt[342]" -type "float3" -0.11556526 -0.1603573 0.55783862 ;
-	setAttr ".pt[343]" -type "float3" -0.052232385 -0.2841121 0.66110849 ;
-	setAttr ".pt[344]" -type "float3" 0.0059480984 -0.31521598 0.70737118 ;
-	setAttr ".pt[345]" -type "float3" 0.064347714 -0.25895956 0.63261849 ;
-	setAttr ".pt[346]" -type "float3" 0.12696311 -0.15879174 0.54157084 ;
-	setAttr ".pt[347]" -type "float3" 0.1564367 0.044103589 0.35698172 ;
-	setAttr ".pt[348]" -type "float3" 0.14957152 0.32591617 0.09651462 ;
-	setAttr ".pt[349]" -type "float3" 0.14028384 0.55853504 -0.091826342 ;
-	setAttr ".pt[350]" -type "float3" -0.14594428 0.54773229 -0.11228381 ;
-	setAttr ".pt[351]" -type "float3" -0.13492309 0.32176417 -0.074127406 ;
-	setAttr ".pt[352]" -type "float3" -0.15089503 0.062621072 0.2051688 ;
-	setAttr ".pt[353]" -type "float3" -0.11112648 -0.18877934 0.44860649 ;
-	setAttr ".pt[354]" -type "float3" -0.048897438 -0.30471495 0.5542447 ;
-	setAttr ".pt[355]" -type "float3" 0.0059480984 -0.33609489 0.59373349 ;
-	setAttr ".pt[356]" -type "float3" 0.061051257 -0.27445084 0.52206773 ;
-	setAttr ".pt[357]" -type "float3" 0.12243699 -0.18365256 0.43571195 ;
-	setAttr ".pt[358]" -type "float3" 0.15151435 0.011870318 0.24898635 ;
-	setAttr ".pt[359]" -type "float3" 0.14389122 0.28931022 -0.018433116 ;
-	setAttr ".pt[360]" -type "float3" 0.13306835 0.49863008 -0.20527773 ;
-	setAttr ".pt[361]" -type "float3" -0.13917306 0.48233604 -0.23613758 ;
+	setAttr -s 220 ".pt";
+	setAttr ".pt[142:307]" -type "float3"  -0.13252889 0.26255316 -0.20801596 
+		-0.14940208 0.015328445 0.08971969 -0.10959694 -0.23486459 0.34223807 -0.047748379 
+		-0.3454048 0.4538033 0.0059480984 -0.37873641 0.48744416 0.059915401 -0.31299207 
+		0.42109033 0.12087724 -0.22667728 0.33397257 0.14981826 -0.036216002 0.14174336 0.14193389 
+		0.23672901 -0.13373663 0.13058205 0.43222237 -0.33104432 -0.13683996 0.40984389 -0.37342724 
+		-0.13492309 0.18835948 -0.32678175 -0.15089503 -0.049794085 -0.0077326363 -0.1111265 
+		-0.29410094 0.24913989 -0.048897438 -0.40220058 0.36961409 0.0059480984 -0.43896711 
+		0.39890608 0.061051257 -0.37081257 0.3395704 0.12243699 -0.28365627 0.24631701 0.15151435 
+		-0.095444292 0.045745023 0.14389122 0.17331825 -0.23810846 0.13306835 0.36581743 
+		-0.45680955 -0.13917306 0.33735275 -0.51071799 -0.14187136 0.10644579 -0.4187994 
+		-0.15522766 -0.12637505 -0.077649087 -0.11556537 -0.36069149 0.17842801 -0.052232385 
+		-0.46954143 0.3099252 0.0059480984 -0.51088959 0.33678591 0.064347714 -0.44225109 
+		0.28548479 0.12696321 -0.34900799 0.18132456 0.1564367 -0.16002093 -0.029605292 0.14957152 
+		0.10528418 -0.32133543 0.14028384 0.30591106 -0.57026559 -0.14594428 0.27195662 -0.6345706 
+		-0.1526937 0.024829758 -0.47506291 -0.16197589 -0.20691639 -0.11318098 -0.12247898 
+		-0.42811602 0.13702767 -0.057426605 -0.54083723 0.28057119 0.0059480984 -0.58746487 
+		0.30716407 0.069482051 -0.52031344 0.26413202 0.13401318 -0.41634119 0.14535683 0.16410343 
+		-0.22361994 -0.076938599 0.15841918 0.039289828 -0.37526801 0.15152222 0.25837046 
+		-0.66030341 -0.15649034 0.22005831 -0.73285937 -0.16633044 -0.048499331 -0.49006277 
+		-0.17047948 -0.28353247 -0.11086045 -0.13119057 -0.48977804 0.12898579 -0.063971698 
+		-0.609106 0.28443027 0.0059480984 -0.66119677 0.3129431 0.075951532 -0.59736079 0.27759764 
+		0.1428965 -0.47906077 0.14193481 0.17376429 -0.2800197 -0.091615103 0.16956753 -0.018209029 
+		-0.39462814 0.16568348 0.22784637 -0.71811193 -0.16977921 0.1867374 -0.79596549 -0.18144709 
+		-0.1063628 -0.46233338 -0.17990522 -0.34872773 -0.070904955 -0.14084764 -0.53963679 
+		0.15509623 -0.071227066 -0.66766959 0.32112324 0.0059480984 -0.72486895 0.35355684 
+		0.083123356 -0.66584855 0.32457006 0.15274382 -0.53102988 0.17139608 0.18447281 -0.32369846 
+		-0.072205514 0.18192571 -0.061579786 -0.37752271 0.18138134 0.21732794 -0.73803079 
+		-0.18450999 0.17525677 -0.81771076 -0.19656365 -0.14309672 -0.39458618 -0.18933129 
+		-0.39611709 0.0027699489 -0.15050459 -0.57281429 0.21279678 -0.078482412 -0.71078938 
+		0.38705751 0.0059480984 -0.77224618 0.42502114 0.09029489 -0.71907562 0.40044436 
+		0.16259123 -0.56715733 0.2308491 0.19518177 -0.35037977 -0.020603202 0.19428387 -0.086581469 
+		-0.32562006 0.19707903 0.22784637 -0.71811193 -0.19924094 0.1867374 -0.79596549 -0.21020037 
+		-0.15510637 -0.29345602 -0.19783455 -0.42106378 0.10295194 -0.1592163 -0.58606356 
+		0.29644069 -0.085027553 -0.73424906 0.47577989 0.0059480984 -0.79869133 0.52035373 
+		0.096764497 -0.75182933 0.4977946 0.17147467 -0.58391267 0.31448495 0.20484243 -0.3574537 
+		0.058137309 0.2054323 -0.090763882 -0.24400669 0.21124034 0.25837046 -0.66030341 
+		-0.21252981 0.22005831 -0.73285937 -0.22102259 -0.14121492 -0.16883884 -0.20458281 
+		-0.42112291 0.21983796 -0.16612986 -0.57808512 0.39784154 -0.090221666 -0.73575383 
+		0.57860494 0.0059480984 -0.80161816 0.63021284 0.10189883 -0.76090258 0.6070962 0.17852443 
+		-0.57965046 0.41410765 0.21250926 -0.34422484 0.15630764 0.21427988 -0.073718682 
+		-0.14067027 0.22247837 0.30591106 -0.57026559 -0.22307603 0.27195662 -0.6345706 -0.22797059 
+		-0.10278228 -0.032935999 -0.20891564 -0.39629185 0.34198153 -0.17056872 -0.54966408 
+		0.50707525 -0.093556598 -0.71514899 0.68546945 0.0059480984 -0.78073806 0.74384969 
+		0.10519516 -0.74541122 0.71764493 0.18305068 -0.55478936 0.51997036 0.21743158 -0.31199005 
+		0.26430321 0.21996021 -0.037112333 -0.025726818 0.22969399 0.36581743 -0.45680955 
+		-0.22984695 0.33735275 -0.51071799 -0.23036501 -0.043571819 0.10095232 -0.21040855 
+		-0.34900048 0.45743346 -0.17209817 -0.50357854 0.61344528 -0.094705798 -0.67445832 
+		0.78591108 0.0059480984 -0.73809952 0.85014105 0.10633114 -0.70687062 0.81862438 
+		0.18461022 -0.51176745 0.62170964 0.21912776 -0.26390579 0.37154576 0.22191761 0.015470126 
+		0.089577354 0.23218057 0.43222237 -0.33104432 -0.23218058 0.40984389 -0.37342724 
+		-0.22797059 0.03062251 0.21971685 -0.20891564 -0.28387752 0.55488342 -0.17056872 
+		-0.44434249 0.70654219 -0.093556598 -0.61766177 0.87009525 0.0059480984 -0.6778658 
+		0.93867868 0.10519516 -0.64904982 0.90014374 0.18305068 -0.45478797 0.70936245 0.21743158 
+		-0.20467561 0.46754313 0.21996021 0.078880027 0.19394989 0.22969399 0.49862966 -0.20527844 
+		-0.22984695 0.48233604 -0.23613758 -0.22102259 0.11253512 0.31173456 -0.20458281 
+		-0.20729707 0.62479955 -0.16612986 -0.37775299 0.7772525 -0.090221666 -0.55032188 
+		0.9297905 0.0059480984 -0.60594326 1.0007972 0.10189883 -0.57761258 0.95422614 0.17852443 
+		-0.38943544 0.77435619 0.21250926 -0.14010121 0.54289383 0.21427988 0.14691216 0.27717754 
+		0.22247837 0.55853504 -0.091826342 -0.22307603 0.54773229 -0.11228381 -0.21020037 
+		0.19415212 0.36799425 -0.19783455 -0.12675725 0.66033697 -0.1592163 -0.3103281 0.81865466 
+		-0.085027553 -0.47902691 0.9591428 0.0059480984 -0.5293687 1.0304209 0.096764497 
+		-0.49954897 0.97558135 0.17147467 -0.32210296 0.81032288 0.20484243 -0.07650052 0.59022838 
+		0.2054323 0.21290855 0.33111012 0.21124034 0.60607809 -0.0017869454 -0.21252981 0.59963089 
+		-0.013995907 -0.19656365 0.26748013 0.38299808 -0.18933129 -0.050139137 0.65801144 
+		-0.15050459 -0.24866594 0.82669312 -0.078482412 -0.41075629 0.95528471 0.0059480984 
+		-0.45563704 1.0246414 0.09029489 -0.42250127 0.96211398 0.16259123 -0.25938284 0.81374419 
+		0.19518177 -0.020101223 0.60490775 0.19428387 0.27040565 0.35047171 0.19707903 0.63659948 
+		0.056025397 -0.19924094 0.63295132 0.049111731 -0.18144709 0.32534397 0.35526988;
+	setAttr ".pt[308:361]" -0.17990522 0.015054741 0.61805826 -0.14084764 -0.19880699 
+		0.80058473 -0.071227066 -0.35219589 0.91859341 0.0059480984 -0.39196515 0.98402995 
+		0.083123356 -0.35401553 0.91514444 0.15274382 -0.2074137 0.78428555 0.18447281 0.023576764 
+		0.58549625 0.18192591 0.31377745 0.33336508 0.18138134 0.64711803 0.075941481 -0.18450999 
+		0.64443165 0.070856117 -0.16633044 0.36207801 0.28752518 -0.17047939 0.062446102 
+		0.54438084 -0.13119057 -0.16562977 0.74288791 -0.063971698 -0.30907479 0.85265899 
+		0.0059480984 -0.34458899 0.91256189 0.075951532 -0.30078906 0.83927137 0.1428965 
+		-0.17128561 0.72483051 0.17376429 0.050259452 0.53389186 0.16956753 0.33877963 0.28146362 
+		0.16568348 0.63659948 0.056025397 -0.16977921 0.63295132 0.049111731 -0.1526937 0.37408835 
+		0.18638997 -0.16197589 0.087391898 0.44419953 -0.12247898 -0.15237975 0.6592412 -0.057426605 
+		-0.28561479 0.76393485 0.0059480984 -0.31814212 0.81723058 0.069482051 -0.26803523 
+		0.74191755 0.13401307 -0.15453057 0.64119786 0.16410343 0.05733189 0.45515084 0.15841903 
+		0.34296334 0.1998512 0.15152222 0.60607809 -0.0017864686 -0.15649034 0.59963089 -0.013995907 
+		-0.14187136 0.36019665 0.061776053 -0.15522766 0.087450877 0.32731616 -0.11556526 
+		-0.1603573 0.55783862 -0.052232385 -0.2841121 0.66110849 0.0059480984 -0.31521598 
+		0.70737118 0.064347714 -0.25895956 0.63261849 0.12696311 -0.15879174 0.54157084 0.1564367 
+		0.044103589 0.35698172 0.14957152 0.32591617 0.09651462 0.14028384 0.55853504 -0.091826342 
+		-0.14594428 0.54773229 -0.11228381 -0.13492309 0.32176417 -0.074127406 -0.15089503 
+		0.062621072 0.2051688 -0.11112648 -0.18877934 0.44860649 -0.048897438 -0.30471495 
+		0.5542447 0.0059480984 -0.33609489 0.59373349 0.061051257 -0.27445084 0.52206773 
+		0.12243699 -0.18365256 0.43571195 0.15151435 0.011870318 0.24898635 0.14389122 0.28931022 
+		-0.018433116 0.13306835 0.49863008 -0.20527773 -0.13917306 0.48233604 -0.23613758;
 	setAttr -s 504 ".vt";
 	setAttr ".vt[0:165]"  -3.18573523 10.10749435 6.43893337 -3.74834967 10.10749435 6.43893337
 		 -3.38453269 10.58611012 6.28342485 -3.28513455 10.56046009 6.29175568 -3.21236968 10.49039459 6.31452179
@@ -8513,13 +7981,13 @@ createNode transform -n "Headphones1";
 	setAttr ".s" -type "double3" 0.85192536414309672 0.89932808080068272 0.85192536414309672 ;
 	setAttr ".rp" -type "double3" -4.1975934324751263 10.49218379745246 6.4389354988847796 ;
 	setAttr ".sp" -type "double3" -4.1975934324751263 10.49218379745246 6.4389354988847796 ;
-createNode mesh -n "Headphones1Shape" -p "Headphones1";
-	rename -uid "CAC9A96D-4369-A784-CD73-C7B71E2E02E9";
+createNode mesh -n "polySurfaceShape11" -p "Headphones1";
+	rename -uid "C5C4372B-49BD-3718-90FD-D7925396F44F";
 	setAttr -k off ".v";
+	setAttr ".io" yes;
 	setAttr ".iog[0].og[0].gcl" -type "componentList" 1 "f[0:519]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 5 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "bottom";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[0:20]" "f[23]" "f[26]" "f[29]" "f[32]" "f[35]" "f[38]" "f[41]" "f[44]" "f[47]" "f[50]" "f[53]" "f[56]" "f[59]" "f[62]" "f[65]" "f[68]" "f[71]" "f[74]" "f[77]" "f[360:380]" "f[383]" "f[386]" "f[389]" "f[392]" "f[395]" "f[398]" "f[401]" "f[404]" "f[407]" "f[410]" "f[413]" "f[416]" "f[419]" "f[422]" "f[425]" "f[428]" "f[431]" "f[434]" "f[437]";
@@ -10097,14 +9565,143 @@ createNode mesh -n "Headphones1Shape" -p "Headphones1";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "polySurface7" -p "Headphones1";
+	rename -uid "46879E52-45B9-6EBB-07A7-80B9EF7EFC7E";
+createNode mesh -n "polySurfaceShape12" -p "polySurface7";
+	rename -uid "E595E79F-4C52-65A5-3083-0ABE4392DA83";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "polySurface8" -p "Headphones1";
+	rename -uid "DD28E3EE-4071-9BD5-A455-AC98780F3FBF";
+	setAttr ".t" -type "double3" 0 0.10677845558652727 -1.042554262477551e-15 ;
+createNode mesh -n "polySurfaceShape13" -p "polySurface8";
+	rename -uid "CE1A3B41-4CED-10DA-A9D8-1092FD54DD53";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "polySurface9" -p "Headphones1";
+	rename -uid "A538A338-40C8-CCB0-5CE6-D6BC95D56909";
+createNode mesh -n "polySurfaceShape14" -p "polySurface9";
+	rename -uid "8E55FBDF-41E2-BF01-13CA-3C8A1E99F8E4";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "transform5" -p "Headphones1";
+	rename -uid "7A302CF3-40BE-D657-EBA2-25AD20E02506";
+	setAttr ".v" no;
+createNode mesh -n "Headphones1Shape" -p "transform5";
+	rename -uid "CAC9A96D-4369-A784-CD73-C7B71E2E02E9";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr -s 2 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.50000005960464478 0.49999992176890373 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr -s 220 ".pt";
+	setAttr ".pt[142:307]" -type "float3"  0 5.9604645e-07 9.5367432e-07 0 -2.5331974e-07 
+		-2.3841858e-07 0 7.4505806e-09 -1.0728836e-06 0 1.6391277e-07 -1.4305115e-06 0 -1.937151e-07 
+		-7.1525574e-07 0 7.4505806e-08 -1.1920929e-06 0 -3.7252903e-09 -7.1525574e-07 0 1.4901161e-08 
+		-2.3841858e-07 0 -5.364418e-07 -7.1525574e-07 0 1.0728836e-06 -2.3841858e-07 0 2.9802322e-07 
+		0 0 -5.9604645e-07 -2.3841858e-07 0 -2.9802322e-08 -1.0728836e-06 0 -3.5762787e-07 
+		-9.5367432e-07 0 2.682209e-07 -4.7683716e-07 0 -5.6624413e-07 -7.1525574e-07 0 1.7881393e-07 
+		-1.1920929e-07 0 2.9802322e-08 -3.5762787e-07 0 2.9802322e-08 0 0 0 0 0 6.5565109e-07 
+		-2.3841858e-07 0 4.1723251e-07 0 0 1.4901161e-07 3.5762787e-07 0 2.3283064e-08 -4.7683716e-07 
+		0 -5.9604645e-08 -1.1920929e-07 0 -2.9802322e-08 -1.0728836e-06 0 -7.7486038e-07 
+		-7.1525574e-07 0 -5.6624413e-07 3.5762787e-07 0 -1.7881393e-07 -1.0728836e-06 0 7.4505806e-09 
+		4.7683716e-07 0 -8.9406967e-08 7.1525574e-07 0 -4.7683716e-07 -2.3841858e-07 0 -5.9604645e-07 
+		-4.7683716e-07 0 4.4703484e-08 0 0 1.1920929e-07 -1.1920929e-07 0 5.364418e-07 -4.7683716e-07 
+		0 -3.5762787e-07 -9.5367432e-07 0 -6.5565109e-07 -1.3113022e-06 0 -4.4703484e-07 
+		-4.7683716e-07 0 -5.0663948e-07 -3.5762787e-07 0 -1.6391277e-07 -2.3841858e-07 0 
+		1.4901161e-08 -8.3446503e-07 0 -1.1920929e-07 -4.7683716e-07 0 -2.9802322e-08 -7.1525574e-07 
+		0 1.5832484e-08 0 0 1.7881393e-07 -3.5762787e-07 0 -5.364418e-07 1.1920929e-07 0 
+		-2.3841858e-07 -7.1525574e-07 0 5.9604645e-07 4.7683716e-07 0 -8.3446503e-07 -1.1920929e-07 
+		0 -2.3841858e-07 -9.5367432e-07 0 -1.4901161e-07 -4.7683716e-07 0 -4.4703484e-08 
+		3.5762787e-07 0 -5.0663948e-07 -2.3841858e-07 0 1.1920929e-07 -5.9604645e-07 0 2.9802322e-08 
+		-4.7683716e-07 0 -2.3841858e-07 -9.5367432e-07 0 5.9604645e-08 -4.7683716e-07 0 0 
+		-2.3841858e-07 0 1.2516975e-06 2.3841858e-07 0 -7.7486038e-07 -1.1920929e-06 0 -3.5762787e-07 
+		-1.1920929e-07 0 -5.9604645e-08 -4.7683716e-07 0 1.1641532e-10 -2.3841858e-07 0 -4.4703484e-07 
+		2.3841858e-07 0 -1.3411045e-07 -3.5762787e-07 0 1.0430813e-07 -3.5762787e-07 0 2.9802322e-08 
+		-3.5762787e-07 0 6.5565109e-07 -5.9604645e-07 0 7.7486038e-07 -7.1525574e-07 0 -1.2516975e-06 
+		-5.9604645e-07 0 1.1920929e-06 2.3841858e-07 0 0 -2.3841858e-07 0 -2.0861626e-07 
+		7.1525574e-07 0 5.2154064e-08 0 0 -5.0663948e-07 -2.3841858e-07 0 1.1920929e-07 -5.9604645e-07 
+		0 -1.3411045e-07 2.3841858e-07 0 2.3841858e-07 0 0 7.7486038e-07 -7.1525574e-07 0 
+		2.9802322e-07 -1.7881393e-06 0 1.6093254e-06 -1.5497208e-06 0 -1.013279e-06 -5.9604645e-07 
+		0 -4.1723251e-07 -5.9604645e-07 0 -1.4901161e-07 5.9604645e-07 0 -1.2572855e-08 2.3841858e-07 
+		0 -1.1920929e-07 -4.7683716e-07 0 -2.9802322e-08 -7.1525574e-07 0 5.9604645e-08 -1.1920929e-07 
+		0 -5.364418e-07 -8.3446503e-07 0 -7.7486038e-07 -1.0728836e-06 0 -1.1324883e-06 -4.7683716e-07 
+		0 5.9604645e-08 -8.3446503e-07 0 6.5565109e-07 -4.7683716e-07 0 5.9604645e-08 -2.3841858e-07 
+		0 -5.9604645e-08 -7.1525574e-07 0 4.0978193e-08 2.3841858e-07 0 -4.7683716e-07 -2.3841858e-07 
+		0 -5.9604645e-07 -4.7683716e-07 0 7.4505806e-09 0 0 2.3841858e-07 -5.9604645e-07 
+		0 -5.6624413e-07 -1.5497208e-06 0 0 2.3841858e-07 0 0 5.9604645e-07 0 1.7881393e-07 
+		0 0 -2.682209e-07 -1.1920929e-07 0 -1.937151e-07 -1.1920929e-07 0 0 2.3841858e-07 
+		0 6.5565109e-07 -2.3841858e-07 0 4.1723251e-07 0 0 2.9802322e-08 -2.3841858e-07 0 
+		2.0861626e-07 -4.7683716e-07 0 5.9604645e-08 -3.5762787e-07 0 2.9802322e-07 3.5762787e-07 
+		0 7.7486038e-07 2.2649765e-06 0 -2.3841858e-07 -2.3841858e-07 0 -5.6624413e-07 7.1525574e-07 
+		0 0 1.1920929e-07 0 8.9406967e-08 -7.1525574e-07 0 1.0728836e-06 -2.3841858e-07 0 
+		2.9802322e-07 0 0 1.7881393e-07 -2.3841858e-07 0 2.2351742e-08 -3.5762787e-07 0 2.682209e-07 
+		0 0 -4.4703484e-07 2.0265579e-06 0 -5.9604645e-07 2.3841858e-07 0 4.7683716e-07 1.1920929e-07 
+		0 -2.9802322e-08 0 0 -2.7939677e-08 -8.3446503e-07 0 -2.682209e-07 -4.7683716e-07 
+		0 3.5762787e-07 -8.3446503e-07 0 -2.3841858e-07 0 0 -6.2584877e-07 -2.3841858e-07 
+		0 -2.2351742e-08 -4.7683716e-07 0 1.0430813e-07 1.1920929e-06 0 6.2584877e-07 0 0 
+		-4.7683716e-07 -1.1920929e-07 0 -5.6624413e-07 -5.9604645e-07 0 -1.1920929e-07 1.7881393e-06 
+		0 -8.9406967e-08 -3.5762787e-07 0 -4.7683716e-07 -7.1525574e-07 0 -9.5367432e-07 
+		1.0728836e-06 0 1.013279e-06 -4.7683716e-07 0 -5.364418e-07 -2.3841858e-07 0 1.4901161e-08 
+		-1.1920929e-06 0 5.2154064e-08 7.1525574e-07 0 -2.0861626e-07 -7.1525574e-07 0 1.4901161e-07 
+		-2.0265579e-06 0 -5.9604645e-08 -3.5762787e-07 0 -5.2154064e-08 9.5367432e-07 0 -4.4703484e-08 
+		-2.3841858e-07 0 -1.1920929e-07 -5.9604645e-07 0 -1.1920929e-07 -5.9604645e-07 0 
+		-1.0728836e-06 -7.1525574e-07 0 -7.7486038e-07 1.1920929e-07 0 -2.9802322e-08 -2.3841858e-07 
+		0 -2.2351742e-08 1.1920929e-06 0 1.4901161e-07 -1.7881393e-06 0 -1.0430813e-07 -9.5367432e-07 
+		0 0 -2.3841858e-06 0 -4.8428774e-08 1.1920929e-06 0 5.9604645e-08 -4.7683716e-07 
+		0 -5.9604645e-08 -9.5367432e-07 0 2.1457672e-06 -1.1920929e-07 0 3.5762787e-07 -8.3446503e-07 
+		0 8.9406967e-07 -1.0728836e-06;
+	setAttr ".pt[308:361]" 0 -5.9604645e-08 -2.3841858e-07 0 7.4505806e-08 1.1920929e-06 
+		0 -6.7055225e-08 -7.1525574e-07 0 -5.9604645e-08 -1.5497208e-06 0 -6.7055225e-08 
+		2.3841858e-07 0 1.4901161e-08 -4.7683716e-07 0 5.0663948e-07 1.1920929e-07 0 9.5367432e-07 
+		-5.9604645e-07 0 1.9073486e-06 -7.1525574e-07 0 -9.5367432e-07 0 0 5.364418e-07 3.5762787e-07 
+		0 -4.1723251e-07 -7.1525574e-07 0 7.4505806e-08 9.5367432e-07 0 1.8626451e-09 5.9604645e-07 
+		0 5.5879354e-08 -2.3841858e-07 0 1.4901161e-07 2.1457672e-06 0 0 7.1525574e-07 0 
+		-1.1920929e-07 -2.3841858e-07 0 -9.5367432e-07 -4.7683716e-07 0 2.1457672e-06 -1.1920929e-07 
+		0 3.5762787e-07 -8.3446503e-07 0 -7.1525574e-07 3.5762787e-07 0 0 -7.1525574e-07 
+		0 -1.7881393e-07 3.5762787e-07 0 4.9360096e-08 9.5367432e-07 0 -6.7055225e-08 7.1525574e-07 
+		0 -1.6298145e-08 4.7683716e-07 0 2.9802322e-08 -1.3113022e-06 0 1.4901161e-07 -1.4305115e-06 
+		0 5.9604645e-08 -7.1525574e-07 0 0 -3.5762787e-07 0 -1.0728836e-06 -7.1525574e-07 
+		0 1.013279e-06 -4.7683716e-07 0 -2.3841858e-07 -5.9604645e-07 0 -2.9802322e-08 4.7683716e-07 
+		0 7.4505806e-09 -9.5367432e-07 0 0 9.5367432e-07 0 3.7252903e-09 0 0 -4.4703484e-08 
+		-1.0728836e-06 0 2.9802322e-08 0 0 7.7486038e-07 0 0 -9.5367432e-07 1.0728836e-06 
+		0 1.013279e-06 -4.7683716e-07 0 1.1920929e-07 -3.5762787e-07 0 8.9406967e-08 -5.9604645e-07 
+		0 4.0978193e-08 -8.3446503e-07 0 0 0 0 -7.4505806e-08 -7.1525574e-07 0 3.3527613e-08 
+		-2.3841858e-07 0 -7.4505806e-09 -4.7683716e-07 0 -1.1920929e-07 -3.5762787e-07 0 
+		8.3446503e-07 -3.5762787e-07 0 7.7486038e-07 -7.1525574e-07 0 -2.3841858e-07 0;
 createNode transform -n "HeadLamp";
 	rename -uid "BB243FED-477A-882C-CEAB-23984AF3FB6E";
 	setAttr ".t" -type "double3" 0 -0.21962202097465422 -6.9223712973076053 ;
 	setAttr ".rp" -type "double3" -4.2149040699005127 10.593137676857253 6.6835567807350174 ;
 	setAttr ".sp" -type "double3" -4.2149040699005127 10.593137676857253 6.6835567807350174 ;
-createNode mesh -n "HeadLampShape" -p "HeadLamp";
-	rename -uid "68DF1DE2-44CE-E4F3-587A-A48B9ACEBBF2";
+createNode mesh -n "polySurfaceShape8" -p "HeadLamp";
+	rename -uid "2D723475-443C-8816-E6FC-D5ACB241B0C7";
 	setAttr -k off ".v";
+	setAttr ".io" yes;
 	setAttr ".iog[0].og[0].gcl" -type "componentList" 1 "f[0:361]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
@@ -11185,6 +10782,47 @@ createNode mesh -n "HeadLampShape" -p "HeadLamp";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode transform -n "polySurface5" -p "HeadLamp";
+	rename -uid "72EAFA73-47B1-D3C9-3E69-7B9DADE9FD1B";
+createNode mesh -n "polySurfaceShape9" -p "polySurface5";
+	rename -uid "5127C09A-46E8-1034-D64D-858929139259";
+	setAttr -k off ".v";
+	setAttr -s 2 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "polySurface6" -p "HeadLamp";
+	rename -uid "361CF04A-48B9-6840-47B2-6F886C20DD8C";
+createNode mesh -n "polySurfaceShape10" -p "polySurface6";
+	rename -uid "66525830-4CD6-82DD-5972-5DA4882610CB";
+	setAttr -k off ".v";
+	setAttr -s 2 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "transform4" -p "HeadLamp";
+	rename -uid "D398E2F8-4ED3-5C20-3915-DC9FC4A44133";
+	setAttr ".v" no;
+createNode mesh -n "HeadLampShape" -p "transform4";
+	rename -uid "68DF1DE2-44CE-E4F3-587A-A48B9ACEBBF2";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr -s 2 ".iog[0].og";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
 createNode transform -n "pSphere2";
 	rename -uid "7D2B776A-4205-F5AF-670B-32BB7091EA97";
 	setAttr ".t" -type "double3" -4.1737917675240848 10.277491018755471 -0.72231653319411482 ;
@@ -12106,7 +11744,7 @@ createNode mesh -n "EyebrowRShape" -p "EyebrowR";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 143 ".pt";
+	setAttr -s 141 ".pt";
 	setAttr ".pt[231]" -type "float3" 0 0.00128146 0 ;
 	setAttr ".pt[232]" -type "float3" 0 0.005773047 0 ;
 	setAttr ".pt[233]" -type "float3" 0 0.010469489 0 ;
@@ -12363,7 +12001,7 @@ createNode mesh -n "EyebrowLShape" -p "EyebrowL";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 143 ".pt";
+	setAttr -s 141 ".pt";
 	setAttr ".pt[231]" -type "float3" 0 0.00128146 0 ;
 	setAttr ".pt[232]" -type "float3" 0 0.005773047 0 ;
 	setAttr ".pt[233]" -type "float3" 0 0.010469489 0 ;
@@ -13527,7 +13165,7 @@ createNode mesh -n "EyebrowLShape" -p "EyebrowL";
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode fosterParent -n "GenericMeshMainRNfosterParent1";
-	rename -uid "C600F85C-4F2E-A782-54A2-7199F5F2D5DE";
+	rename -uid "FBD44F64-499B-388F-F767-96A5D17CD625";
 createNode mesh -n "HumanMeshShape1" -p "GenericMeshMainRNfosterParent1";
 	rename -uid "2668B28B-4219-164F-F18C-DFB9E0E6112F";
 	setAttr -k off ".v";
@@ -22278,141 +21916,44 @@ createNode mesh -n "HumanMeshShape1" -p "GenericMeshMainRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".vnm" 0;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "7621FB42-4E26-82CD-DD9B-9E9538DD8405";
-	setAttr -s 11 ".lnk";
-	setAttr -s 11 ".slnk";
+	rename -uid "5058741B-4462-2BA6-FDC6-028F5006E225";
+	setAttr -s 29 ".lnk";
+	setAttr -s 29 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "176FB82C-445F-AA12-FB03-BE81441286AB";
+	rename -uid "65D45AE3-41CC-CC93-889D-2FA09F6B6C9B";
 	setAttr ".bsdt[0].bscd" -type "Int32Array" 1 0 ;
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "B3CCD2D4-424B-84F8-A2BC-86B1E15E172C";
+	rename -uid "5FBDE96B-4E87-D6A4-3F63-8C8F5C70A687";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "17D6A6A7-4DE3-9F82-CD48-848FBE86DE06";
+	rename -uid "745FABE7-4E14-3BD2-AE68-D686F617D551";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "8EAB7C01-46E6-F719-1DFC-CCAC90C8B105";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "654D93F6-42E5-1BF6-BC61-DCAA1256C565";
+	rename -uid "922FF9BA-430F-9DAE-E632-7BA7DA40277A";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "0157FA4C-4052-DE0C-A633-3DB108F1AFE4";
 	setAttr ".g" yes;
 createNode reference -n "GenericMeshMainRN";
 	rename -uid "5164E3F1-4DF0-FE60-AEC7-03A2876C8EF8";
-	setAttr -s 2 ".phl";
+	setAttr -s 14 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
+	setAttr ".phl[3]" 0;
+	setAttr ".phl[4]" 0;
+	setAttr ".phl[5]" 0;
+	setAttr ".phl[6]" 0;
+	setAttr ".phl[7]" 0;
+	setAttr ".phl[8]" 0;
+	setAttr ".phl[9]" 0;
+	setAttr ".phl[10]" 0;
+	setAttr ".phl[11]" 0;
+	setAttr ".phl[12]" 0;
+	setAttr ".phl[13]" 0;
+	setAttr ".phl[14]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"GenericMeshMainRN"
-		"GenericMeshMainRN" 0
-		"GenericMeshMainRN" 59
-		0 "|GenericMeshMainRNfosterParent1|HumanMeshShape1" "|GenericMeshMain:HumanMesh" 
-		"-s -r "
-		2 "|GenericMeshMain:HumanMesh" "translate" " -type \"double3\" -4.20594949054261225 -0.21962202097465422 -7.1300805121364137"
-		
-		2 "|GenericMeshMain:HumanMesh" "scale" " -type \"double3\" 1 1 1"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "uvPivot" " -type \"double2\" 0.52303320169448853 0.92153501510620117"
-		
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "uvSet[0].uvSetName" 
-		" -type \"string\" \"map1\""
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts" " -s 2777"
-		
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[0:392]" 
-		(" -type \"float3\" 1.03097060000000007 -0.049187901999999999 -9.3132257000000002e-10 1.03097060000000007 -0.075460403999999995 -9.3132257000000002e-10 1.03097060000000007 -0.076287687000000007 3.7252903000000002e-09 1.03097060000000007 -0.068574867999999997 -1.8626450999999999e-09 1.03097060000000007 -0.047455534000000001 -4.0978193000000003e-08 1.03097060000000007 -0.049222878999999997 -1.1175870999999999e-08 1.03097060000000007 -0.095370389999999999 2.7939677000000001e-09 1.03097060000000007 -0.094834737000000002 6.5192579999999999e-09 1.03097050000000001 -0.17805921999999999 -5.2154063999999999e-08 1.03097079999999997 -0.12164067000000001 0 1.03097050000000001 -0.10104082 2.2351741999999998e-08 1.03097060000000007 -0.13262588 9.6857547999999994e-08 1.03097050000000001 -0.14484553 1.8626450999999999e-09 1.03097060000000007 -0.1009239 2.9802322000000001e-08 1.03097079999999997 -0.16367536999999999 -3.7252903000000002e-09 1.03097060000000007 -0.059065702999999997 7.4505806000000003e-09 1.03097060000000007 -0.081"
-		+ "737503000000003 0 1.03097060000000007 -0.088471428000000005 0 1.03097060000000007 -0.10166812 -7.4505806000000003e-09 1.03097060000000007 -0.081713885 -1.8626450999999999e-08 1.03097060000000007 -0.057155490000000003 2.6077031999999999e-08 1.03097060000000007 -0.12633765 -1.0430813000000001e-07 1.03097060000000007 -0.13286136000000001 7.4505806000000003e-09 1.03097060000000007 -0.11190231 -5.9604644999999993e-08 1.03097060000000007 -0.099489905000000003 1.1920929000000001e-07 1.03097069999999991 -0.15495506000000001 1.2665987e-07 1.03097060000000007 -0.13864974999999999 1.4901161000000001e-08 1.03097060000000007 -0.11875156000000001 -3.7252903000000002e-09 1.03097060000000007 -0.11870591 1.4901161000000001e-08 1.03097050000000001 -0.069519542000000004 -2.7939677000000001e-09 1.03097069999999991 0.011273554999999999 1.8626450999999999e-09 1.03097069999999991 -0.071266024999999997 1.8626450999999999e-08 1.03097060000000007 -0.071181141000000003 1.4901161000000001e-08 1.03097060000000007 -0.10665566 -3.725290300"
-		+ "0000002e-09 1.03097050000000001 -0.11558214999999999 -4.4703483999999995e-08 1.03097069999999991 -0.074159956999999999 5.2154063999999999e-08 1.03097060000000007 -0.10808758 1.4901161000000001e-08 1.03097069999999991 -0.099096282999999993 8.9406967000000001e-08 1.03097060000000007 -0.11311734 1.1920929000000001e-07 1.03097069999999991 -0.10833671 -6.7055224999999996e-08 1.03097060000000007 -0.10969017 0 1.03097060000000007 -0.059728719 -2.9802322000000001e-08 1.03097060000000007 -0.080825850000000005 4.4703483999999995e-08 1.03097060000000007 0.0039730240000000003 -2.9802322000000001e-08 1.03097060000000007 0.0014321421 -7.4505806000000003e-09 1.03097060000000007 -0.0089691532999999993 -3.7252903000000002e-09 1.03097060000000007 -0.012656186999999999 6.7055224999999996e-08 1.03097060000000007 0.077145658000000006 -1.8626450999999999e-09 1.03097060000000007 0.092623918999999999 9.3132256999999996e-09 1.03097060000000007 0.088164188000000004 -1.8626450999999999e-09 1.03097060000000007 0.066331200000000007 1.862"
-		+ "6450999999999e-09 1.03097060000000007 0.056338186999999998 -2.6077031999999999e-08 1.03097060000000007 0.055627968 -2.9802322000000001e-08 1.03097060000000007 0.089069702000000001 -7.4505806000000003e-09 1.03097060000000007 0.10892778 4.6566128999999998e-10 1.03097069999999991 0.046723764000000001 1.1175870999999999e-08 1.03097069999999991 0.11082096 -1.4901161000000001e-08 1.03097060000000007 0.091869867999999993 2.7939677000000001e-09 1.03097050000000001 0.14352149 4.6566128999999998e-10 1.03097069999999991 0.097110166999999997 4.4703483999999995e-08 1.03097060000000007 0.11390854 -3.7252903000000002e-08 1.03097060000000007 0.10697231 -1.4901161000000001e-08 1.03097060000000007 0.095437117000000002 2.2351741999999998e-08 1.03097060000000007 0.11858235 9.3132256999999996e-09 1.03097060000000007 0.057578679000000001 -1.1175870999999999e-08 1.03097060000000007 0.075991347000000001 -4.8428773999999997e-08 1.03097060000000007 0.090405092000000006 2.9802322000000001e-08 1.03097060000000007 0.061187442000000002 -6"
-		+ ".7055224999999996e-08 1.03097050000000001 0.11154883 3.3527613e-08 1.03097069999999991 0.10284285999999999 -1.4901161000000001e-08 1.03097060000000007 -0.002744036 1.0430813000000001e-07 1.03097060000000007 0.035119135000000003 7.4505806000000003e-09 1.03097060000000007 0.0043207137000000001 -2.9802322000000001e-08 1.03097060000000007 -0.025115317000000002 1.6391277000000001e-07 1.03097060000000007 -0.074776447999999995 -1.3411044999999999e-07 1.03097060000000007 -0.053770366999999999 1.6391277000000001e-07 1.03097050000000001 -0.037761736999999997 1.7881393000000001e-07 1.03097060000000007 0.065303697999999993 1.2665987e-07 1.03097060000000007 0.072171061999999994 1.4901161000000001e-08 1.0309702999999999 0.011291729 7.8231095999999998e-08 1.03097069999999991 0.070233814000000006 -7.4505806000000003e-09 1.03097050000000001 -0.0022123963999999999 -4.4703483999999995e-08 1.03097060000000007 0.048167765000000001 4.4703483999999995e-08 1.03097060000000007 0.043328541999999998 -2.9802322000000001e-08 1.0309706000"
-		+ "0000007 0.081772498999999998 -6.7055224999999996e-08 1.03097060000000007 0.0058387652999999998 5.9604644999999993e-08 1.03097060000000007 -0.0098996981999999994 -8.1956386999999997e-08 1.03097060000000007 0.029118996000000001 8.1956386999999997e-08 1.03097050000000001 0.019179854999999999 7.4505806000000003e-09 1.03097060000000007 -0.099906213999999993 -2.9802322000000001e-08 1.03097050000000001 -0.11655577 1.0430813000000001e-07 1.03097060000000007 -0.097608118999999993 -5.9604644999999993e-08 1.03097060000000007 -0.10899241 -6.7055224999999996e-08 1.03097060000000007 -0.096851371000000006 -7.4505806000000003e-08 1.03097060000000007 -0.11350615999999999 2.3841858000000002e-07 1.03097060000000007 -0.084981129000000002 -1.6391277000000001e-07 1.03097060000000007 -0.10274508 -1.3411044999999999e-07 1.03097060000000007 -0.036005097999999999 7.4505806000000003e-08 1.03097060000000007 0.0038382440999999998 -3.7252903000000002e-08 1.03097060000000007 -0.038345224999999997 7.4505806000000003e-09 1.03097060000000007 "
-		+ "0.0027069768000000001 -7.4505806000000003e-09 1.03097060000000007 -0.048190031000000001 7.4505806000000003e-08 1.03097060000000007 -0.0042506549999999999 5.9604644999999993e-08 1.03097060000000007 -0.052554823000000001 8.9406967000000001e-08 1.03097060000000007 -0.021843372 -5.9604644999999993e-08 1.03097060000000007 -0.090692215000000007 -6.7055224999999996e-08 1.03097060000000007 -0.083743356000000005 0 1.03097060000000007 -0.090684145999999993 -4.4703483999999995e-08 1.03097060000000007 -0.083390921000000007 -1.937151e-07 1.03097060000000007 -0.062661759999999997 -4.4703483999999995e-08 1.03097050000000001 -0.062134056999999999 -1.7881393000000001e-07 1.03097060000000007 -0.058362272 -1.4901161e-07 1.03097060000000007 -0.057172979999999998 -7.4505806000000003e-08 1.03097060000000007 -0.018223725 6.7055224999999996e-08 1.03097060000000007 -0.017634844 -4.4703483999999995e-08 1.03097050000000001 -0.014615569 -2.3841858000000002e-07 1.03097060000000007 -0.026213528999999999 4.4703483999999995e-08 1.0309706000"
-		+ "0000007 0.017244072999999999 9.6857547999999994e-08 1.03097060000000007 0.013534818000000001 -6.7055224999999996e-08 1.03097060000000007 0.01189954 1.4901161e-07 1.03097060000000007 -0.0037608142 -2.5331974e-07 1.03097060000000007 -0.054233965000000002 1.4901161000000001e-08 1.03097060000000007 0.013058431000000001 3.7252903000000002e-09 1.03097060000000007 -0.037374943000000001 1.1175870999999999e-08 1.03097060000000007 -0.032897613999999999 7.4505806000000003e-09 1.03097069999999991 0.017690752000000001 7.4505806000000003e-09 1.03097060000000007 0.014526636000000001 4.6566128999999998e-09 1.03097050000000001 -0.037667359999999997 7.4505806000000003e-09 1.03097069999999991 0.013466109 4.6566128999999998e-09 1.03097050000000001 -0.033601020000000002 -1.1175870999999999e-08 1.0309702999999999 0.011227054 -5.5879354000000002e-09 1.03097050000000001 -0.033277600999999997 3.7252903000000002e-09 1.03097069999999991 0.010729103 3.7252903000000002e-09 1.03097060000000007 -0.029737504000000001 3.7252903000000002e-09 "
-		+ "1.03097060000000007 0.010214340000000001 3.7252903000000002e-09 1.03097060000000007 -0.029259766 -1.8626450999999999e-09 1.03097069999999991 0.010538423 7.4505806000000003e-09 1.03097060000000007 -0.020153495 -2.0489096999999997e-08 1.03097060000000007 0.069301970000000004 -1.8626450999999999e-09 1.03097060000000007 0.070426546000000007 0 1.03097060000000007 0.066958508999999999 -5.5879354000000002e-09 1.03097050000000001 0.061199627999999999 -9.3132256999999996e-09 1.0309702999999999 0.054097880000000001 1.8626450999999999e-08 1.03097079999999997 0.049450661999999999 -1.1175870999999999e-08 1.0309702999999999 0.045907854999999997 1.1175870999999999e-08 1.03097090000000002 0.038215853000000001 -9.3132256999999996e-09 1.03097060000000007 0.090420670999999994 -2.2351741999999998e-08 1.03097069999999991 0.088524617 -2.2351741999999998e-08 1.03097060000000007 0.085005312999999999 -1.8626450999999999e-08 1.03097050000000001 0.077599092999999994 3.7252903000000002e-09 1.03097060000000007 0.068751454000000004 -4.470"
-		+ "3483999999995e-08 1.0309702999999999 0.062760076999999997 -2.6077031999999999e-08 1.03097069999999991 0.057282843 3.3527613e-08 1.03097060000000007 0.043831885000000001 1.4901161000000001e-08 1.03097060000000007 0.066571063999999999 -7.4505806000000003e-09 1.03097060000000007 0.069976418999999998 1.4901161000000001e-08 1.03097050000000001 0.067124224999999996 3.7252903000000002e-08 1.03097060000000007 0.061244033000000003 -3.7252903000000002e-09 1.03097060000000007 0.054072913 -2.9802322000000001e-08 1.03097060000000007 0.049450057999999998 3.7252903000000002e-08 1.03097060000000007 0.045908551999999998 -2.6077031999999999e-08 1.03097060000000007 0.038215853000000001 2.6077031999999999e-08 1.03097060000000007 0.010353813 7.4505806000000003e-09 1.03097060000000007 0.016466491 4.4703483999999995e-08 1.03097060000000007 0.014457928 4.0978193000000003e-08 1.03097060000000007 0.013466779999999999 -1.8626450999999999e-08 1.03097069999999991 0.011223702 -2.9802322000000001e-08 1.03097050000000001 0.010729103 1.49011"
-		+ "61000000001e-08 1.03097050000000001 0.010210317 1.4901161000000001e-08 1.03097050000000001 0.010535767 -4.0978193000000003e-08 1.03097060000000007 -0.039864614999999999 3.7252903000000002e-09 1.03097050000000001 -0.033319425 -4.0978193000000003e-08 1.03097060000000007 -0.037706456999999999 -1.1175870999999999e-08 1.03097060000000007 -0.033605116999999997 -2.6077031999999999e-08 1.03097060000000007 -0.033270884000000001 7.4505806000000003e-09 1.03097060000000007 -0.029740892000000001 3.3527613e-08 1.03097060000000007 -0.029265177999999999 3.7252903000000002e-09 1.03097079999999997 -0.020158171999999999 4.0978193000000003e-08 1.03097060000000007 -0.052562267000000003 -3.7252903000000002e-09 1.03097069999999991 -0.050101663999999997 2.2351741999999998e-08 1.03097069999999991 -0.055241275999999999 -1.8626450999999999e-08 1.03097050000000001 -0.049503933999999999 3.7252903000000002e-09 1.03097060000000007 -0.048470955000000003 -2.2351741999999998e-08 1.03097060000000007 -0.043798893999999998 -2.9802322000000001e-0"
-		+ "8 1.03097069999999991 -0.041888051000000003 -7.4505806000000003e-09 1.03097079999999997 -0.026316661000000002 1.4901161000000001e-08 1.03097060000000007 0.010702829000000001 -1.4901161000000001e-08 1.03097060000000007 -0.065698518999999997 -1.4156103000000001e-07 1.03097060000000007 -0.10456309 7.4505806000000003e-08 1.03097060000000007 -0.10606409999999999 1.937151e-07 1.03097060000000007 -0.066565006999999995 -5.2154063999999999e-08 1.03097060000000007 -0.070270820999999997 -1.3411044999999999e-07 1.03097060000000007 -0.10983939 -4.4703483999999995e-08 1.03097060000000007 -0.070836185999999995 1.3411044999999999e-07 1.03097060000000007 -0.10660709 -5.9604644999999993e-08 1.03097060000000007 -0.072323866000000001 -2.9802322000000001e-08 1.03097060000000007 -0.10616254 1.7881393000000001e-07 1.03097060000000007 -0.072489663999999995 -1.4901161000000001e-08 1.03097060000000007 -0.10335332 2.2351741999999999e-07 1.03097050000000001 -0.072633848000000001 -8.9406967000000001e-08 1.03097060000000007 -0.10286202999"
-		+ "999999 1.7881393000000001e-07 1.03097050000000001 -0.072186410000000006 -1.7881393000000001e-07 1.03097050000000001 -0.095779948000000004 1.4901161e-07 1.03097060000000007 -0.020185148 -2.2351741999999998e-08 1.03097060000000007 -0.027899383999999999 -8.9406967000000001e-08 1.03097060000000007 -0.030517091999999999 0 1.03097050000000001 -0.034575361999999998 1.3411044999999999e-07 1.03097060000000007 -0.039692144999999998 -7.4505806000000003e-08 1.03097060000000007 -0.042926446 -5.9604644999999993e-08 1.03097060000000007 -0.045308861999999998 -4.4703483999999995e-08 1.03097050000000001 -0.051048189000000001 0 1.03097060000000007 -0.011392149000000001 7.4505806000000003e-08 1.03097060000000007 -0.013955281999999999 0 1.03097060000000007 -0.016904490000000001 2.2351741999999999e-07 1.03097060000000007 -0.022116242000000001 -2.0861626000000001e-07 1.03097060000000007 -0.028510543999999999 2.2351741999999999e-07 1.03097050000000001 -0.032781712999999997 1.4901161000000001e-08 1.03097060000000007 -0.03657922100000"
-		+ "0002 2.5331974e-07 1.0309702999999999 -0.046632818999999999 0 1.03097060000000007 -0.027629212 -2.0861626000000001e-07 1.03097060000000007 -0.028369031999999999 -1.6391277000000001e-07 1.03097060000000007 -0.030374934999999999 7.4505806000000003e-08 1.03097060000000007 -0.034503276999999999 2.9802322000000001e-08 1.03097060000000007 -0.039697528000000003 7.4505806000000003e-08 1.03097069999999991 -0.042906134999999998 2.2351741999999999e-07 1.03097069999999991 -0.045307521000000003 -2.2351741999999999e-07 1.03097060000000007 -0.050994988999999998 -5.9604644999999993e-08 1.03097060000000007 -0.069772324999999996 -1.1920929000000001e-07 1.03097060000000007 -0.068292706999999994 -1.7881393000000001e-07 1.03097060000000007 -0.070246607000000003 1.3411044999999999e-07 1.03097069999999991 -0.070648885999999994 -1.1920929000000001e-07 1.03097060000000007 -0.071431897999999994 -5.9604644999999993e-08 1.03097050000000001 -0.072257966000000007 5.9604644999999993e-08 1.03097060000000007 -0.072585352000000006 -2.38418580"
-		+ "00000002e-07 1.03097050000000001 -0.072137250999999999 1.0430813000000001e-07 1.03097060000000007 -0.10795008 -1.3411044999999999e-07 1.03097060000000007 -0.10641921999999999 -1.6391277000000001e-07 1.03097060000000007 -0.10972422 -8.9406967000000001e-08 1.03097060000000007 -0.10569006 2.9802322000000001e-08 1.03097060000000007 -0.10122631999999999 1.6391277000000001e-07 1.03097060000000007 -0.10243109 1.937151e-07 1.03097060000000007 -0.10276444 -2.9802322000000001e-08 1.03097060000000007 -0.095686390999999996 -1.1920929000000001e-07 1.03097060000000007 -0.12089177 -1.3411044999999999e-07 1.03097060000000007 -0.11927657999999999 -5.9604644999999993e-08 1.03097050000000001 -0.12303276 1.6391277000000001e-07 1.03097060000000007 -0.11849957 -2.5331974e-07 1.03097060000000007 -0.11687040999999999 -1.1920929000000001e-07 1.03097050000000001 -0.11385103000000001 2.9802322000000001e-08 1.03097050000000001 -0.11243792 1.6391277000000001e-07 1.03097050000000001 -0.10040569000000001 1.4901161e-07 1.03097069999999991 -"
-		+ "0.071945182999999996 1.0430813000000001e-07 1.03097060000000007 -0.010620683000000001 -3.7252903000000002e-08 1.03097060000000007 -0.061071593 -5.9604644999999993e-08 1.03097060000000007 -0.062294482999999998 2.2351741999999998e-08 1.03097060000000007 -0.012138062 -8.9406967000000001e-08 1.03097050000000001 -0.017372089 -8.9406967000000001e-08 1.03097060000000007 -0.067180141999999998 1.4901161000000001e-08 1.03097060000000007 -0.018222407999999999 7.4505806000000003e-08 1.03097050000000001 -0.063216886999999999 9.6857547999999994e-08 1.03097050000000001 -0.020204033999999999 -7.4505806000000003e-08 1.03097060000000007 -0.062744549999999996 7.4505806000000003e-09 1.03097060000000007 -0.02050855 -6.7055224999999996e-08 1.03097069999999991 -0.059275876999999998 7.4505806000000003e-09 1.03097060000000007 -0.020862968999999999 1.1920929000000001e-07 1.03097060000000007 -0.058688368999999997 -2.9802322000000001e-08 1.03097050000000001 -0.020414228 4.4703483999999995e-08 1.03097050000000001 -0.049911565999999997 1."
-		+ "0430813000000001e-07 1.03097060000000007 0.041222963000000001 -3.7252903000000002e-08 1.03097060000000007 0.036098815999999999 9.6857547999999994e-08 1.03097060000000007 0.032628767000000003 3.7252903000000002e-08 1.03097060000000007 0.027363755 -4.4703483999999995e-08 1.03097050000000001 0.020729549 8.9406967000000001e-08 1.03097060000000007 0.016534539000000001 2.9802322000000001e-08 1.03097069999999991 0.013348843000000001 1.4901161000000001e-08 1.03097069999999991 0.0061008594999999999 1.0430813000000001e-07 1.03097060000000007 0.053178101999999998 -1.0430813000000001e-07 1.03097060000000007 0.050662123000000003 5.9604644999999993e-08 1.03097060000000007 0.049777437000000001 -3.7252903000000002e-08 1.03097060000000007 0.042986296 -6.7055224999999996e-08 1.03097060000000007 0.034743924000000002 4.4703483999999995e-08 1.03097050000000001 0.029199171999999999 9.6857547999999994e-08 1.03097050000000001 0.024271055999999999 7.4505806000000003e-09 1.03097069999999991 0.011505348 -1.4901161000000001e-08 1.030970"
-		+ "60000000007 0.022900536999999999 -1.0430813000000001e-07 1.03097069999999991 0.028251806000000001 -7.4505806000000003e-08 1.03097069999999991 0.032718360000000002 7.4505806000000003e-09 1.03097060000000007 0.027338774999999999 5.2154063999999999e-08 1.03097079999999997 0.020706004 0 1.03097069999999991 0.016508900999999999 -7.4505806000000003e-09 1.03097069999999991 0.01332392 8.9406967000000001e-08 1.03097060000000007 0.0060813231000000001 0 1.03097060000000007 -0.032844346000000003 -4.4703483999999995e-08 1.03097060000000007 -0.023455086999999999 7.4505806000000003e-09 1.03097060000000007 -0.017442119999999998 8.1956386999999997e-08 1.03097050000000001 -0.018222407999999999 -3.7252903000000002e-08 1.03097060000000007 -0.020206036 8.9406967000000001e-08 1.03097050000000001 -0.020509908 3.7252903000000002e-08 1.03097069999999991 -0.020867054999999999 0 1.03097060000000007 -0.020414888999999999 1.4156103000000001e-07 1.03097060000000007 -0.077056654000000002 -4.4703483999999995e-08 1.03097060000000007 -0.07001"
-		+ "8202000000002 -1.4901161000000001e-08 1.03097060000000007 -0.067132375999999994 5.2154063999999999e-08 1.03097069999999991 -0.063144832999999997 1.1175871e-07 1.03097060000000007 -0.062697402999999999 2.9802322000000001e-08 1.03097050000000001 -0.059230118999999998 -7.4505806000000003e-08 1.03097050000000001 -0.058667403 1.0430813000000001e-07 1.03097050000000001 -0.049885950999999998 1.4901161000000001e-08 1.03097060000000007 -0.083341829000000006 8.9406967000000001e-08 1.03097060000000007 -0.081737503000000003 7.4505806000000003e-09 1.03097060000000007 -0.083884223999999993 -2.2351741999999998e-08 1.03097060000000007 -0.078340202999999997 9.6857547999999994e-08 1.03097050000000001 -0.077250019000000003 1.4901161000000001e-08 1.03097050000000001 -0.072702541999999995 -2.9802322000000001e-08 1.03097060000000007 -0.070790321000000003 -1.4901161000000001e-08 1.03097060000000007 -0.055785640999999997 9.6857547999999994e-08 1.03097050000000001 -0.02024919 -1.0430813000000001e-07 1.03097060000000007 0.0029852309 -"
-		+ "2.9802322000000001e-08 1.03097060000000007 -0.046658485999999999 -1.8626450999999999e-08 1.03097050000000001 -0.045636362999999999 1.1175870999999999e-08 1.03097050000000001 0.0036044416000000001 3.7252903000000002e-08 1.03097060000000007 -0.00076306284999999997 -1.4901161000000001e-08 1.03097060000000007 -0.050526070999999999 -2.2351741999999998e-08 1.03097060000000007 -0.0016821410000000001 -2.9802322000000001e-08 1.03097050000000001 -0.046585660000000001 -7.4505806000000003e-09 1.03097050000000001 -0.0037095798 -3.7252903000000002e-09 1.03097060000000007 -0.046203650999999998 2.9802322000000001e-08 1.03097069999999991 -0.0041118264 2.9802322000000001e-08 1.03097060000000007 -0.042784850999999999 -2.2351741999999998e-08 1.03097050000000001 -0.0045120739 2.6077031999999999e-08 1.03097060000000007 -0.042290996999999997 1.4901161000000001e-08 1.03097079999999997 -0.0041367696000000004 -4.8428773999999997e-08 1.03097060000000007 -0.033557903 2.9802322000000001e-08 1.03097060000000007 -0.046966399999999998 -4.65"
-		+ "66128999999998e-10 1.03097060000000007 0.0023054068000000001 0 1.03097060000000007 0.0028943267999999999 0 1.03097060000000007 -0.046082369999999998 -5.5879354000000002e-09 1.03097060000000007 -0.050572507000000003 -1.8626450999999999e-09 1.03097060000000007 -0.0008068633 4.6566128999999998e-10 1.03097060000000007 -0.046605248000000002 3.7252903000000002e-09 1.03097060000000007 -0.0016592042999999999 4.6566128999999998e-09 1.03097060000000007 -0.046250772000000002 3.7252903000000002e-09 1.03097069999999991 -0.0037082282000000001 -2.7939677000000001e-09 1.03097060000000007 -0.042805698000000003 -2.0489096999999997e-08 1.03097050000000001 -0.0040889103 7.4505806000000003e-09 1.03097050000000001 -0.042309119999999999 1.8626450999999999e-09 1.03097050000000001 -0.0045120739 9.3132256999999996e-09 1.03097079999999997 -0.033557903 1.8626450999999999e-09 1.03097060000000007 -0.0041367696000000004 -1.8626450999999999e-09 1.03097060000000007 -0.064149469000000001 -5.5879354000000002e-09 1.03097060000000007 -0.06239151"
-		+ "2000000003 -1.6763806000000001e-08 1.03097060000000007 -0.067254207999999996 -3.1664968000000002e-08 1.03097060000000007 -0.061780475000000001 1.4901161000000001e-08 1.0309702999999999 -0.060738735000000002 -5.5879354000000002e-09 1.03097079999999997 -0.056229010000000003 2.9802322000000001e-08 1.03097079999999997 -0.054392874000000001 -2.2351741999999998e-08 1.03097069999999991 -0.039482567000000003 -2.6077031999999999e-08 1.03097060000000007 0.053448290000000002 3.3527613e-08 1.03097060000000007 0.052585158 1.1175870999999999e-08 1.03097050000000001 0.049186519999999997 1.8626450999999999e-08 1.03097050000000001 0.043831885000000001 3.7252903000000002e-09 1.03097060000000007 0.037205852999999997 1.8626450999999999e-08 1.03097060000000007 0.032886106999999998 1.1175870999999999e-08 1.03097060000000007 0.029626360000000001 -2.9802322000000001e-08 1.03097060000000007 0.022387120999999999 1.1175870999999999e-08 1.03097060000000007 0.071745804999999996 -1.6763806000000001e-08 1.03097060000000007 0.06959842099999"
-		+ "9994 1.8626450999999999e-09 1.03097060000000007 0.066412738999999998 -5.5879354000000002e-09 1.03097050000000001 0.059523948 7.4505806000000003e-09 1.03097050000000001 0.051243611000000001 3.9115547999999999e-08 1.03097060000000007 0.045625564 0 1.03097050000000001 0.04057413 0 1.03097060000000007 0.027788944999999999 4.0978193000000003e-08 1.03097060000000007 0.056276869 4.6566128999999998e-10 1.03097060000000007 0.052281924 -3.7252903000000002e-09 1.03097050000000001 0.049451350999999998 -2.7939677000000001e-09 1.03097060000000007 0.043951842999999997 -3.7252903000000002e-09 1.03097069999999991 0.037247612999999999 1.8626450999999999e-09 1.03097060000000007 0.032952889999999999 0 1.03097050000000001 0.029700447000000001 7.4505806000000003e-09 1.03097050000000001 0.022408638000000002 -2.0489096999999997e-08 1.03097060000000007 -0.0039481013000000004 -1.4901161000000001e-08 1.03097060000000007 0.00082303618999999997 4.6566128999999998e-10 1.03097060000000007 -0.0057868892 -2.9802322000000001e-08 1.03097060000"
-		+ "000007 -0.062767490999999995 9.6857547999999994e-08 1.03097079999999997 -0.097879648 -6.3329935000000001e-08 1.0309702999999999 -0.085805251999999999 1.4901161000000001e-08 1.03097060000000007 -0.082296758999999997 1.0244548e-08 1.03097050000000001 0.11867024 -1.4901161000000001e-08 1.03097050000000001 0.15979011000000001 -2.2351741999999998e-08 1.03097060000000007 0.17798230000000001 -7.4505806000000003e-09 1.03097050000000001 -0.0052316710000000002 -3.7252903000000002e-08 0 0 0"
-		)
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[402]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[404]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[406]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[410]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[426:454]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[459:1217]" 
-		(" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.0080114221000000003 0 0 -0.015236226 0 0 -0.00017891766 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.8626450999999999e-09 0 0 0 0 0 0 0 0 0.0016998626999999999 0 0 0.001617685 0 0 0 0 0 -0.0084279560999999999 0 0 0 0 0 -0.013762129 0 0 0.0016092166000000001 0 0 -0.0022798154999999999 0 0 0 0 0.012675074999999999 0.037183358999999999 0 0.012675074999999999 0.0095214824999999993 0 0 0.027661881999999999 0 0 -0.048384 0 0 -0.022657013 0 0 -0.014420842999999999 0 0 3.7252903000000002e-09 0 0 -0.025726982999999998 0 0 0.033236228 0 0.012675074999999999 0.037322930999999997 0 0.012675074999999999 0.0095214824999999993 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		+ " 0 0 0 0 0 0 0 0 0 0 0 0 0 4.6566128999999998e-10 0 0 -1.1641532000000001e-10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.025726982999999998 0 0 -0.048384 0 0 -1.8626450999999999e-09 0 0 9.3132257000000002e-10 0 7.4495416000000002e-05 0.0080899699000000005 0 0 0.017867355000000001 0 0 -0.0020459130999999999 0 0 -0.022657013 0 0 -0.010264809999999999 0 0 -0.023993502999999999 0 0 0 0 0 0 0 0 0.0080213248999999997 0 0 0.0080213248999999997 0 0 4.6566128999999998e-10 0 0 -0.018098783 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.3283064000000002e-10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.1641532000000001e-10 0 0 1.1641532000000001e-10 0 0 0 0 0 2.3283064000000002e-10 0 0 1.16415320000"
-		+ "00001e-10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.3283064000000002e-10 0 0 1.1641532000000001e-10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.3283064000000002e-10 0 0 4.6566128999999998e-10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.3283064000000002e-10 0 0 0 0 0 9.3132257000000002e-10 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "
-		+ "0 0 0 0 0 0 0 0 0 0 0 0 0 1.03097060000000007 -0.056951321999999999 1.0430813000000001e-07 1.03097060000000007 -0.068203612999999996 3.3527613e-08 1.03097060000000007 -0.038251582999999999 -5.5879354000000002e-09 1.03097060000000007 0.045629549999999998 -1.1175870999999999e-08 1.03097069999999991 0.026180598999999999 4.4703483999999995e-08 1.03097069999999991 0.17805913000000001 1.3038516e-08 1.03097079999999997 0.10534379000000001 7.4505806000000003e-08 1.03097050000000001 0.13687642999999999 3.7252903000000002e-09 1.0309702999999999 -0.051116966 2.7939677000000001e-09 1.0309702999999999 0.15247094999999999 -1.4901161000000001e-08 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.19673469999999993 -0.049389347 0 -1.19673469999999993 -0.068854593000000006 0 -1.19673469999999993 -0.076599836000000004 0 -1.19673469999999993 -0.075768321999999999 0 -1.19673469999999993 -0.049423710000000003 0 -1.19673469999999993 -0.047649617999999998 0 -1.19673469999999993 -0.095222101000000003 0 -1.19673469999999993 -0.095759815999999998 0 -1."
-		+ "19673469999999993 -0.17878605 0 -1.19673469999999993 -0.13316807 0 -1.19673469999999993 -0.10145336000000001 0 -1.19673469999999993 -0.12213739 0 -1.19673469999999993 -0.14543723 0 -1.19673469999999993 -0.16434385000000001 0 -1.19673469999999993 -0.10133617 0 -1.19673469999999993 -0.059306905 0 -1.19673469999999993 -0.082071036 0 -1.19673469999999993 -0.088832519999999998 0 -1.19673469999999993 -0.057388633000000001 0 -1.19673469999999993 -0.082047433000000003 0 -1.19673469999999993 -0.10208397 0 -1.19673469999999993 -0.12685389999999999 0 -1.19673469999999993 -0.099896200000000004 0 -1.19673469999999993 -0.11236008 0 -1.19673469999999993 -0.13340463 0 -1.19673469999999993 -0.13921528 0 -1.19673469999999993 -0.15558854 0 -1.19673469999999993 -0.11923671 0 -1.19673469999999993 -0.11919033 0 -1.19673469999999993 -0.071557119000000002 0 -1.19673469999999993 0.011320057 0 -1.19673469999999993 -0.069803976000000004 0 -1.19673469999999993 -0.071472250000000001 0 -1.19673469999999993 -0.10709164 0 -1.196734699999999"
-		+ "93 -0.11605375 0 -1.19673469999999993 -0.074462526000000001 0 -1.19673469999999993 -0.082632884000000004 0 -1.19673469999999993 -0.086155555999999994 0 -1.19673469999999993 -0.098279059000000002 0 -1.19673469999999993 -0.10852877 0 -1.19673469999999993 -0.099500664000000003 0 -1.19673469999999993 -0.11357958 0 -1.19673469999999993 -0.11013853999999999 0 -1.19673469999999993 -0.10877945999999999 0 -1.19673469999999993 -0.059972636000000003 0 -1.19673469999999993 -0.081155336999999994 0 -1.19673469999999993 0.0014375402 0 -1.19673469999999993 0.0039891856999999999 0 -1.19673469999999993 -0.0090055866000000005 0 -1.19673469999999993 -0.012707415 0 -1.19673469999999993 0.077460282000000005 0 -1.19673469999999993 0.066602050999999995 0 -1.19673469999999993 0.088524594999999998 0 -1.19673469999999993 0.093002602000000004 0 -1.19673469999999993 0.055855054000000001 0 -1.19673469999999993 0.056568636999999998 0 -1.19673469999999993 0.1093732 0 -1.19673469999999993 0.089433514000000006 0 -1.19673469999999993 0.0469144"
-		+ "92000000002 0 -1.19673469999999993 0.17870963000000001 0 -1.19673469999999993 0.14410780000000001 0 -1.19673469999999993 0.092245273000000003 0 -1.19673469999999993 0.11127383 0 -1.19673469999999993 0.11915452 0 -1.19673469999999993 0.16044252000000001 0 -1.19673469999999993 0.11437398999999999 0 -1.19673469999999993 0.097506261999999996 0 -1.19673469999999993 0.095826468999999997 0 -1.19673469999999993 0.10740899 0 -1.19673469999999993 0.11906695 0 -1.19673469999999993 0.057813808000000001 0 -1.19673469999999993 0.061437439000000003 0 -1.19673469999999993 0.090774394999999994 0 -1.19673469999999993 0.076301292000000007 0 -1.19673469999999993 0.10326247 0 -1.19673469999999993 0.11200424 0 -1.19673469999999993 -0.0027554848000000002 0 -1.19673469999999993 -0.025217733999999999 0 -1.19673469999999993 0.0043389088999999997 0 -1.19673469999999993 0.035261928999999997 0 -1.19673469999999993 -0.075081728 0 -1.19673469999999993 -0.053990014000000003 0 -1.19673469999999993 -0.037915982000000001 0 -1.19673469999999993"
-		+ " 0.065570481 0 -1.19673469999999993 0.072465420000000003 0 -1.19673469999999993 0.011337572000000001 0 -1.19673469999999993 0.070520817999999999 0 -1.19673469999999993 -0.0022218283 0 -1.19673469999999993 0.048365171999999998 0 -1.19673469999999993 0.043505803000000003 0 -1.19673469999999993 0.082107379999999994 0 -1.19673469999999993 0.0058623431000000004 0 -1.19673469999999993 -0.0099394545000000001 0 -1.19673469999999993 0.029237593999999999 0 -1.19673469999999993 0.019258058000000002 0 -1.19673469999999993 -0.11703205 0 -1.19673469999999993 -0.10031391000000001 0 -1.19673469999999993 -0.10943712 0 -1.19673469999999993 -0.098006882000000003 0 -1.19673469999999993 -0.11396972 0 -1.19673469999999993 -0.097246915000000003 0 -1.19673469999999993 -0.10316408000000001 0 -1.19673469999999993 -0.085328168999999995 0 -1.19673469999999993 0.0038544217 0 -1.19673469999999993 -0.036152008999999999 0 -1.19673469999999993 0.0027177528999999998 0 -1.19673469999999993 -0.038501550000000002 0 -1.19673469999999993 -0.004268"
-		+ "1354000000003 0 -1.19673469999999993 -0.048386756000000003 0 -1.19673469999999993 -0.021932941000000001 0 -1.19673469999999993 -0.052769075999999998 0 -1.19673469999999993 -0.091062098999999994 0 -1.19673469999999993 -0.084085032000000004 0 -1.19673469999999993 -0.091054700000000002 0 -1.19673469999999993 -0.083731241999999997 0 -1.19673469999999993 -0.062917791000000001 0 -1.19673469999999993 -0.062387496000000001 0 -1.19673469999999993 -0.058600108999999997 0 -1.19673469999999993 -0.057406793999999997 0 -1.19673469999999993 -0.018297864 0 -1.19673469999999993 -0.017706260000000001 0 -1.19673469999999993 -0.014674879 0 -1.19673469999999993 -0.026320033 0 -1.19673469999999993 0.017314098999999999 0 -1.19673469999999993 0.013590746000000001 0 -1.19673469999999993 0.01194803 0 -1.19673469999999993 -0.0037756578999999998 0 -1.19673469999999993 -0.054455603999999998 0 -1.19673469999999993 -0.037527900000000003 0 -1.19673469999999993 0.013111658999999999 0 -1.19673469999999993 0.00082640861999999995 0 -1.196734699"
-		+ "99999993 -0.033032339000000001 0 -1.19673469999999993 -0.037821013000000001 0 -1.19673469999999993 0.01458594 0 -1.19673469999999993 0.01776287 0 -1.19673469999999993 -0.033738438000000003 0 -1.19673469999999993 0.013521336 0 -1.19673469999999993 -0.033413700999999997 0 -1.19673469999999993 0.011272898 0 -1.19673469999999993 -0.02985877 0 -1.19673469999999993 0.010772926 0 -1.19673469999999993 -0.029379724999999999 0 -1.19673469999999993 0.010255478 0 -1.19673469999999993 -0.020235669000000001 0 -1.19673469999999993 0.010581571999999999 0 -1.19673469999999993 0.069584965999999998 0 -1.19673469999999993 0.067232056999999998 0 -1.19673469999999993 0.070714212999999998 0 -1.19673469999999993 0.061449558000000001 0 -1.19673469999999993 0.054318797000000002 0 -1.19673469999999993 0.049652799999999997 0 -1.19673469999999993 0.046095169999999998 0 -1.19673469999999993 0.038372189000000001 0 -1.19673469999999993 0.090789825000000005 0 -1.19673469999999993 0.085352293999999995 0 -1.19673469999999993 0.0888857319999999"
-		+ "95 0 -1.19673469999999993 0.077916414000000003 0 -1.19673469999999993 0.069031797000000006 0 -1.19673469999999993 0.063016823999999999 0 -1.19673469999999993 0.057516660999999997 0 -1.19673469999999993 0.044011142000000003 0 -1.19673469999999993 0.066842667999999994 0 -1.19673469999999993 0.067398510999999994 0 -1.19673469999999993 0.070262104000000006 0 -1.19673469999999993 0.061494014999999999 0 -1.19673469999999993 0.054293912 0 -1.19673469999999993 0.049651454999999997 0 -1.19673469999999993 0.046095843999999997 0 -1.19673469999999993 0.038372189000000001 0 -1.19673469999999993 0.014516526 0 -1.19673469999999993 0.016533843999999999 0 -1.19673469999999993 0.013522 0 -1.19673469999999993 0.0112695 0 -1.19673469999999993 0.010772926 0 -1.19673469999999993 0.010252084999999999 0 -1.19673469999999993 0.010578872 0 -1.19673469999999993 -0.037860770000000002 0 -1.19673469999999993 -0.033454853999999999 0 -1.19673469999999993 -0.033742520999999998 0 -1.19673469999999993 -0.033406992000000003 0 -1.196734699999999"
-		+ "93 -0.029862146999999999 0 -1.19673469999999993 -0.029384450999999999 0 -1.19673469999999993 -0.020241097999999999 0 -1.19673469999999993 -0.040027014999999999 0 -1.19673469999999993 -0.052777138000000001 0 -1.19673469999999993 -0.055466953999999999 0 -1.19673469999999993 -0.050306368999999997 0 -1.19673469999999993 -0.049706067999999999 0 -1.19673469999999993 -0.048669059000000001 0 -1.19673469999999993 -0.043978116999999997 0 -1.19673469999999993 -0.042059164000000003 0 -1.19673469999999993 -0.026424479000000001 0 -1.19673469999999993 0.010745991 0 -1.19673469999999993 -0.10499077 0 -1.19673469999999993 -0.065967329000000005 0 -1.19673469999999993 -0.063023560000000006 0 -1.19673469999999993 -0.10649673 0 -1.19673469999999993 -0.11028808 0 -1.19673469999999993 -0.070557258999999997 0 -1.19673469999999993 -0.066836550999999994 0 -1.19673469999999993 -0.10704316 0 -1.19673469999999993 -0.071125172 0 -1.19673469999999993 -0.10659637 0 -1.19673469999999993 -0.072619042999999994 0 -1.19673469999999993 -0.1037752"
-		+ "8 0 -1.19673469999999993 -0.072785458999999997 0 -1.19673469999999993 -0.10328270000000001 0 -1.19673469999999993 -0.072930321000000006 0 -1.19673469999999993 -0.096171438999999997 0 -1.19673469999999993 -0.072481580000000004 0 -1.19673469999999993 -0.020267385999999998 0 -1.19673469999999993 -0.030641743999999999 0 -1.19673469999999993 -0.028013264999999999 0 -1.19673469999999993 -0.034716863000000001 0 -1.19673469999999993 -0.039853841000000001 0 -1.19673469999999993 -0.043101489999999999 0 -1.19673469999999993 -0.045494169000000001 0 -1.19673469999999993 -0.051256400000000001 0 -1.19673469999999993 -0.011438655000000001 0 -1.19673469999999993 -0.016973872000000001 0 -1.19673469999999993 -0.014012556000000001 0 -1.19673469999999993 -0.022206516999999999 0 -1.19673469999999993 -0.028627103000000001 0 -1.19673469999999993 -0.032915122999999998 0 -1.19673469999999993 -0.036728121000000002 0 -1.19673469999999993 -0.046823554000000003 0 -1.19673469999999993 -0.027742422999999999 0 -1.19673469999999993 -0.0304989"
-		+ "13999999998 0 -1.19673469999999993 -0.028485627999999999 0 -1.19673469999999993 -0.034644049000000003 0 -1.19673469999999993 -0.039859891000000001 0 -1.19673469999999993 -0.043081291000000001 0 -1.19673469999999993 -0.045492824000000001 0 -1.19673469999999993 -0.051203206000000001 0 -1.19673469999999993 -0.070057264999999994 0 -1.19673469999999993 -0.070533700000000005 0 -1.19673469999999993 -0.068571515 0 -1.19673469999999993 -0.070937283000000004 0 -1.19673469999999993 -0.071723588000000005 0 -1.19673469999999993 -0.072552330999999998 0 -1.19673469999999993 -0.072881802999999995 0 -1.19673469999999993 -0.072432384000000002 0 -1.19673469999999993 -0.10839139 0 -1.19673469999999993 -0.11017217 0 -1.19673469999999993 -0.10685378 0 -1.19673469999999993 -0.10612117 0 -1.19673469999999993 -0.10163999 0 -1.19673469999999993 -0.10284933 0 -1.19673469999999993 -0.10318432 0 -1.19673469999999993 -0.096077062000000005 0 -1.19673469999999993 -0.12138553000000001 0 -1.19673469999999993 -0.12353550000000001 0 -1.19673469"
-		+ "999999993 -0.1197637 0 -1.19673469999999993 -0.11898334000000001 0 -1.19673469999999993 -0.11734741 0 -1.19673469999999993 -0.11431608 0 -1.19673469999999993 -0.11289768 0 -1.19673469999999993 -0.10081524 0 -1.19673469999999993 -0.072239078999999998 0 -1.19673469999999993 -0.061320864000000003 0 -1.19673469999999993 -0.010663765 0 -1.19673469999999993 -0.0058104387 0 -1.19673469999999993 -0.062549210999999993 0 -1.19673469999999993 -0.067454426999999997 0 -1.19673469999999993 -0.017442119999999998 0 -1.19673469999999993 -0.012187918000000001 0 -1.19673469999999993 -0.063475661000000003 0 -1.19673469999999993 -0.018297186 0 -1.19673469999999993 -0.063001342000000002 0 -1.19673469999999993 -0.020286214 0 -1.19673469999999993 -0.059517831 0 -1.19673469999999993 -0.020592121000000001 0 -1.19673469999999993 -0.058928217999999997 0 -1.19673469999999993 -0.020947884999999999 0 -1.19673469999999993 -0.050115018999999997 0 -1.19673469999999993 -0.020497122999999999 0 -1.19673469999999993 0.041391466000000002 0 -1.1967"
-		+ "3469999999993 0.032761435999999998 0 -1.19673469999999993 0.036246352000000003 0 -1.19673469999999993 0.027475599 0 -1.19673469999999993 0.020814481999999999 0 -1.19673469999999993 0.016601925999999999 0 -1.19673469999999993 0.013403427000000001 0 -1.19673469999999993 0.0061257891 0 -1.19673469999999993 0.053395033000000001 0 -1.19673469999999993 0.049980264000000003 0 -1.19673469999999993 0.050869681 0 -1.19673469999999993 0.043162185999999998 0 -1.19673469999999993 0.034885964999999998 0 -1.19673469999999993 0.029318417999999999 0 -1.19673469999999993 0.024370084 0 -1.19673469999999993 0.011552550999999999 0 -1.19673469999999993 0.022994222000000002 0 -1.19673469999999993 0.032851811000000002 0 -1.19673469999999993 0.028367001999999999 0 -1.19673469999999993 0.027450652999999998 0 -1.19673469999999993 0.020790889999999999 0 -1.19673469999999993 0.016576306999999998 0 -1.19673469999999993 0.013378522 0 -1.19673469999999993 0.0061056577000000003 0 -1.19673469999999993 -0.017513556 0 -1.19673469999999993 -0.02"
-		+ "3550077999999999 0 -1.19673469999999993 -0.018297186 0 -1.19673469999999993 -0.020288226999999999 0 -1.19673469999999993 -0.020593474000000001 0 -1.19673469999999993 -0.020951920999999998 0 -1.19673469999999993 -0.020498473 0 -1.19673469999999993 -0.067405909 0 -1.19673469999999993 -0.070303902000000001 0 -1.19673469999999993 -0.063402905999999995 0 -1.19673469999999993 -0.062953487000000002 0 -1.19673469999999993 -0.059471980000000001 0 -1.19673469999999993 -0.058907345 0 -1.19673469999999993 -0.050089434000000002 0 -1.19673469999999993 -0.077371277000000002 0 -1.19673469999999993 -0.083682096999999997 0 -1.19673469999999993 -0.084226443999999998 0 -1.19673469999999993 -0.082071036 0 -1.19673469999999993 -0.078660308999999998 0 -1.19673469999999993 -0.077565350000000005 0 -1.19673469999999993 -0.072999716000000006 0 -1.19673469999999993 -0.071079402999999999 0 -1.19673469999999993 -0.056014097999999998 0 -1.19673469999999993 -0.020332022000000002 0 -1.19673469999999993 -0.046849161 0 -1.19673469999999993 0.0"
-		+ "029973751000000001 0 -1.19673469999999993 -0.045822202999999999 0 -1.19673469999999993 -0.050732128000000001 0 -1.19673469999999993 -0.00076643942 0 -1.19673469999999993 0.0036193343999999998 0 -1.19673469999999993 -0.046775714000000003 0 -1.19673469999999993 -0.0016881778 0 -1.19673469999999993 -0.046392324999999998 0 -1.19673469999999993 -0.0037243997 0 -1.19673469999999993 -0.042959373000000002 0 -1.19673469999999993 -0.0041286917000000001 0 -1.19673469999999993 -0.042463433000000002 0 -1.19673469999999993 -0.0045309840000000001 0 -1.19673469999999993 -0.033694711000000002 0 -1.19673469999999993 -0.0041537457000000002 0 -1.19673469999999993 0.0029064030000000001 0 -1.19673469999999993 -0.00081024022000000004 0 -1.19673469999999993 -0.050778720999999999 0 -1.19673469999999993 -0.046270378000000001 0 -1.19673469999999993 -0.0016659178999999999 0 -1.19673469999999993 -0.046795901000000001 0 -1.19673469999999993 -0.0037237135999999998 0 -1.19673469999999993 -0.046439505999999998 0 -1.19673469999999993 -0.00410"
-		+ "57589 0 -1.19673469999999993 -0.042980260999999999 0 -1.19673469999999993 -0.0045309840000000001 0 -1.19673469999999993 -0.042482298000000002 0 -1.19673469999999993 -0.0041537457000000002 0 -1.19673469999999993 -0.033694711000000002 0 -1.19673469999999993 -0.047158408999999998 0 -1.19673469999999993 -0.064411573 0 -1.19673469999999993 -0.067529201999999997 0 -1.19673469999999993 -0.062646225 0 -1.19673469999999993 -0.062032428000000001 0 -1.19673469999999993 -0.060986674999999997 0 -1.19673469999999993 -0.056458119000000001 0 -1.19673469999999993 -0.054615304000000003 0 -1.19673469999999993 -0.039644297000000002 0 -1.19673469999999993 0.053666625000000003 0 -1.19673469999999993 0.049387340000000002 0 -1.19673469999999993 0.052800069999999998 0 -1.19673469999999993 0.044011142000000003 0 -1.19673469999999993 0.037357452999999999 0 -1.19673469999999993 0.033020239 0 -1.19673469999999993 0.029747615000000002 0 -1.19673469999999993 0.022478736999999999 0 -1.19673469999999993 0.072038904000000001 0 -1.196734699999"
-		+ "99993 0.066684239000000006 0 -1.19673469999999993 0.069882772999999995 0 -1.19673469999999993 0.059767142000000002 0 -1.19673469999999993 0.051452506000000002 0 -1.19673469999999993 0.045812208 0 -1.19673469999999993 0.040739879 0 -1.19673469999999993 0.027902769000000001 0 -1.19673469999999993 0.05650666 0 -1.19673469999999993 0.049653474000000003 0 -1.19673469999999993 0.052495498000000002 0 -1.19673469999999993 0.044131732999999999 0 -1.19673469999999993 0.037399891999999997 0 -1.19673469999999993 0.033087615000000001 0 -1.19673469999999993 0.029821074999999999 0 -1.19673469999999993 0.022500296999999999 0 -1.19673469999999993 -0.0039642397000000003 0 -1.19673469999999993 0.0023148053000000002 0 -1.19673469999999993 0.010396294 0 -1.19673469999999993 -0.032978489999999999 0 -1.19673469999999993 -0.0052532096999999998 0 0 0 0 0 0 0"
-		)
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1220:1224]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1226]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1229:1232]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1234:1248]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1250:1254]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1257:1259]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1261:1321]" 
-		" -type \"float3\" 0 -0.0099744471000000005 0 0 0 0 0 0 0 0 -0.0080219647000000002 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.001536651 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0043652435000000002 0 0 0.0045827241000000003 0 0 0 0 0 -0.0093744555 0 0 -0.0063872114000000004 0 0 -0.011597333 0 0 0 0 0 0.0059263227000000002 0 0 0.00052516506000000005 0 -0.020582830999999999 0.028945907999999999 0 -0.020582830999999999 0.044164109999999999 0 0 0.015218204000000001 0 0 -0.027462099 0 0 -0.022243499999999999 0 0 -0.016721651000000001 0 0 0.0035579391 0 0 0 0 -0.020582830999999999 0.044626477999999997 0 0 0.027583247000000002 0 -0.020582830999999999 0.028945907999999999 0"
-		
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1329]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1332:1334]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1336:1342]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1344:1346]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1348:1355]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1359:1497]" 
-		(" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.033552448999999998 0 0 -0.0049206214000000002 0 0 0 0 -0.0014910466 0.00058886153000000004 0 0 0.021709887000000001 0 0 0.026959803000000001 0 0 -0.0016390258 0 0 -0.027462099 0 0 -0.018986487999999999 0 0 -0.0072327861999999998 0 0 0 0 0 0 0 0 0.021624982000000001 0 0 0.021624982000000001 0 0 0 0 0 -0.022084889999999999 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "
-		+ "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0")
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1501:1504]" 
-		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pt[1535:1926]" 
-		(" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.19673469999999993 -0.057183784000000001 0 -1.19673469999999993 -0.068481854999999994 0 -1.19673469999999993 -0.051325820000000001 0 -1.19673469999999993 -0.038407865999999999 0 -1.19673469999999993 0.045815560999999998 0 -1.19673469999999993 0.026287714 0 -1.19673469999999993 0.17878601 0 -1.19673469999999993 0.15309405000000001 0 -1.19673469999999993 0.10577372 0 -1.19673469999999993 0.13743515000000001 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		+ " 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		+ " 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
-		)
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
+		"GenericMeshMainRN" 15
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
@@ -22429,17 +21970,9 @@ createNode reference -n "GenericMeshMainRN";
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
 		
@@ -22449,8 +21982,6 @@ createNode reference -n "GenericMeshMainRN";
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0"
@@ -22459,28 +21990,4142 @@ createNode reference -n "GenericMeshMainRN";
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
-		" -type \"float3\" 0 0 0"
-		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
 		
+		"GenericMeshMainRN" 1923
+		0 "|GenericMeshMainRNfosterParent1|HumanMeshShape1" "|GenericMeshMain:HumanMesh" 
+		"-s -r "
+		2 "|GenericMeshMain:HumanMesh" "translate" " -type \"double3\" -4.20594949054261225 -0.21962202097465422 -7.1300805121364137"
+		
+		2 "|GenericMeshMain:HumanMesh" "scale" " -type \"double3\" 1 1 1"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "instObjGroups.objectGroups" 
+		" -s 4"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "uvPivot" " -type \"double2\" 0.50658375024795532 0.99691689014434814"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "uvSet[0].uvSetName" 
+		" -type \"string\" \"map1\""
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts" " -s 1897"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[0]" " -type \"float3\" 1.03097060000000007 -0.049187901999999999 -9.3132257000000002e-10"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1]" " -type \"float3\" 1.03097060000000007 -0.075460403999999995 -9.3132257000000002e-10"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[2]" " -type \"float3\" 1.03097060000000007 -0.076287687000000007 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[3]" " -type \"float3\" 1.03097060000000007 -0.068574867999999997 -1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[4]" " -type \"float3\" 1.03097060000000007 -0.047455534000000001 -4.0978193000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[5]" " -type \"float3\" 1.03097060000000007 -0.049222878999999997 -1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[6]" " -type \"float3\" 1.03097060000000007 -0.095370389999999999 2.7939677000000001e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[7]" " -type \"float3\" 1.03097060000000007 -0.094834737000000002 6.5192579999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[8]" " -type \"float3\" 1.03097050000000001 -0.17805921999999999 -5.2154063999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[9]" " -type \"float3\" 1.03097079999999997 -0.12164067000000001 0"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[10]" 
+		" -type \"float3\" 1.03097050000000001 -0.10104082 2.2351741999999998e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[11]" 
+		" -type \"float3\" 1.03097060000000007 -0.13262588 9.6857547999999994e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[12]" 
+		" -type \"float3\" 1.03097050000000001 -0.14484553 1.8626450999999999e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[13]" 
+		" -type \"float3\" 1.03097060000000007 -0.1009239 2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[14]" 
+		" -type \"float3\" 1.03097079999999997 -0.16367536999999999 -3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[15]" 
+		" -type \"float3\" 1.03097060000000007 -0.059065702999999997 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[16]" 
+		" -type \"float3\" 1.03097060000000007 -0.081737503000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[17]" 
+		" -type \"float3\" 1.03097060000000007 -0.088471428000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[18]" 
+		" -type \"float3\" 1.03097060000000007 -0.10166812 -7.4505806000000003e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[19]" 
+		" -type \"float3\" 1.03097060000000007 -0.081713885 -1.8626450999999999e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[20]" 
+		" -type \"float3\" 1.03097060000000007 -0.057155490000000003 2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[21]" 
+		" -type \"float3\" 1.03097060000000007 -0.12633765 -1.0430813000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[22]" 
+		" -type \"float3\" 1.03097060000000007 -0.13286136000000001 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[23]" 
+		" -type \"float3\" 1.03097060000000007 -0.11190231 -5.9604644999999993e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[24]" 
+		" -type \"float3\" 1.03097060000000007 -0.099489905000000003 1.1920929000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[25]" 
+		" -type \"float3\" 1.03097069999999991 -0.15495506000000001 1.2665987e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[26]" 
+		" -type \"float3\" 1.03097060000000007 -0.13864974999999999 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[27]" 
+		" -type \"float3\" 1.03097060000000007 -0.11875156000000001 -3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[28]" 
+		" -type \"float3\" 1.03097060000000007 -0.11870591 1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[29]" 
+		" -type \"float3\" 1.03097050000000001 -0.069519542000000004 -2.7939677000000001e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[30]" 
+		" -type \"float3\" 1.03097069999999991 0.011273554999999999 1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[31]" 
+		" -type \"float3\" 1.03097069999999991 -0.071266024999999997 1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[32]" 
+		" -type \"float3\" 1.03097060000000007 -0.071181141000000003 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[33]" 
+		" -type \"float3\" 1.03097060000000007 -0.10665566 -3.7252903000000002e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[34]" 
+		" -type \"float3\" 1.03097050000000001 -0.11558214999999999 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[35]" 
+		" -type \"float3\" 1.03097069999999991 -0.074159956999999999 5.2154063999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[36]" 
+		" -type \"float3\" 1.03097060000000007 -0.10808758 1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[37]" 
+		" -type \"float3\" 1.03097069999999991 -0.099096282999999993 8.9406967000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[38]" 
+		" -type \"float3\" 1.03097060000000007 -0.11311734 1.1920929000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[39]" 
+		" -type \"float3\" 1.03097069999999991 -0.10833671 -6.7055224999999996e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[40]" 
+		" -type \"float3\" 1.03097060000000007 -0.10969017 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[41]" 
+		" -type \"float3\" 1.03097060000000007 -0.059728719 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[42]" 
+		" -type \"float3\" 1.03097060000000007 -0.080825850000000005 4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[43]" 
+		" -type \"float3\" 1.03097060000000007 0.0039730240000000003 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[44]" 
+		" -type \"float3\" 1.03097060000000007 0.0014321421 -7.4505806000000003e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[45]" 
+		" -type \"float3\" 1.03097060000000007 -0.0089691532999999993 -3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[46]" 
+		" -type \"float3\" 1.03097060000000007 -0.012656186999999999 6.7055224999999996e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[47]" 
+		" -type \"float3\" 1.03097060000000007 0.077145658000000006 -1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[48]" 
+		" -type \"float3\" 1.03097060000000007 0.092623918999999999 9.3132256999999996e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[49]" 
+		" -type \"float3\" 1.03097060000000007 0.088164188000000004 -1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[50]" 
+		" -type \"float3\" 1.03097060000000007 0.066331200000000007 1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[51]" 
+		" -type \"float3\" 1.03097060000000007 0.056338186999999998 -2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[52]" 
+		" -type \"float3\" 1.03097060000000007 0.055627968 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[53]" 
+		" -type \"float3\" 1.03097060000000007 0.089069702000000001 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[54]" 
+		" -type \"float3\" 1.03097060000000007 0.10892778 4.6566128999999998e-10"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[55]" 
+		" -type \"float3\" 1.03097069999999991 0.046723764000000001 1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[56]" 
+		" -type \"float3\" 1.03097069999999991 0.11082096 -1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[57]" 
+		" -type \"float3\" 1.03097060000000007 0.091869867999999993 2.7939677000000001e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[58]" 
+		" -type \"float3\" 1.03097050000000001 0.14352149 4.6566128999999998e-10"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[59]" 
+		" -type \"float3\" 1.03097069999999991 0.097110166999999997 4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[60]" 
+		" -type \"float3\" 1.03097060000000007 0.11390854 -3.7252903000000002e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[61]" 
+		" -type \"float3\" 1.03097060000000007 0.10697231 -1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[62]" 
+		" -type \"float3\" 1.03097060000000007 0.095437117000000002 2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[63]" 
+		" -type \"float3\" 1.03097060000000007 0.11858235 9.3132256999999996e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[64]" 
+		" -type \"float3\" 1.03097060000000007 0.057578679000000001 -1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[65]" 
+		" -type \"float3\" 1.03097060000000007 0.075991347000000001 -4.8428773999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[66]" 
+		" -type \"float3\" 1.03097060000000007 0.090405092000000006 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[67]" 
+		" -type \"float3\" 1.03097060000000007 0.061187442000000002 -6.7055224999999996e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[68]" 
+		" -type \"float3\" 1.03097050000000001 0.11154883 3.3527613e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[69]" 
+		" -type \"float3\" 1.03097069999999991 0.10284285999999999 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[70]" 
+		" -type \"float3\" 1.03097060000000007 -0.002744036 1.0430813000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[71]" 
+		" -type \"float3\" 1.03097060000000007 0.035119135000000003 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[72]" 
+		" -type \"float3\" 1.03097060000000007 0.0043207137000000001 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[73]" 
+		" -type \"float3\" 1.03097060000000007 -0.025115317000000002 1.6391277000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[74]" 
+		" -type \"float3\" 1.03097060000000007 -0.074776447999999995 -1.3411044999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[75]" 
+		" -type \"float3\" 1.03097060000000007 -0.053770366999999999 1.6391277000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[76]" 
+		" -type \"float3\" 1.03097050000000001 -0.037761736999999997 1.7881393000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[77]" 
+		" -type \"float3\" 1.03097060000000007 0.065303697999999993 1.2665987e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[78]" 
+		" -type \"float3\" 1.03097060000000007 0.072171061999999994 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[79]" 
+		" -type \"float3\" 1.0309702999999999 0.011291729 7.8231095999999998e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[80]" 
+		" -type \"float3\" 1.03097069999999991 0.070233814000000006 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[81]" 
+		" -type \"float3\" 1.03097050000000001 -0.0022123963999999999 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[82]" 
+		" -type \"float3\" 1.03097060000000007 0.048167765000000001 4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[83]" 
+		" -type \"float3\" 1.03097060000000007 0.043328541999999998 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[84]" 
+		" -type \"float3\" 1.03097060000000007 0.081772498999999998 -6.7055224999999996e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[85]" 
+		" -type \"float3\" 1.03097060000000007 0.0058387652999999998 5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[86]" 
+		" -type \"float3\" 1.03097060000000007 -0.0098996981999999994 -8.1956386999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[87]" 
+		" -type \"float3\" 1.03097060000000007 0.029118996000000001 8.1956386999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[88]" 
+		" -type \"float3\" 1.03097050000000001 0.019179854999999999 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[89]" 
+		" -type \"float3\" 1.03097060000000007 -0.099906213999999993 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[90]" 
+		" -type \"float3\" 1.03097050000000001 -0.11655577 1.0430813000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[91]" 
+		" -type \"float3\" 1.03097060000000007 -0.097608118999999993 -5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[92]" 
+		" -type \"float3\" 1.03097060000000007 -0.10899241 -6.7055224999999996e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[93]" 
+		" -type \"float3\" 1.03097060000000007 -0.096851371000000006 -7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[94]" 
+		" -type \"float3\" 1.03097060000000007 -0.11350615999999999 2.3841858000000002e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[95]" 
+		" -type \"float3\" 1.03097060000000007 -0.084981129000000002 -1.6391277000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[96]" 
+		" -type \"float3\" 1.03097060000000007 -0.10274508 -1.3411044999999999e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[97]" 
+		" -type \"float3\" 1.03097060000000007 -0.036005097999999999 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[98]" 
+		" -type \"float3\" 1.03097060000000007 0.0038382440999999998 -3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[99]" 
+		" -type \"float3\" 1.03097060000000007 -0.038345224999999997 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[100]" 
+		" -type \"float3\" 1.03097060000000007 0.0027069768000000001 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[101]" 
+		" -type \"float3\" 1.03097060000000007 -0.048190031000000001 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[102]" 
+		" -type \"float3\" 1.03097060000000007 -0.0042506549999999999 5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[103]" 
+		" -type \"float3\" 1.03097060000000007 -0.052554823000000001 8.9406967000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[104]" 
+		" -type \"float3\" 1.03097060000000007 -0.021843372 -5.9604644999999993e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[105]" 
+		" -type \"float3\" 1.03097060000000007 -0.090692215000000007 -6.7055224999999996e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[106]" 
+		" -type \"float3\" 1.03097060000000007 -0.083743356000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[107]" 
+		" -type \"float3\" 1.03097060000000007 -0.090684145999999993 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[108]" 
+		" -type \"float3\" 1.03097060000000007 -0.083390921000000007 -1.937151e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[109]" 
+		" -type \"float3\" 1.03097060000000007 -0.062661759999999997 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[110]" 
+		" -type \"float3\" 1.03097050000000001 -0.062134056999999999 -1.7881393000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[111]" 
+		" -type \"float3\" 1.03097060000000007 -0.058362272 -1.4901161e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[112]" 
+		" -type \"float3\" 1.03097060000000007 -0.057172979999999998 -7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[113]" 
+		" -type \"float3\" 1.03097060000000007 -0.018223725 6.7055224999999996e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[114]" 
+		" -type \"float3\" 1.03097060000000007 -0.017634844 -4.4703483999999995e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[115]" 
+		" -type \"float3\" 1.03097050000000001 -0.014615569 -2.3841858000000002e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[116]" 
+		" -type \"float3\" 1.03097060000000007 -0.026213528999999999 4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[117]" 
+		" -type \"float3\" 1.03097060000000007 0.017244072999999999 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[118]" 
+		" -type \"float3\" 1.03097060000000007 0.013534818000000001 -6.7055224999999996e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[119]" 
+		" -type \"float3\" 1.03097060000000007 0.01189954 1.4901161e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[120]" 
+		" -type \"float3\" 1.03097060000000007 -0.0037608142 -2.5331974e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[121]" 
+		" -type \"float3\" 1.03097060000000007 -0.054233965000000002 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[122]" 
+		" -type \"float3\" 1.03097060000000007 0.013058431000000001 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[123]" 
+		" -type \"float3\" 1.03097060000000007 -0.037374943000000001 1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[124]" 
+		" -type \"float3\" 1.03097060000000007 -0.032897613999999999 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[125]" 
+		" -type \"float3\" 1.03097069999999991 0.017690752000000001 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[126]" 
+		" -type \"float3\" 1.03097060000000007 0.014526636000000001 4.6566128999999998e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[127]" 
+		" -type \"float3\" 1.03097050000000001 -0.037667359999999997 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[128]" 
+		" -type \"float3\" 1.03097069999999991 0.013466109 4.6566128999999998e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[129]" 
+		" -type \"float3\" 1.03097050000000001 -0.033601020000000002 -1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[130]" 
+		" -type \"float3\" 1.0309702999999999 0.011227054 -5.5879354000000002e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[131]" 
+		" -type \"float3\" 1.03097050000000001 -0.033277600999999997 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[132]" 
+		" -type \"float3\" 1.03097069999999991 0.010729103 3.7252903000000002e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[133]" 
+		" -type \"float3\" 1.03097060000000007 -0.029737504000000001 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[134]" 
+		" -type \"float3\" 1.03097060000000007 0.010214340000000001 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[135]" 
+		" -type \"float3\" 1.03097060000000007 -0.029259766 -1.8626450999999999e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[136]" 
+		" -type \"float3\" 1.03097069999999991 0.010538423 7.4505806000000003e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[137]" 
+		" -type \"float3\" 1.03097060000000007 -0.020153495 -2.0489096999999997e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[138]" 
+		" -type \"float3\" 1.03097060000000007 0.069301970000000004 -1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[139]" 
+		" -type \"float3\" 1.03097060000000007 0.070426546000000007 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[140]" 
+		" -type \"float3\" 1.03097060000000007 0.066958508999999999 -5.5879354000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[141]" 
+		" -type \"float3\" 1.03097050000000001 0.061199627999999999 -9.3132256999999996e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[142]" 
+		" -type \"float3\" 1.0309702999999999 0.054097880000000001 1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[143]" 
+		" -type \"float3\" 1.03097079999999997 0.049450661999999999 -1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[144]" 
+		" -type \"float3\" 1.0309702999999999 0.045907854999999997 1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[145]" 
+		" -type \"float3\" 1.03097090000000002 0.038215853000000001 -9.3132256999999996e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[146]" 
+		" -type \"float3\" 1.03097060000000007 0.090420670999999994 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[147]" 
+		" -type \"float3\" 1.03097069999999991 0.088524617 -2.2351741999999998e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[148]" 
+		" -type \"float3\" 1.03097060000000007 0.085005312999999999 -1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[149]" 
+		" -type \"float3\" 1.03097050000000001 0.077599092999999994 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[150]" 
+		" -type \"float3\" 1.03097060000000007 0.068751454000000004 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[151]" 
+		" -type \"float3\" 1.0309702999999999 0.062760076999999997 -2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[152]" 
+		" -type \"float3\" 1.03097069999999991 0.057282843 3.3527613e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[153]" 
+		" -type \"float3\" 1.03097060000000007 0.043831885000000001 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[154]" 
+		" -type \"float3\" 1.03097060000000007 0.066571063999999999 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[155]" 
+		" -type \"float3\" 1.03097060000000007 0.069976418999999998 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[156]" 
+		" -type \"float3\" 1.03097050000000001 0.067124224999999996 3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[157]" 
+		" -type \"float3\" 1.03097060000000007 0.061244033000000003 -3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[158]" 
+		" -type \"float3\" 1.03097060000000007 0.054072913 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[159]" 
+		" -type \"float3\" 1.03097060000000007 0.049450057999999998 3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[160]" 
+		" -type \"float3\" 1.03097060000000007 0.045908551999999998 -2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[161]" 
+		" -type \"float3\" 1.03097060000000007 0.038215853000000001 2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[162]" 
+		" -type \"float3\" 1.03097060000000007 0.010353813 7.4505806000000003e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[163]" 
+		" -type \"float3\" 1.03097060000000007 0.016466491 4.4703483999999995e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[164]" 
+		" -type \"float3\" 1.03097060000000007 0.014457928 4.0978193000000003e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[165]" 
+		" -type \"float3\" 1.03097060000000007 0.013466779999999999 -1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[166]" 
+		" -type \"float3\" 1.03097069999999991 0.011223702 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[167]" 
+		" -type \"float3\" 1.03097050000000001 0.010729103 1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[168]" 
+		" -type \"float3\" 1.03097050000000001 0.010210317 1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[169]" 
+		" -type \"float3\" 1.03097050000000001 0.010535767 -4.0978193000000003e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[170]" 
+		" -type \"float3\" 1.03097060000000007 -0.039864614999999999 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[171]" 
+		" -type \"float3\" 1.03097050000000001 -0.033319425 -4.0978193000000003e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[172]" 
+		" -type \"float3\" 1.03097060000000007 -0.037706456999999999 -1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[173]" 
+		" -type \"float3\" 1.03097060000000007 -0.033605116999999997 -2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[174]" 
+		" -type \"float3\" 1.03097060000000007 -0.033270884000000001 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[175]" 
+		" -type \"float3\" 1.03097060000000007 -0.029740892000000001 3.3527613e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[176]" 
+		" -type \"float3\" 1.03097060000000007 -0.029265177999999999 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[177]" 
+		" -type \"float3\" 1.03097079999999997 -0.020158171999999999 4.0978193000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[178]" 
+		" -type \"float3\" 1.03097060000000007 -0.052562267000000003 -3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[179]" 
+		" -type \"float3\" 1.03097069999999991 -0.050101663999999997 2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[180]" 
+		" -type \"float3\" 1.03097069999999991 -0.055241275999999999 -1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[181]" 
+		" -type \"float3\" 1.03097050000000001 -0.049503933999999999 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[182]" 
+		" -type \"float3\" 1.03097060000000007 -0.048470955000000003 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[183]" 
+		" -type \"float3\" 1.03097060000000007 -0.043798893999999998 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[184]" 
+		" -type \"float3\" 1.03097069999999991 -0.041888051000000003 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[185]" 
+		" -type \"float3\" 1.03097079999999997 -0.026316661000000002 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[186]" 
+		" -type \"float3\" 1.03097060000000007 0.010702829000000001 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[187]" 
+		" -type \"float3\" 1.03097060000000007 -0.065698518999999997 -1.4156103000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[188]" 
+		" -type \"float3\" 1.03097060000000007 -0.10456309 7.4505806000000003e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[189]" 
+		" -type \"float3\" 1.03097060000000007 -0.10606409999999999 1.937151e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[190]" 
+		" -type \"float3\" 1.03097060000000007 -0.066565006999999995 -5.2154063999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[191]" 
+		" -type \"float3\" 1.03097060000000007 -0.070270820999999997 -1.3411044999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[192]" 
+		" -type \"float3\" 1.03097060000000007 -0.10983939 -4.4703483999999995e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[193]" 
+		" -type \"float3\" 1.03097060000000007 -0.070836185999999995 1.3411044999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[194]" 
+		" -type \"float3\" 1.03097060000000007 -0.10660709 -5.9604644999999993e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[195]" 
+		" -type \"float3\" 1.03097060000000007 -0.072323866000000001 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[196]" 
+		" -type \"float3\" 1.03097060000000007 -0.10616254 1.7881393000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[197]" 
+		" -type \"float3\" 1.03097060000000007 -0.072489663999999995 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[198]" 
+		" -type \"float3\" 1.03097060000000007 -0.10335332 2.2351741999999999e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[199]" 
+		" -type \"float3\" 1.03097050000000001 -0.072633848000000001 -8.9406967000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[200]" 
+		" -type \"float3\" 1.03097060000000007 -0.10286202999999999 1.7881393000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[201]" 
+		" -type \"float3\" 1.03097050000000001 -0.072186410000000006 -1.7881393000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[202]" 
+		" -type \"float3\" 1.03097050000000001 -0.095779948000000004 1.4901161e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[203]" 
+		" -type \"float3\" 1.03097060000000007 -0.020185148 -2.2351741999999998e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[204]" 
+		" -type \"float3\" 1.03097060000000007 -0.027899383999999999 -8.9406967000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[205]" 
+		" -type \"float3\" 1.03097060000000007 -0.030517091999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[206]" 
+		" -type \"float3\" 1.03097050000000001 -0.034575361999999998 1.3411044999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[207]" 
+		" -type \"float3\" 1.03097060000000007 -0.039692144999999998 -7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[208]" 
+		" -type \"float3\" 1.03097060000000007 -0.042926446 -5.9604644999999993e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[209]" 
+		" -type \"float3\" 1.03097060000000007 -0.045308861999999998 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[210]" 
+		" -type \"float3\" 1.03097050000000001 -0.051048189000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[211]" 
+		" -type \"float3\" 1.03097060000000007 -0.011392149000000001 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[212]" 
+		" -type \"float3\" 1.03097060000000007 -0.013955281999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[213]" 
+		" -type \"float3\" 1.03097060000000007 -0.016904490000000001 2.2351741999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[214]" 
+		" -type \"float3\" 1.03097060000000007 -0.022116242000000001 -2.0861626000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[215]" 
+		" -type \"float3\" 1.03097060000000007 -0.028510543999999999 2.2351741999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[216]" 
+		" -type \"float3\" 1.03097050000000001 -0.032781712999999997 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[217]" 
+		" -type \"float3\" 1.03097060000000007 -0.036579221000000002 2.5331974e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[218]" 
+		" -type \"float3\" 1.0309702999999999 -0.046632818999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[219]" 
+		" -type \"float3\" 1.03097060000000007 -0.027629212 -2.0861626000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[220]" 
+		" -type \"float3\" 1.03097060000000007 -0.028369031999999999 -1.6391277000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[221]" 
+		" -type \"float3\" 1.03097060000000007 -0.030374934999999999 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[222]" 
+		" -type \"float3\" 1.03097060000000007 -0.034503276999999999 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[223]" 
+		" -type \"float3\" 1.03097060000000007 -0.039697528000000003 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[224]" 
+		" -type \"float3\" 1.03097069999999991 -0.042906134999999998 2.2351741999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[225]" 
+		" -type \"float3\" 1.03097069999999991 -0.045307521000000003 -2.2351741999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[226]" 
+		" -type \"float3\" 1.03097060000000007 -0.050994988999999998 -5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[227]" 
+		" -type \"float3\" 1.03097060000000007 -0.069772324999999996 -1.1920929000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[228]" 
+		" -type \"float3\" 1.03097060000000007 -0.068292706999999994 -1.7881393000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[229]" 
+		" -type \"float3\" 1.03097060000000007 -0.070246607000000003 1.3411044999999999e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[230]" 
+		" -type \"float3\" 1.03097069999999991 -0.070648885999999994 -1.1920929000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[231]" 
+		" -type \"float3\" 1.03097060000000007 -0.071431897999999994 -5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[232]" 
+		" -type \"float3\" 1.03097050000000001 -0.072257966000000007 5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[233]" 
+		" -type \"float3\" 1.03097060000000007 -0.072585352000000006 -2.3841858000000002e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[234]" 
+		" -type \"float3\" 1.03097050000000001 -0.072137250999999999 1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[235]" 
+		" -type \"float3\" 1.03097060000000007 -0.10795008 -1.3411044999999999e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[236]" 
+		" -type \"float3\" 1.03097060000000007 -0.10641921999999999 -1.6391277000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[237]" 
+		" -type \"float3\" 1.03097060000000007 -0.10972422 -8.9406967000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[238]" 
+		" -type \"float3\" 1.03097060000000007 -0.10569006 2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[239]" 
+		" -type \"float3\" 1.03097060000000007 -0.10122631999999999 1.6391277000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[240]" 
+		" -type \"float3\" 1.03097060000000007 -0.10243109 1.937151e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[241]" 
+		" -type \"float3\" 1.03097060000000007 -0.10276444 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[242]" 
+		" -type \"float3\" 1.03097060000000007 -0.095686390999999996 -1.1920929000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[243]" 
+		" -type \"float3\" 1.03097060000000007 -0.12089177 -1.3411044999999999e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[244]" 
+		" -type \"float3\" 1.03097060000000007 -0.11927657999999999 -5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[245]" 
+		" -type \"float3\" 1.03097050000000001 -0.12303276 1.6391277000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[246]" 
+		" -type \"float3\" 1.03097060000000007 -0.11849957 -2.5331974e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[247]" 
+		" -type \"float3\" 1.03097060000000007 -0.11687040999999999 -1.1920929000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[248]" 
+		" -type \"float3\" 1.03097050000000001 -0.11385103000000001 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[249]" 
+		" -type \"float3\" 1.03097050000000001 -0.11243792 1.6391277000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[250]" 
+		" -type \"float3\" 1.03097050000000001 -0.10040569000000001 1.4901161e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[251]" 
+		" -type \"float3\" 1.03097069999999991 -0.071945182999999996 1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[252]" 
+		" -type \"float3\" 1.03097060000000007 -0.010620683000000001 -3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[253]" 
+		" -type \"float3\" 1.03097060000000007 -0.061071593 -5.9604644999999993e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[254]" 
+		" -type \"float3\" 1.03097060000000007 -0.062294482999999998 2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[255]" 
+		" -type \"float3\" 1.03097060000000007 -0.012138062 -8.9406967000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[256]" 
+		" -type \"float3\" 1.03097050000000001 -0.017372089 -8.9406967000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[257]" 
+		" -type \"float3\" 1.03097060000000007 -0.067180141999999998 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[258]" 
+		" -type \"float3\" 1.03097060000000007 -0.018222407999999999 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[259]" 
+		" -type \"float3\" 1.03097050000000001 -0.063216886999999999 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[260]" 
+		" -type \"float3\" 1.03097050000000001 -0.020204033999999999 -7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[261]" 
+		" -type \"float3\" 1.03097060000000007 -0.062744549999999996 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[262]" 
+		" -type \"float3\" 1.03097060000000007 -0.02050855 -6.7055224999999996e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[263]" 
+		" -type \"float3\" 1.03097069999999991 -0.059275876999999998 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[264]" 
+		" -type \"float3\" 1.03097060000000007 -0.020862968999999999 1.1920929000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[265]" 
+		" -type \"float3\" 1.03097060000000007 -0.058688368999999997 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[266]" 
+		" -type \"float3\" 1.03097050000000001 -0.020414228 4.4703483999999995e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[267]" 
+		" -type \"float3\" 1.03097050000000001 -0.049911565999999997 1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[268]" 
+		" -type \"float3\" 1.03097060000000007 0.041222963000000001 -3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[269]" 
+		" -type \"float3\" 1.03097060000000007 0.036098815999999999 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[270]" 
+		" -type \"float3\" 1.03097060000000007 0.032628767000000003 3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[271]" 
+		" -type \"float3\" 1.03097060000000007 0.027363755 -4.4703483999999995e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[272]" 
+		" -type \"float3\" 1.03097050000000001 0.020729549 8.9406967000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[273]" 
+		" -type \"float3\" 1.03097060000000007 0.016534539000000001 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[274]" 
+		" -type \"float3\" 1.03097069999999991 0.013348843000000001 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[275]" 
+		" -type \"float3\" 1.03097069999999991 0.0061008594999999999 1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[276]" 
+		" -type \"float3\" 1.03097060000000007 0.053178101999999998 -1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[277]" 
+		" -type \"float3\" 1.03097060000000007 0.050662123000000003 5.9604644999999993e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[278]" 
+		" -type \"float3\" 1.03097060000000007 0.049777437000000001 -3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[279]" 
+		" -type \"float3\" 1.03097060000000007 0.042986296 -6.7055224999999996e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[280]" 
+		" -type \"float3\" 1.03097060000000007 0.034743924000000002 4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[281]" 
+		" -type \"float3\" 1.03097050000000001 0.029199171999999999 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[282]" 
+		" -type \"float3\" 1.03097050000000001 0.024271055999999999 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[283]" 
+		" -type \"float3\" 1.03097069999999991 0.011505348 -1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[284]" 
+		" -type \"float3\" 1.03097060000000007 0.022900536999999999 -1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[285]" 
+		" -type \"float3\" 1.03097069999999991 0.028251806000000001 -7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[286]" 
+		" -type \"float3\" 1.03097069999999991 0.032718360000000002 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[287]" 
+		" -type \"float3\" 1.03097060000000007 0.027338774999999999 5.2154063999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[288]" 
+		" -type \"float3\" 1.03097079999999997 0.020706004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[289]" 
+		" -type \"float3\" 1.03097069999999991 0.016508900999999999 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[290]" 
+		" -type \"float3\" 1.03097069999999991 0.01332392 8.9406967000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[291]" 
+		" -type \"float3\" 1.03097060000000007 0.0060813231000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[292]" 
+		" -type \"float3\" 1.03097060000000007 -0.032844346000000003 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[293]" 
+		" -type \"float3\" 1.03097060000000007 -0.023455086999999999 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[294]" 
+		" -type \"float3\" 1.03097060000000007 -0.017442119999999998 8.1956386999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[295]" 
+		" -type \"float3\" 1.03097050000000001 -0.018222407999999999 -3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[296]" 
+		" -type \"float3\" 1.03097060000000007 -0.020206036 8.9406967000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[297]" 
+		" -type \"float3\" 1.03097050000000001 -0.020509908 3.7252903000000002e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[298]" 
+		" -type \"float3\" 1.03097069999999991 -0.020867054999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[299]" 
+		" -type \"float3\" 1.03097060000000007 -0.020414888999999999 1.4156103000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[300]" 
+		" -type \"float3\" 1.03097060000000007 -0.077056654000000002 -4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[301]" 
+		" -type \"float3\" 1.03097060000000007 -0.070018202000000002 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[302]" 
+		" -type \"float3\" 1.03097060000000007 -0.067132375999999994 5.2154063999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[303]" 
+		" -type \"float3\" 1.03097069999999991 -0.063144832999999997 1.1175871e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[304]" 
+		" -type \"float3\" 1.03097060000000007 -0.062697402999999999 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[305]" 
+		" -type \"float3\" 1.03097050000000001 -0.059230118999999998 -7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[306]" 
+		" -type \"float3\" 1.03097050000000001 -0.058667403 1.0430813000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[307]" 
+		" -type \"float3\" 1.03097050000000001 -0.049885950999999998 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[308]" 
+		" -type \"float3\" 1.03097060000000007 -0.083341829000000006 8.9406967000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[309]" 
+		" -type \"float3\" 1.03097060000000007 -0.081737503000000003 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[310]" 
+		" -type \"float3\" 1.03097060000000007 -0.083884223999999993 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[311]" 
+		" -type \"float3\" 1.03097060000000007 -0.078340202999999997 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[312]" 
+		" -type \"float3\" 1.03097050000000001 -0.077250019000000003 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[313]" 
+		" -type \"float3\" 1.03097050000000001 -0.072702541999999995 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[314]" 
+		" -type \"float3\" 1.03097060000000007 -0.070790321000000003 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[315]" 
+		" -type \"float3\" 1.03097060000000007 -0.055785640999999997 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[316]" 
+		" -type \"float3\" 1.03097050000000001 -0.02024919 -1.0430813000000001e-07"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[317]" 
+		" -type \"float3\" 1.03097060000000007 0.0029852309 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[318]" 
+		" -type \"float3\" 1.03097060000000007 -0.046658485999999999 -1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[319]" 
+		" -type \"float3\" 1.03097050000000001 -0.045636362999999999 1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[320]" 
+		" -type \"float3\" 1.03097050000000001 0.0036044416000000001 3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[321]" 
+		" -type \"float3\" 1.03097060000000007 -0.00076306284999999997 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[322]" 
+		" -type \"float3\" 1.03097060000000007 -0.050526070999999999 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[323]" 
+		" -type \"float3\" 1.03097060000000007 -0.0016821410000000001 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[324]" 
+		" -type \"float3\" 1.03097050000000001 -0.046585660000000001 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[325]" 
+		" -type \"float3\" 1.03097050000000001 -0.0037095798 -3.7252903000000002e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[326]" 
+		" -type \"float3\" 1.03097060000000007 -0.046203650999999998 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[327]" 
+		" -type \"float3\" 1.03097069999999991 -0.0041118264 2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[328]" 
+		" -type \"float3\" 1.03097060000000007 -0.042784850999999999 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[329]" 
+		" -type \"float3\" 1.03097050000000001 -0.0045120739 2.6077031999999999e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[330]" 
+		" -type \"float3\" 1.03097060000000007 -0.042290996999999997 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[331]" 
+		" -type \"float3\" 1.03097079999999997 -0.0041367696000000004 -4.8428773999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[332]" 
+		" -type \"float3\" 1.03097060000000007 -0.033557903 2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[333]" 
+		" -type \"float3\" 1.03097060000000007 -0.046966399999999998 -4.6566128999999998e-10"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[334]" 
+		" -type \"float3\" 1.03097060000000007 0.0023054068000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[335]" 
+		" -type \"float3\" 1.03097060000000007 0.0028943267999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[336]" 
+		" -type \"float3\" 1.03097060000000007 -0.046082369999999998 -5.5879354000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[337]" 
+		" -type \"float3\" 1.03097060000000007 -0.050572507000000003 -1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[338]" 
+		" -type \"float3\" 1.03097060000000007 -0.0008068633 4.6566128999999998e-10"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[339]" 
+		" -type \"float3\" 1.03097060000000007 -0.046605248000000002 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[340]" 
+		" -type \"float3\" 1.03097060000000007 -0.0016592042999999999 4.6566128999999998e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[341]" 
+		" -type \"float3\" 1.03097060000000007 -0.046250772000000002 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[342]" 
+		" -type \"float3\" 1.03097069999999991 -0.0037082282000000001 -2.7939677000000001e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[343]" 
+		" -type \"float3\" 1.03097060000000007 -0.042805698000000003 -2.0489096999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[344]" 
+		" -type \"float3\" 1.03097050000000001 -0.0040889103 7.4505806000000003e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[345]" 
+		" -type \"float3\" 1.03097050000000001 -0.042309119999999999 1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[346]" 
+		" -type \"float3\" 1.03097050000000001 -0.0045120739 9.3132256999999996e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[347]" 
+		" -type \"float3\" 1.03097079999999997 -0.033557903 1.8626450999999999e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[348]" 
+		" -type \"float3\" 1.03097060000000007 -0.0041367696000000004 -1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[349]" 
+		" -type \"float3\" 1.03097060000000007 -0.064149469000000001 -5.5879354000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[350]" 
+		" -type \"float3\" 1.03097060000000007 -0.062391512000000003 -1.6763806000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[351]" 
+		" -type \"float3\" 1.03097060000000007 -0.067254207999999996 -3.1664968000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[352]" 
+		" -type \"float3\" 1.03097060000000007 -0.061780475000000001 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[353]" 
+		" -type \"float3\" 1.0309702999999999 -0.060738735000000002 -5.5879354000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[354]" 
+		" -type \"float3\" 1.03097079999999997 -0.056229010000000003 2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[355]" 
+		" -type \"float3\" 1.03097079999999997 -0.054392874000000001 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[356]" 
+		" -type \"float3\" 1.03097069999999991 -0.039482567000000003 -2.6077031999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[357]" 
+		" -type \"float3\" 1.03097060000000007 0.053448290000000002 3.3527613e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[358]" 
+		" -type \"float3\" 1.03097060000000007 0.052585158 1.1175870999999999e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[359]" 
+		" -type \"float3\" 1.03097050000000001 0.049186519999999997 1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[360]" 
+		" -type \"float3\" 1.03097050000000001 0.043831885000000001 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[361]" 
+		" -type \"float3\" 1.03097060000000007 0.037205852999999997 1.8626450999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[362]" 
+		" -type \"float3\" 1.03097060000000007 0.032886106999999998 1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[363]" 
+		" -type \"float3\" 1.03097060000000007 0.029626360000000001 -2.9802322000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[364]" 
+		" -type \"float3\" 1.03097060000000007 0.022387120999999999 1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[365]" 
+		" -type \"float3\" 1.03097060000000007 0.071745804999999996 -1.6763806000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[366]" 
+		" -type \"float3\" 1.03097060000000007 0.069598420999999994 1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[367]" 
+		" -type \"float3\" 1.03097060000000007 0.066412738999999998 -5.5879354000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[368]" 
+		" -type \"float3\" 1.03097050000000001 0.059523948 7.4505806000000003e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[369]" 
+		" -type \"float3\" 1.03097050000000001 0.051243611000000001 3.9115547999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[370]" 
+		" -type \"float3\" 1.03097060000000007 0.045625564 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[371]" 
+		" -type \"float3\" 1.03097050000000001 0.04057413 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[372]" 
+		" -type \"float3\" 1.03097060000000007 0.027788944999999999 4.0978193000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[373]" 
+		" -type \"float3\" 1.03097060000000007 0.056276869 4.6566128999999998e-10"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[374]" 
+		" -type \"float3\" 1.03097060000000007 0.052281924 -3.7252903000000002e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[375]" 
+		" -type \"float3\" 1.03097050000000001 0.049451350999999998 -2.7939677000000001e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[376]" 
+		" -type \"float3\" 1.03097060000000007 0.043951842999999997 -3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[377]" 
+		" -type \"float3\" 1.03097069999999991 0.037247612999999999 1.8626450999999999e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[378]" 
+		" -type \"float3\" 1.03097060000000007 0.032952889999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[379]" 
+		" -type \"float3\" 1.03097050000000001 0.029700447000000001 7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[380]" 
+		" -type \"float3\" 1.03097050000000001 0.022408638000000002 -2.0489096999999997e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[381]" 
+		" -type \"float3\" 1.03097060000000007 -0.0039481013000000004 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[382]" 
+		" -type \"float3\" 1.03097060000000007 0.00082303618999999997 4.6566128999999998e-10"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[383]" 
+		" -type \"float3\" 1.03097060000000007 -0.0057868892 -2.9802322000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[384]" 
+		" -type \"float3\" 1.03097060000000007 -0.062767490999999995 9.6857547999999994e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[385]" 
+		" -type \"float3\" 1.03097079999999997 -0.097879648 -6.3329935000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[386]" 
+		" -type \"float3\" 1.0309702999999999 -0.085805251999999999 1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[387]" 
+		" -type \"float3\" 1.03097060000000007 -0.082296758999999997 1.0244548e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[388]" 
+		" -type \"float3\" 1.03097050000000001 0.11867024 -1.4901161000000001e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[389]" 
+		" -type \"float3\" 1.03097050000000001 0.15979011000000001 -2.2351741999999998e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[390]" 
+		" -type \"float3\" 1.03097060000000007 0.17798230000000001 -7.4505806000000003e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[391]" 
+		" -type \"float3\" 1.03097050000000001 -0.0052316710000000002 -3.7252903000000002e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[392]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[402]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[404]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[406]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[410]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[426]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[427]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[428]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[429]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[430]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[431]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[432]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[433]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[434]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[435]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[436]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[437]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[438]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[439]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[440]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[441]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[442]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[443]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[444]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[445]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[446]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[447]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[448]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[449]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[450]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[451]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[452]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[453]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[454]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[459]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[460]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[461]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[462]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[463]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[464]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[465]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[466]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[467]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[468]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[469]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[470]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[471]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[472]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[473]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[474]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[475]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[476]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[477]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[478]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[479]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[480]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[481]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[482]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[483]" 
+		" -type \"float3\" 0 -0.0080114221000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[484]" 
+		" -type \"float3\" 0 -0.015236226 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[485]" 
+		" -type \"float3\" 0 -0.00017891766 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[486]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[487]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[488]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[489]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[490]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[491]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[492]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[493]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[494]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[495]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[496]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[497]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[498]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[499]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[500]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[501]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[502]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[503]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[504]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[505]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[506]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[507]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[508]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[509]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[510]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[511]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[512]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[513]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[514]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[515]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[516]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[517]" 
+		" -type \"float3\" 0 -1.8626450999999999e-09 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[518]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[519]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[520]" 
+		" -type \"float3\" 0 0.0016998626999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[521]" 
+		" -type \"float3\" 0 0.001617685 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[522]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[523]" 
+		" -type \"float3\" 0 -0.0084279560999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[524]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[525]" 
+		" -type \"float3\" 0 -0.013762129 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[526]" 
+		" -type \"float3\" 0 0.0016092166000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[527]" 
+		" -type \"float3\" 0 -0.0022798154999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[528]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[529]" 
+		" -type \"float3\" 0.012675074999999999 0.037183358999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[530]" 
+		" -type \"float3\" 0.012675074999999999 0.0095214824999999993 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[531]" 
+		" -type \"float3\" 0 0.027661881999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[532]" 
+		" -type \"float3\" 0 -0.048384 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[533]" 
+		" -type \"float3\" 0 -0.022657013 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[534]" 
+		" -type \"float3\" 0 -0.014420842999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[535]" 
+		" -type \"float3\" 0 3.7252903000000002e-09 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[536]" 
+		" -type \"float3\" 0 -0.025726982999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[537]" 
+		" -type \"float3\" 0 0.033236228 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[538]" 
+		" -type \"float3\" 0.012675074999999999 0.037322930999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[539]" 
+		" -type \"float3\" 0.012675074999999999 0.0095214824999999993 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[540]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[541]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[542]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[543]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[544]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[545]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[546]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[547]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[548]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[549]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[550]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[551]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[552]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[553]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[554]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[555]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[556]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[557]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[558]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[559]" 
+		" -type \"float3\" 0 4.6566128999999998e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[560]" 
+		" -type \"float3\" 0 -1.1641532000000001e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[561]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[562]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[563]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[564]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[565]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[566]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[567]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[568]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[569]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[570]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[571]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[572]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[573]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[574]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[576]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[577]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[578]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[579]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[580]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[581]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[582]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[583]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[584]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[585]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[586]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[587]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[588]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[589]" 
+		" -type \"float3\" 0 -0.025726982999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[590]" 
+		" -type \"float3\" 0 -0.048384 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[591]" 
+		" -type \"float3\" 0 -1.8626450999999999e-09 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[592]" 
+		" -type \"float3\" 0 9.3132257000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[593]" 
+		" -type \"float3\" 7.4495416000000002e-05 0.0080899699000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[594]" 
+		" -type \"float3\" 0 0.017867355000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[595]" 
+		" -type \"float3\" 0 -0.0020459130999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[596]" 
+		" -type \"float3\" 0 -0.022657013 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[597]" 
+		" -type \"float3\" 0 -0.010264809999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[598]" 
+		" -type \"float3\" 0 -0.023993502999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[599]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[600]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[601]" 
+		" -type \"float3\" 0 0.0080213248999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[602]" 
+		" -type \"float3\" 0 0.0080213248999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[603]" 
+		" -type \"float3\" 0 4.6566128999999998e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[604]" 
+		" -type \"float3\" 0 -0.018098783 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[605]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[606]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[607]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[608]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[609]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[610]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[611]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[612]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[613]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[614]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[615]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[616]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[617]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[618]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[619]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[620]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[621]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[622]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[623]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[624]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[625]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[626]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[627]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[628]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[629]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[630]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[631]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[632]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[633]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[634]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[635]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[636]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[637]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[638]" 
+		" -type \"float3\" 0 2.3283064000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[639]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[640]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[641]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[642]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[643]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[644]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[645]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[646]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[647]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[648]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[649]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[650]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[651]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[652]" 
+		" -type \"float3\" 0 1.1641532000000001e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[653]" 
+		" -type \"float3\" 0 1.1641532000000001e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[654]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[655]" 
+		" -type \"float3\" 0 2.3283064000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[656]" 
+		" -type \"float3\" 0 1.1641532000000001e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[657]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[658]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[659]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[660]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[661]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[662]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[663]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[664]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[665]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[666]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[667]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[668]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[669]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[670]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[671]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[672]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[673]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[674]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[675]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[676]" 
+		" -type \"float3\" 0 2.3283064000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[677]" 
+		" -type \"float3\" 0 1.1641532000000001e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[678]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[679]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[680]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[681]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[682]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[683]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[684]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[685]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[686]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[687]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[688]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[689]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[690]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[691]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[692]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[693]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[694]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[695]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[696]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[697]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[698]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[699]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[700]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[701]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[702]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[703]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[704]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[705]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[706]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[707]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[708]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[709]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[710]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[711]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[712]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[713]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[714]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[715]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[716]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[717]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[718]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[719]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[720]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[721]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[722]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[723]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[724]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[725]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[726]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[727]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[728]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[729]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[730]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[731]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[732]" 
+		" -type \"float3\" 0 2.3283064000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[733]" 
+		" -type \"float3\" 0 4.6566128999999998e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[734]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[735]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[736]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[737]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[738]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[739]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[740]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[741]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[742]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[743]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[744]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[745]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[746]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[747]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[748]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[749]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[750]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[751]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[752]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[753]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[754]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[755]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[756]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[757]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[758]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[759]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[760]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[761]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[762]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[763]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[764]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[765]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[766]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[767]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[768]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[769]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[770]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[771]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[772]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[773]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[774]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[775]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[776]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[777]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[778]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[779]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[780]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[781]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[782]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[783]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[784]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[785]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[786]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[787]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[788]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[789]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[790]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[791]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[792]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[793]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[794]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[795]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[796]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[797]" 
+		" -type \"float3\" 0 2.3283064000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[798]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[799]" 
+		" -type \"float3\" 0 9.3132257000000002e-10 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[800]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[801]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[802]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[803]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[804]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[805]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[806]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[807]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[808]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[809]" 
+		" -type \"float3\" 1.03097060000000007 -0.056951321999999999 1.0430813000000001e-07"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[810]" 
+		" -type \"float3\" 1.03097060000000007 -0.068203612999999996 3.3527613e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[811]" 
+		" -type \"float3\" 1.03097060000000007 -0.038251582999999999 -5.5879354000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[812]" 
+		" -type \"float3\" 1.03097060000000007 0.045629549999999998 -1.1175870999999999e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[813]" 
+		" -type \"float3\" 1.03097069999999991 0.026180598999999999 4.4703483999999995e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[814]" 
+		" -type \"float3\" 1.03097069999999991 0.17805913000000001 1.3038516e-08"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[815]" 
+		" -type \"float3\" 1.03097079999999997 0.10534379000000001 7.4505806000000003e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[816]" 
+		" -type \"float3\" 1.03097050000000001 0.13687642999999999 3.7252903000000002e-09"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[817]" 
+		" -type \"float3\" 1.0309702999999999 -0.051116966 2.7939677000000001e-09"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[818]" 
+		" -type \"float3\" 1.0309702999999999 0.15247094999999999 -1.4901161000000001e-08"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[819]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[820]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[821]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[822]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[823]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[824]" 
+		" -type \"float3\" -1.19673469999999993 -0.049389347 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[825]" 
+		" -type \"float3\" -1.19673469999999993 -0.068854593000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[826]" 
+		" -type \"float3\" -1.19673469999999993 -0.076599836000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[827]" 
+		" -type \"float3\" -1.19673469999999993 -0.075768321999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[828]" 
+		" -type \"float3\" -1.19673469999999993 -0.049423710000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[829]" 
+		" -type \"float3\" -1.19673469999999993 -0.047649617999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[830]" 
+		" -type \"float3\" -1.19673469999999993 -0.095222101000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[831]" 
+		" -type \"float3\" -1.19673469999999993 -0.095759815999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[832]" 
+		" -type \"float3\" -1.19673469999999993 -0.17878605 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[833]" 
+		" -type \"float3\" -1.19673469999999993 -0.13316807 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[834]" 
+		" -type \"float3\" -1.19673469999999993 -0.10145336000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[835]" 
+		" -type \"float3\" -1.19673469999999993 -0.12213739 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[836]" 
+		" -type \"float3\" -1.19673469999999993 -0.14543723 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[837]" 
+		" -type \"float3\" -1.19673469999999993 -0.16434385000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[838]" 
+		" -type \"float3\" -1.19673469999999993 -0.10133617 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[839]" 
+		" -type \"float3\" -1.19673469999999993 -0.059306905 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[840]" 
+		" -type \"float3\" -1.19673469999999993 -0.082071036 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[841]" 
+		" -type \"float3\" -1.19673469999999993 -0.088832519999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[842]" 
+		" -type \"float3\" -1.19673469999999993 -0.057388633000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[843]" 
+		" -type \"float3\" -1.19673469999999993 -0.082047433000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[844]" 
+		" -type \"float3\" -1.19673469999999993 -0.10208397 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[845]" 
+		" -type \"float3\" -1.19673469999999993 -0.12685389999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[846]" 
+		" -type \"float3\" -1.19673469999999993 -0.099896200000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[847]" 
+		" -type \"float3\" -1.19673469999999993 -0.11236008 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[848]" 
+		" -type \"float3\" -1.19673469999999993 -0.13340463 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[849]" 
+		" -type \"float3\" -1.19673469999999993 -0.13921528 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[850]" 
+		" -type \"float3\" -1.19673469999999993 -0.15558854 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[851]" 
+		" -type \"float3\" -1.19673469999999993 -0.11923671 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[852]" 
+		" -type \"float3\" -1.19673469999999993 -0.11919033 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[853]" 
+		" -type \"float3\" -1.19673469999999993 -0.071557119000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[854]" 
+		" -type \"float3\" -1.19673469999999993 0.011320057 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[855]" 
+		" -type \"float3\" -1.19673469999999993 -0.069803976000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[856]" 
+		" -type \"float3\" -1.19673469999999993 -0.071472250000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[857]" 
+		" -type \"float3\" -1.19673469999999993 -0.10709164 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[858]" 
+		" -type \"float3\" -1.19673469999999993 -0.11605375 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[859]" 
+		" -type \"float3\" -1.19673469999999993 -0.074462526000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[860]" 
+		" -type \"float3\" -1.19673469999999993 -0.082632884000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[861]" 
+		" -type \"float3\" -1.19673469999999993 -0.086155555999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[862]" 
+		" -type \"float3\" -1.19673469999999993 -0.098279059000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[863]" 
+		" -type \"float3\" -1.19673469999999993 -0.10852877 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[864]" 
+		" -type \"float3\" -1.19673469999999993 -0.099500664000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[865]" 
+		" -type \"float3\" -1.19673469999999993 -0.11357958 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[866]" 
+		" -type \"float3\" -1.19673469999999993 -0.11013853999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[867]" 
+		" -type \"float3\" -1.19673469999999993 -0.10877945999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[868]" 
+		" -type \"float3\" -1.19673469999999993 -0.059972636000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[869]" 
+		" -type \"float3\" -1.19673469999999993 -0.081155336999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[870]" 
+		" -type \"float3\" -1.19673469999999993 0.0014375402 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[871]" 
+		" -type \"float3\" -1.19673469999999993 0.0039891856999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[872]" 
+		" -type \"float3\" -1.19673469999999993 -0.0090055866000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[873]" 
+		" -type \"float3\" -1.19673469999999993 -0.012707415 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[874]" 
+		" -type \"float3\" -1.19673469999999993 0.077460282000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[875]" 
+		" -type \"float3\" -1.19673469999999993 0.066602050999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[876]" 
+		" -type \"float3\" -1.19673469999999993 0.088524594999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[877]" 
+		" -type \"float3\" -1.19673469999999993 0.093002602000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[878]" 
+		" -type \"float3\" -1.19673469999999993 0.055855054000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[879]" 
+		" -type \"float3\" -1.19673469999999993 0.056568636999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[880]" 
+		" -type \"float3\" -1.19673469999999993 0.1093732 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[881]" 
+		" -type \"float3\" -1.19673469999999993 0.089433514000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[882]" 
+		" -type \"float3\" -1.19673469999999993 0.046914492000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[883]" 
+		" -type \"float3\" -1.19673469999999993 0.17870963000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[884]" 
+		" -type \"float3\" -1.19673469999999993 0.14410780000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[885]" 
+		" -type \"float3\" -1.19673469999999993 0.092245273000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[886]" 
+		" -type \"float3\" -1.19673469999999993 0.11127383 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[887]" 
+		" -type \"float3\" -1.19673469999999993 0.11915452 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[888]" 
+		" -type \"float3\" -1.19673469999999993 0.16044252000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[889]" 
+		" -type \"float3\" -1.19673469999999993 0.11437398999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[890]" 
+		" -type \"float3\" -1.19673469999999993 0.097506261999999996 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[891]" 
+		" -type \"float3\" -1.19673469999999993 0.095826468999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[892]" 
+		" -type \"float3\" -1.19673469999999993 0.10740899 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[893]" 
+		" -type \"float3\" -1.19673469999999993 0.11906695 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[894]" 
+		" -type \"float3\" -1.19673469999999993 0.057813808000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[895]" 
+		" -type \"float3\" -1.19673469999999993 0.061437439000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[896]" 
+		" -type \"float3\" -1.19673469999999993 0.090774394999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[897]" 
+		" -type \"float3\" -1.19673469999999993 0.076301292000000007 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[898]" 
+		" -type \"float3\" -1.19673469999999993 0.10326247 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[899]" 
+		" -type \"float3\" -1.19673469999999993 0.11200424 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[900]" 
+		" -type \"float3\" -1.19673469999999993 -0.0027554848000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[901]" 
+		" -type \"float3\" -1.19673469999999993 -0.025217733999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[902]" 
+		" -type \"float3\" -1.19673469999999993 0.0043389088999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[903]" 
+		" -type \"float3\" -1.19673469999999993 0.035261928999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[904]" 
+		" -type \"float3\" -1.19673469999999993 -0.075081728 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[905]" 
+		" -type \"float3\" -1.19673469999999993 -0.053990014000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[906]" 
+		" -type \"float3\" -1.19673469999999993 -0.037915982000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[907]" 
+		" -type \"float3\" -1.19673469999999993 0.065570481 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[908]" 
+		" -type \"float3\" -1.19673469999999993 0.072465420000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[909]" 
+		" -type \"float3\" -1.19673469999999993 0.011337572000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[910]" 
+		" -type \"float3\" -1.19673469999999993 0.070520817999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[911]" 
+		" -type \"float3\" -1.19673469999999993 -0.0022218283 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[912]" 
+		" -type \"float3\" -1.19673469999999993 0.048365171999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[913]" 
+		" -type \"float3\" -1.19673469999999993 0.043505803000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[914]" 
+		" -type \"float3\" -1.19673469999999993 0.082107379999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[915]" 
+		" -type \"float3\" -1.19673469999999993 0.0058623431000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[916]" 
+		" -type \"float3\" -1.19673469999999993 -0.0099394545000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[917]" 
+		" -type \"float3\" -1.19673469999999993 0.029237593999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[918]" 
+		" -type \"float3\" -1.19673469999999993 0.019258058000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[919]" 
+		" -type \"float3\" -1.19673469999999993 -0.11703205 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[920]" 
+		" -type \"float3\" -1.19673469999999993 -0.10031391000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[921]" 
+		" -type \"float3\" -1.19673469999999993 -0.10943712 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[922]" 
+		" -type \"float3\" -1.19673469999999993 -0.098006882000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[923]" 
+		" -type \"float3\" -1.19673469999999993 -0.11396972 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[924]" 
+		" -type \"float3\" -1.19673469999999993 -0.097246915000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[925]" 
+		" -type \"float3\" -1.19673469999999993 -0.10316408000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[926]" 
+		" -type \"float3\" -1.19673469999999993 -0.085328168999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[927]" 
+		" -type \"float3\" -1.19673469999999993 0.0038544217 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[928]" 
+		" -type \"float3\" -1.19673469999999993 -0.036152008999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[929]" 
+		" -type \"float3\" -1.19673469999999993 0.0027177528999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[930]" 
+		" -type \"float3\" -1.19673469999999993 -0.038501550000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[931]" 
+		" -type \"float3\" -1.19673469999999993 -0.0042681354000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[932]" 
+		" -type \"float3\" -1.19673469999999993 -0.048386756000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[933]" 
+		" -type \"float3\" -1.19673469999999993 -0.021932941000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[934]" 
+		" -type \"float3\" -1.19673469999999993 -0.052769075999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[935]" 
+		" -type \"float3\" -1.19673469999999993 -0.091062098999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[936]" 
+		" -type \"float3\" -1.19673469999999993 -0.084085032000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[937]" 
+		" -type \"float3\" -1.19673469999999993 -0.091054700000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[938]" 
+		" -type \"float3\" -1.19673469999999993 -0.083731241999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[939]" 
+		" -type \"float3\" -1.19673469999999993 -0.062917791000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[940]" 
+		" -type \"float3\" -1.19673469999999993 -0.062387496000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[941]" 
+		" -type \"float3\" -1.19673469999999993 -0.058600108999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[942]" 
+		" -type \"float3\" -1.19673469999999993 -0.057406793999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[943]" 
+		" -type \"float3\" -1.19673469999999993 -0.018297864 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[944]" 
+		" -type \"float3\" -1.19673469999999993 -0.017706260000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[945]" 
+		" -type \"float3\" -1.19673469999999993 -0.014674879 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[946]" 
+		" -type \"float3\" -1.19673469999999993 -0.026320033 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[947]" 
+		" -type \"float3\" -1.19673469999999993 0.017314098999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[948]" 
+		" -type \"float3\" -1.19673469999999993 0.013590746000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[949]" 
+		" -type \"float3\" -1.19673469999999993 0.01194803 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[950]" 
+		" -type \"float3\" -1.19673469999999993 -0.0037756578999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[951]" 
+		" -type \"float3\" -1.19673469999999993 -0.054455603999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[952]" 
+		" -type \"float3\" -1.19673469999999993 -0.037527900000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[953]" 
+		" -type \"float3\" -1.19673469999999993 0.013111658999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[954]" 
+		" -type \"float3\" -1.19673469999999993 0.00082640861999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[955]" 
+		" -type \"float3\" -1.19673469999999993 -0.033032339000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[956]" 
+		" -type \"float3\" -1.19673469999999993 -0.037821013000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[957]" 
+		" -type \"float3\" -1.19673469999999993 0.01458594 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[958]" 
+		" -type \"float3\" -1.19673469999999993 0.01776287 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[959]" 
+		" -type \"float3\" -1.19673469999999993 -0.033738438000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[960]" 
+		" -type \"float3\" -1.19673469999999993 0.013521336 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[961]" 
+		" -type \"float3\" -1.19673469999999993 -0.033413700999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[962]" 
+		" -type \"float3\" -1.19673469999999993 0.011272898 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[963]" 
+		" -type \"float3\" -1.19673469999999993 -0.02985877 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[964]" 
+		" -type \"float3\" -1.19673469999999993 0.010772926 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[965]" 
+		" -type \"float3\" -1.19673469999999993 -0.029379724999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[966]" 
+		" -type \"float3\" -1.19673469999999993 0.010255478 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[967]" 
+		" -type \"float3\" -1.19673469999999993 -0.020235669000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[968]" 
+		" -type \"float3\" -1.19673469999999993 0.010581571999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[969]" 
+		" -type \"float3\" -1.19673469999999993 0.069584965999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[970]" 
+		" -type \"float3\" -1.19673469999999993 0.067232056999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[971]" 
+		" -type \"float3\" -1.19673469999999993 0.070714212999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[972]" 
+		" -type \"float3\" -1.19673469999999993 0.061449558000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[973]" 
+		" -type \"float3\" -1.19673469999999993 0.054318797000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[974]" 
+		" -type \"float3\" -1.19673469999999993 0.049652799999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[975]" 
+		" -type \"float3\" -1.19673469999999993 0.046095169999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[976]" 
+		" -type \"float3\" -1.19673469999999993 0.038372189000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[977]" 
+		" -type \"float3\" -1.19673469999999993 0.090789825000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[978]" 
+		" -type \"float3\" -1.19673469999999993 0.085352293999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[979]" 
+		" -type \"float3\" -1.19673469999999993 0.088885731999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[980]" 
+		" -type \"float3\" -1.19673469999999993 0.077916414000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[981]" 
+		" -type \"float3\" -1.19673469999999993 0.069031797000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[982]" 
+		" -type \"float3\" -1.19673469999999993 0.063016823999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[983]" 
+		" -type \"float3\" -1.19673469999999993 0.057516660999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[984]" 
+		" -type \"float3\" -1.19673469999999993 0.044011142000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[985]" 
+		" -type \"float3\" -1.19673469999999993 0.066842667999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[986]" 
+		" -type \"float3\" -1.19673469999999993 0.067398510999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[987]" 
+		" -type \"float3\" -1.19673469999999993 0.070262104000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[988]" 
+		" -type \"float3\" -1.19673469999999993 0.061494014999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[989]" 
+		" -type \"float3\" -1.19673469999999993 0.054293912 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[990]" 
+		" -type \"float3\" -1.19673469999999993 0.049651454999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[991]" 
+		" -type \"float3\" -1.19673469999999993 0.046095843999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[992]" 
+		" -type \"float3\" -1.19673469999999993 0.038372189000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[993]" 
+		" -type \"float3\" -1.19673469999999993 0.014516526 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[994]" 
+		" -type \"float3\" -1.19673469999999993 0.016533843999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[995]" 
+		" -type \"float3\" -1.19673469999999993 0.013522 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[996]" 
+		" -type \"float3\" -1.19673469999999993 0.0112695 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[997]" 
+		" -type \"float3\" -1.19673469999999993 0.010772926 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[998]" 
+		" -type \"float3\" -1.19673469999999993 0.010252084999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[999]" 
+		" -type \"float3\" -1.19673469999999993 0.010578872 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1000]" 
+		" -type \"float3\" -1.19673469999999993 -0.037860770000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1001]" 
+		" -type \"float3\" -1.19673469999999993 -0.033454853999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1002]" 
+		" -type \"float3\" -1.19673469999999993 -0.033742520999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1003]" 
+		" -type \"float3\" -1.19673469999999993 -0.033406992000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1004]" 
+		" -type \"float3\" -1.19673469999999993 -0.029862146999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1005]" 
+		" -type \"float3\" -1.19673469999999993 -0.029384450999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1006]" 
+		" -type \"float3\" -1.19673469999999993 -0.020241097999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1007]" 
+		" -type \"float3\" -1.19673469999999993 -0.040027014999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1008]" 
+		" -type \"float3\" -1.19673469999999993 -0.052777138000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1009]" 
+		" -type \"float3\" -1.19673469999999993 -0.055466953999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1010]" 
+		" -type \"float3\" -1.19673469999999993 -0.050306368999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1011]" 
+		" -type \"float3\" -1.19673469999999993 -0.049706067999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1012]" 
+		" -type \"float3\" -1.19673469999999993 -0.048669059000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1013]" 
+		" -type \"float3\" -1.19673469999999993 -0.043978116999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1014]" 
+		" -type \"float3\" -1.19673469999999993 -0.042059164000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1015]" 
+		" -type \"float3\" -1.19673469999999993 -0.026424479000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1016]" 
+		" -type \"float3\" -1.19673469999999993 0.010745991 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1017]" 
+		" -type \"float3\" -1.19673469999999993 -0.10499077 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1018]" 
+		" -type \"float3\" -1.19673469999999993 -0.065967329000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1019]" 
+		" -type \"float3\" -1.19673469999999993 -0.063023560000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1020]" 
+		" -type \"float3\" -1.19673469999999993 -0.10649673 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1021]" 
+		" -type \"float3\" -1.19673469999999993 -0.11028808 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1022]" 
+		" -type \"float3\" -1.19673469999999993 -0.070557258999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1023]" 
+		" -type \"float3\" -1.19673469999999993 -0.066836550999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1024]" 
+		" -type \"float3\" -1.19673469999999993 -0.10704316 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1025]" 
+		" -type \"float3\" -1.19673469999999993 -0.071125172 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1026]" 
+		" -type \"float3\" -1.19673469999999993 -0.10659637 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1027]" 
+		" -type \"float3\" -1.19673469999999993 -0.072619042999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1028]" 
+		" -type \"float3\" -1.19673469999999993 -0.10377528 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1029]" 
+		" -type \"float3\" -1.19673469999999993 -0.072785458999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1030]" 
+		" -type \"float3\" -1.19673469999999993 -0.10328270000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1031]" 
+		" -type \"float3\" -1.19673469999999993 -0.072930321000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1032]" 
+		" -type \"float3\" -1.19673469999999993 -0.096171438999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1033]" 
+		" -type \"float3\" -1.19673469999999993 -0.072481580000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1034]" 
+		" -type \"float3\" -1.19673469999999993 -0.020267385999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1035]" 
+		" -type \"float3\" -1.19673469999999993 -0.030641743999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1036]" 
+		" -type \"float3\" -1.19673469999999993 -0.028013264999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1037]" 
+		" -type \"float3\" -1.19673469999999993 -0.034716863000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1038]" 
+		" -type \"float3\" -1.19673469999999993 -0.039853841000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1039]" 
+		" -type \"float3\" -1.19673469999999993 -0.043101489999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1040]" 
+		" -type \"float3\" -1.19673469999999993 -0.045494169000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1041]" 
+		" -type \"float3\" -1.19673469999999993 -0.051256400000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1042]" 
+		" -type \"float3\" -1.19673469999999993 -0.011438655000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1043]" 
+		" -type \"float3\" -1.19673469999999993 -0.016973872000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1044]" 
+		" -type \"float3\" -1.19673469999999993 -0.014012556000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1045]" 
+		" -type \"float3\" -1.19673469999999993 -0.022206516999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1046]" 
+		" -type \"float3\" -1.19673469999999993 -0.028627103000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1047]" 
+		" -type \"float3\" -1.19673469999999993 -0.032915122999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1048]" 
+		" -type \"float3\" -1.19673469999999993 -0.036728121000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1049]" 
+		" -type \"float3\" -1.19673469999999993 -0.046823554000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1050]" 
+		" -type \"float3\" -1.19673469999999993 -0.027742422999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1051]" 
+		" -type \"float3\" -1.19673469999999993 -0.030498913999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1052]" 
+		" -type \"float3\" -1.19673469999999993 -0.028485627999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1053]" 
+		" -type \"float3\" -1.19673469999999993 -0.034644049000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1054]" 
+		" -type \"float3\" -1.19673469999999993 -0.039859891000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1055]" 
+		" -type \"float3\" -1.19673469999999993 -0.043081291000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1056]" 
+		" -type \"float3\" -1.19673469999999993 -0.045492824000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1057]" 
+		" -type \"float3\" -1.19673469999999993 -0.051203206000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1058]" 
+		" -type \"float3\" -1.19673469999999993 -0.070057264999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1059]" 
+		" -type \"float3\" -1.19673469999999993 -0.070533700000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1060]" 
+		" -type \"float3\" -1.19673469999999993 -0.068571515 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1061]" 
+		" -type \"float3\" -1.19673469999999993 -0.070937283000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1062]" 
+		" -type \"float3\" -1.19673469999999993 -0.071723588000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1063]" 
+		" -type \"float3\" -1.19673469999999993 -0.072552330999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1064]" 
+		" -type \"float3\" -1.19673469999999993 -0.072881802999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1065]" 
+		" -type \"float3\" -1.19673469999999993 -0.072432384000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1066]" 
+		" -type \"float3\" -1.19673469999999993 -0.10839139 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1067]" 
+		" -type \"float3\" -1.19673469999999993 -0.11017217 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1068]" 
+		" -type \"float3\" -1.19673469999999993 -0.10685378 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1069]" 
+		" -type \"float3\" -1.19673469999999993 -0.10612117 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1070]" 
+		" -type \"float3\" -1.19673469999999993 -0.10163999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1071]" 
+		" -type \"float3\" -1.19673469999999993 -0.10284933 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1072]" 
+		" -type \"float3\" -1.19673469999999993 -0.10318432 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1073]" 
+		" -type \"float3\" -1.19673469999999993 -0.096077062000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1074]" 
+		" -type \"float3\" -1.19673469999999993 -0.12138553000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1075]" 
+		" -type \"float3\" -1.19673469999999993 -0.12353550000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1076]" 
+		" -type \"float3\" -1.19673469999999993 -0.1197637 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1077]" 
+		" -type \"float3\" -1.19673469999999993 -0.11898334000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1078]" 
+		" -type \"float3\" -1.19673469999999993 -0.11734741 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1079]" 
+		" -type \"float3\" -1.19673469999999993 -0.11431608 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1080]" 
+		" -type \"float3\" -1.19673469999999993 -0.11289768 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1081]" 
+		" -type \"float3\" -1.19673469999999993 -0.10081524 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1082]" 
+		" -type \"float3\" -1.19673469999999993 -0.072239078999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1083]" 
+		" -type \"float3\" -1.19673469999999993 -0.061320864000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1084]" 
+		" -type \"float3\" -1.19673469999999993 -0.010663765 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1085]" 
+		" -type \"float3\" -1.19673469999999993 -0.0058104387 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1086]" 
+		" -type \"float3\" -1.19673469999999993 -0.062549210999999993 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1087]" 
+		" -type \"float3\" -1.19673469999999993 -0.067454426999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1088]" 
+		" -type \"float3\" -1.19673469999999993 -0.017442119999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1089]" 
+		" -type \"float3\" -1.19673469999999993 -0.012187918000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1090]" 
+		" -type \"float3\" -1.19673469999999993 -0.063475661000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1091]" 
+		" -type \"float3\" -1.19673469999999993 -0.018297186 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1092]" 
+		" -type \"float3\" -1.19673469999999993 -0.063001342000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1093]" 
+		" -type \"float3\" -1.19673469999999993 -0.020286214 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1094]" 
+		" -type \"float3\" -1.19673469999999993 -0.059517831 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1095]" 
+		" -type \"float3\" -1.19673469999999993 -0.020592121000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1096]" 
+		" -type \"float3\" -1.19673469999999993 -0.058928217999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1097]" 
+		" -type \"float3\" -1.19673469999999993 -0.020947884999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1098]" 
+		" -type \"float3\" -1.19673469999999993 -0.050115018999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1099]" 
+		" -type \"float3\" -1.19673469999999993 -0.020497122999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1100]" 
+		" -type \"float3\" -1.19673469999999993 0.041391466000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1101]" 
+		" -type \"float3\" -1.19673469999999993 0.032761435999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1102]" 
+		" -type \"float3\" -1.19673469999999993 0.036246352000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1103]" 
+		" -type \"float3\" -1.19673469999999993 0.027475599 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1104]" 
+		" -type \"float3\" -1.19673469999999993 0.020814481999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1105]" 
+		" -type \"float3\" -1.19673469999999993 0.016601925999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1106]" 
+		" -type \"float3\" -1.19673469999999993 0.013403427000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1107]" 
+		" -type \"float3\" -1.19673469999999993 0.0061257891 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1108]" 
+		" -type \"float3\" -1.19673469999999993 0.053395033000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1109]" 
+		" -type \"float3\" -1.19673469999999993 0.049980264000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1110]" 
+		" -type \"float3\" -1.19673469999999993 0.050869681 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1111]" 
+		" -type \"float3\" -1.19673469999999993 0.043162185999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1112]" 
+		" -type \"float3\" -1.19673469999999993 0.034885964999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1113]" 
+		" -type \"float3\" -1.19673469999999993 0.029318417999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1114]" 
+		" -type \"float3\" -1.19673469999999993 0.024370084 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1115]" 
+		" -type \"float3\" -1.19673469999999993 0.011552550999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1116]" 
+		" -type \"float3\" -1.19673469999999993 0.022994222000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1117]" 
+		" -type \"float3\" -1.19673469999999993 0.032851811000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1118]" 
+		" -type \"float3\" -1.19673469999999993 0.028367001999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1119]" 
+		" -type \"float3\" -1.19673469999999993 0.027450652999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1120]" 
+		" -type \"float3\" -1.19673469999999993 0.020790889999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1121]" 
+		" -type \"float3\" -1.19673469999999993 0.016576306999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1122]" 
+		" -type \"float3\" -1.19673469999999993 0.013378522 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1123]" 
+		" -type \"float3\" -1.19673469999999993 0.0061056577000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1124]" 
+		" -type \"float3\" -1.19673469999999993 -0.017513556 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1125]" 
+		" -type \"float3\" -1.19673469999999993 -0.023550077999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1126]" 
+		" -type \"float3\" -1.19673469999999993 -0.018297186 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1127]" 
+		" -type \"float3\" -1.19673469999999993 -0.020288226999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1128]" 
+		" -type \"float3\" -1.19673469999999993 -0.020593474000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1129]" 
+		" -type \"float3\" -1.19673469999999993 -0.020951920999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1130]" 
+		" -type \"float3\" -1.19673469999999993 -0.020498473 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1131]" 
+		" -type \"float3\" -1.19673469999999993 -0.067405909 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1132]" 
+		" -type \"float3\" -1.19673469999999993 -0.070303902000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1133]" 
+		" -type \"float3\" -1.19673469999999993 -0.063402905999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1134]" 
+		" -type \"float3\" -1.19673469999999993 -0.062953487000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1135]" 
+		" -type \"float3\" -1.19673469999999993 -0.059471980000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1136]" 
+		" -type \"float3\" -1.19673469999999993 -0.058907345 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1137]" 
+		" -type \"float3\" -1.19673469999999993 -0.050089434000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1138]" 
+		" -type \"float3\" -1.19673469999999993 -0.077371277000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1139]" 
+		" -type \"float3\" -1.19673469999999993 -0.083682096999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1140]" 
+		" -type \"float3\" -1.19673469999999993 -0.084226443999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1141]" 
+		" -type \"float3\" -1.19673469999999993 -0.082071036 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1142]" 
+		" -type \"float3\" -1.19673469999999993 -0.078660308999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1143]" 
+		" -type \"float3\" -1.19673469999999993 -0.077565350000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1144]" 
+		" -type \"float3\" -1.19673469999999993 -0.072999716000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1145]" 
+		" -type \"float3\" -1.19673469999999993 -0.071079402999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1146]" 
+		" -type \"float3\" -1.19673469999999993 -0.056014097999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1147]" 
+		" -type \"float3\" -1.19673469999999993 -0.020332022000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1148]" 
+		" -type \"float3\" -1.19673469999999993 -0.046849161 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1149]" 
+		" -type \"float3\" -1.19673469999999993 0.0029973751000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1150]" 
+		" -type \"float3\" -1.19673469999999993 -0.045822202999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1151]" 
+		" -type \"float3\" -1.19673469999999993 -0.050732128000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1152]" 
+		" -type \"float3\" -1.19673469999999993 -0.00076643942 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1153]" 
+		" -type \"float3\" -1.19673469999999993 0.0036193343999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1154]" 
+		" -type \"float3\" -1.19673469999999993 -0.046775714000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1155]" 
+		" -type \"float3\" -1.19673469999999993 -0.0016881778 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1156]" 
+		" -type \"float3\" -1.19673469999999993 -0.046392324999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1157]" 
+		" -type \"float3\" -1.19673469999999993 -0.0037243997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1158]" 
+		" -type \"float3\" -1.19673469999999993 -0.042959373000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1159]" 
+		" -type \"float3\" -1.19673469999999993 -0.0041286917000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1160]" 
+		" -type \"float3\" -1.19673469999999993 -0.042463433000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1161]" 
+		" -type \"float3\" -1.19673469999999993 -0.0045309840000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1162]" 
+		" -type \"float3\" -1.19673469999999993 -0.033694711000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1163]" 
+		" -type \"float3\" -1.19673469999999993 -0.0041537457000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1164]" 
+		" -type \"float3\" -1.19673469999999993 0.0029064030000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1165]" 
+		" -type \"float3\" -1.19673469999999993 -0.00081024022000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1166]" 
+		" -type \"float3\" -1.19673469999999993 -0.050778720999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1167]" 
+		" -type \"float3\" -1.19673469999999993 -0.046270378000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1168]" 
+		" -type \"float3\" -1.19673469999999993 -0.0016659178999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1169]" 
+		" -type \"float3\" -1.19673469999999993 -0.046795901000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1170]" 
+		" -type \"float3\" -1.19673469999999993 -0.0037237135999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1171]" 
+		" -type \"float3\" -1.19673469999999993 -0.046439505999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1172]" 
+		" -type \"float3\" -1.19673469999999993 -0.0041057589 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1173]" 
+		" -type \"float3\" -1.19673469999999993 -0.042980260999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1174]" 
+		" -type \"float3\" -1.19673469999999993 -0.0045309840000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1175]" 
+		" -type \"float3\" -1.19673469999999993 -0.042482298000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1176]" 
+		" -type \"float3\" -1.19673469999999993 -0.0041537457000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1177]" 
+		" -type \"float3\" -1.19673469999999993 -0.033694711000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1178]" 
+		" -type \"float3\" -1.19673469999999993 -0.047158408999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1179]" 
+		" -type \"float3\" -1.19673469999999993 -0.064411573 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1180]" 
+		" -type \"float3\" -1.19673469999999993 -0.067529201999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1181]" 
+		" -type \"float3\" -1.19673469999999993 -0.062646225 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1182]" 
+		" -type \"float3\" -1.19673469999999993 -0.062032428000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1183]" 
+		" -type \"float3\" -1.19673469999999993 -0.060986674999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1184]" 
+		" -type \"float3\" -1.19673469999999993 -0.056458119000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1185]" 
+		" -type \"float3\" -1.19673469999999993 -0.054615304000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1186]" 
+		" -type \"float3\" -1.19673469999999993 -0.039644297000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1187]" 
+		" -type \"float3\" -1.19673469999999993 0.053666625000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1188]" 
+		" -type \"float3\" -1.19673469999999993 0.049387340000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1189]" 
+		" -type \"float3\" -1.19673469999999993 0.052800069999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1190]" 
+		" -type \"float3\" -1.19673469999999993 0.044011142000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1191]" 
+		" -type \"float3\" -1.19673469999999993 0.037357452999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1192]" 
+		" -type \"float3\" -1.19673469999999993 0.033020239 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1193]" 
+		" -type \"float3\" -1.19673469999999993 0.029747615000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1194]" 
+		" -type \"float3\" -1.19673469999999993 0.022478736999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1195]" 
+		" -type \"float3\" -1.19673469999999993 0.072038904000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1196]" 
+		" -type \"float3\" -1.19673469999999993 0.066684239000000006 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1197]" 
+		" -type \"float3\" -1.19673469999999993 0.069882772999999995 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1198]" 
+		" -type \"float3\" -1.19673469999999993 0.059767142000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1199]" 
+		" -type \"float3\" -1.19673469999999993 0.051452506000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1200]" 
+		" -type \"float3\" -1.19673469999999993 0.045812208 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1201]" 
+		" -type \"float3\" -1.19673469999999993 0.040739879 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1202]" 
+		" -type \"float3\" -1.19673469999999993 0.027902769000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1203]" 
+		" -type \"float3\" -1.19673469999999993 0.05650666 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1204]" 
+		" -type \"float3\" -1.19673469999999993 0.049653474000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1205]" 
+		" -type \"float3\" -1.19673469999999993 0.052495498000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1206]" 
+		" -type \"float3\" -1.19673469999999993 0.044131732999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1207]" 
+		" -type \"float3\" -1.19673469999999993 0.037399891999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1208]" 
+		" -type \"float3\" -1.19673469999999993 0.033087615000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1209]" 
+		" -type \"float3\" -1.19673469999999993 0.029821074999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1210]" 
+		" -type \"float3\" -1.19673469999999993 0.022500296999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1211]" 
+		" -type \"float3\" -1.19673469999999993 -0.0039642397000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1212]" 
+		" -type \"float3\" -1.19673469999999993 0.0023148053000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1213]" 
+		" -type \"float3\" -1.19673469999999993 0.010396294 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1214]" 
+		" -type \"float3\" -1.19673469999999993 -0.032978489999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1215]" 
+		" -type \"float3\" -1.19673469999999993 -0.0052532096999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1216]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1217]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1220]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1221]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1222]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1223]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1224]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1226]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1229]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1230]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1231]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1232]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1234]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1235]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1236]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1237]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1238]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1239]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1240]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1241]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1242]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1243]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1244]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1245]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1246]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1247]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1248]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1250]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1251]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1252]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1253]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1254]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1257]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1258]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1259]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1261]" 
+		" -type \"float3\" 0 -0.0099744471000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1262]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1263]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1264]" 
+		" -type \"float3\" 0 -0.0080219647000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1265]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1266]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1267]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1268]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1269]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1270]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1271]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1272]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1273]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1274]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1275]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1276]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1277]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1278]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1279]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1280]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1281]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1282]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1283]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1284]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1285]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1286]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1287]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1288]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1289]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1290]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1291]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1292]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1293]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1294]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1295]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1296]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1297]" 
+		" -type \"float3\" 0 -0.001536651 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1298]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1299]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1300]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1301]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1302]" 
+		" -type \"float3\" 0 0.0043652435000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1303]" 
+		" -type \"float3\" 0 0.0045827241000000003 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1304]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1305]" 
+		" -type \"float3\" 0 -0.0093744555 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1306]" 
+		" -type \"float3\" 0 -0.0063872114000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1307]" 
+		" -type \"float3\" 0 -0.011597333 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1308]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1309]" 
+		" -type \"float3\" 0 0.0059263227000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1310]" 
+		" -type \"float3\" 0 0.00052516506000000005 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1311]" 
+		" -type \"float3\" -0.020582830999999999 0.028945907999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1312]" 
+		" -type \"float3\" -0.020582830999999999 0.044164109999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1313]" 
+		" -type \"float3\" 0 0.015218204000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1314]" 
+		" -type \"float3\" 0 -0.027462099 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1315]" 
+		" -type \"float3\" 0 -0.022243499999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1316]" 
+		" -type \"float3\" 0 -0.016721651000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1317]" 
+		" -type \"float3\" 0 0.0035579391 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1318]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1319]" 
+		" -type \"float3\" -0.020582830999999999 0.044626477999999997 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1320]" 
+		" -type \"float3\" 0 0.027583247000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1321]" 
+		" -type \"float3\" -0.020582830999999999 0.028945907999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1329]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1332]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1333]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1334]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1336]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1337]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1338]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1339]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1340]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1341]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1342]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1344]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1345]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1346]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1348]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1349]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1350]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1351]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1352]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1353]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1354]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1355]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1359]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1360]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1361]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1362]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1363]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1364]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1365]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1366]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1367]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1368]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1369]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1370]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1371]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1372]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1373]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1374]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1375]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1376]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1377]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1378]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1379]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1380]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1381]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1382]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1383]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1384]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1385]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1386]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1387]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1388]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1389]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1390]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1391]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1392]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1393]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1394]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1395]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1396]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1397]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1398]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1399]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1400]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1401]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1402]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1403]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1404]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1405]" 
+		" -type \"float3\" 0 -0.033552448999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1406]" 
+		" -type \"float3\" 0 -0.0049206214000000002 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1407]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1408]" 
+		" -type \"float3\" -0.0014910466 0.00058886153000000004 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1409]" 
+		" -type \"float3\" 0 0.021709887000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1410]" 
+		" -type \"float3\" 0 0.026959803000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1411]" 
+		" -type \"float3\" 0 -0.0016390258 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1412]" 
+		" -type \"float3\" 0 -0.027462099 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1413]" 
+		" -type \"float3\" 0 -0.018986487999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1414]" 
+		" -type \"float3\" 0 -0.0072327861999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1415]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1416]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1417]" 
+		" -type \"float3\" 0 0.021624982000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1418]" 
+		" -type \"float3\" 0 0.021624982000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1419]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1420]" 
+		" -type \"float3\" 0 -0.022084889999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1421]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1422]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1423]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1424]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1425]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1426]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1427]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1428]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1429]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1430]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1431]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1432]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1433]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1434]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1435]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1436]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1437]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1438]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1439]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1440]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1441]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1442]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1443]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1444]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1445]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1446]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1447]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1448]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1449]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1450]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1451]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1452]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1453]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1454]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1455]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1456]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1457]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1458]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1459]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1460]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1461]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1462]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1463]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1464]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1465]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1466]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1467]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1468]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1469]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1470]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1471]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1472]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1473]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1474]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1475]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1476]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1477]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1478]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1479]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1480]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1481]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1482]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1483]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1484]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1485]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1486]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1487]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1488]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1489]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1490]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1491]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1492]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1493]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1494]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1495]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1496]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1497]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1501]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1502]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1503]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1504]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1535]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1536]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1537]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1538]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1539]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1540]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1541]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1542]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1543]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1544]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1545]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1546]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1547]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1548]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1549]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1550]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1551]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1552]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1553]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1554]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1555]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1556]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1557]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1558]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1559]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1560]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1561]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1562]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1563]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1564]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1565]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1566]" 
+		" -type \"float3\" -1.19673469999999993 -0.057183784000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1567]" 
+		" -type \"float3\" -1.19673469999999993 -0.068481854999999994 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1568]" 
+		" -type \"float3\" -1.19673469999999993 -0.051325820000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1569]" 
+		" -type \"float3\" -1.19673469999999993 -0.038407865999999999 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1570]" 
+		" -type \"float3\" -1.19673469999999993 0.045815560999999998 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1571]" 
+		" -type \"float3\" -1.19673469999999993 0.026287714 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1572]" 
+		" -type \"float3\" -1.19673469999999993 0.17878601 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1573]" 
+		" -type \"float3\" -1.19673469999999993 0.15309405000000001 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1574]" 
+		" -type \"float3\" -1.19673469999999993 0.10577372 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.92615723999999999 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0"
 		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
 		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0 0 0"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.024774953999999998 -0.016877679 0.0050693229000000001"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0041253701999999998 -0.00061761849999999996 0.0012285747000000001"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.032486851999999997 -0.00052441371000000003 0.0041159289000000003"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.023419015000000001 -0.043007832000000003 0.0055368984999999999"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0076301674999999999 -0.050742797999999999 -0.0040785776999999997"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.011077910999999999 0.0040893555 0.010710239"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.015245318000000001 0.0093469620000000003 0.014262199"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.00035221892000000002 0.00088343641000000002 0.00031661794999999999"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0033790700000000001 -0.0037326589000000001 0.001489455"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.00022194034999999999 0.00083512905999999997 8.5861633000000002e-05"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.042584284999999999 -0.026602423 -0.0094154309000000005"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.017434959999999999 -0.031182615 0.013922745"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.010828577000000001 -0.029117389 -0.0010976229"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.019279331 -0.0021886786000000001 -0.039941563999999999"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0034608457 -0.038942121000000003 0.011760224"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0092533658999999994 -0.022045123999999999 0.0034552954999999999"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0040127351000000004 0.00099069950999999996 0.0064521576000000002"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.026828194 0.015289553000000001 0.0022504535000000001"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.014155213 -0.0010724647 0.0099824331999999998"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.020357747999999998 -0.034311506999999998 0.0092748385000000003"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.014916461000000001 -0.034019149999999998 0.018851405000000002"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.020271523 -0.024812246 0.0078755244999999998"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0084588145999999996 -0.043489099000000003 0.0029774889999999998"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0087702748999999997 -0.023681013000000001 -0.0010918200000000001"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.033452115999999997 0.016864575 0.0073830266000000002"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.016140683999999999 0.0087153827999999992 0.0054569318999999998"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0063374648000000004 0.0044443807999999998 0.0085164066"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.042227685000000001 0.0052347034000000004 0.011981865"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0093131410000000005 0 -0.0035005791999999998"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0035437861999999998 -0.0012698999 0.0014254207"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0058749188000000001 0 0.011993800000000001"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.00058250455000000004 -0.0039433641 -3.8247453999999997e-05"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0090685021000000005 -0.0088727566999999997 -0.0016098523"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.014432189 -0.042471394000000003 0.010670549"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0069665220000000002 -0.042840593000000003 0.0029983267000000002"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0066603729999999998 -0.016647413 -0.00059850101000000005"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0021430493999999999 0.0066727642000000004 0.00091813376999999997"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0060140365000000001 0.0097663588999999992 0.0053090550999999996"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.012413570000000001 0.010009214000000001 0.0012829623"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.020750115 -0.01665123 0.0036379915999999999"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.022675231000000001 -0.032389532999999998 0.0050755818000000003"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.022326796999999999 -0.040777384999999999 -0.0034717149000000002"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0092211998999999992 -0.044157400999999999 0.00024347050999999999"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0050356602 -0.0096682169999999998 0.00052836048"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" -0.0012732322000000001 0.0026077256000000002 0.0012904542"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.00030670818999999999 0.0018158255 0.00062013941000000001"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0050629042000000001 0.0043855435000000002 0.0013937934000000001"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.020306384 -0.010155849999999999 0.0024973487000000002"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.024200365000000001 -0.025270229000000002 0.0043327160999999999"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.019097718999999999 -0.0058699981 0.0024216042"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.029137135000000002 0.005184887 0.018597636000000001"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.021490651999999999 0.0064059486999999997 0.029798508000000001"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.00044913654 0 0.00010907916"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.019101878999999999 -0.0087373629000000001 0.0047038388000000004"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.00064879336000000002 0 0.00017629698000000001"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0074619845999999998 -0.0022134411000000001 0.0019417419"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0020441671 -0.00029253843000000003 0.00049742403999999995"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0021877692000000001 -0.00049057044000000005 0.00056690047000000003"
+		
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.0033556947 -0.00083366886000000001 0.00083961373000000002"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.00067264074000000004 -7.1840251999999999e-05 0.0001841371"
+		2 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape" "pnts[1575]" 
+		" -type \"float3\" 0.069721832999999997 -0.0015029996999999999 0.012525789000000001"
+		
 		2 "|GenericMeshMain:pSphere1" "translate" " -type \"double3\" -4.01928535398080644 9.8994099799326456 0.029138913350364337"
 		
 		2 "|GenericMeshMain:pSphere2" "translate" " -type \"double3\" -4.39294949054261252 9.8994099799326456 0.029138913350364337"
 		
 		2 "|GenericMeshMain:pSphere2|GenericMeshMain:pSphereShape2" "uvPivot" " -type \"double2\" 0.57500007748603821 0.57500007748603821"
 		
-		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.inMesh" 
+		3 "|GenericMeshMain:pSphere2|GenericMeshMain:pSphereShape2.instObjGroups" 
+		":initialShadingGroup.dagSetMembers" "-na"
+		3 "|GenericMeshMain:pSphere1|GenericMeshMain:pSphereShape1.instObjGroups" 
+		":initialShadingGroup.dagSetMembers" "-na"
+		3 "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups" 
+		"GenericMeshMain:lambert1SG.dagSetMembers" "-na"
+		5 3 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups.objectGroups[0]" 
 		"GenericMeshMainRN.placeHolderList[1]" ""
+		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups.objectGroups[0].objectGroupId" 
+		"GenericMeshMainRN.placeHolderList[2]" ""
+		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups.objectGroups[0].objectGrpColor" 
+		"GenericMeshMainRN.placeHolderList[3]" ""
+		5 3 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups.objectGroups[1]" 
+		"GenericMeshMainRN.placeHolderList[4]" ""
+		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups.objectGroups[1].objectGroupId" 
+		"GenericMeshMainRN.placeHolderList[5]" ""
+		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.instObjGroups.objectGroups[1].objectGrpColor" 
+		"GenericMeshMainRN.placeHolderList[6]" ""
+		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.inMesh" 
+		"GenericMeshMainRN.placeHolderList[7]" ""
 		5 3 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.worldMatrix" 
-		"GenericMeshMainRN.placeHolderList[2]" "";
+		"GenericMeshMainRN.placeHolderList[8]" ""
+		5 4 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.compInstObjGroups.compObjectGroups[0].compObjectGroupId" 
+		"GenericMeshMainRN.placeHolderList[9]" ""
+		5 3 "GenericMeshMainRN" "|GenericMeshMain:pSphere1|GenericMeshMain:pSphereShape1.instObjGroups" 
+		"GenericMeshMainRN.placeHolderList[10]" ":initialShadingGroup.dsm"
+		5 3 "GenericMeshMainRN" "|GenericMeshMain:pSphere2|GenericMeshMain:pSphereShape2.instObjGroups" 
+		"GenericMeshMainRN.placeHolderList[11]" ":initialShadingGroup.dsm"
+		5 0 "GenericMeshMainRN" "|GenericMeshMain:HumanMesh|GenericMeshMain:HumanMeshShape.compInstObjGroups.compObjectGroups[0]" 
+		"GenericMeshMain:lambert1SG.dagSetMembers" "GenericMeshMainRN.placeHolderList[12]" 
+		"GenericMeshMainRN.placeHolderList[13]" ""
+		5 4 "GenericMeshMainRN" "GenericMeshMain:lambert1SG.groupNodes" "GenericMeshMainRN.placeHolderList[14]" 
+		"";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
 createNode aiOptions -s -n "defaultArnoldRenderOptions";
@@ -22502,7 +26147,7 @@ createNode script -n "uiConfigurationScriptNode";
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1134\n            -height 813\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
 		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n"
 		+ "            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n"
 		+ "            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n"
@@ -22547,35 +26192,6 @@ createNode script -n "sceneConfigurationScriptNode";
 	rename -uid "24B4C32B-4B63-30B0-730D-56998D15F4A8";
 	setAttr ".b" -type "string" "playbackOptions -min 0 -max 48 -ast 0 -aet 48 ";
 	setAttr ".st" 6;
-createNode polySphere -n "polySphere1";
-	rename -uid "695BD3E3-43D4-DFFC-7D0A-87ACFD66AE64";
-createNode polyCube -n "polyCube1";
-	rename -uid "15F617A5-4FF2-4314-902D-5882B4553C89";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube2";
-	rename -uid "23950EFA-4CE4-3477-E0F4-05826E1A1C0A";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube3";
-	rename -uid "7043329A-43E7-466E-784D-619316474C0B";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube4";
-	rename -uid "F2FB6333-40CF-DE5F-D931-A5BD2352D8B8";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube5";
-	rename -uid "120F9DAB-43AF-F3C6-9758-EB8E5D501595";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube6";
-	rename -uid "81716208-46B3-BE7C-C8D8-33A8FE848900";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube7";
-	rename -uid "6389BF92-4D79-7545-4FB6-B7975664C98E";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube8";
-	rename -uid "5C6A7F5D-4A28-A173-E9C2-71B6BF9712E7";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube9";
-	rename -uid "B8C1AB8B-4744-66C1-D39B-09B558E02DA2";
-	setAttr ".cuv" 4;
 createNode polyTweak -n "polyTweak1";
 	rename -uid "1A75F5EA-426E-9092-5BCA-F582C72AB3B7";
 	setAttr ".uopa" yes;
@@ -27308,18 +30924,6 @@ createNode polyTweak -n "polyTweak4";
 		 0 -0.22638187 -3.9016431e-08 0 -0.23803145 -0.073555849 0 -0.22638187 -0.13991149
 		 0 -0.19257176 -0.19257173 0 -0.13991183 -0.22638157 2.2628035e-07 -0.073555976 -0.23803172
 		 0 -1.1350234e-07;
-createNode groupId -n "groupId6";
-	rename -uid "A59D0B08-4A85-55CE-1FF4-9FAC7A788676";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId7";
-	rename -uid "5D70DCEF-4B94-40AC-9B76-54BBBAD6D103";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId8";
-	rename -uid "7CD319F9-46A9-9FD5-3A13-209D9C89713B";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId9";
-	rename -uid "6AEBFD97-4FDE-1585-283E-919831B13644";
-	setAttr ".ihi" 0;
 createNode polyCylinder -n "polyCylinder2";
 	rename -uid "D928502E-4CB1-F710-8C1D-EF95E8DEC8BA";
 	setAttr ".sc" 1;
@@ -27473,7 +31077,7 @@ createNode polyExtrudeEdge -n "polyExtrudeEdge1";
 createNode polyTweak -n "polyTweak6";
 	rename -uid "48D4145B-44E2-2BFC-6E66-6AB3AA2ACE82";
 	setAttr ".uopa" yes;
-	setAttr -s 41 ".tk";
+	setAttr -s 40 ".tk";
 	setAttr ".tk[20]" -type "float3" -0.16948047 -1.1920929e-07 0.30354315 ;
 	setAttr ".tk[21]" -type "float3" -0.16948047 -1.1920929e-07 0.30354315 ;
 	setAttr ".tk[22]" -type "float3" -0.16948047 -1.1920929e-07 0.30354315 ;
@@ -27759,7 +31363,7 @@ createNode polyBevel3 -n "polyBevel11";
 createNode polyTweak -n "polyTweak9";
 	rename -uid "97F241BB-45BB-9F7A-C406-3BB473402654";
 	setAttr ".uopa" yes;
-	setAttr -s 2753 ".tk";
+	setAttr -s 270 ".tk";
 	setAttr ".tk[889]" -type "float3" 0 0 9.3132257e-09 ;
 	setAttr ".tk[890]" -type "float3" -0.00032948266 0.0071505224 -0.054336518 ;
 	setAttr ".tk[894]" -type "float3" 0 0.022593735 -0.074077398 ;
@@ -28122,7 +31726,7 @@ createNode polySplit -n "polySplit15";
 createNode polyTweak -n "polyTweak10";
 	rename -uid "26AA0AF8-40DA-C669-569F-B988D4BDEE8C";
 	setAttr ".uopa" yes;
-	setAttr -s 18 ".tk";
+	setAttr -s 16 ".tk";
 	setAttr ".tk[0]" -type "float3" -0.052946962 -5.2447758 0 ;
 	setAttr ".tk[2]" -type "float3" -0.052946962 -5.2447758 0 ;
 	setAttr ".tk[8]" -type "float3" -0.075461455 -7.4749975 0 ;
@@ -28162,7 +31766,7 @@ createNode polyBridgeEdge -n "polyBridgeEdge2";
 createNode polyTweak -n "polyTweak11";
 	rename -uid "65895AF8-47D4-2434-315A-3CAA810EA7DC";
 	setAttr ".uopa" yes;
-	setAttr -s 22 ".tk";
+	setAttr -s 20 ".tk";
 	setAttr ".tk[0]" -type "float3" -0.076034188 -15.703422 0.1388368 ;
 	setAttr ".tk[1]" -type "float3" 0.033097468 3.2785425 -0.10296178 ;
 	setAttr ".tk[2]" -type "float3" -0.10913135 -14.259311 0.24227533 ;
@@ -28217,7 +31821,7 @@ createNode polyBevel3 -n "polyBevel13";
 createNode polyTweak -n "polyTweak12";
 	rename -uid "ED93D0FE-4C89-6C40-7F20-1EB9E4BDE846";
 	setAttr ".uopa" yes;
-	setAttr -s 8 ".tk";
+	setAttr -s 5 ".tk";
 	setAttr ".tk[26]" -type "float3" -0.025871098 -2.562717 0.024484027 ;
 	setAttr ".tk[27]" -type "float3" -0.019983625 -1.9795218 0.042393651 ;
 	setAttr ".tk[29]" -type "float3" 1.110223e-16 -3.5527137e-15 0.023131415 ;
@@ -28232,7 +31836,7 @@ createNode polySplit -n "polySplit16";
 createNode polyTweak -n "polyTweak13";
 	rename -uid "312CECEC-465D-FBF0-3D5F-B88AF9768D6B";
 	setAttr ".uopa" yes;
-	setAttr -s 32 ".tk";
+	setAttr -s 30 ".tk";
 	setAttr ".tk[4]" -type "float3" -0.061809096 -4.9301486 0 ;
 	setAttr ".tk[5]" -type "float3" -0.05111305 -5.0631146 0 ;
 	setAttr ".tk[6]" -type "float3" -0.011816433 -1.1705024 0 ;
@@ -28266,7 +31870,7 @@ createNode polyTweak -n "polyTweak13";
 createNode polyTweak -n "polyTweak14";
 	rename -uid "FC1F00AA-4234-8069-458D-88A43C459537";
 	setAttr ".uopa" yes;
-	setAttr -s 2753 ".tk";
+	setAttr -s 1576 ".tk";
 	setAttr ".tk[461]" -type "float3" 0 -1.0205538 6.4171844 ;
 	setAttr ".tk[462]" -type "float3" 0 -1.0205538 6.4171844 ;
 	setAttr ".tk[463]" -type "float3" 0 -1.0205538 6.4171844 ;
@@ -29852,12 +33456,6 @@ createNode deleteComponent -n "deleteComponent13";
 createNode deleteComponent -n "deleteComponent14";
 	rename -uid "4478DED9-4ED8-2F5D-C100-8B9F16D566B4";
 	setAttr ".dc" -type "componentList" 1 "f[779:797]";
-createNode groupId -n "groupId19";
-	rename -uid "4020FC56-48AD-A0D4-58C7-BA8FEE613A11";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId20";
-	rename -uid "E3B05CC4-484E-F231-7014-7DB697ED9EDC";
-	setAttr ".ihi" 0;
 createNode polyChipOff -n "polyChipOff1";
 	rename -uid "F38166CC-4E4A-66FD-1E28-CA8B486062AF";
 	setAttr ".ics" -type "componentList" 1 "f[0:519]";
@@ -29878,12 +33476,6 @@ createNode groupId -n "groupId22";
 createNode groupId -n "groupId24";
 	rename -uid "60DF275F-4A02-2E99-7C1B-759BEF7DE89A";
 	setAttr ".ihi" 0;
-createNode groupId -n "groupId28";
-	rename -uid "6614D47A-4DFE-D927-A309-4E8527CE22A9";
-	setAttr ".ihi" 0;
-createNode groupId -n "groupId29";
-	rename -uid "96E690D2-4E47-0352-CDE7-C385618E5218";
-	setAttr ".ihi" 0;
 createNode polySphere -n "polySphere2";
 	rename -uid "94E1A52D-44A6-1AB2-47A6-EF84AA68CFDF";
 createNode polySubdFace -n "polySubdFace2";
@@ -29902,7 +33494,7 @@ createNode polySmoothFace -n "polySmoothFace1";
 createNode polyTweak -n "polyTweak15";
 	rename -uid "D1CC3475-48DA-9890-34FE-3D84AC99C119";
 	setAttr ".uopa" yes;
-	setAttr -s 4157 ".tk";
+	setAttr -s 4122 ".tk";
 	setAttr ".tk[0]" -type "float3" 0.1577504 0 -4.4703484e-08 ;
 	setAttr ".tk[1]" -type "float3" 0.23322304 0 2.9802322e-08 ;
 	setAttr ".tk[2]" -type "float3" 0.28684482 0 5.9604645e-08 ;
@@ -34031,6 +37623,318 @@ createNode polySphere -n "polySphere4";
 	rename -uid "3E1200F8-4078-E95B-DF56-0DA78A222296";
 createNode polySphere -n "polySphere5";
 	rename -uid "C47CDA15-4188-738E-9E28-DFB80FC4E104";
+createNode lambert -n "lambert2";
+	rename -uid "F5DB3FFE-46CE-A70E-5447-DD94C2B12A69";
+	setAttr ".c" -type "float3" 0.12959391 0.022672007 0.208 ;
+createNode shadingEngine -n "lambert2SG";
+	rename -uid "27D8DF9A-4C4D-D416-C2B1-AA8E9B063C6A";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo1";
+	rename -uid "2109D91F-4DC5-1F28-41FF-4790030B650F";
+createNode groupId -n "groupId30";
+	rename -uid "416EF4C4-4907-9461-9D33-46B6BF8BEE77";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts2";
+	rename -uid "6A9EE4C0-4534-FE1E-4CFA-7BA66E5E6848";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 4 "f[386:762]" "f[773:778]" "f[1165:1541]" "f[1552:1557]";
+	setAttr ".irc" -type "componentList" 4 "f[0:385]" "f[763:772]" "f[779:1164]" "f[1542:1551]";
+createNode groupId -n "groupId31";
+	rename -uid "6A0A5FAE-469F-D92C-2DFD-8AAE1EF69965";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId32";
+	rename -uid "CCC90B97-469F-3612-8E29-7D862350C560";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts3";
+	rename -uid "F87C15F7-4640-C73D-62CE-EE8A47AD8E41";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 4 "f[0:385]" "f[763:772]" "f[779:1164]" "f[1542:1551]";
+createNode lambert -n "lambert3";
+	rename -uid "33E879D4-486F-C4DC-1970-98A554C25F76";
+	setAttr ".c" -type "float3" 0.18099999 0.13765574 0.10787599 ;
+createNode shadingEngine -n "lambert3SG";
+	rename -uid "40FCB2DC-489B-E47C-C7A5-F49A6E7A06FA";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo2";
+	rename -uid "175F089D-48FB-FCCC-AAA8-1F93F0F46532";
+createNode lambert -n "lambert4";
+	rename -uid "9B96CEF2-43EF-29EF-883D-51AE819AFCBC";
+	setAttr ".c" -type "float3" 0.068400003 0.048500001 0.0348 ;
+createNode shadingEngine -n "lambert4SG";
+	rename -uid "1066F7CF-4576-F7E2-510A-62963DC244CA";
+	setAttr ".ihi" 0;
+	setAttr -s 3 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo3";
+	rename -uid "810AD76A-46B1-1592-580C-4CA44E588C69";
+createNode lambert -n "lambert5";
+	rename -uid "C2CBB751-487F-15AF-3809-83918BAA4888";
+	setAttr ".c" -type "float3" 0.88999999 0.88999999 0.88999999 ;
+createNode shadingEngine -n "lambert5SG";
+	rename -uid "C1C5B3AF-4E10-6109-0903-FCA3F8CF4E56";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo4";
+	rename -uid "15D289FC-4FC7-8BD2-824F-A4B8AC1A9C9F";
+createNode lambert -n "lambert6";
+	rename -uid "EB687839-4542-DFBA-507E-0BA88CCF7C65";
+	setAttr ".c" -type "float3" 0.060050033 0.032423921 0.013451206 ;
+createNode shadingEngine -n "lambert6SG";
+	rename -uid "8BE02B62-4783-6FEA-32E1-8DA30893FE5C";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo5";
+	rename -uid "189C376B-418F-F691-615B-C080FEB38E24";
+createNode lambert -n "lambert7";
+	rename -uid "D0442BEB-4626-3EAE-13A3-6BB488BF238E";
+	setAttr ".c" -type "float3" 0.028999999 0.015658503 0.0064959992 ;
+createNode shadingEngine -n "lambert7SG";
+	rename -uid "67666B1D-4D3F-C8F4-89CA-9A94960462E0";
+	setAttr ".ihi" 0;
+	setAttr -s 3 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo6";
+	rename -uid "09384F09-42BC-6214-76B4-8CA00B4F91C7";
+createNode polyChipOff -n "polyChipOff2";
+	rename -uid "F118C1C6-41AB-B801-363B-1CA6620254EC";
+	setAttr ".ics" -type "componentList" 1 "f[0:625]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0.051026959400334526 0 -0.6926643699013173 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" 0.051026959 0 -0.69266438 ;
+	setAttr ".rs" 55792;
+	setAttr ".dup" no;
+createNode groupId -n "groupId33";
+	rename -uid "8B6EDEEE-451D-41AA-CDCD-138A25F19009";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts4";
+	rename -uid "F39740DB-4DAC-1322-4CA0-3C9B25888786";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[0:625]";
+createNode polySeparate -n "polySeparate1";
+	rename -uid "7A517781-4570-77E7-DE1D-4CA3E71F31A9";
+	setAttr ".ic" 2;
+	setAttr -s 2 ".out";
+createNode groupId -n "groupId34";
+	rename -uid "93927C83-4846-18CC-9471-4080FE07D0A1";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts5";
+	rename -uid "1070B641-4EB9-CA59-57B0-A29AA14F397E";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 158 "f[4]" "f[6]" "f[7]" "f[8]" "f[12]" "f[13]" "f[14]" "f[15]" "f[16]" "f[17]" "f[18]" "f[19]" "f[20]" "f[21]" "f[22]" "f[23]" "f[24]" "f[25]" "f[26]" "f[27]" "f[28]" "f[29]" "f[30]" "f[31]" "f[32]" "f[33]" "f[34]" "f[35]" "f[36]" "f[37]" "f[38]" "f[39]" "f[40]" "f[41]" "f[42]" "f[43]" "f[44]" "f[54]" "f[55]" "f[56]" "f[57]" "f[58]" "f[59]" "f[60]" "f[61]" "f[62]" "f[63]" "f[64]" "f[65]" "f[66]" "f[67]" "f[68]" "f[72]" "f[73]" "f[74]" "f[75]" "f[76]" "f[77]" "f[78]" "f[79]" "f[80]" "f[81]" "f[82]" "f[83]" "f[84]" "f[85]" "f[86]" "f[88]" "f[89]" "f[90]" "f[92]" "f[93]" "f[94]" "f[95]" "f[96]" "f[97]" "f[112]" "f[113]" "f[114]" "f[115]" "f[116]" "f[117]" "f[118]" "f[119]" "f[120]" "f[121]" "f[122]" "f[123]" "f[124]" "f[125]" "f[126]" "f[127]" "f[128]" "f[129]" "f[130]" "f[131]" "f[132]" "f[133]" "f[134]" "f[135]" "f[136]" "f[137]" "f[138]" "f[139]" "f[140]" "f[141]" "f[142]" "f[143]" "f[158]" "f[159]" "f[160]" "f[161]" "f[162]" "f[163]" "f[164]" "f[165]" "f[166]" "f[167]" "f[168]" "f[169]" "f[170]" "f[171]" "f[172]" "f[173]" "f[174]" "f[175]" "f[176]" "f[177]" "f[178]" "f[179]" "f[198]" "f[199]" "f[200]" "f[201]" "f[202]" "f[203]" "f[204]" "f[205]" "f[206]" "f[207]" "f[208]" "f[209]" "f[210]" "f[211]" "f[212]" "f[213]" "f[214]" "f[215]" "f[216]" "f[217]" "f[218]" "f[219]" "f[220]" "f[221]" "f[222]" "f[223]" "f[224]" "f[225]";
+	setAttr ".irc" -type "componentList" 68 "f[0]" "f[1]" "f[2]" "f[3]" "f[5]" "f[9]" "f[10]" "f[11]" "f[45]" "f[46]" "f[47]" "f[48]" "f[49]" "f[50]" "f[51]" "f[52]" "f[53]" "f[69]" "f[70]" "f[71]" "f[87]" "f[91]" "f[98]" "f[99]" "f[100]" "f[101]" "f[102]" "f[103]" "f[104]" "f[105]" "f[106]" "f[107]" "f[108]" "f[109]" "f[110]" "f[111]" "f[144]" "f[145]" "f[146]" "f[147]" "f[148]" "f[149]" "f[150]" "f[151]" "f[152]" "f[153]" "f[154]" "f[155]" "f[156]" "f[157]" "f[180]" "f[181]" "f[182]" "f[183]" "f[184]" "f[185]" "f[186]" "f[187]" "f[188]" "f[189]" "f[190]" "f[191]" "f[192]" "f[193]" "f[194]" "f[195]" "f[196]" "f[197]";
+createNode polyChipOff -n "polyChipOff3";
+	rename -uid "7950478A-46B4-7891-1FC4-5C87D2A794A8";
+	setAttr ".ics" -type "componentList" 1 "f[0:625]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 -1.9973078843792669 0 -0.6926643699013173 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -1.9973079 0 -0.69266438 ;
+	setAttr ".rs" 57941;
+	setAttr ".dup" no;
+createNode groupId -n "groupId36";
+	rename -uid "FBE71E12-42B3-48FF-817D-D7867BADADAC";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts7";
+	rename -uid "E0015903-4534-EE60-2DA9-709B80DAC158";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[0:625]";
+createNode polySeparate -n "polySeparate2";
+	rename -uid "20D601B8-434A-0154-338D-56B5C0632C98";
+	setAttr ".ic" 2;
+	setAttr -s 2 ".out";
+createNode groupId -n "groupId37";
+	rename -uid "2FA065CE-4786-693C-E983-E2A1529CED60";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts8";
+	rename -uid "483E1888-4B4E-E81C-6FD1-ECB508A5E392";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 160 "f[4]" "f[6]" "f[7]" "f[8]" "f[12]" "f[13]" "f[14]" "f[15]" "f[16]" "f[17]" "f[18]" "f[19]" "f[20]" "f[21]" "f[22]" "f[23]" "f[24]" "f[25]" "f[26]" "f[27]" "f[28]" "f[29]" "f[30]" "f[31]" "f[32]" "f[33]" "f[34]" "f[35]" "f[36]" "f[37]" "f[38]" "f[39]" "f[40]" "f[41]" "f[42]" "f[43]" "f[44]" "f[54]" "f[55]" "f[56]" "f[57]" "f[58]" "f[59]" "f[60]" "f[61]" "f[62]" "f[63]" "f[64]" "f[65]" "f[66]" "f[67]" "f[68]" "f[72]" "f[73]" "f[74]" "f[75]" "f[76]" "f[77]" "f[78]" "f[79]" "f[80]" "f[81]" "f[82]" "f[83]" "f[84]" "f[85]" "f[86]" "f[88]" "f[89]" "f[90]" "f[92]" "f[93]" "f[94]" "f[95]" "f[96]" "f[97]" "f[101]" "f[110]" "f[112]" "f[113]" "f[114]" "f[115]" "f[116]" "f[117]" "f[118]" "f[119]" "f[120]" "f[121]" "f[122]" "f[123]" "f[124]" "f[125]" "f[126]" "f[127]" "f[128]" "f[129]" "f[130]" "f[131]" "f[132]" "f[133]" "f[134]" "f[135]" "f[136]" "f[137]" "f[138]" "f[139]" "f[140]" "f[141]" "f[142]" "f[143]" "f[158]" "f[159]" "f[160]" "f[161]" "f[162]" "f[163]" "f[164]" "f[165]" "f[166]" "f[167]" "f[168]" "f[169]" "f[170]" "f[171]" "f[172]" "f[173]" "f[174]" "f[175]" "f[176]" "f[177]" "f[178]" "f[179]" "f[198]" "f[199]" "f[200]" "f[201]" "f[202]" "f[203]" "f[204]" "f[205]" "f[206]" "f[207]" "f[208]" "f[209]" "f[210]" "f[211]" "f[212]" "f[213]" "f[214]" "f[215]" "f[216]" "f[217]" "f[218]" "f[219]" "f[220]" "f[221]" "f[222]" "f[223]" "f[224]" "f[225]";
+	setAttr ".irc" -type "componentList" 66 "f[0]" "f[1]" "f[2]" "f[3]" "f[5]" "f[9]" "f[10]" "f[11]" "f[45]" "f[46]" "f[47]" "f[48]" "f[49]" "f[50]" "f[51]" "f[52]" "f[53]" "f[69]" "f[70]" "f[71]" "f[87]" "f[91]" "f[98]" "f[99]" "f[100]" "f[102]" "f[103]" "f[104]" "f[105]" "f[106]" "f[107]" "f[108]" "f[109]" "f[111]" "f[144]" "f[145]" "f[146]" "f[147]" "f[148]" "f[149]" "f[150]" "f[151]" "f[152]" "f[153]" "f[154]" "f[155]" "f[156]" "f[157]" "f[180]" "f[181]" "f[182]" "f[183]" "f[184]" "f[185]" "f[186]" "f[187]" "f[188]" "f[189]" "f[190]" "f[191]" "f[192]" "f[193]" "f[194]" "f[195]" "f[196]" "f[197]";
+createNode lambert -n "lambert8";
+	rename -uid "A09F02E7-477C-6BFF-08C7-F2B770408B8B";
+	setAttr ".c" -type "float3" 0.0020000001 0.0010798968 0.00044799998 ;
+createNode shadingEngine -n "lambert8SG";
+	rename -uid "5AC9783B-4097-0947-710E-C0BBEF00F0A5";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+	setAttr -s 2 ".gn";
+createNode materialInfo -n "materialInfo7";
+	rename -uid "F0CAF1BA-478F-2AD3-C058-87880B4DBBD3";
+createNode lambert -n "lambert9";
+	rename -uid "3F9B90E7-429B-B108-86D2-F1822C4BADE2";
+	setAttr ".c" -type "float3" 0.56099999 0.56099999 0.56099999 ;
+createNode shadingEngine -n "lambert9SG";
+	rename -uid "499FD321-4F2B-0AD6-D5B8-C2BDAFC172D2";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo8";
+	rename -uid "E33FE194-41B6-EF2D-ECD8-FA9B4BE8DE35";
+createNode lambert -n "lambert10";
+	rename -uid "AB394735-4FA6-31AC-A36B-99A7064D8A50";
+	setAttr ".c" -type "float3" 1 1 0 ;
+createNode shadingEngine -n "lambert10SG";
+	rename -uid "F29610E6-4723-1DD3-22A7-6D8830B33CF0";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo9";
+	rename -uid "638E9720-4578-2A9B-5C4C-E68AA2DC474A";
+createNode groupId -n "groupId38";
+	rename -uid "D9C62551-4109-CCCA-A469-DF9ECAF55DCC";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts9";
+	rename -uid "599A9A46-4CED-219C-5100-B3A183E4C834";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 68 "f[0]" "f[1]" "f[2]" "f[3]" "f[5]" "f[9]" "f[10]" "f[11]" "f[45]" "f[46]" "f[47]" "f[48]" "f[49]" "f[50]" "f[51]" "f[52]" "f[53]" "f[69]" "f[70]" "f[71]" "f[87]" "f[91]" "f[98]" "f[99]" "f[100]" "f[101]" "f[102]" "f[103]" "f[104]" "f[105]" "f[106]" "f[107]" "f[108]" "f[109]" "f[110]" "f[111]" "f[144]" "f[145]" "f[146]" "f[147]" "f[148]" "f[149]" "f[150]" "f[151]" "f[152]" "f[153]" "f[154]" "f[155]" "f[156]" "f[157]" "f[180]" "f[181]" "f[182]" "f[183]" "f[184]" "f[185]" "f[186]" "f[187]" "f[188]" "f[189]" "f[190]" "f[191]" "f[192]" "f[193]" "f[194]" "f[195]" "f[196]" "f[197]";
+createNode lambert -n "lambert11";
+	rename -uid "BC6E0B3E-44E7-F96C-8721-6E9EBB8F73BA";
+	setAttr ".c" -type "float3" 1 1 0 ;
+createNode shadingEngine -n "lambert11SG";
+	rename -uid "66809BD0-4593-3729-9336-CF89D1221E9C";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo10";
+	rename -uid "5955A649-431D-BE89-2DFE-F683AEE19209";
+createNode groupId -n "groupId39";
+	rename -uid "20022E8B-4BC9-AE24-6E6C-F083A5F8ABF8";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts10";
+	rename -uid "0A84E24A-467A-130B-6B12-03BA12A2E33E";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 66 "f[0]" "f[1]" "f[2]" "f[3]" "f[5]" "f[9]" "f[10]" "f[11]" "f[45]" "f[46]" "f[47]" "f[48]" "f[49]" "f[50]" "f[51]" "f[52]" "f[53]" "f[69]" "f[70]" "f[71]" "f[87]" "f[91]" "f[98]" "f[99]" "f[100]" "f[102]" "f[103]" "f[104]" "f[105]" "f[106]" "f[107]" "f[108]" "f[109]" "f[111]" "f[144]" "f[145]" "f[146]" "f[147]" "f[148]" "f[149]" "f[150]" "f[151]" "f[152]" "f[153]" "f[154]" "f[155]" "f[156]" "f[157]" "f[180]" "f[181]" "f[182]" "f[183]" "f[184]" "f[185]" "f[186]" "f[187]" "f[188]" "f[189]" "f[190]" "f[191]" "f[192]" "f[193]" "f[194]" "f[195]" "f[196]" "f[197]";
+createNode lambert -n "lambert12";
+	rename -uid "1191A035-4B02-BD86-13CB-73A213377321";
+	setAttr ".c" -type "float3" 0.1293 0.029200001 0.0101 ;
+createNode shadingEngine -n "lambert12SG";
+	rename -uid "3AD0EE70-44AF-5306-E34E-07A472FDD64F";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo11";
+	rename -uid "DAAA4B8D-4BDA-38B7-1762-E7B023A6E102";
+createNode lambert -n "lambert13";
+	rename -uid "FA9488D6-4335-6C9F-82C9-AEB3C654BE9B";
+	setAttr ".c" -type "float3" 1 1 0 ;
+createNode shadingEngine -n "lambert13SG";
+	rename -uid "9518E7A8-44D3-9B31-DD1C-1786147964AA";
+	setAttr ".ihi" 0;
+	setAttr -s 6 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo12";
+	rename -uid "D4EFA8A1-4547-17C4-E741-9A890D29166F";
+createNode lambert -n "lambert14";
+	rename -uid "C4A570E8-48C6-E03D-D291-89BA8A1372F0";
+	setAttr ".c" -type "float3" 0.56099999 0.56099999 0.56099999 ;
+createNode shadingEngine -n "lambert14SG";
+	rename -uid "303C5C81-40D5-6704-8792-0BB21543D73A";
+	setAttr ".ihi" 0;
+	setAttr -s 3 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo13";
+	rename -uid "F7EE262A-4B7C-BC3E-90A1-9BB68195FE44";
+createNode lambert -n "lambert15";
+	rename -uid "D0C0E11A-488F-4730-8297-8880B7BC5F50";
+	setAttr ".c" -type "float3" 0.0020000001 0.0010798968 0.00044799998 ;
+createNode shadingEngine -n "lambert15SG";
+	rename -uid "C47B0518-4EFB-753A-9D0C-00BC3F3D83FB";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo14";
+	rename -uid "6D9E9884-430F-DFE7-05EE-8EB99553CB9A";
+createNode polyChipOff -n "polyChipOff4";
+	rename -uid "95D221D7-4A3C-925C-E37D-92A08D97FBF1";
+	setAttr ".ics" -type "componentList" 1 "f[0:361]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.21962202097465422 -6.9223712973076053 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" 0 -0.21962202 -6.9223714 ;
+	setAttr ".rs" 55749;
+	setAttr ".dup" no;
+createNode groupId -n "groupId40";
+	rename -uid "AA17923A-49CA-B5BB-0A8F-F9A3826A37E6";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts11";
+	rename -uid "9D2BCD74-4DDF-A7B5-3CDD-11937F78CA5F";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[0:361]";
+createNode polySeparate -n "polySeparate3";
+	rename -uid "BF466E06-418D-377E-25D2-998AAB0D11DB";
+	setAttr ".ic" 2;
+	setAttr -s 2 ".out";
+createNode groupId -n "groupId41";
+	rename -uid "C5DB86E2-48F9-48C0-7992-069B6389C5C3";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts12";
+	rename -uid "5A818A60-4E15-092D-F029-2484CA7D7427";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 162 "f[0]" "f[1]" "f[2]" "f[3]" "f[4]" "f[5]" "f[6]" "f[7]" "f[8]" "f[9]" "f[10]" "f[11]" "f[12]" "f[13]" "f[14]" "f[15]" "f[16]" "f[17]" "f[18]" "f[19]" "f[20]" "f[21]" "f[22]" "f[23]" "f[24]" "f[25]" "f[26]" "f[27]" "f[28]" "f[29]" "f[30]" "f[31]" "f[32]" "f[33]" "f[34]" "f[35]" "f[36]" "f[37]" "f[38]" "f[39]" "f[40]" "f[41]" "f[42]" "f[43]" "f[44]" "f[45]" "f[46]" "f[47]" "f[48]" "f[49]" "f[50]" "f[51]" "f[52]" "f[53]" "f[54]" "f[55]" "f[56]" "f[57]" "f[58]" "f[59]" "f[60]" "f[61]" "f[62]" "f[63]" "f[64]" "f[65]" "f[66]" "f[67]" "f[68]" "f[69]" "f[70]" "f[71]" "f[72]" "f[73]" "f[74]" "f[75]" "f[76]" "f[77]" "f[78]" "f[79]" "f[80]" "f[81]" "f[82]" "f[83]" "f[84]" "f[85]" "f[86]" "f[87]" "f[88]" "f[89]" "f[90]" "f[91]" "f[92]" "f[93]" "f[94]" "f[95]" "f[96]" "f[97]" "f[98]" "f[99]" "f[100]" "f[101]" "f[102]" "f[103]" "f[104]" "f[105]" "f[106]" "f[107]" "f[108]" "f[109]" "f[110]" "f[111]" "f[112]" "f[113]" "f[114]" "f[115]" "f[116]" "f[117]" "f[118]" "f[119]" "f[120]" "f[121]" "f[122]" "f[123]" "f[124]" "f[125]" "f[126]" "f[127]" "f[128]" "f[129]" "f[130]" "f[131]" "f[132]" "f[133]" "f[134]" "f[135]" "f[136]" "f[137]" "f[138]" "f[139]" "f[140]" "f[141]" "f[142]" "f[143]" "f[144]" "f[145]" "f[146]" "f[147]" "f[148]" "f[149]" "f[150]" "f[151]" "f[152]" "f[153]" "f[154]" "f[155]" "f[156]" "f[157]" "f[158]" "f[159]" "f[160]" "f[161]";
+createNode groupId -n "groupId42";
+	rename -uid "79B4DDE2-48F2-6F34-0AC8-BD9D9E3AC242";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts13";
+	rename -uid "899C263B-4E50-7651-93B2-639C2F717F46";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 200 "f[0]" "f[1]" "f[2]" "f[3]" "f[4]" "f[5]" "f[6]" "f[7]" "f[8]" "f[9]" "f[10]" "f[11]" "f[12]" "f[13]" "f[14]" "f[15]" "f[16]" "f[17]" "f[18]" "f[19]" "f[20]" "f[21]" "f[22]" "f[23]" "f[24]" "f[25]" "f[26]" "f[27]" "f[28]" "f[29]" "f[30]" "f[31]" "f[32]" "f[33]" "f[34]" "f[35]" "f[36]" "f[37]" "f[38]" "f[39]" "f[40]" "f[41]" "f[42]" "f[43]" "f[44]" "f[45]" "f[46]" "f[47]" "f[48]" "f[49]" "f[50]" "f[51]" "f[52]" "f[53]" "f[54]" "f[55]" "f[56]" "f[57]" "f[58]" "f[59]" "f[60]" "f[61]" "f[62]" "f[63]" "f[64]" "f[65]" "f[66]" "f[67]" "f[68]" "f[69]" "f[70]" "f[71]" "f[72]" "f[73]" "f[74]" "f[75]" "f[76]" "f[77]" "f[78]" "f[79]" "f[80]" "f[81]" "f[82]" "f[83]" "f[84]" "f[85]" "f[86]" "f[87]" "f[88]" "f[89]" "f[90]" "f[91]" "f[92]" "f[93]" "f[94]" "f[95]" "f[96]" "f[97]" "f[98]" "f[99]" "f[100]" "f[101]" "f[102]" "f[103]" "f[104]" "f[105]" "f[106]" "f[107]" "f[108]" "f[109]" "f[110]" "f[111]" "f[112]" "f[113]" "f[114]" "f[115]" "f[116]" "f[117]" "f[118]" "f[119]" "f[120]" "f[121]" "f[122]" "f[123]" "f[124]" "f[125]" "f[126]" "f[127]" "f[128]" "f[129]" "f[130]" "f[131]" "f[132]" "f[133]" "f[134]" "f[135]" "f[136]" "f[137]" "f[138]" "f[139]" "f[140]" "f[141]" "f[142]" "f[143]" "f[144]" "f[145]" "f[146]" "f[147]" "f[148]" "f[149]" "f[150]" "f[151]" "f[152]" "f[153]" "f[154]" "f[155]" "f[156]" "f[157]" "f[158]" "f[159]" "f[160]" "f[161]" "f[162]" "f[163]" "f[164]" "f[165]" "f[166]" "f[167]" "f[168]" "f[169]" "f[170]" "f[171]" "f[172]" "f[173]" "f[174]" "f[175]" "f[176]" "f[177]" "f[178]" "f[179]" "f[180]" "f[181]" "f[182]" "f[183]" "f[184]" "f[185]" "f[186]" "f[187]" "f[188]" "f[189]" "f[190]" "f[191]" "f[192]" "f[193]" "f[194]" "f[195]" "f[196]" "f[197]" "f[198]" "f[199]";
+createNode lambert -n "lambert16";
+	rename -uid "4A511860-4ACB-21A5-931A-79BC637B01DE";
+	setAttr ".c" -type "float3" 0.1293 0.029200001 0.0101 ;
+createNode shadingEngine -n "lambert16SG";
+	rename -uid "F381CAD2-4E89-2E2C-2018-9082A8A34ADF";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo15";
+	rename -uid "E3D4E3C8-4D65-8E21-BD2E-D29F0B2622CC";
+createNode polyChipOff -n "polyChipOff5";
+	rename -uid "F382A0A5-47F4-9F7C-6432-BFB107472048";
+	setAttr ".ics" -type "componentList" 1 "f[0:519]";
+	setAttr ".ix" -type "matrix" 0.85192536414309672 0 0 0 0 0.89932808080068272 0 0
+		 0 0 0.85192536414309672 0 -0.62155711898908317 0.9001325773863833 -6.0270987074073181 1;
+	setAttr ".ws" yes;
+	setAttr ".pvt" -type "float3" -0.62155712 0.9001326 -6.0270987 ;
+	setAttr ".rs" 56096;
+	setAttr ".dup" no;
+createNode groupId -n "groupId43";
+	rename -uid "53FB1DC3-4149-B471-487C-4DBD0A21E802";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts14";
+	rename -uid "EBE6B45A-4621-6D8D-B413-A98FCF44AADC";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[0:519]";
+createNode polySeparate -n "polySeparate4";
+	rename -uid "0E11C240-4756-13FC-BABA-EEB0F96DEA5C";
+	setAttr ".ic" 3;
+	setAttr -s 3 ".out";
+createNode lambert -n "lambert17";
+	rename -uid "2074DA38-45C5-E320-479D-35A0E1F65228";
+	setAttr ".c" -type "float3" 0.56099999 0.56099999 0.56099999 ;
+createNode shadingEngine -n "lambert17SG";
+	rename -uid "0ADADE9E-401B-7D0D-4E51-CFA8DCDB8F07";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo16";
+	rename -uid "39E76AE9-4F24-A02F-3003-80B2A393C98C";
+createNode lambert -n "lambert18";
+	rename -uid "64C02566-42D9-5CCB-A832-C689199FF5BC";
+	setAttr ".c" -type "float3" 0.12959391 0.022672007 0.208 ;
+createNode shadingEngine -n "lambert18SG";
+	rename -uid "70FF20BE-4E09-364A-39F7-A6B96F6CBC2B";
+	setAttr ".ihi" 0;
+	setAttr -s 2 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo17";
+	rename -uid "6EACBB68-4651-3AF8-46BE-DBB225E5FCAE";
+createNode lambert -n "lambert19";
+	rename -uid "0CBDCED4-4CEC-E03D-1D77-3597E844CCAD";
+	setAttr ".c" -type "float3" 0.0020000001 0.0010798968 0.00044799998 ;
+createNode shadingEngine -n "lambert19SG";
+	rename -uid "4760CCF9-40A4-C0A9-98A5-2E9BF86D9FCD";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo18";
+	rename -uid "A28DA945-4A5F-EDE0-7766-4B878F0621EA";
 select -ne :time1;
 	setAttr ".o" 0;
 select -ne :hardwareRenderingGlobals;
@@ -34041,10 +37945,10 @@ select -ne :hardwareRenderingGlobals;
 	setAttr ".fprt" yes;
 	setAttr ".rtfm" 1;
 select -ne :renderPartition;
-	setAttr -s 11 ".st";
+	setAttr -s 29 ".st";
 select -ne :renderGlobalsList1;
 select -ne :defaultShaderList1;
-	setAttr -s 14 ".s";
+	setAttr -s 32 ".s";
 select -ne :postProcessList1;
 	setAttr -s 2 ".p";
 select -ne :defaultRenderingList1;
@@ -34056,9 +37960,9 @@ select -ne :openPBR_shader1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
 select -ne :initialShadingGroup;
-	setAttr -s 47 ".dsm";
+	setAttr -s 5 ".dsm";
 	setAttr ".ro" yes;
-	setAttr -s 13 ".gn";
+	setAttr -s 11 ".gn";
 select -ne :initialParticleSE;
 	setAttr ".ro" yes;
 select -ne :defaultRenderGlobals;
@@ -34079,26 +37983,39 @@ select -ne :defaultColorMgtGlobals;
 select -ne :hardwareRenderGlobals;
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
-connectAttr "deleteComponent14.og" "GenericMeshMainRN.phl[1]";
-connectAttr "GenericMeshMainRN.phl[2]" "polyBridgeEdge1.mp";
-connectAttr "polySphere1.out" "pSphereShape1.i";
-connectAttr "polyCube1.out" "pCubeShape1.i";
-connectAttr "polyCube2.out" "pCubeShape2.i";
-connectAttr "polyCube3.out" "pCubeShape3.i";
-connectAttr "polyCube4.out" "pCubeShape4.i";
-connectAttr "polyCube5.out" "pCubeShape6.i";
-connectAttr "polyCube6.out" "pCubeShape8.i";
-connectAttr "polyCube7.out" "pCubeShape10.i";
-connectAttr "polyCube8.out" "pCubeShape12.i";
-connectAttr "polyCube9.out" "pCubeShape14.i";
+connectAttr "GenericMeshMainRN.phl[1]" "lambert3SG.dsm" -na;
+connectAttr "groupId30.id" "GenericMeshMainRN.phl[2]";
+connectAttr "lambert3SG.mwc" "GenericMeshMainRN.phl[3]";
+connectAttr "GenericMeshMainRN.phl[4]" "lambert2SG.dsm" -na;
+connectAttr "groupId32.id" "GenericMeshMainRN.phl[5]";
+connectAttr "lambert2SG.mwc" "GenericMeshMainRN.phl[6]";
+connectAttr "groupParts3.og" "GenericMeshMainRN.phl[7]";
+connectAttr "GenericMeshMainRN.phl[8]" "polyBridgeEdge1.mp";
+connectAttr "groupId31.id" "GenericMeshMainRN.phl[9]";
+connectAttr "GenericMeshMainRN.phl[10]" "lambert5SG.dsm" -na;
+connectAttr "GenericMeshMainRN.phl[11]" "lambert5SG.dsm" -na;
+connectAttr "GenericMeshMainRN.phl[12]" "GenericMeshMainRN.phl[13]";
+connectAttr "groupId31.msg" "GenericMeshMainRN.phl[14]";
 connectAttr "polyBevel1.out" "ChestPieceShape.i";
 connectAttr "polyBevel3.out" "ShoulderPieceShape.i";
-connectAttr "groupId7.id" "Boot1Shape.iog.og[0].gid";
+connectAttr "groupParts9.og" "polySurfaceShape3.i";
+connectAttr "groupId34.id" "polySurfaceShape3.iog.og[0].gid";
+connectAttr "lambert8SG.mwc" "polySurfaceShape3.iog.og[0].gco";
+connectAttr "groupId38.id" "polySurfaceShape3.iog.og[1].gid";
+connectAttr "lambert10SG.mwc" "polySurfaceShape3.iog.og[1].gco";
+connectAttr "polySeparate1.out[1]" "polySurfaceShape4.i";
+connectAttr "groupId33.id" "Boot1Shape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "Boot1Shape.iog.og[0].gco";
-connectAttr "groupId6.id" "Boot1Shape.ciog.cog[0].cgid";
-connectAttr "groupId8.id" "Boot2Shape.iog.og[0].gid";
+connectAttr "polyChipOff2.out" "Boot1Shape.i";
+connectAttr "groupParts10.og" "polySurfaceShape6.i";
+connectAttr "groupId37.id" "polySurfaceShape6.iog.og[0].gid";
+connectAttr "lambert8SG.mwc" "polySurfaceShape6.iog.og[0].gco";
+connectAttr "groupId39.id" "polySurfaceShape6.iog.og[1].gid";
+connectAttr "lambert11SG.mwc" "polySurfaceShape6.iog.og[1].gco";
+connectAttr "polySeparate2.out[1]" "polySurfaceShape7.i";
+connectAttr "groupId36.id" "Boot2Shape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "Boot2Shape.iog.og[0].gco";
-connectAttr "groupId9.id" "Boot2Shape.ciog.cog[1].cgid";
+connectAttr "polyChipOff3.out" "Boot2Shape.i";
 connectAttr "polyBevel4.out" "ForearmPieceShape.i";
 connectAttr "polyCylinder3.out" "ForearmShape.i";
 connectAttr "polyBevel8.out" "WaistShape.i";
@@ -34109,20 +38026,65 @@ connectAttr "polySplit16.out" "SkirtShape.i";
 connectAttr "polyChipOff1.out" "HeadphonesShape.i";
 connectAttr "groupId21.id" "HeadphonesShape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "HeadphonesShape.iog.og[0].gco";
-connectAttr "groupId19.id" "Headphones1Shape.iog.og[0].gid";
+connectAttr "polySeparate4.out[0]" "polySurfaceShape12.i";
+connectAttr "polySeparate4.out[1]" "polySurfaceShape13.i";
+connectAttr "polySeparate4.out[2]" "polySurfaceShape14.i";
+connectAttr "groupId43.id" "Headphones1Shape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "Headphones1Shape.iog.og[0].gco";
-connectAttr "groupId20.id" "Headphones1Shape.ciog.cog[1].cgid";
-connectAttr "groupId29.id" "HeadLampShape.iog.og[0].gid";
+connectAttr "polyChipOff5.out" "Headphones1Shape.i";
+connectAttr "groupParts12.og" "polySurfaceShape9.i";
+connectAttr "groupId41.id" "polySurfaceShape9.iog.og[0].gid";
+connectAttr "lambert16SG.mwc" "polySurfaceShape9.iog.og[0].gco";
+connectAttr "groupParts13.og" "polySurfaceShape10.i";
+connectAttr "groupId42.id" "polySurfaceShape10.iog.og[0].gid";
+connectAttr "lambert17SG.mwc" "polySurfaceShape10.iog.og[0].gco";
+connectAttr "groupId40.id" "HeadLampShape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "HeadLampShape.iog.og[0].gco";
-connectAttr "groupId28.id" "HeadLampShape.ciog.cog[0].cgid";
+connectAttr "polyChipOff4.out" "HeadLampShape.i";
 connectAttr "polySmoothFace1.out" "pSphereShape2.i";
 connectAttr "polySphere3.out" "pSphereShape3.i";
 connectAttr "polySphere4.out" "pSphereShape4.i";
 connectAttr "polySphere5.out" "EyebrowRShape.i";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert2SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert3SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert4SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert5SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert6SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert7SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert8SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert9SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert10SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert11SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert12SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert13SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert14SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert15SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert16SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert17SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert18SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "lambert19SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert2SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert3SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert4SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert5SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert6SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert7SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert8SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert9SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert10SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert11SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert12SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert13SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert14SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert15SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert16SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert17SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert18SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "lambert19SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr "GenericMeshMainRNfosterParent1.msg" "GenericMeshMainRN.fp";
@@ -34218,59 +38180,182 @@ connectAttr "groupId21.id" "groupParts1.gi";
 connectAttr "polySphere2.out" "polySubdFace2.ip";
 connectAttr "polyTweak15.out" "polySmoothFace1.ip";
 connectAttr "polySubdFace2.out" "polyTweak15.ip";
+connectAttr "lambert2.oc" "lambert2SG.ss";
+connectAttr "groupId32.msg" "lambert2SG.gn" -na;
+connectAttr "lambert2SG.msg" "materialInfo1.sg";
+connectAttr "lambert2.msg" "materialInfo1.m";
+connectAttr "deleteComponent14.og" "groupParts2.ig";
+connectAttr "groupId30.id" "groupParts2.gi";
+connectAttr "groupParts2.og" "groupParts3.ig";
+connectAttr "groupId32.id" "groupParts3.gi";
+connectAttr "lambert3.oc" "lambert3SG.ss";
+connectAttr "groupId30.msg" "lambert3SG.gn" -na;
+connectAttr "lambert3SG.msg" "materialInfo2.sg";
+connectAttr "lambert3.msg" "materialInfo2.m";
+connectAttr "lambert4.oc" "lambert4SG.ss";
+connectAttr "pSphereShape2.iog" "lambert4SG.dsm" -na;
+connectAttr "EyebrowLShape.iog" "lambert4SG.dsm" -na;
+connectAttr "EyebrowRShape.iog" "lambert4SG.dsm" -na;
+connectAttr "lambert4SG.msg" "materialInfo3.sg";
+connectAttr "lambert4.msg" "materialInfo3.m";
+connectAttr "lambert5.oc" "lambert5SG.ss";
+connectAttr "lambert5SG.msg" "materialInfo4.sg";
+connectAttr "lambert5.msg" "materialInfo4.m";
+connectAttr "lambert6.oc" "lambert6SG.ss";
+connectAttr "Leg1Shape.iog" "lambert6SG.dsm" -na;
+connectAttr "LegShape.iog" "lambert6SG.dsm" -na;
+connectAttr "lambert6SG.msg" "materialInfo5.sg";
+connectAttr "lambert6.msg" "materialInfo5.m";
+connectAttr "lambert7.oc" "lambert7SG.ss";
+connectAttr "Forearm1Shape.iog" "lambert7SG.dsm" -na;
+connectAttr "ForearmShape.iog" "lambert7SG.dsm" -na;
+connectAttr "WaistShape.iog" "lambert7SG.dsm" -na;
+connectAttr "lambert7SG.msg" "materialInfo6.sg";
+connectAttr "lambert7.msg" "materialInfo6.m";
+connectAttr "groupParts4.og" "polyChipOff2.ip";
+connectAttr "Boot1Shape.wm" "polyChipOff2.mp";
+connectAttr "polySurfaceShape2.o" "groupParts4.ig";
+connectAttr "groupId33.id" "groupParts4.gi";
+connectAttr "Boot1Shape.o" "polySeparate1.ip";
+connectAttr "polySeparate1.out[0]" "groupParts5.ig";
+connectAttr "groupId34.id" "groupParts5.gi";
+connectAttr "groupParts7.og" "polyChipOff3.ip";
+connectAttr "Boot2Shape.wm" "polyChipOff3.mp";
+connectAttr "polySurfaceShape5.o" "groupParts7.ig";
+connectAttr "groupId36.id" "groupParts7.gi";
+connectAttr "Boot2Shape.o" "polySeparate2.ip";
+connectAttr "polySeparate2.out[0]" "groupParts8.ig";
+connectAttr "groupId37.id" "groupParts8.gi";
+connectAttr "lambert8.oc" "lambert8SG.ss";
+connectAttr "polySurfaceShape6.iog.og[0]" "lambert8SG.dsm" -na;
+connectAttr "polySurfaceShape3.iog.og[0]" "lambert8SG.dsm" -na;
+connectAttr "groupId37.msg" "lambert8SG.gn" -na;
+connectAttr "groupId34.msg" "lambert8SG.gn" -na;
+connectAttr "lambert8SG.msg" "materialInfo7.sg";
+connectAttr "lambert8.msg" "materialInfo7.m";
+connectAttr "lambert9.oc" "lambert9SG.ss";
+connectAttr "polySurfaceShape7.iog" "lambert9SG.dsm" -na;
+connectAttr "polySurfaceShape4.iog" "lambert9SG.dsm" -na;
+connectAttr "lambert9SG.msg" "materialInfo8.sg";
+connectAttr "lambert9.msg" "materialInfo8.m";
+connectAttr "lambert10.oc" "lambert10SG.ss";
+connectAttr "groupId38.msg" "lambert10SG.gn" -na;
+connectAttr "polySurfaceShape3.iog.og[1]" "lambert10SG.dsm" -na;
+connectAttr "lambert10SG.msg" "materialInfo9.sg";
+connectAttr "lambert10.msg" "materialInfo9.m";
+connectAttr "groupParts5.og" "groupParts9.ig";
+connectAttr "groupId38.id" "groupParts9.gi";
+connectAttr "lambert11.oc" "lambert11SG.ss";
+connectAttr "groupId39.msg" "lambert11SG.gn" -na;
+connectAttr "polySurfaceShape6.iog.og[1]" "lambert11SG.dsm" -na;
+connectAttr "lambert11SG.msg" "materialInfo10.sg";
+connectAttr "lambert11.msg" "materialInfo10.m";
+connectAttr "groupParts8.og" "groupParts10.ig";
+connectAttr "groupId39.id" "groupParts10.gi";
+connectAttr "lambert12.oc" "lambert12SG.ss";
+connectAttr "ClothMaskShape.iog" "lambert12SG.dsm" -na;
+connectAttr "SkirtShape.iog" "lambert12SG.dsm" -na;
+connectAttr "lambert12SG.msg" "materialInfo11.sg";
+connectAttr "lambert12.msg" "materialInfo11.m";
+connectAttr "lambert13.oc" "lambert13SG.ss";
+connectAttr "pSphereShape3.iog" "lambert13SG.dsm" -na;
+connectAttr "pSphereShape4.iog" "lambert13SG.dsm" -na;
+connectAttr "ShoulderPiece2Shape.iog" "lambert13SG.dsm" -na;
+connectAttr "ShoulderPiece3Shape.iog" "lambert13SG.dsm" -na;
+connectAttr "ForearmPiece1Shape.iog" "lambert13SG.dsm" -na;
+connectAttr "ForearmPieceShape.iog" "lambert13SG.dsm" -na;
+connectAttr "lambert13SG.msg" "materialInfo12.sg";
+connectAttr "lambert13.msg" "materialInfo12.m";
+connectAttr "lambert14.oc" "lambert14SG.ss";
+connectAttr "ShoulderPiece1Shape.iog" "lambert14SG.dsm" -na;
+connectAttr "ShoulderPieceShape.iog" "lambert14SG.dsm" -na;
+connectAttr "ChestPieceShape.iog" "lambert14SG.dsm" -na;
+connectAttr "lambert14SG.msg" "materialInfo13.sg";
+connectAttr "lambert14.msg" "materialInfo13.m";
+connectAttr "lambert15.oc" "lambert15SG.ss";
+connectAttr "BeltShape.iog" "lambert15SG.dsm" -na;
+connectAttr "lambert15SG.msg" "materialInfo14.sg";
+connectAttr "lambert15.msg" "materialInfo14.m";
+connectAttr "groupParts11.og" "polyChipOff4.ip";
+connectAttr "HeadLampShape.wm" "polyChipOff4.mp";
+connectAttr "polySurfaceShape8.o" "groupParts11.ig";
+connectAttr "groupId40.id" "groupParts11.gi";
+connectAttr "HeadLampShape.o" "polySeparate3.ip";
+connectAttr "polySeparate3.out[0]" "groupParts12.ig";
+connectAttr "groupId41.id" "groupParts12.gi";
+connectAttr "polySeparate3.out[1]" "groupParts13.ig";
+connectAttr "groupId42.id" "groupParts13.gi";
+connectAttr "lambert16.oc" "lambert16SG.ss";
+connectAttr "polySurfaceShape9.iog.og[0]" "lambert16SG.dsm" -na;
+connectAttr "groupId41.msg" "lambert16SG.gn" -na;
+connectAttr "lambert16SG.msg" "materialInfo15.sg";
+connectAttr "lambert16.msg" "materialInfo15.m";
+connectAttr "groupParts14.og" "polyChipOff5.ip";
+connectAttr "Headphones1Shape.wm" "polyChipOff5.mp";
+connectAttr "polySurfaceShape11.o" "groupParts14.ig";
+connectAttr "groupId43.id" "groupParts14.gi";
+connectAttr "Headphones1Shape.o" "polySeparate4.ip";
+connectAttr "lambert17.oc" "lambert17SG.ss";
+connectAttr "polySurfaceShape10.iog.og[0]" "lambert17SG.dsm" -na;
+connectAttr "groupId42.msg" "lambert17SG.gn" -na;
+connectAttr "lambert17SG.msg" "materialInfo16.sg";
+connectAttr "lambert17.msg" "materialInfo16.m";
+connectAttr "lambert18.oc" "lambert18SG.ss";
+connectAttr "polySurfaceShape14.iog" "lambert18SG.dsm" -na;
+connectAttr "polySurfaceShape12.iog" "lambert18SG.dsm" -na;
+connectAttr "lambert18SG.msg" "materialInfo17.sg";
+connectAttr "lambert18.msg" "materialInfo17.m";
+connectAttr "lambert19.oc" "lambert19SG.ss";
+connectAttr "polySurfaceShape13.iog" "lambert19SG.dsm" -na;
+connectAttr "lambert19SG.msg" "materialInfo18.sg";
+connectAttr "lambert19.msg" "materialInfo18.m";
+connectAttr "lambert2SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert3SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert4SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert5SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert6SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert7SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert8SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert9SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert10SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert11SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert12SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert13SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert14SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert15SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert16SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert17SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert18SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert19SG.pa" ":renderPartition.st" -na;
+connectAttr "lambert2.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert3.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert4.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert5.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert6.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert7.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert8.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert9.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert10.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert11.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert12.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert13.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert14.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert15.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert16.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert17.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert18.msg" ":defaultShaderList1.s" -na;
+connectAttr "lambert19.msg" ":defaultShaderList1.s" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
-connectAttr "pSphereShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape3.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape4.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape5.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape6.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape7.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape8.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape9.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape10.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape11.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape12.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape13.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape14.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape15.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ChestPieceShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ShoulderPieceShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ShoulderPiece1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Boot1Shape.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
+connectAttr "HeadphonesShape.iog.og[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "Boot1Shape.iog.og[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "Boot2Shape.iog.og[0]" ":initialShadingGroup.dsm" -na;
-connectAttr "Boot2Shape.ciog.cog[1]" ":initialShadingGroup.dsm" -na;
-connectAttr "ForearmPieceShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ForearmPiece1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ForearmShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Forearm1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "WaistShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "LegShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Leg1Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ClothMaskShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "BeltShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "SkirtShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Headphones1Shape.iog.og[0]" ":initialShadingGroup.dsm" -na;
-connectAttr "Headphones1Shape.ciog.cog[1]" ":initialShadingGroup.dsm" -na;
-connectAttr "HeadphonesShape.iog.og[0]" ":initialShadingGroup.dsm" -na;
-connectAttr "HeadLampShape.ciog.cog[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "HeadLampShape.iog.og[0]" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape3.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pSphereShape4.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ShoulderPiece2Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "ShoulderPiece3Shape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "EyebrowRShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "EyebrowLShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "groupId7.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId8.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId9.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId19.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId20.msg" ":initialShadingGroup.gn" -na;
+connectAttr "Headphones1Shape.iog.og[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "groupId21.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId22.msg" ":initialShadingGroup.gn" -na;
 connectAttr "groupId24.msg" ":initialShadingGroup.gn" -na;
-connectAttr "groupId29.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId33.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId36.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId40.msg" ":initialShadingGroup.gn" -na;
+connectAttr "groupId43.msg" ":initialShadingGroup.gn" -na;
 // End of RadarModel.ma
